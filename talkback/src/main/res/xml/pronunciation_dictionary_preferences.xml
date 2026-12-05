@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 3: pronunciation dictionary settings screen.
+
+  The switch persists to the same preference key the dictionary engine reads
+  (PronunciationDictionary). The entries category is populated at runtime by
+  PronunciationDictionaryFragment from the stored entries; the "Add a word"
+  preference below it is wired by the fragment as well.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="true"
+      android:key="@string/pref_harold_pronunciation_enabled_key"
+      android:title="@string/title_pref_harold_pronunciation_enabled" />
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="@string/pref_harold_pronunciation_entries_category_key"
+      android:title="@string/title_pref_harold_pronunciation_entries" />
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_pronunciation_add_key"
+      android:title="@string/title_pref_harold_pronunciation_add" />
+</PreferenceScreen>
