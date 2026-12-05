@@ -232,6 +232,7 @@ import com.google.android.accessibility.talkback.monitor.VolumeMonitor;
 import com.google.android.accessibility.talkback.notificationlist.NotificationListService;
 import com.google.android.accessibility.talkback.pause.PauseController;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
+import com.google.android.accessibility.talkback.pronunciation.PronunciationDictionary;
 import com.google.android.accessibility.talkback.scripting.ScriptHost;
 import com.google.android.accessibility.talkback.scripting.ScriptHostFactory;
 import com.google.android.accessibility.talkback.scripting.Scripts;
@@ -690,6 +691,13 @@ public class TalkBackService extends AccessibilityServiceCompat
 
   /** {@link BroadcastReceiver} for tracking the ringer and screen states. */
   private RingerModeAndScreenMonitor ringerModeAndScreenMonitor;
+
+  // HAROLD: pronunciation dictionary, installed on the speech controller as the first
+  // stage of its composite text transformer so every utterance is respelled the user's
+  // way (layer 3). Held in a field for the life of the service: the dictionary's
+  // preference-change listener must stay strongly reachable or it is garbage collected
+  // and settings edits stop applying live.
+  private PronunciationDictionary pronunciationDictionary;
 
   /** {@link BroadcastReceiver} for tracking volume changes. */
   private VolumeMonitor volumeMonitor;
@@ -2291,6 +2299,25 @@ public class TalkBackService extends AccessibilityServiceCompat
             FeatureFlagReader.catchIndexOutOfBounds(this),
             "TALKBACK",
             FeatureFlagReader.hasLocalCacheCapability(this));
+
+    // HAROLD (layer 3): install the pronunciation dictionary at the speech choke point,
+    // as the first (and, at this stage, only) stage of the composite transformer.
+    // Every utterance the controller speaks or synthesizes into its cache passes through
+    // the dictionary exactly once, after composition, so focus feedback, hints, and
+    // Harold's own announcements are all pronounced the user's way. Later stages slot
+    // into this same composite in the final chain order (dictionary -> shade ->
+    // launcher -> battery) as their stages land.
+    // Fail-open at install time too (the layer-3 audit lesson: a dictionary failure at
+    // construction must degrade to stock pronunciation, never kill the service): any
+    // error here leaves the speech controller with no transformer installed.
+    try {
+      pronunciationDictionary = new PronunciationDictionary(this);
+      speechController.setSpeechTextTransformer(
+          new CompositeSpeechTextTransformer(pronunciationDictionary));
+    } catch (RuntimeException e) {
+      LogUtils.e(TAG, "Pronunciation dictionary failed to install; speech is untransformed.");
+      pronunciationDictionary = null;
+    }
 
     if (FeatureFlagReader.enableAggressiveChunking(this)) {
       FeedbackProcessingUtils.enableAggressiveChunking();
