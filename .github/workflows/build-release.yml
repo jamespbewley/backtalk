@@ -28,6 +28,7 @@ jobs:
           HAROLD_KEYSTORE_B64_B: ${{ secrets.HAROLD_KEYSTORE_B64_B }}
         run: |
           set -euo pipefail
+          echo "A length: ${#HAROLD_KEYSTORE_B64_A} B length: ${#HAROLD_KEYSTORE_B64_B}"
           printf '%s%s' "$HAROLD_KEYSTORE_B64_A" "$HAROLD_KEYSTORE_B64_B" | base64 --decode > "$RUNNER_TEMP/harold-release.keystore"
           echo "523b897fbc5c99d6f89bc970d7275ae662e6f295c607df17987c0d49d3faae25  $RUNNER_TEMP/harold-release.keystore" | sha256sum --check -
       # Check the keystore opens with the release password and is Harold's key.
