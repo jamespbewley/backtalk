@@ -158,6 +158,11 @@ class GestureMatcherFactory {
     MAPPER_GESTURE_2_FINGER_TRIPLE_TAP(GESTURE_2_FINGER_TRIPLE_TAP, 2, 3, NONE, NONE),
     MAPPER_GESTURE_2_FINGER_TRIPLE_TAP_AND_HOLD(
         GESTURE_2_FINGER_TRIPLE_TAP_AND_HOLD, 2, 3, true, NONE, NONE),
+    // HAROLD (layer 4, Batch C): two-finger quadruple tap (Item Chooser door is the
+    // three-finger quadruple tap below; this is the two-finger door, Quick Settings
+    // in the Hybrid table). The baseline already carries the three-finger entry.
+    MAPPER_GESTURE_2_FINGER_QUADRUPLE_TAP(
+        GestureManifold.GESTURE_2_FINGER_QUADRUPLE_TAP, 2, 4, NONE, NONE),
     // Three-finger taps.
     MAPPER_GESTURE_3_FINGER_SINGLE_TAP(GESTURE_3_FINGER_SINGLE_TAP, 3, 1, NONE, NONE),
     MAPPER_GESTURE_3_FINGER_DOUBLE_TAP(GESTURE_3_FINGER_DOUBLE_TAP, 3, 2, NONE, NONE),
