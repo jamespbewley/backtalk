@@ -605,7 +605,20 @@ public enum TalkBackPhysicalKeyboardShortcut {
   TOGGLE_BROWSE_MODE(
       /* KeyboardShortcut.KEYBOARD_SHORTCUT_TOGGLE_BROWSE_MODE */ 142,
       R.string.keycombo_shortcut_other_toggle_browse_mode,
-      R.string.keycombo_menu_other_toggle_browse_mode);
+      R.string.keycombo_menu_other_toggle_browse_mode),
+  // HAROLD: speech on/off toggle (layer 2, item 7) — the keyboard counterpart of
+  // GestureShortcutMapping.TalkbackAction.TOGGLE_SPEECH, so KeyComboMapper's switch can
+  // dispatch it and the toggle can be bound to a key combo. APPENDED at the end of the
+  // enum (append-only rule: ordinals persist in user prefs, never insert mid-enum) with
+  // the next free ordinal value, 143 — verified free in the Backtalk baseline (highest
+  // existing value is 142, TOGGLE_BROWSE_MODE; no duplicates). In the 1.x program this
+  // constant sat beside ANNOUNCE_BATTERY_STATE mid-enum; the value is identical, only
+  // the position changed, and the position is not persisted — the ordinal value is.
+  // No default key (-1), following PAUSE_OR_RESUME_TALKBACK.
+  TOGGLE_SPEECH(
+      /* KeyboardShortcut.KEYBOARD_SHORTCUT_TOGGLE_SPEECH */ 143,
+      -1 /* no default key */,
+      R.string.shortcut_toggle_speech);
 
   private static Map<String, TalkBackPhysicalKeyboardShortcut> keyShortcutMap;
   private static Map<Integer, TalkBackPhysicalKeyboardShortcut> ordinalShortcutMap;
