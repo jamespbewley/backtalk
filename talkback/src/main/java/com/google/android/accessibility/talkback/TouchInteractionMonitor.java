@@ -1161,8 +1161,54 @@ public class TouchInteractionMonitor
               GESTURE_FAKED_SPLIT_TYPING_AND_HOLD, displayId, new ArrayList<MotionEvent>()));
       // log firstDownTime with display id
       eventId = Performance.getInstance().onGestureEventReceived(displayId, null);
+    } else if (gestureId == AccessibilityService.GESTURE_4_FINGER_SINGLE_TAP) {
+      // HAROLD (layer 4, Batch G): split the four-finger tap by screen half before
+      // dispatch — top = first item, bottom = last item (independently remappable).
+      dispatchGestureToMainThreadAndClear(substituteFourFingerTapSplitEvent(gestureEvent));
     } else {
       dispatchGestureToMainThreadAndClear(gestureEvent);
+    }
+  }
+
+  /**
+   * HAROLD (layer 4, Batch G): returns a copy of a four-finger single-tap event carrying the
+   * virtual ID for the half of the screen the tap landed in — {@link
+   * GestureShortcutMapping#GESTURE_4_FINGER_SINGLE_TAP_TOP} when the tap centroid is above
+   * the screen midline, {@link GestureShortcutMapping#GESTURE_4_FINGER_SINGLE_TAP_BOTTOM}
+   * when it is on or below it. The centroid is the mean of every pointer position in the
+   * event's MotionEvents; the midline comes from the display metrics this monitor already
+   * uses. Fail-open: on any failure the original event is returned unchanged, and its
+   * mapping (repointed to FIRST_IN_SCREEN by this batch) defines the behavior, so the
+   * gesture can degrade but never die here.
+   */
+  private AccessibilityGestureEvent substituteFourFingerTapSplitEvent(
+      AccessibilityGestureEvent gestureEvent) {
+    try {
+      List<MotionEvent> motionEvents = gestureEvent.getMotionEvents();
+      if (motionEvents == null || motionEvents.isEmpty()) {
+        return gestureEvent;
+      }
+      float ySum = 0;
+      int pointerSamples = 0;
+      for (MotionEvent motionEvent : motionEvents) {
+        for (int pointerIndex = 0; pointerIndex < motionEvent.getPointerCount(); pointerIndex++) {
+          ySum += motionEvent.getY(pointerIndex);
+          pointerSamples++;
+        }
+      }
+      if (pointerSamples == 0) {
+        return gestureEvent;
+      }
+      float centroidY = ySum / pointerSamples;
+      float midlineY = context.getResources().getDisplayMetrics().heightPixels / 2f;
+      int splitGestureId =
+          centroidY < midlineY
+              ? GestureShortcutMapping.GESTURE_4_FINGER_SINGLE_TAP_TOP
+              : GestureShortcutMapping.GESTURE_4_FINGER_SINGLE_TAP_BOTTOM;
+      return new AccessibilityGestureEvent(splitGestureId, displayId, motionEvents);
+    } catch (Exception e) {
+      // Fail open, per the batch design: the original ID keeps its mapping.
+      return gestureEvent;
     }
   }
 
