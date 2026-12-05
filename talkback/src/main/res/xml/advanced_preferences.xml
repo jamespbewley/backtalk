@@ -33,4 +33,29 @@
         android:title="@string/title_pref_category_developer_settings"
         app:allowDividerAbove="true"/>
   </com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory>
+  <!-- HAROLD LAYER 2 settings (Batch A): appended as direct children of the screen,
+       exactly where layer 2 put them in the 1.x tree; class names adapted to the
+       Backtalk baseline's AccessibilitySuite* preference classes. The battery-phrasing
+       row is the phrasing source for BatteryMonitor.batterySentence(...); the
+       fingerprint switch is the off-switch FingerprintSensorGuide.isEnabled reads. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteListPreference
+      android:defaultValue="@string/pref_harold_battery_phrasing_default"
+      android:dialogTitle="@string/title_pref_harold_battery_phrasing"
+      android:entries="@array/pref_harold_battery_phrasing_entries"
+      android:entryValues="@array/pref_harold_battery_phrasing_values"
+      android:key="@string/pref_harold_battery_phrasing_key"
+      android:summary="%s"
+      android:title="@string/title_pref_harold_battery_phrasing"/>
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="true"
+      android:key="@string/pref_harold_fingerprint_guidance_key"
+      android:title="@string/title_pref_harold_fingerprint_guidance"/>
+
+  <!-- HAROLD LAYER 3 settings -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_pronunciation_dictionary_key"
+      android:title="@string/title_pref_harold_pronunciation_dictionary"
+      android:summary="@string/summary_pref_harold_pronunciation_dictionary"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.PronunciationDictionaryFragment" >
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
 </PreferenceScreen>
