@@ -55,6 +55,12 @@ public class GestureManifold implements GestureMatcher.StateChangeListener {
   public static final int GESTURE_2_FINGER_ROTATE_COUNTERCLOCKWISE = -10;
   // Android has no gestures beyond triple taps, so Backtalk's own detection adds this one.
   public static final int GESTURE_3_FINGER_QUADRUPLE_TAP = -11;
+
+  // HAROLD (layer 4, Batches C/F, adapted): Backtalk already owns -9/-10 (rotate steps,
+  // reported by TouchInteractionMonitor's TwoFingerRotationTracker), -11 (three-finger
+  // quadruple tap) and -12..-27 (swipe-and-hold), so Harold's new IDs take -28/-29.
+  public static final int GESTURE_2_FINGER_QUADRUPLE_TAP = -28;
+  public static final int GESTURE_2_FINGER_SCRUB = -29;
   // One-finger swipes that end with the finger resting on the screen instead of lifting.
   public static final int GESTURE_SWIPE_UP_THEN_HOLD = -12;
   public static final int GESTURE_SWIPE_DOWN_THEN_HOLD = -13;
@@ -157,7 +163,15 @@ public class GestureManifold implements GestureMatcher.StateChangeListener {
         }
       }
     }
-    if (configResolver.useMultipleGestureSet()) {
+    if (configResolver.useMultipleGestureSet()) {    // HAROLD (layer 4, Batch F): the scrub matcher is built directly, not by the
+    // factory — the TwoFingerSecondFingerMultiTap precedent below. It joins
+    // multiFingerGestures, so it enables and disables with every other multi-finger
+    // gesture. It is not gated on useMultipleGestureSet: the scrub is Back's default
+    // door (decision 6) and must exist whenever multi-finger gestures do. The rotate
+    // steps need no matcher here on Backtalk — TwoFingerRotationTracker (in
+    // TouchInteractionMonitor) already reports them; see STAGE.md reuse assessment.
+    multiFingerGestures.add(new TwoFingerScrub(context, GESTURE_2_FINGER_SCRUB, this, logger));
+
       gestures.add(
           new TwoFingerSecondFingerMultiTap(
               context,
