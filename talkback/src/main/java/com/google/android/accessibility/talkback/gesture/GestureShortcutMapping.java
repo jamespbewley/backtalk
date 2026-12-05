@@ -516,7 +516,7 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
         FingerprintGestureController.FINGERPRINT_GESTURE_SWIPE_RIGHT,
         FINGERPRINT,
         R.string.pref_shortcut_fingerprint_right_key,
-        R.string.pref_shortcut_fingerprint_right_default);
+        R.string.pref_shortcut_fingerprint_right_default),
     // HAROLD (layer 4, Batch G): the four-finger single tap split by screen half. The
     // unsplit entry above stays as the fail-open landing: TouchInteractionMonitor
     // substitutes the top/bottom virtual IDs before dispatch, and this pair is what
@@ -538,7 +538,7 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
         GESTURE_2_FINGER_QUADRUPLE_TAP,
         MULTI_FINGER,
         R.string.pref_shortcut_2finger_4tap_key,
-        R.string.pref_shortcut_2finger_4tap_default),
+        R.string.pref_shortcut_2finger_4tap_default);
 
     TalkBackGesture(int gestureId, @GestureType int gestureType, int keyId, int defaultActionId) {
       this(gestureId, gestureType, RTL_UNRELATED, keyId, defaultActionId);
