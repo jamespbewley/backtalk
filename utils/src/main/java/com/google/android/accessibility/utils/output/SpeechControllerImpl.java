@@ -208,6 +208,13 @@ public class SpeechControllerImpl implements SpeechController {
   /** Listener used for testing. */
   private SpeechControllerListener speechListener;
 
+  /**
+   * Optional transformer applied to every utterance's text at the speech choke point, after
+   * composition and after the built-in text cleanups. Harold installs its pronunciation
+   * dictionary here (layer 3). Null in the base configuration, which leaves speech untouched.
+   */
+  private @Nullable SpeechTextTransformer speechTextTransformer;
+
   private final Set<SpeechController.Observer> observers = new HashSet<>();
 
   /** An iterator of fragments currently being processed */
@@ -1089,6 +1096,10 @@ public class SpeechControllerImpl implements SpeechController {
       LoadSpeechResultNotifier resultNotifier,
       @Nullable Bundle speechParams,
       @Nullable EventId eventId) {
+    // Harold layer 3: speech synthesized into the speech cache must be transformed with the
+    // same pronunciation dictionary as live speech, so cached audio and cache lookups (both
+    // keyed on the text) stay consistent with what speak() produces.
+    text = applySpeechTextTransformer(text);
     final HashMap<String, String> params = new HashMap<>();
 
     // Add all custom speech parameters.
@@ -1150,6 +1161,33 @@ public class SpeechControllerImpl implements SpeechController {
   @Override
   public boolean isMute() {
     return isMuteSpeech;
+  }
+
+  /**
+   * Sets the {@link SpeechTextTransformer} applied to every utterance, or {@code null} to
+   * disable transformation. The transformer runs after the speech-mute check, so muted speech
+   * is dropped before any transformation work happens.
+   */
+  public void setSpeechTextTransformer(@Nullable SpeechTextTransformer transformer) {
+    speechTextTransformer = transformer;
+  }
+
+  /**
+   * Applies the installed {@link SpeechTextTransformer}, if any. A failing transformer must
+   * never break or stall speech: on any error the original text is spoken instead.
+   */
+  private CharSequence applySpeechTextTransformer(CharSequence text) {
+    SpeechTextTransformer transformer = speechTextTransformer;
+    if (transformer == null || TextUtils.isEmpty(text)) {
+      return text;
+    }
+    try {
+      CharSequence transformed = transformer.transform(text);
+      return (transformed != null) ? transformed : text;
+    } catch (RuntimeException e) {
+      LogUtils.e(TAG, "Speech text transformer failed; speaking the original text.");
+      return text;
+    }
   }
 
   @Override
@@ -1243,6 +1281,10 @@ public class SpeechControllerImpl implements SpeechController {
     text = replaceSpanByContentDescription(text);
     text = replaceBrailleSymbolByDescription(mContext, text);
     text = EmojiSpeech.process(mContext, text);
+    // Harold layer 3: the pronunciation dictionary runs last among the text transforms, on
+    // the fully composed utterance, so focus feedback, hints, and Harold's own announcements
+    // are all respelled exactly once before the text is split into speech fragments.
+    text = applySpeechTextTransformer(text);
     final FeedbackItem pendingItem =
         FeedbackProcessingUtils.generateFeedbackItemFromInput(
             mContext,
