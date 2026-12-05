@@ -30,7 +30,7 @@ android {
         versionCode = backtalkVersionCodeBase + gitCommitCount
         versionName = talkbackVersionName + "-" + BUILD_TIMESTAMP
         minSdk = 26
-        targetSdk = 36
+        targetSdk = 37
         testInstrumentationRunner = 'android.test.InstrumentationTestRunner'
         multiDexEnabled = true
         // The app's resources override the libraries', so this renames the screen reader too.
