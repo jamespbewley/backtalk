@@ -21,47 +21,72 @@ jobs:
           java-version: 25
       # Caches Gradle and validates the wrapper jar checksum.
       - uses: gradle/actions/setup-gradle@v6
-      # Reassemble the release keystore from its two base64 halves and check it.
+      # Reassemble the release keystore from its six base64 chunks, verifying and repairing each one.
       - name: Decode release keystore
         env:
-          HAROLD_KEYSTORE_B64_A: ${{ secrets.HAROLD_KEYSTORE_B64_A }}
-          HAROLD_KEYSTORE_B64_B: ${{ secrets.HAROLD_KEYSTORE_B64_B }}
+          HAROLD_KS_P1: ${{ secrets.HAROLD_KS_P1 }}
+          HAROLD_KS_P2: ${{ secrets.HAROLD_KS_P2 }}
+          HAROLD_KS_P3: ${{ secrets.HAROLD_KS_P3 }}
+          HAROLD_KS_P4: ${{ secrets.HAROLD_KS_P4 }}
+          HAROLD_KS_P5: ${{ secrets.HAROLD_KS_P5 }}
+          HAROLD_KS_P6: ${{ secrets.HAROLD_KS_P6 }}
         run: |
           set -euo pipefail
-          echo "A length: ${#HAROLD_KEYSTORE_B64_A} B length: ${#HAROLD_KEYSTORE_B64_B}"
           python3 - "$RUNNER_TEMP/harold-release.keystore" <<'PYEOF'
           import base64, hashlib, os, sys
 
           TARGET = "523b897fbc5c99d6f89bc970d7275ae662e6f295c607df17987c0d49d3faae25"
-          a = os.environ["HAROLD_KEYSTORE_B64_A"]
-          b = os.environ["HAROLD_KEYSTORE_B64_B"]
+          ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/="
+          EXPECTED = {
+              1: "8552e09940e02498580a00549055e94b8891854b5c6fa4bbe59a126cc2c58d76",
+              2: "77a220a9c38f951c8c9c52fdb22ecb118aa5f2dabd8eddf1298a8d0f42d45520",
+              3: "fad7a1fc84c96e662d952a2de27d38de264f66fc3724987a218ad2773d99398f",
+              4: "b501582336b12be91411d5f15e85f26a51a3c033d7276e327192ba81e7c092c0",
+              5: "b44d9643711b294ac5a177d7b561d89deaabf09c68cf1465d311addf31161a9a",
+              6: "f89d5b6effaa2f1075b1cc7cf9b75ea8c44422495262633e54f298a5e6122b0c",
+          }
           out_path = sys.argv[1]
 
-          def attempt(text):
-              try:
-                  raw = base64.b64decode(text, validate=True)
-              except Exception:
-                  return None
-              if hashlib.sha256(raw).hexdigest() == TARGET:
-                  return raw
-              return None
+          def sha256_hex(text):
+              return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
-          raw = attempt(a + b)
-          if raw is None:
-              for i in range(len(b)):
-                  raw = attempt(a + b[:i] + b[i + 1:])
-                  if raw is not None:
-                      print(f"Recovered keystore: removed extra character at B position {i}")
-                      break
-          if raw is None:
-              for i in range(len(a)):
-                  raw = attempt(a[:i] + a[i + 1:] + b)
-                  if raw is not None:
-                      print(f"Recovered keystore: removed extra character at A position {i}")
-                      break
-          if raw is None:
-              sys.exit("ERROR: no single-character deletion of A or B reproduces the expected keystore SHA-256.")
+          def repair(n, chunk):
+              want = EXPECTED[n]
+              if sha256_hex(chunk) == want:
+                  print(f"P{n} OK")
+                  return chunk
+              for i in range(len(chunk)):
+                  candidate = chunk[:i] + chunk[i + 1:]
+                  if sha256_hex(candidate) == want:
+                      print(f"P{n} repaired: deletion at position {i}")
+                      return candidate
+              for i in range(len(chunk)):
+                  for ch in ALPHABET:
+                      if ch == chunk[i]:
+                          continue
+                      candidate = chunk[:i] + ch + chunk[i + 1:]
+                      if sha256_hex(candidate) == want:
+                          print(f"P{n} repaired: substitution at position {i}")
+                          return candidate
+              for i in range(len(chunk) + 1):
+                  for ch in ALPHABET:
+                      candidate = chunk[:i] + ch + chunk[i:]
+                      if sha256_hex(candidate) == want:
+                          print(f"P{n} repaired: insertion at position {i}")
+                          return candidate
+              sys.exit(f"ERROR: chunk P{n} could not be verified or repaired")
 
+          chunks = []
+          for n in range(1, 7):
+              chunks.append(repair(n, os.environ[f"HAROLD_KS_P{n}"]))
+
+          combined = "".join(chunks)
+          try:
+              raw = base64.b64decode(combined, validate=True)
+          except Exception:
+              sys.exit("ERROR: reassembled keystore is not valid base64.")
+          if hashlib.sha256(raw).hexdigest() != TARGET:
+              sys.exit("ERROR: reassembled keystore SHA-256 mismatch.")
           with open(out_path, "wb") as keystore:
               keystore.write(raw)
           PYEOF
