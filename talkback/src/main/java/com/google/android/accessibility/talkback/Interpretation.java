@@ -91,11 +91,27 @@ public abstract class Interpretation {
     public final boolean connected;
     public final int percent;
     public final boolean powerSaveMode;
+    /**
+     * HAROLD: the {@code BatteryManager} plug type (AC / USB / WIRELESS / DOCK) for this event.
+     * For disconnect events this is the last remembered non-zero plug type, because the live
+     * value already reads none by the time the disconnect broadcast arrives. 0 means unknown.
+     */
+    public final int pluggedType;
+    /** HAROLD: whether Android reports slow charging for this connection. */
+    public final boolean slowCharging;
 
     public Power(boolean connected, int percent, boolean powerSaveMode) {
+      this(connected, percent, powerSaveMode, /* pluggedType= */ 0, /* slowCharging= */ false);
+    }
+
+    public Power(
+        boolean connected, int percent, boolean powerSaveMode, int pluggedType,
+        boolean slowCharging) {
       this.connected = connected;
       this.percent = percent;
       this.powerSaveMode = powerSaveMode;
+      this.pluggedType = pluggedType;
+      this.slowCharging = slowCharging;
     }
 
     @Override
@@ -104,12 +120,14 @@ public abstract class Interpretation {
       return (other != null)
           && (this.connected == other.connected)
           && (this.percent == other.percent)
-          && (this.powerSaveMode == other.powerSaveMode);
+          && (this.powerSaveMode == other.powerSaveMode)
+          && (this.pluggedType == other.pluggedType)
+          && (this.slowCharging == other.slowCharging);
     }
 
     @Override
     public int hashCode() {
-      return Objects.hash(connected, percent, powerSaveMode);
+      return Objects.hash(connected, percent, powerSaveMode, pluggedType, slowCharging);
     }
 
     @Override
@@ -119,6 +137,54 @@ public abstract class Interpretation {
           StringBuilderUtils.optionalTag("connected", connected),
           StringBuilderUtils.optionalInt("percent", percent, BatteryMonitor.UNKNOWN_LEVEL),
           StringBuilderUtils.optionalTag("Battery Saver on", powerSaveMode),
+          StringBuilderUtils.optionalInt("pluggedType", pluggedType, 0),
+          StringBuilderUtils.optionalTag("slowCharging", slowCharging),
+          "}");
+    }
+  }
+
+  /** HAROLD: Interpretation sub-type for standalone battery-level announcements. */
+  public static final class BatteryLevel extends Interpretation {
+
+    /** Why the level is being announced. */
+    public enum Reason {
+      /** The battery reached 100%. */
+      FULL,
+      /** The battery crossed the 20% threshold downward. */
+      LOW_20,
+      /** The battery crossed the 10% threshold downward. */
+      LOW_10,
+      /** The battery crossed the 5% threshold downward. */
+      LOW_5,
+      /** Once, right after "Harold starting", at service start. */
+      SERVICE_START
+    }
+
+    public final int percent;
+    public final Reason reason;
+
+    public BatteryLevel(int percent, Reason reason) {
+      this.percent = percent;
+      this.reason = reason;
+    }
+
+    @Override
+    public boolean equals(Object otherObject) {
+      @Nullable BatteryLevel other = castOrNull(otherObject, BatteryLevel.class);
+      return (other != null) && (this.percent == other.percent) && (this.reason == other.reason);
+    }
+
+    @Override
+    public int hashCode() {
+      return Objects.hash(percent, reason);
+    }
+
+    @Override
+    public String toString() {
+      return StringBuilderUtils.joinFields(
+          "BatteryLevel{",
+          StringBuilderUtils.optionalInt("percent", percent, BatteryMonitor.UNKNOWN_LEVEL),
+          StringBuilderUtils.optionalField("reason", reason),
           "}");
     }
   }

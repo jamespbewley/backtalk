@@ -561,9 +561,20 @@ public class KeyComboMapper {
               pipeline.returnFeedback(
                   eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_HOME));
       case NOTIFICATIONS ->
+          // HAROLD: name the panel as Harold opens it — "Notification center" (layer 2,
+          // item 4), spoken with interrupt queue mode so Harold's word lands first.
           result =
               pipeline.returnFeedback(
-                  eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS));
+                  eventId,
+                  Feedback.part()
+                      .speech(
+                          accessibilityService.getString(R.string.shortcut_notifications),
+                          SpeakOptions.create()
+                              .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+                              .setFlags(FeedbackItem.FLAG_NO_HISTORY))
+                      .setSystemAction(
+                          Feedback.SystemAction.create(
+                              AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS)));
       case RECENT_APPS ->
           result =
               pipeline.returnFeedback(
@@ -696,6 +707,7 @@ public class KeyComboMapper {
           result =
               pipeline.returnFeedback(
                   eventId, Feedback.requestedSpeech(batteryMonitor.getBatteryStateDescription()));
+      case TOGGLE_SPEECH -> result = toggleSpeech(eventId);
       case ANNOUNCE_CURRENT_TITLE ->
           result =
               pipeline.returnFeedback(
@@ -873,6 +885,41 @@ public class KeyComboMapper {
         updatedSoundFeedbackValue
             ? accessibilityService.getString(R.string.value_on)
             : accessibilityService.getString(R.string.value_off));
+  }
+
+  /**
+   * HAROLD: toggles speech on and off (layer 2, item 7) — the same entry point the gesture
+   * dispatch uses, so a key-combo binding can exercise the toggle before layer 4 lands.
+   * "Speech off" is spoken first and the mute applied on utterance completion; unmuting
+   * happens before "Speech on" is spoken. Speech only — sound feedback is never muted.
+   */
+  private boolean toggleSpeech(EventId eventId) {
+    try {
+      if (!(accessibilityService instanceof TalkBackService talkBackService)) {
+        return false;
+      }
+      SpeechController speechController = talkBackService.getSpeechController();
+      if (speechController.isMute()) {
+        speechController.setMute(false);
+        return pipeline.returnFeedback(
+            eventId,
+            Feedback.speech(
+                accessibilityService.getString(R.string.value_harold_speech_on),
+                SpeakOptions.create().setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)));
+      }
+      SpeakOptions options =
+          SpeakOptions.create()
+              .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+              .setCompletedAction((int status) -> speechController.setMute(true));
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.speech(
+              accessibilityService.getString(R.string.value_harold_speech_off), options));
+    } catch (Exception e) {
+      // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
+      LogUtils.w(TAG, "Unable to toggle speech: %s", e);
+      return false;
+    }
   }
 
   private boolean performWebNavigationKeyCombo(

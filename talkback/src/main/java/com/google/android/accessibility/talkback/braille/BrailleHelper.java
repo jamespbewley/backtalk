@@ -64,6 +64,7 @@ import com.google.android.accessibility.talkback.ActorState;
 import com.google.android.accessibility.talkback.Feedback;
 import com.google.android.accessibility.talkback.Feedback.EditText.Action;
 import com.google.android.accessibility.talkback.Pipeline.FeedbackReturner;
+import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.TalkBackService;
 import com.google.android.accessibility.talkback.actor.SystemActionPerformer;
 import com.google.android.accessibility.talkback.contextmenu.ListMenuManager;
@@ -75,6 +76,8 @@ import com.google.android.accessibility.utils.monitor.RecentUserInput;
 import com.google.android.accessibility.utils.FocusFinder;
 import com.google.android.accessibility.utils.Performance;
 import com.google.android.accessibility.utils.input.CursorGranularity;
+import com.google.android.accessibility.utils.output.FeedbackItem;
+import com.google.android.accessibility.utils.output.SpeechController;
 import java.util.function.Predicate;
 
 /** Helper that handles the screen reader actions come from braille display or braille keyboard. */
@@ -131,10 +134,14 @@ public final class BrailleHelper implements ScreenReaderActionPerformer {
         return performGlobalAction(AccessibilityService.GLOBAL_ACTION_RECENTS);
       }
       case GLOBAL_NOTIFICATIONS -> {
-        return performGlobalAction(AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS);
+        // HAROLD: name the panel as Harold opens it — "Notification center" (item 4).
+        return performGlobalActionWithAnnouncement(
+            AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS, R.string.shortcut_notifications);
       }
       case GLOBAL_QUICK_SETTINGS -> {
-        return performGlobalAction(AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS);
+        // HAROLD: same, for "Control center" (item 4).
+        return performGlobalActionWithAnnouncement(
+            AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS, R.string.shortcut_quick_settings);
       }
       case GLOBAL_ALL_APPS -> {
         return performGlobalAction(AccessibilityService.GLOBAL_ACTION_ACCESSIBILITY_ALL_APPS);
@@ -459,6 +466,22 @@ public final class BrailleHelper implements ScreenReaderActionPerformer {
       default -> {}
     }
     return false;
+  }
+
+  /** HAROLD: a global action bundled with Harold's spoken name for the panel it opens. */
+  private boolean performGlobalActionWithAnnouncement(int globalAction, int announcementResId) {
+    if (globalAction != AccessibilityService.GLOBAL_ACTION_BACK) {
+      menuManager.dismissAll();
+    }
+    return feedbackReturner.returnFeedback(
+        Performance.EVENT_ID_UNTRACKED,
+        Feedback.part()
+            .speech(
+                accessibilityService.getString(announcementResId),
+                SpeechController.SpeakOptions.create()
+                    .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+                    .setFlags(FeedbackItem.FLAG_NO_HISTORY))
+            .setSystemAction(Feedback.SystemAction.create(globalAction)));
   }
 
   private boolean performGlobalAction(int globalAction) {

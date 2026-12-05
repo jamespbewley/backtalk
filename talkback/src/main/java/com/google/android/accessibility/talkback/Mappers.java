@@ -36,6 +36,7 @@ import static com.google.android.accessibility.utils.traversal.TraversalStrategy
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.graphics.Rect;
+import android.os.BatteryManager;
 import android.text.TextUtils;
 import android.view.KeyEvent;
 import android.view.accessibility.AccessibilityEvent;
@@ -223,8 +224,39 @@ public final class Mappers {
       }
       boolean powerConnected = variables.powerConnected(depth);
       int batteryPercent = variables.batteryPercent(depth);
+      int pluggedType = variables.pluggedType(depth);
       @Nullable String announcement = null;
-      if (powerConnected) {
+      if (pluggedType == BatteryManager.BATTERY_PLUGGED_WIRELESS
+          || pluggedType == BatteryManager.BATTERY_PLUGGED_AC
+          || pluggedType == BatteryManager.BATTERY_PLUGGED_USB
+          || pluggedType == BatteryManager.BATTERY_PLUGGED_DOCK) {
+        // HAROLD: one of James's four charger phrases, with the battery sentence appended in
+        // the user's chosen phrasing, and the slow-charger advisory when Android reports a
+        // slow connection. AC, USB and DOCK all count as wired (James: a USB cord plugged in
+        // from a laptop is a wired charger).
+        int phraseRes;
+        if (pluggedType == BatteryManager.BATTERY_PLUGGED_WIRELESS) {
+          phraseRes =
+              powerConnected
+                  ? R.string.harold_wireless_charger_connected
+                  : R.string.harold_wireless_charger_disconnected;
+        } else {
+          phraseRes =
+              powerConnected
+                  ? R.string.harold_wired_charger_connected
+                  : R.string.harold_wired_charger_disconnected;
+        }
+        StringBuilder haroldAnnouncement = new StringBuilder(context.getString(phraseRes));
+        if (batteryPercent != BatteryMonitor.UNKNOWN_LEVEL) {
+          haroldAnnouncement.append(' ').append(haroldBatterySentence(batteryPercent));
+        }
+        if (powerConnected && variables.slowCharging(depth)) {
+          haroldAnnouncement
+              .append(' ')
+              .append(context.getString(R.string.harold_slow_charger_advisory));
+        }
+        announcement = haroldAnnouncement.toString();
+      } else if (powerConnected) {
         if (batteryPercent == BatteryMonitor.UNKNOWN_LEVEL) {
           announcement =
               context.getString(
@@ -262,6 +294,44 @@ public final class Mappers {
                       | FeedbackItem.FLAG_FORCE_FEEDBACK_EVEN_IF_AUDIO_PLAYBACK_ACTIVE);
       return Feedback.create(
           eventId, Feedback.Part.builder().speech(announcement, speakOptions).build());
+    } else if (interpretation instanceof Interpretation.BatteryLevel) {
+      // HAROLD: standalone battery announcements (100%, low tiers, service start).
+      if (variables.isPhoneCallActive(depth)) {
+        return null;
+      }
+      Interpretation.BatteryLevel batteryLevel = (Interpretation.BatteryLevel) interpretation;
+      if (batteryLevel.percent == BatteryMonitor.UNKNOWN_LEVEL) {
+        return null;
+      }
+      StringBuilder haroldAnnouncement =
+          new StringBuilder(haroldBatterySentence(batteryLevel.percent));
+      switch (batteryLevel.reason) {
+        case LOW_20 ->
+            haroldAnnouncement.append(' ').append(context.getString(R.string.value_harold_battery_low));
+        case LOW_10 ->
+            haroldAnnouncement
+                .append(' ')
+                .append(context.getString(R.string.value_harold_battery_very_low));
+        case LOW_5 ->
+            haroldAnnouncement
+                .append(' ')
+                .append(context.getString(R.string.value_harold_battery_critically_low));
+        default -> {}
+      }
+      SpeechController.SpeakOptions speakOptions =
+          SpeechController.SpeakOptions.create()
+              // The service-start announcement queues behind "Harold starting" instead of
+              // interrupting it; threshold announcements interrupt like the charger ones.
+              .setQueueMode(
+                  batteryLevel.reason == Interpretation.BatteryLevel.Reason.SERVICE_START
+                      ? SpeechController.QUEUE_MODE_QUEUE
+                      : SpeechController.QUEUE_MODE_INTERRUPT)
+              .setFlags(
+                  FeedbackItem.FLAG_NO_HISTORY
+                      | FeedbackItem.FLAG_FORCE_FEEDBACK_EVEN_IF_AUDIO_PLAYBACK_ACTIVE);
+      return Feedback.create(
+          eventId,
+          Feedback.Part.builder().speech(haroldAnnouncement.toString(), speakOptions).build());
     } else if (interpretation instanceof Interpretation.VoiceCommand) {
       return VoiceCommandMapper.handleSpeechCommand(eventId, variables, depth);
     } else if (interpretation instanceof Interpretation.DirectionNavigation) {
@@ -374,6 +444,16 @@ public final class Mappers {
    * Wrapper around Event and Interpretation, to simplify variable access in mappers, and to log
    * values while reading them.
    */
+  /**
+   * HAROLD: the standalone battery sentence — "Battery level 20%." or "Battery power 20%." —
+   * matching the phrasing the user picked in Harold's settings. Delegates to the shared
+   * composer seam, {@link BatteryMonitor#batterySentence(Context, int)}, so every battery
+   * line uses the one resolver.
+   */
+  private String haroldBatterySentence(int percent) {
+    return BatteryMonitor.batterySentence(context, percent);
+  }
+
   public static class Variables {
     private final Context context;
     private SharedPreferences prefs;
@@ -471,6 +551,30 @@ public final class Mappers {
               : BatteryMonitor.UNKNOWN_LEVEL;
       LogDepth.logVar(LOG_TAG, ++depth, "batteryPercent", batteryPercent);
       return batteryPercent;
+    }
+
+    /** HAROLD: the plug type carried by a Power interpretation (0 when unknown). */
+    public int pluggedType(int depth) {
+      int pluggedType =
+          (interpretation instanceof Interpretation.Power)
+              ? ((Interpretation.Power) interpretation).pluggedType
+              : 0;
+      LogDepth.logVar(LOG_TAG, ++depth, "pluggedType", pluggedType);
+      return pluggedType;
+    }
+
+    /** HAROLD: whether a Power interpretation reports slow charging. */
+    public boolean slowCharging(int depth) {
+      boolean slowCharging =
+          (interpretation instanceof Interpretation.Power)
+              && ((Interpretation.Power) interpretation).slowCharging;
+      LogDepth.logVar(LOG_TAG, ++depth, "slowCharging", slowCharging);
+      return slowCharging;
+    }
+
+    /** HAROLD: exposes the context so voice-command feedback can resolve Harold strings. */
+    public Context context(int depth) {
+      return context;
     }
 
     public VoiceCommand voiceCommand(int depth) {

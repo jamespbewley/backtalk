@@ -43,7 +43,10 @@ import com.google.android.accessibility.talkback.Feedback.SystemAction;
 import com.google.android.accessibility.talkback.Feedback.VoiceRecognition;
 import com.google.android.accessibility.talkback.Interpretation;
 import com.google.android.accessibility.talkback.Mappers;
+import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.utils.LogDepth;
+import com.google.android.accessibility.utils.output.FeedbackItem;
+import com.google.android.accessibility.utils.output.SpeechController;
 import com.google.android.accessibility.utils.Performance.EventId;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
@@ -150,10 +153,18 @@ public class VoiceCommandMapper {
         return toFeedback(eventId, GLOBAL_ACTION_ACCESSIBILITY_ALL_APPS);
       }
       case VOICE_COMMAND_NOTIFICATIONS -> {
-        return toFeedback(eventId, AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS);
+        // HAROLD: name the panel as Harold opens it — "Notification center" (item 4).
+        return toFeedbackWithAnnouncement(
+            eventId,
+            AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS,
+            variables.context(depth).getString(R.string.shortcut_notifications));
       }
       case VOICE_COMMAND_QUICK_SETTINGS -> {
-        return toFeedback(eventId, AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS);
+        // HAROLD: same, for "Control center" (item 4).
+        return toFeedbackWithAnnouncement(
+            eventId,
+            AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS,
+            variables.context(depth).getString(R.string.shortcut_quick_settings));
       }
       case VOICE_COMMAND_BRIGHTEN_SCREEN -> {
         return toFeedback(eventId, BRIGHTEN);
@@ -167,6 +178,21 @@ public class VoiceCommandMapper {
       default -> {}
     }
     return null;
+  }
+
+  /** HAROLD: a system action bundled with Harold's spoken name for the panel it opens. */
+  private static Feedback toFeedbackWithAnnouncement(
+      @Nullable EventId eventId, int systemActionId, CharSequence announcement) {
+    return Feedback.create(
+        eventId,
+        Feedback.part()
+            .speech(
+                announcement,
+                SpeechController.SpeakOptions.create()
+                    .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+                    .setFlags(FeedbackItem.FLAG_NO_HISTORY))
+            .setSystemAction(SystemAction.create(systemActionId))
+            .build());
   }
 
   private static Feedback toFeedback(@Nullable EventId eventId, Speech.Action action) {

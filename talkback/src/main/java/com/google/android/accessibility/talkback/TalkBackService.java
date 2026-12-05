@@ -225,6 +225,7 @@ import com.google.android.accessibility.talkback.monitor.CallStateMonitor;
 import com.google.android.accessibility.talkback.monitor.DeviceConfigurationMonitor;
 import com.google.android.accessibility.talkback.monitor.InputMethodMonitor;
 import com.google.android.accessibility.talkback.monitor.KeyboardLockMonitor;
+import com.google.android.accessibility.talkback.monitor.KeyguardLockMonitor;
 import com.google.android.accessibility.talkback.monitor.ProximitySensorMonitor;
 import com.google.android.accessibility.talkback.monitor.RingerModeAndScreenMonitor;
 import com.google.android.accessibility.talkback.monitor.ScreenOnSpeechSuppression;
@@ -692,6 +693,10 @@ public class TalkBackService extends AccessibilityServiceCompat
   /** {@link BroadcastReceiver} for tracking the ringer and screen states. */
   private RingerModeAndScreenMonitor ringerModeAndScreenMonitor;
 
+  // HAROLD: announces "Screen locked" / "Screen unlocked" on real keyguard transitions
+  // (layer 2, Batch C — D-14 rebuilt form).
+  private KeyguardLockMonitor keyguardLockMonitor;
+
   // HAROLD: pronunciation dictionary, installed on the speech controller as the first
   // stage of its composite text transformer so every utterance is respelled the user's
   // way (layer 3). Held in a field for the life of the service: the dictionary's
@@ -957,6 +962,9 @@ public class TalkBackService extends AccessibilityServiceCompat
     if (ringerModeAndScreenMonitor != null) {
       ringerModeAndScreenMonitor.stopMonitoring(this);
       ringerModeAndScreenMonitor.clearListeners();
+    }
+    if (keyguardLockMonitor != null) {
+      keyguardLockMonitor.stopMonitoring();
     }
     while (true) {
       synchronized (disableTalkBackCompleteAction) {
@@ -2107,7 +2115,21 @@ public class TalkBackService extends AccessibilityServiceCompat
     // Turns Backtalk under its old app ID off, before this one says it is on.
     AppIdHandOver.onServiceConnected(this, this::refreshGestureDetection);
 
+    // HAROLD (James, Q8): speech off does not persist. Shutdown mutes the speaker; a fresh
+    // start always comes back speaking, like VoiceOver.
+    if (speechController != null) {
+      speechController.setMute(false);
+    }
+
+    // HAROLD (Batch E): this existing event is what speaks "Harold starting" — its wording
+    // comes from the talkback_on string (see STAGE.md string list); no new mechanism.
     compositor.handleEvent(Compositor.EVENT_SPOKEN_FEEDBACK_ON, talkbackOnEventId);
+
+    // HAROLD (James, Q4): the battery level is announced right after "Harold starting"
+    // (it queues behind that line — see the BatteryLevel branch in Mappers).
+    if (batteryMonitor != null) {
+      batteryMonitor.announceLevelAtServiceStart();
+    }
 
     // Hides the screen after announcing that TalkBack is on, so "Screen hidden" is spoken second.
     dimScreenController.resume();
@@ -2765,6 +2787,15 @@ public class TalkBackService extends AccessibilityServiceCompat
     ringerModeAndScreenMonitor.addScreenChangedListener(proximitySensorMonitor);
     accessibilityEventProcessor.setRingerModeAndScreenMonitor(ringerModeAndScreenMonitor);
 
+    // HAROLD: lock announcements ride their own small monitor, started/stopped with the
+    // ringer/screen monitor.
+    keyguardLockMonitor = new KeyguardLockMonitor(this, pipeline.getFeedbackReturner());
+    // HAROLD: KeyguardLockMonitor speaks "Screen unlocked." itself on the real unlock
+    // transition, so the ringer/screen monitor must not speak its own copy of the line.
+    if (ringerModeAndScreenMonitor != null) {
+      ringerModeAndScreenMonitor.setSuppressDeviceUnlockedSpeech(true);
+    }
+
     headphoneStateMonitor = new HeadphoneStateMonitor(this);
 
     ProcessorVolumeStream processorVolumeStream =
@@ -3281,6 +3312,10 @@ public class TalkBackService extends AccessibilityServiceCompat
 
     if (ringerModeAndScreenMonitor != null) {
       ringerModeAndScreenMonitor.startMonitoring(this);
+    }
+
+    if (keyguardLockMonitor != null) {
+      keyguardLockMonitor.startMonitoring();
     }
 
     if (headphoneStateMonitor != null) {

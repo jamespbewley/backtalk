@@ -412,18 +412,39 @@ public class GestureController {
           pipeline.returnFeedback(
               eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_RECENTS));
     } else if (action.equals(service.getString(R.string.shortcut_value_notifications))) {
+      // HAROLD: name the panel as Harold opens it — "Notification center", spoken with
+      // interrupt queue mode so Harold's word lands first (layer 2, item 4).
       result =
           pipeline.returnFeedback(
-              eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS));
+              eventId,
+              Feedback.part()
+                  .speech(
+                      service.getString(R.string.shortcut_notifications),
+                      SpeakOptions.create()
+                          .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+                          .setFlags(FeedbackItem.FLAG_NO_HISTORY))
+                  .setSystemAction(
+                      Feedback.SystemAction.create(
+                          AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS)));
     } else if (action.equals(service.getString(R.string.shortcut_value_system_notifications))) {
       result =
           pipeline.returnFeedback(
               eventId,
               Feedback.systemAction(SystemActionPerformer.GLOBAL_ACTION_SYSTEM_NOTIFICATIONS));
     } else if (action.equals(service.getString(R.string.shortcut_value_quick_settings))) {
+      // HAROLD: same, for "Control center" (layer 2, item 4).
       result =
           pipeline.returnFeedback(
-              eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS));
+              eventId,
+              Feedback.part()
+                  .speech(
+                      service.getString(R.string.shortcut_quick_settings),
+                      SpeakOptions.create()
+                          .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+                          .setFlags(FeedbackItem.FLAG_NO_HISTORY))
+                  .setSystemAction(
+                      Feedback.SystemAction.create(
+                          AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS)));
     } else if (action.equals(service.getString(R.string.shortcut_value_all_apps))) {
       result =
           pipeline.returnFeedback(
@@ -721,6 +742,9 @@ public class GestureController {
       result =
           pipeline.returnFeedback(
               eventId, Feedback.requestedSpeech(batteryMonitor.getBatteryStateDescription()));
+    } else if (action.equals(service.getString(R.string.shortcut_value_toggle_speech))) {
+      // HAROLD: speech on/off toggle (layer 2, item 7).
+      result = toggleSpeech(eventId);
     } else if (action.equals(service.getString(R.string.shortcut_value_announce_status))) {
       result =
           pipeline.returnFeedback(eventId, Feedback.requestedSpeech(statusReader.describe()));
@@ -790,6 +814,39 @@ public class GestureController {
     if (!result) {
       // Show failure hint if perform action fail.
       pipeline.returnFeedback(eventId, Feedback.sound(R.raw.complete));
+    }
+  }
+
+  /**
+   * HAROLD: toggles speech on and off (layer 2, item 7).
+   *
+   * <p>Turning off: "Speech off" is spoken first, and the mute is applied from the utterance's
+   * completion callback — muting first would swallow the announcement itself. Turning on: the
+   * mute is lifted first, then "Speech on" is spoken. Only speech is muted; Harold's sound
+   * feedback (earcons) keeps playing, per James. The mute is in-memory only, so a service
+   * restart comes back speaking.
+   */
+  private boolean toggleSpeech(EventId eventId) {
+    try {
+      if (speaker.isMute()) {
+        speaker.setMute(false);
+        return pipeline.returnFeedback(
+            eventId,
+            Feedback.speech(
+                service.getString(R.string.value_harold_speech_on),
+                SpeakOptions.create().setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)));
+      }
+      SpeakOptions options =
+          SpeakOptions.create()
+              .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+              .setCompletedAction((int status) -> speaker.setMute(true));
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.speech(service.getString(R.string.value_harold_speech_off), options));
+    } catch (Exception e) {
+      // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
+      LogUtils.w(LOG_TAG, "Unable to toggle speech: %s", e);
+      return false;
     }
   }
 
