@@ -120,6 +120,12 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
 
   private boolean monitoring = false;
 
+  // HAROLD: when true, this monitor does not speak its "unlocked" line in
+  // handleDeviceUnlocked — KeyguardLockMonitor owns that announcement (it speaks
+  // "Screen unlocked." on the same ACTION_USER_PRESENT transition). Device-unlocked
+  // listeners are still notified either way.
+  private boolean suppressDeviceUnlockedSpeech = false;
+
   private final ExecutorService executor;
   private final Handler mainHandler = new Handler(Looper.getMainLooper());
 
@@ -264,7 +270,7 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
 
   /** Handles when the device is unlocked. Just speaks "unlocked." */
   private void handleDeviceUnlocked(EventId eventId) {
-    if (isIdle()) {
+    if (isIdle() && !suppressDeviceUnlockedSpeech) {
       if (isWatch) {
         // REFERTO: Use chime instead of speech on watches, since it happens on every
         // screen wake whether or not the screen lock is enabled.
@@ -567,6 +573,11 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
   /** Adds listener which will be called when device is unlocked. */
   public void addDeviceUnlockedListener(DeviceUnlockedListener listener) {
     deviceUnlockedListeners.add(listener);
+  }
+
+  /** HAROLD: sets whether this monitor stays silent on unlock (see the field). */
+  public void setSuppressDeviceUnlockedSpeech(boolean suppress) {
+    suppressDeviceUnlockedSpeech = suppress;
   }
 
   /** Sets time feedback format. */
