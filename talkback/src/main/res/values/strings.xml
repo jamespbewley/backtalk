@@ -4516,27 +4516,27 @@ Do not use any markdown in your response."</string>
   <!-- Summary of the phone Advanced Settings switch. Back means returning to the previous app screen or browser page. [CHAR LIMIT=NONE] -->
   <string name="summary_pref_restore_focus_on_back">Return to the last focused item when going back to a screen.</string>
         <!-- HAROLD B2: appended Harold strings (Stages D, E, F, H+I, J, G final forms, composed per STAGING-REPORT) -->
-<string name="harold_wired_charger_connected">Wired charger connected</string>
-    <string name="harold_wired_charger_disconnected">Wired charger disconnected</string>
-    <string name="harold_wireless_charger_connected">Wireless charger connected</string>
-    <string name="harold_wireless_charger_disconnected">Wireless charger disconnected</string>
-    <string name="template_harold_battery_level">Battery level <xliff:g id="battery_level" example="20">%1$s</xliff:g>%%.</string>
-    <string name="template_harold_battery_power">Battery power <xliff:g id="battery_level" example="20">%1$s</xliff:g>%%.</string>
-    <string name="value_harold_battery_low">Battery low</string>
-    <string name="value_harold_battery_very_low">Battery very low</string>
-    <string name="value_harold_battery_critically_low">Battery critically low, please connect to charger soon or phone will shut down</string>
-    <string name="harold_slow_charger_advisory">Warning: This is a slow charger. Charging speeds may be reduced due to the quality of this charger. For normal or fast charging speeds, use a cable and power adapter that support the power delivery recommended for your device. Fast charging is available if your device supports it. However, fast charging produces heat, and it is not recommended for continuous use. When you need a quick charge on the go, use fast charging in sessions of no more than 20 minutes at a time.</string>
-    <string name="value_harold_screen_locked">Screen locked.</string>
-    <string name="harold_fingerprint_location_pixel">The fingerprint sensor is dead center, 2 inches above the bottom of the screen, 2 inches above the charging port, and 4 inches below the time. Find the charging port at the bottom center of the phone, then move up from there.</string>
-    <string name="harold_fingerprint_location_galaxy">The fingerprint sensor is above the charging port, dead center, about three inches up from the bottom edge of the screen. Find the charging port at the bottom center of the phone, then move up from there.</string>
-    <string name="harold_fingerprint_location_generic">The fingerprint sensor is above the charging port, dead center, in the lower half of the screen. Find the charging port at the bottom center of the phone, then move up from there.</string>
-    <string name="value_harold_speech_on">Speech on</string>
-    <string name="value_harold_speech_off">Speech off</string>
-    <string name="shortcut_value_toggle_speech">toggle_speech</string>
-    <string name="shortcut_toggle_speech">Toggle speech</string>
-    <string name="pref_harold_battery_phrasing_key">pref_harold_battery_phrasing_key</string>
-    <string name="pref_harold_battery_phrasing_default">level</string>
-    <string name="title_pref_harold_battery_phrasing">Battery announcement wording</string>
+<string name="harold_wired_charger_connected" translatable="false">Wired charger connected</string>
+    <string name="harold_wired_charger_disconnected" translatable="false">Wired charger disconnected</string>
+    <string name="harold_wireless_charger_connected" translatable="false">Wireless charger connected</string>
+    <string name="harold_wireless_charger_disconnected" translatable="false">Wireless charger disconnected</string>
+    <string name="template_harold_battery_level" translatable="false">Battery level <xliff:g id="battery_level" example="20">%1$s</xliff:g>%%.</string>
+    <string name="template_harold_battery_power" translatable="false">Battery power <xliff:g id="battery_level" example="20">%1$s</xliff:g>%%.</string>
+    <string name="value_harold_battery_low" translatable="false">Battery low</string>
+    <string name="value_harold_battery_very_low" translatable="false">Battery very low</string>
+    <string name="value_harold_battery_critically_low" translatable="false">Battery critically low, please connect to charger soon or phone will shut down</string>
+    <string name="harold_slow_charger_advisory" translatable="false">Warning: This is a slow charger. Charging speeds may be reduced due to the quality of this charger. For normal or fast charging speeds, use a cable and power adapter that support the power delivery recommended for your device. Fast charging is available if your device supports it. However, fast charging produces heat, and it is not recommended for continuous use. When you need a quick charge on the go, use fast charging in sessions of no more than 20 minutes at a time.</string>
+    <string name="value_harold_screen_locked" translatable="false">Screen locked.</string>
+    <string name="harold_fingerprint_location_pixel" translatable="false">The fingerprint sensor is dead center, 2 inches above the bottom of the screen, 2 inches above the charging port, and 4 inches below the time. Find the charging port at the bottom center of the phone, then move up from there.</string>
+    <string name="harold_fingerprint_location_galaxy" translatable="false">The fingerprint sensor is above the charging port, dead center, about three inches up from the bottom edge of the screen. Find the charging port at the bottom center of the phone, then move up from there.</string>
+    <string name="harold_fingerprint_location_generic" translatable="false">The fingerprint sensor is above the charging port, dead center, in the lower half of the screen. Find the charging port at the bottom center of the phone, then move up from there.</string>
+    <string name="value_harold_speech_on" translatable="false">Speech on</string>
+    <string name="value_harold_speech_off" translatable="false">Speech off</string>
+    <string name="shortcut_value_toggle_speech" translatable="false">toggle_speech</string>
+    <string name="shortcut_toggle_speech" translatable="false">Toggle speech</string>
+    <string name="pref_harold_battery_phrasing_key" translatable="false">pref_harold_battery_phrasing_key</string>
+    <string name="pref_harold_battery_phrasing_default" translatable="false">level</string>
+    <string name="title_pref_harold_battery_phrasing" translatable="false">Battery announcement wording</string>
     <string-array name="pref_harold_battery_phrasing_entries">
       <item>Battery level</item>
       <item>Battery power</item>
@@ -4545,69 +4545,69 @@ Do not use any markdown in your response."</string>
       <item>level</item>
       <item>power</item>
     </string-array>
-    <string name="pref_harold_fingerprint_guidance_key">pref_harold_fingerprint_guidance_key</string>
-    <string name="title_pref_harold_fingerprint_guidance">Fingerprint sensor location guidance</string>
-    <string name="pref_harold_pronunciation_dictionary_key">pref_harold_pronunciation_dictionary_key</string>
-    <string name="title_pref_harold_pronunciation_dictionary">Pronunciation dictionary</string>
-    <string name="summary_pref_harold_pronunciation_dictionary">Set how Harold pronounces names and words</string>
-    <string name="pref_harold_pronunciation_enabled_key">pref_harold_pronunciation_enabled_key</string>
-    <string name="title_pref_harold_pronunciation_enabled">Use pronunciation dictionary</string>
-    <string name="pref_harold_pronunciation_entries_key">pref_harold_pronunciation_entries_key</string>
-    <string name="pref_harold_pronunciation_entries_category_key">pref_harold_pronunciation_entries_category_key</string>
-    <string name="title_pref_harold_pronunciation_entries">Words</string>
-    <string name="summary_harold_pronunciation_entry">Pronounced: <xliff:g id="pronunciation" example="beta">%1$s</xliff:g></string>
-    <string name="pref_harold_pronunciation_add_key">pref_harold_pronunciation_add_key</string>
-    <string name="title_pref_harold_pronunciation_add">Add a word</string>
-    <string name="value_harold_pronunciation_no_entries">No words yet. Add a word to tell Harold how to say it.</string>
-    <string name="title_harold_pronunciation_add_dialog">Add a word</string>
-    <string name="title_harold_pronunciation_edit_dialog">Edit word</string>
-    <string name="label_harold_pronunciation_word">Word</string>
-    <string name="label_harold_pronunciation_pronunciation">Pronounced as</string>
-    <string name="hint_harold_pronunciation_word">For example, Bata</string>
-    <string name="hint_harold_pronunciation_pronunciation">For example, beta</string>
-    <string name="button_harold_pronunciation_save">Save</string>
-    <string name="button_harold_pronunciation_delete">Delete</string>
-    <string name="error_harold_pronunciation_empty_word">Enter a word</string>
-    <string name="error_harold_pronunciation_empty_pronunciation">Enter how the word should sound</string>
-    <string name="harold_announce_settings_reset">Harold settings have been reset.</string>
-    <string name="harold_image_recognition_rotor_caption">Select which actions appear in the Image Recognition rotor.</string>
+    <string name="pref_harold_fingerprint_guidance_key" translatable="false">pref_harold_fingerprint_guidance_key</string>
+    <string name="title_pref_harold_fingerprint_guidance" translatable="false">Fingerprint sensor location guidance</string>
+    <string name="pref_harold_pronunciation_dictionary_key" translatable="false">pref_harold_pronunciation_dictionary_key</string>
+    <string name="title_pref_harold_pronunciation_dictionary" translatable="false">Pronunciation dictionary</string>
+    <string name="summary_pref_harold_pronunciation_dictionary" translatable="false">Set how Harold pronounces names and words</string>
+    <string name="pref_harold_pronunciation_enabled_key" translatable="false">pref_harold_pronunciation_enabled_key</string>
+    <string name="title_pref_harold_pronunciation_enabled" translatable="false">Use pronunciation dictionary</string>
+    <string name="pref_harold_pronunciation_entries_key" translatable="false">pref_harold_pronunciation_entries_key</string>
+    <string name="pref_harold_pronunciation_entries_category_key" translatable="false">pref_harold_pronunciation_entries_category_key</string>
+    <string name="title_pref_harold_pronunciation_entries" translatable="false">Words</string>
+    <string name="summary_harold_pronunciation_entry" translatable="false">Pronounced: <xliff:g id="pronunciation" example="beta">%1$s</xliff:g></string>
+    <string name="pref_harold_pronunciation_add_key" translatable="false">pref_harold_pronunciation_add_key</string>
+    <string name="title_pref_harold_pronunciation_add" translatable="false">Add a word</string>
+    <string name="value_harold_pronunciation_no_entries" translatable="false">No words yet. Add a word to tell Harold how to say it.</string>
+    <string name="title_harold_pronunciation_add_dialog" translatable="false">Add a word</string>
+    <string name="title_harold_pronunciation_edit_dialog" translatable="false">Edit word</string>
+    <string name="label_harold_pronunciation_word" translatable="false">Word</string>
+    <string name="label_harold_pronunciation_pronunciation" translatable="false">Pronounced as</string>
+    <string name="hint_harold_pronunciation_word" translatable="false">For example, Bata</string>
+    <string name="hint_harold_pronunciation_pronunciation" translatable="false">For example, beta</string>
+    <string name="button_harold_pronunciation_save" translatable="false">Save</string>
+    <string name="button_harold_pronunciation_delete" translatable="false">Delete</string>
+    <string name="error_harold_pronunciation_empty_word" translatable="false">Enter a word</string>
+    <string name="error_harold_pronunciation_empty_pronunciation" translatable="false">Enter how the word should sound</string>
+    <string name="harold_announce_settings_reset" translatable="false">Harold settings have been reset.</string>
+    <string name="harold_image_recognition_rotor_caption" translatable="false">Select which actions appear in the Image Recognition rotor.</string>
     <string name="harold_rotor_action_move_down">Move down</string>
     <string name="harold_rotor_action_move_up">Move up</string>
-    <string name="harold_rotor_action_turn_off">Turn off</string>
-    <string name="harold_rotor_action_turn_on">Turn on</string>
-    <string name="message_harold_reset_settings_confirm">Reset all Harold settings to their defaults? Gesture assignments return to the Hybrid layout.</string>
-    <string name="pref_harold_add_rotor_voice_key">pref_harold_add_rotor_voice_key</string>
-    <string name="pref_harold_additional_voices_caption_key">pref_harold_additional_voices_caption_key</string>
-    <string name="pref_harold_audio_auto_select_speaker_key">pref_harold_audio_auto_select_speaker</string>
-    <string name="pref_harold_audio_ducking_default">@string/pref_harold_audio_ducking_value_when_speaking</string>
+    <string name="harold_rotor_action_turn_off" translatable="false">Turn off</string>
+    <string name="harold_rotor_action_turn_on" translatable="false">Turn on</string>
+    <string name="message_harold_reset_settings_confirm" translatable="false">Reset all Harold settings to their defaults? Gesture assignments return to the Hybrid layout.</string>
+    <string name="pref_harold_add_rotor_voice_key" translatable="false">pref_harold_add_rotor_voice_key</string>
+    <string name="pref_harold_additional_voices_caption_key" translatable="false">pref_harold_additional_voices_caption_key</string>
+    <string name="pref_harold_audio_auto_select_speaker_key" translatable="false">pref_harold_audio_auto_select_speaker</string>
+    <string name="pref_harold_audio_ducking_default" translatable="false">@string/pref_harold_audio_ducking_value_when_speaking</string>
     <string-array name="pref_harold_audio_ducking_entries">
       <item>@string/entry_harold_audio_ducking_when_speaking</item>
       <item>@string/entry_harold_audio_ducking_never</item>
     </string-array>
-    <string name="pref_harold_audio_ducking_key">pref_harold_audio_ducking</string>
+    <string name="pref_harold_audio_ducking_key" translatable="false">pref_harold_audio_ducking</string>
     <string name="pref_harold_audio_ducking_value_never" translatable="false">never</string>
     <string name="pref_harold_audio_ducking_value_when_speaking" translatable="false">when_speaking</string>
     <string-array name="pref_harold_audio_ducking_values">
       <item>@string/pref_harold_audio_ducking_value_when_speaking</item>
       <item>@string/pref_harold_audio_ducking_value_never</item>
     </string-array>
-    <string name="pref_harold_braille_access_key">pref_harold_braille_access</string>
-    <string name="pref_harold_braille_auto_advance_key">pref_harold_braille_auto_advance</string>
-    <string name="pref_harold_braille_category_access_key">pref_harold_braille_category_access</string>
-    <string name="pref_harold_braille_category_display_key">pref_harold_braille_category_display</string>
-    <string name="pref_harold_braille_category_input_output_key">pref_harold_braille_category_input_output</string>
-    <string name="pref_harold_braille_category_tables_key">pref_harold_braille_category_tables</string>
-    <string name="pref_harold_braille_cursor_routing_default">@string/pref_harold_braille_value_snap_to_print_text</string>
+    <string name="pref_harold_braille_access_key" translatable="false">pref_harold_braille_access</string>
+    <string name="pref_harold_braille_auto_advance_key" translatable="false">pref_harold_braille_auto_advance</string>
+    <string name="pref_harold_braille_category_access_key" translatable="false">pref_harold_braille_category_access</string>
+    <string name="pref_harold_braille_category_display_key" translatable="false">pref_harold_braille_category_display</string>
+    <string name="pref_harold_braille_category_input_output_key" translatable="false">pref_harold_braille_category_input_output</string>
+    <string name="pref_harold_braille_category_tables_key" translatable="false">pref_harold_braille_category_tables</string>
+    <string name="pref_harold_braille_cursor_routing_default" translatable="false">@string/pref_harold_braille_value_snap_to_print_text</string>
     <string-array name="pref_harold_braille_cursor_routing_entries">
       <item>@string/entry_harold_braille_cursor_routing_snap</item>
       <item>@string/entry_harold_braille_cursor_routing_off</item>
     </string-array>
-    <string name="pref_harold_braille_cursor_routing_key">pref_harold_braille_cursor_routing</string>
+    <string name="pref_harold_braille_cursor_routing_key" translatable="false">pref_harold_braille_cursor_routing</string>
     <string-array name="pref_harold_braille_cursor_routing_values">
       <item>@string/pref_harold_braille_value_snap_to_print_text</item>
       <item>@string/pref_harold_braille_value_off</item>
     </string-array>
-    <string name="pref_harold_braille_ignore_chord_default">@string/pref_harold_braille_value_chord_03</string>
+    <string name="pref_harold_braille_ignore_chord_default" translatable="false">@string/pref_harold_braille_value_chord_03</string>
     <string-array name="pref_harold_braille_ignore_chord_entries">
       <item>@string/entry_harold_braille_chord_01</item>
       <item>@string/entry_harold_braille_chord_02</item>
@@ -4615,7 +4615,7 @@ Do not use any markdown in your response."</string>
       <item>@string/entry_harold_braille_chord_04</item>
       <item>@string/entry_harold_braille_chord_05</item>
     </string-array>
-    <string name="pref_harold_braille_ignore_chord_key">pref_harold_braille_ignore_chord</string>
+    <string name="pref_harold_braille_ignore_chord_key" translatable="false">pref_harold_braille_ignore_chord</string>
     <string-array name="pref_harold_braille_ignore_chord_values">
       <item>@string/pref_harold_braille_value_chord_01</item>
       <item>@string/pref_harold_braille_value_chord_02</item>
@@ -4623,27 +4623,27 @@ Do not use any markdown in your response."</string>
       <item>@string/pref_harold_braille_value_chord_04</item>
       <item>@string/pref_harold_braille_value_chord_05</item>
     </string-array>
-    <string name="pref_harold_braille_key">pref_harold_braille_key</string>
-    <string name="pref_harold_braille_match_tables_key">pref_harold_braille_match_tables</string>
-    <string name="pref_harold_braille_nemeth_key">pref_harold_braille_nemeth</string>
-    <string name="pref_harold_braille_onscreen_keyboard_key">pref_harold_braille_onscreen_keyboard</string>
-    <string name="pref_harold_braille_screen_input_key">pref_harold_braille_screen_input</string>
-    <string name="pref_harold_braille_text_formatting_key">pref_harold_braille_text_formatting</string>
-    <string name="pref_harold_braille_translate_delay_key">pref_harold_braille_translate_delay</string>
-    <string name="pref_harold_braille_turn_pages_key">pref_harold_braille_turn_pages</string>
-    <string name="pref_harold_braille_underline_cursor_key">pref_harold_braille_underline_cursor</string>
-    <string name="pref_harold_change_rotor_with_item_key">pref_harold_change_rotor_with_item_key</string>
-    <string name="pref_harold_cursor_visibility_default">show</string>
+    <string name="pref_harold_braille_key" translatable="false">pref_harold_braille_key</string>
+    <string name="pref_harold_braille_match_tables_key" translatable="false">pref_harold_braille_match_tables</string>
+    <string name="pref_harold_braille_nemeth_key" translatable="false">pref_harold_braille_nemeth</string>
+    <string name="pref_harold_braille_onscreen_keyboard_key" translatable="false">pref_harold_braille_onscreen_keyboard</string>
+    <string name="pref_harold_braille_screen_input_key" translatable="false">pref_harold_braille_screen_input</string>
+    <string name="pref_harold_braille_text_formatting_key" translatable="false">pref_harold_braille_text_formatting</string>
+    <string name="pref_harold_braille_translate_delay_key" translatable="false">pref_harold_braille_translate_delay</string>
+    <string name="pref_harold_braille_turn_pages_key" translatable="false">pref_harold_braille_turn_pages</string>
+    <string name="pref_harold_braille_underline_cursor_key" translatable="false">pref_harold_braille_underline_cursor</string>
+    <string name="pref_harold_change_rotor_with_item_key" translatable="false">pref_harold_change_rotor_with_item_key</string>
+    <string name="pref_harold_cursor_visibility_default" translatable="false">show</string>
     <string-array name="pref_harold_cursor_visibility_entries">
       <item>Show Cursor</item>
       <item>Hide Cursor</item>
     </string-array>
-    <string name="pref_harold_cursor_visibility_key">pref_harold_cursor_visibility_key</string>
+    <string name="pref_harold_cursor_visibility_key" translatable="false">pref_harold_cursor_visibility_key</string>
     <string-array name="pref_harold_cursor_visibility_values">
       <item>show</item>
       <item>hide</item>
     </string-array>
-    <string name="pref_harold_delay_before_selection_default">0</string>
+    <string name="pref_harold_delay_before_selection_default" translatable="false">0</string>
     <string-array name="pref_harold_delay_before_selection_entries">
       <item>0s</item>
       <item>0.5s</item>
@@ -4652,7 +4652,7 @@ Do not use any markdown in your response."</string>
       <item>3s</item>
       <item>5s</item>
     </string-array>
-    <string name="pref_harold_delay_before_selection_key">pref_harold_delay_before_selection_key</string>
+    <string name="pref_harold_delay_before_selection_key" translatable="false">pref_harold_delay_before_selection_key</string>
     <string-array name="pref_harold_delay_before_selection_values">
       <item>0</item>
       <item>500</item>
@@ -4661,9 +4661,9 @@ Do not use any markdown in your response."</string>
       <item>3000</item>
       <item>5000</item>
     </string-array>
-    <string name="pref_harold_detect_languages_caption_key">pref_harold_detect_languages_caption_key</string>
-    <string name="pref_harold_detect_languages_key">pref_harold_detect_languages_key</string>
-    <string name="pref_harold_double_tap_timeout_default">350</string>
+    <string name="pref_harold_detect_languages_caption_key" translatable="false">pref_harold_detect_languages_caption_key</string>
+    <string name="pref_harold_detect_languages_key" translatable="false">pref_harold_detect_languages_key</string>
+    <string name="pref_harold_double_tap_timeout_default" translatable="false">350</string>
     <string-array name="pref_harold_double_tap_timeout_entries">
       <item>0.20s</item>
       <item>0.25s</item>
@@ -4673,7 +4673,7 @@ Do not use any markdown in your response."</string>
       <item>0.50s</item>
       <item>0.60s</item>
     </string-array>
-    <string name="pref_harold_double_tap_timeout_key">pref_harold_double_tap_timeout_key</string>
+    <string name="pref_harold_double_tap_timeout_key" translatable="false">pref_harold_double_tap_timeout_key</string>
     <string-array name="pref_harold_double_tap_timeout_values">
       <item>200</item>
       <item>250</item>
@@ -4683,64 +4683,64 @@ Do not use any markdown in your response."</string>
       <item>500</item>
       <item>600</item>
     </string-array>
-    <string name="pref_harold_image_recognition_rotor_key">pref_harold_image_recognition_rotor_key</string>
-    <string name="pref_harold_image_recognition_rotor_link_key">pref_harold_image_recognition_rotor_link_key</string>
-    <string name="pref_harold_learn_more_key">pref_harold_learn_more_key</string>
-    <string name="pref_harold_live_recognition_rotor_key">pref_harold_live_recognition_rotor_key</string>
-    <string name="pref_harold_live_recognition_rotor_link_key">pref_harold_live_recognition_rotor_link_key</string>
-    <string name="pref_harold_master_caption_key">pref_harold_master_caption_key</string>
-    <string name="pref_harold_master_key">pref_harold_master_key</string>
-    <string name="pref_harold_navigate_images_default">always</string>
+    <string name="pref_harold_image_recognition_rotor_key" translatable="false">pref_harold_image_recognition_rotor_key</string>
+    <string name="pref_harold_image_recognition_rotor_link_key" translatable="false">pref_harold_image_recognition_rotor_link_key</string>
+    <string name="pref_harold_learn_more_key" translatable="false">pref_harold_learn_more_key</string>
+    <string name="pref_harold_live_recognition_rotor_key" translatable="false">pref_harold_live_recognition_rotor_key</string>
+    <string name="pref_harold_live_recognition_rotor_link_key" translatable="false">pref_harold_live_recognition_rotor_link_key</string>
+    <string name="pref_harold_master_caption_key" translatable="false">pref_harold_master_caption_key</string>
+    <string name="pref_harold_master_key" translatable="false">pref_harold_master_key</string>
+    <string name="pref_harold_navigate_images_default" translatable="false">always</string>
     <string-array name="pref_harold_navigate_images_entries">
       <item>Always</item>
       <item>Only With Descriptions</item>
       <item>Never</item>
     </string-array>
-    <string name="pref_harold_navigate_images_key">pref_harold_navigate_images_key</string>
+    <string name="pref_harold_navigate_images_key" translatable="false">pref_harold_navigate_images_key</string>
     <string-array name="pref_harold_navigate_images_values">
       <item>always</item>
       <item>descriptions</item>
       <item>never</item>
     </string-array>
-    <string name="pref_harold_navigation_style_default">flat</string>
+    <string name="pref_harold_navigation_style_default" translatable="false">flat</string>
     <string-array name="pref_harold_navigation_style_entries">
       <item>Flat</item>
       <item>Grouped</item>
     </string-array>
-    <string name="pref_harold_navigation_style_key">pref_harold_navigation_style_key</string>
+    <string name="pref_harold_navigation_style_key" translatable="false">pref_harold_navigation_style_key</string>
     <string-array name="pref_harold_navigation_style_values">
       <item>flat</item>
       <item>grouped</item>
     </string-array>
-    <string name="pref_harold_primary_voice_key">pref_harold_primary_voice_key</string>
-    <string name="pref_harold_quick_settings_key">pref_harold_quick_settings_key</string>
-    <string name="pref_harold_recognition_key">pref_harold_recognition_key</string>
-    <string name="pref_harold_recognition_rotor_category_key">pref_harold_recognition_rotor_category_key</string>
-    <string name="pref_harold_reset_settings_key">pref_harold_reset_settings_key</string>
-    <string name="pref_harold_rotor_items_category_key">pref_harold_rotor_items_category_key</string>
-    <string name="pref_harold_rotor_items_key">pref_harold_rotor_items_key</string>
-    <string name="pref_harold_rotor_items_link_key">pref_harold_rotor_items_link_key</string>
-    <string name="pref_harold_rotor_settings_key">pref_harold_rotor_settings_key</string>
-    <string name="pref_harold_section_additional_voices_key">pref_harold_section_additional_voices_key</string>
-    <string name="pref_harold_section_cursor_key">pref_harold_section_cursor_key</string>
-    <string name="pref_harold_section_primary_voice_key">pref_harold_section_primary_voice_key</string>
-    <string name="pref_harold_section_text_key">pref_harold_section_text_key</string>
-    <string name="pref_harold_speech_key">pref_harold_speech_key</string>
-    <string name="pref_harold_text_exploration_default">paragraph</string>
+    <string name="pref_harold_primary_voice_key" translatable="false">pref_harold_primary_voice_key</string>
+    <string name="pref_harold_quick_settings_key" translatable="false">pref_harold_quick_settings_key</string>
+    <string name="pref_harold_recognition_key" translatable="false">pref_harold_recognition_key</string>
+    <string name="pref_harold_recognition_rotor_category_key" translatable="false">pref_harold_recognition_rotor_category_key</string>
+    <string name="pref_harold_reset_settings_key" translatable="false">pref_harold_reset_settings_key</string>
+    <string name="pref_harold_rotor_items_category_key" translatable="false">pref_harold_rotor_items_category_key</string>
+    <string name="pref_harold_rotor_items_key" translatable="false">pref_harold_rotor_items_key</string>
+    <string name="pref_harold_rotor_items_link_key" translatable="false">pref_harold_rotor_items_link_key</string>
+    <string name="pref_harold_rotor_settings_key" translatable="false">pref_harold_rotor_settings_key</string>
+    <string name="pref_harold_section_additional_voices_key" translatable="false">pref_harold_section_additional_voices_key</string>
+    <string name="pref_harold_section_cursor_key" translatable="false">pref_harold_section_cursor_key</string>
+    <string name="pref_harold_section_primary_voice_key" translatable="false">pref_harold_section_primary_voice_key</string>
+    <string name="pref_harold_section_text_key" translatable="false">pref_harold_section_text_key</string>
+    <string name="pref_harold_speech_key" translatable="false">pref_harold_speech_key</string>
+    <string name="pref_harold_text_exploration_default" translatable="false">paragraph</string>
     <string-array name="pref_harold_text_exploration_entries">
       <item>Character</item>
       <item>Word</item>
       <item>Line</item>
       <item>Paragraph</item>
     </string-array>
-    <string name="pref_harold_text_exploration_key">pref_harold_text_exploration_key</string>
+    <string name="pref_harold_text_exploration_key" translatable="false">pref_harold_text_exploration_key</string>
     <string-array name="pref_harold_text_exploration_values">
       <item>character</item>
       <item>word</item>
       <item>line</item>
       <item>paragraph</item>
     </string-array>
-    <string name="pref_harold_text_navigation_default">element</string>
+    <string name="pref_harold_text_navigation_default" translatable="false">element</string>
     <string-array name="pref_harold_text_navigation_entries">
       <item>Element</item>
       <item>Headings</item>
@@ -4749,7 +4749,7 @@ Do not use any markdown in your response."</string>
       <item>Landmarks</item>
       <item>Windows</item>
     </string-array>
-    <string name="pref_harold_text_navigation_key">pref_harold_text_navigation_key</string>
+    <string name="pref_harold_text_navigation_key" translatable="false">pref_harold_text_navigation_key</string>
     <string-array name="pref_harold_text_navigation_values">
       <item>element</item>
       <item>headings</item>
@@ -4758,10 +4758,10 @@ Do not use any markdown in your response."</string>
       <item>landmarks</item>
       <item>windows</item>
     </string-array>
-    <string name="pref_harold_tutorial_key">pref_harold_tutorial_key</string>
-    <string name="pref_harold_use_edit_rotor_key">pref_harold_use_edit_rotor_key</string>
-    <string name="pref_harold_verbosity_actions_key">pref_harold_verbosity_actions</string>
-    <string name="pref_harold_verbosity_channel_default">@string/pref_harold_verbosity_value_speak_and_braille</string>
+    <string name="pref_harold_tutorial_key" translatable="false">pref_harold_tutorial_key</string>
+    <string name="pref_harold_use_edit_rotor_key" translatable="false">pref_harold_use_edit_rotor_key</string>
+    <string name="pref_harold_verbosity_actions_key" translatable="false">pref_harold_verbosity_actions</string>
+    <string name="pref_harold_verbosity_channel_default" translatable="false">@string/pref_harold_verbosity_value_speak_and_braille</string>
     <string-array name="pref_harold_verbosity_channel_entries">
       <item>@string/entry_harold_verbosity_do_nothing</item>
       <item>@string/entry_harold_verbosity_speak</item>
@@ -4772,246 +4772,246 @@ Do not use any markdown in your response."</string>
       <item>@string/pref_harold_verbosity_value_speak</item>
       <item>@string/pref_harold_verbosity_value_speak_and_braille</item>
     </string-array>
-    <string name="pref_harold_verbosity_container_descriptions_default">@string/pref_harold_verbosity_value_container_descriptions_full</string>
+    <string name="pref_harold_verbosity_container_descriptions_default" translatable="false">@string/pref_harold_verbosity_value_container_descriptions_full</string>
     <string-array name="pref_harold_verbosity_container_descriptions_entries">
       <item>@string/entry_harold_verbosity_do_nothing</item>
       <item>@string/entry_harold_verbosity_speak</item>
       <item>@string/entry_harold_verbosity_container_descriptions_full</item>
     </string-array>
-    <string name="pref_harold_verbosity_container_descriptions_key">pref_harold_verbosity_container_descriptions</string>
+    <string name="pref_harold_verbosity_container_descriptions_key" translatable="false">pref_harold_verbosity_container_descriptions</string>
     <string-array name="pref_harold_verbosity_container_descriptions_values">
       <item>@string/pref_harold_verbosity_value_do_nothing</item>
       <item>@string/pref_harold_verbosity_value_speak</item>
       <item>@string/pref_harold_verbosity_value_container_descriptions_full</item>
     </string-array>
-    <string name="pref_harold_verbosity_deleting_text_default">@string/pref_harold_verbosity_value_change_pitch</string>
+    <string name="pref_harold_verbosity_deleting_text_default" translatable="false">@string/pref_harold_verbosity_value_change_pitch</string>
     <string-array name="pref_harold_verbosity_deleting_text_entries">
       <item>@string/entry_harold_verbosity_do_nothing</item>
       <item>@string/entry_harold_verbosity_speak</item>
       <item>@string/entry_harold_verbosity_change_pitch</item>
       <item>@string/entry_harold_verbosity_play_sound</item>
     </string-array>
-    <string name="pref_harold_verbosity_deleting_text_key">pref_harold_verbosity_deleting_text</string>
+    <string name="pref_harold_verbosity_deleting_text_key" translatable="false">pref_harold_verbosity_deleting_text</string>
     <string-array name="pref_harold_verbosity_deleting_text_values">
       <item>@string/pref_harold_verbosity_value_do_nothing</item>
       <item>@string/pref_harold_verbosity_value_speak</item>
       <item>@string/pref_harold_verbosity_value_change_pitch</item>
       <item>@string/pref_harold_verbosity_value_play_sound</item>
     </string-array>
-    <string name="pref_harold_verbosity_emoji_key">pref_harold_verbosity_emoji</string>
-    <string name="pref_harold_verbosity_links_key">pref_harold_verbosity_links</string>
-    <string name="pref_harold_verbosity_more_content_default">@string/pref_harold_verbosity_value_do_nothing</string>
+    <string name="pref_harold_verbosity_emoji_key" translatable="false">pref_harold_verbosity_emoji</string>
+    <string name="pref_harold_verbosity_links_key" translatable="false">pref_harold_verbosity_links</string>
+    <string name="pref_harold_verbosity_more_content_default" translatable="false">@string/pref_harold_verbosity_value_do_nothing</string>
     <string-array name="pref_harold_verbosity_more_content_entries">
       <item>@string/entry_harold_verbosity_do_nothing</item>
       <item>@string/entry_harold_verbosity_speak</item>
     </string-array>
-    <string name="pref_harold_verbosity_more_content_key">pref_harold_verbosity_more_content</string>
+    <string name="pref_harold_verbosity_more_content_key" translatable="false">pref_harold_verbosity_more_content</string>
     <string-array name="pref_harold_verbosity_more_content_values">
       <item>@string/pref_harold_verbosity_value_do_nothing</item>
       <item>@string/pref_harold_verbosity_value_speak</item>
     </string-array>
-    <string name="pref_harold_verbosity_numbers_default">@string/pref_harold_verbosity_value_words</string>
+    <string name="pref_harold_verbosity_numbers_default" translatable="false">@string/pref_harold_verbosity_value_words</string>
     <string-array name="pref_harold_verbosity_numbers_entries">
       <item>@string/entry_harold_verbosity_words</item>
       <item>@string/entry_harold_verbosity_digits</item>
     </string-array>
-    <string name="pref_harold_verbosity_numbers_key">pref_harold_verbosity_numbers</string>
+    <string name="pref_harold_verbosity_numbers_key" translatable="false">pref_harold_verbosity_numbers</string>
     <string-array name="pref_harold_verbosity_numbers_values">
       <item>@string/pref_harold_verbosity_value_words</item>
       <item>@string/pref_harold_verbosity_value_digits</item>
     </string-array>
-    <string name="pref_harold_verbosity_rotor_actions_category_key">pref_harold_verbosity_rotor_actions_category</string>
-    <string name="pref_harold_verbosity_speak_confirmation_key">pref_harold_verbosity_speak_confirmation</string>
-    <string name="pref_harold_verbosity_system_notifications_default">@string/pref_harold_verbosity_value_speak_after</string>
+    <string name="pref_harold_verbosity_rotor_actions_category_key" translatable="false">pref_harold_verbosity_rotor_actions_category</string>
+    <string name="pref_harold_verbosity_speak_confirmation_key" translatable="false">pref_harold_verbosity_speak_confirmation</string>
+    <string name="pref_harold_verbosity_system_notifications_default" translatable="false">@string/pref_harold_verbosity_value_speak_after</string>
     <string-array name="pref_harold_verbosity_system_notifications_entries">
       <item>@string/entry_harold_verbosity_speak</item>
       <item>@string/entry_harold_verbosity_speak_after</item>
       <item>@string/entry_harold_verbosity_do_nothing</item>
     </string-array>
-    <string name="pref_harold_verbosity_system_notifications_key">pref_harold_verbosity_system_notifications</string>
+    <string name="pref_harold_verbosity_system_notifications_key" translatable="false">pref_harold_verbosity_system_notifications</string>
     <string-array name="pref_harold_verbosity_system_notifications_values">
       <item>@string/pref_harold_verbosity_value_speak</item>
       <item>@string/pref_harold_verbosity_value_speak_after</item>
       <item>@string/pref_harold_verbosity_value_do_nothing</item>
     </string-array>
-    <string name="pref_harold_verbosity_table_caption_key">pref_harold_verbosity_table_caption</string>
-    <string name="pref_harold_verbosity_table_headers_key">pref_harold_verbosity_table_headers</string>
-    <string name="pref_harold_verbosity_table_output_category_key">pref_harold_verbosity_table_output_category</string>
-    <string name="pref_harold_verbosity_table_row_column_key">pref_harold_verbosity_table_row_column</string>
-    <string name="pref_harold_whats_new_key">pref_harold_whats_new_key</string>
-    <string name="summary_harold_additional_voices_caption">Voices added here can be selected in the voice rotor.</string>
-    <string name="summary_harold_audio_auto_select_speaker">During audio calls, automatically switch to the speaker when you are not holding your phone to your ear.</string>
-    <string name="summary_harold_detect_languages_caption">Harold will switch voices when text in another language is detected.</string>
-    <string name="summary_harold_master_caption">Harold speaks items on the screen:\n• Tap once to select an item.\n• Double-tap to activate the selected item.</string>
-    <string name="summary_harold_quick_settings_caption">Quick settings allows you to access Harold settings at any time. Access quick settings with two-finger quadruple tap.</string>
-    <string name="summary_harold_rotor_item_articles_note">In web content this steps by list items; Harold has no separate articles step</string>
-    <string name="summary_harold_rotor_item_direct_touch_note">Steps turn Direct Touch on or off. While it\'s on, your touches go straight to the app and Harold steps back until you leave the app or turn it off.</string>
-    <string name="summary_harold_speaking_rate_hint">Adjusts the speaking rate of the current voice.</string>
-    <string name="summary_harold_verbosity_punctuation_caption">Customize how punctuation is output.</string>
-    <string name="summary_harold_verbosity_table_caption">Determines whether this information is output when navigating tables.</string>
-    <string name="summary_pref_harold_change_rotor_with_item">Changes the selected rotor based on the focused item.</string>
-    <string name="summary_pref_harold_rotor">Set which items the rotor offers and how it behaves</string>
-    <string name="summary_pref_harold_use_edit_rotor">When focus lands on an editable text field, automatically select the Edit rotor.</string>
-    <string name="template_harold_item_position">Item <xliff:g id="position" example="3">%1$d</xliff:g> of <xliff:g id="count" example="12">%2$d</xliff:g></string>
-    <string name="title_harold_add_rotor_voice">Add Rotor Voice...</string>
-    <string name="title_harold_additional_voices">Additional Voices</string>
-    <string name="title_harold_audio">Audio</string>
-    <string name="title_harold_audio_auto_select_speaker">Auto-select Speaker in Call</string>
-    <string name="title_harold_audio_ducking">Audio Ducking</string>
-    <string name="title_harold_braille">Braille</string>
-    <string name="title_harold_braille_access">Braille Access</string>
-    <string name="title_harold_braille_alert_messages">Braille Alert Messages</string>
-    <string name="title_harold_braille_auto_advance">Auto Advance Duration</string>
-    <string name="title_harold_braille_cursor_routing">Cursor Routing</string>
-    <string name="title_harold_braille_ignore_chord">Ignore Chord Duration</string>
-    <string name="title_harold_braille_input">Input</string>
-    <string name="title_harold_braille_match_tables">Match Input and Output Tables</string>
-    <string name="title_harold_braille_nemeth">Equations use Nemeth Code</string>
-    <string name="title_harold_braille_onscreen_keyboard">Show Onscreen Keyboard</string>
-    <string name="title_harold_braille_output">Output</string>
-    <string name="title_harold_braille_screen_input">Braille Screen Input</string>
-    <string name="title_harold_braille_tables">Braille Tables</string>
-    <string name="title_harold_braille_text_formatting">Text Formatting</string>
-    <string name="title_harold_braille_translate_delay">Translate after a Delay</string>
-    <string name="title_harold_braille_turn_pages">Turn Pages when Panning</string>
-    <string name="title_harold_braille_underline_cursor">Use Underline Cursor</string>
-    <string name="title_harold_braille_word_wrap">Word Wrap</string>
-    <string name="title_harold_caption_panel">Caption Panel</string>
-    <string name="title_harold_commands">Commands</string>
-    <string name="title_harold_cursor_visibility">Cursor Visibility</string>
-    <string name="title_harold_delay_before_selection">Delay before Selection</string>
-    <string name="title_harold_detect_languages">Detect Languages</string>
-    <string name="title_harold_double_tap_timeout">Double-tap Timeout</string>
-    <string name="title_harold_image_recognition_item_ask_about_image">Ask About Image</string>
-    <string name="title_harold_image_recognition_item_ask_about_screen">Ask About Screen</string>
-    <string name="title_harold_image_recognition_item_explore_image">Explore Image</string>
-    <string name="title_harold_image_recognition_item_explore_screen">Explore Screen</string>
-    <string name="title_harold_image_recognition_item_intelligent_image_description">Intelligent Image Description</string>
-    <string name="title_harold_image_recognition_item_intelligent_screen_description">Intelligent Screen Description</string>
-    <string name="title_harold_image_recognition_item_save_intelligent_image_description">Save Intelligent Image Description</string>
-    <string name="title_harold_image_recognition_rotor">Image Recognition Rotor</string>
-    <string name="title_harold_large_cursor">Large Cursor</string>
-    <string name="title_harold_learn_more">Learn more...</string>
-    <string name="title_harold_live_recognition_item_activities">Activities</string>
-    <string name="title_harold_live_recognition_item_ask">Ask</string>
-    <string name="title_harold_live_recognition_item_point_and_speak">Point and Speak</string>
-    <string name="title_harold_live_recognition_item_scenes">Scenes</string>
-    <string name="title_harold_live_recognition_item_text">Text</string>
-    <string name="title_harold_live_recognition_rotor">Live Recognition Rotor</string>
-    <string name="title_harold_master">Harold</string>
-    <string name="title_harold_navigate_images">Navigate Images</string>
-    <string name="title_harold_navigation_style">Navigation Style</string>
-    <string name="title_harold_pitch_change">Pitch Change</string>
-    <string name="title_harold_practice">Harold Practice</string>
-    <string name="title_harold_primary_voice">Primary Voice</string>
-    <string name="title_harold_pronunciations">Pronunciations</string>
-    <string name="title_harold_quick_settings">Quick Settings</string>
-    <string name="title_harold_recognition">Harold Recognition</string>
-    <string name="title_harold_reset_settings">Reset Harold Settings</string>
-    <string name="title_harold_rotor_item_activities">Activities</string>
-    <string name="title_harold_rotor_item_articles">Articles</string>
-    <string name="title_harold_rotor_item_audio_destination">Audio Destination</string>
-    <string name="title_harold_rotor_item_audio_ducking">Audio Ducking</string>
-    <string name="title_harold_rotor_item_audio_ducking_amount">Audio Ducking Amount</string>
-    <string name="title_harold_rotor_item_braille_auto_advance_speed">Braille Auto Advance Speed</string>
-    <string name="title_harold_rotor_item_braille_screen_input">Braille Screen Input</string>
-    <string name="title_harold_rotor_item_braille_table">Braille Table</string>
-    <string name="title_harold_rotor_item_buttons">Buttons</string>
-    <string name="title_harold_rotor_item_characters">Characters</string>
-    <string name="title_harold_rotor_item_checkboxes">Checkboxes</string>
-    <string name="title_harold_rotor_item_containers">Containers</string>
-    <string name="title_harold_rotor_item_copied_speech">Copied Speech</string>
-    <string name="title_harold_rotor_item_describe_images">Describe Images</string>
-    <string name="title_harold_rotor_item_direct_touch">Direct Touch</string>
-    <string name="title_harold_rotor_item_form_controls">Form Controls</string>
-    <string name="title_harold_rotor_item_handwriting">Handwriting</string>
-    <string name="title_harold_rotor_item_headings">Headings</string>
-    <string name="title_harold_rotor_item_hints">Hints</string>
-    <string name="title_harold_rotor_item_image_recognition">Image Recognition</string>
-    <string name="title_harold_rotor_item_images">Images</string>
-    <string name="title_harold_rotor_item_landmarks">Landmarks</string>
-    <string name="title_harold_rotor_item_lines">Lines</string>
-    <string name="title_harold_rotor_item_links">Links</string>
-    <string name="title_harold_rotor_item_lists">Lists</string>
-    <string name="title_harold_rotor_item_live_recognition">Live Recognition</string>
-    <string name="title_harold_rotor_item_misspelled_words">Misspelled Words</string>
-    <string name="title_harold_rotor_item_navigation_style">Navigation Style</string>
-    <string name="title_harold_rotor_item_non_visited_links">Non-Visited Links</string>
-    <string name="title_harold_rotor_item_punctuation">Punctuation</string>
-    <string name="title_harold_rotor_item_radio_groups">Radio Groups</string>
-    <string name="title_harold_rotor_item_same_item">Same Item</string>
-    <string name="title_harold_rotor_item_screen_recognition">Screen Recognition</string>
-    <string name="title_harold_rotor_item_search_fields">Search Fields</string>
-    <string name="title_harold_rotor_item_slide_to_type">Slide to Type</string>
-    <string name="title_harold_rotor_item_sounds">Sounds</string>
-    <string name="title_harold_rotor_item_speaking_rate">Speaking Rate</string>
-    <string name="title_harold_rotor_item_speech_volume">Speech Volume</string>
-    <string name="title_harold_rotor_item_static_text">Static Text</string>
-    <string name="title_harold_rotor_item_tables">Tables</string>
-    <string name="title_harold_rotor_item_text_fields">Text Fields</string>
-    <string name="title_harold_rotor_item_text_navigation">Text Navigation</string>
-    <string name="title_harold_rotor_item_text_selection">Text Selection</string>
-    <string name="title_harold_rotor_item_toggle_live_regions">Toggle Live Regions and Announcements</string>
-    <string name="title_harold_rotor_item_typing_mode">Typing Mode</string>
-    <string name="title_harold_rotor_item_vertical_navigation">Vertical Navigation</string>
-    <string name="title_harold_rotor_item_visited_links">Visited Links</string>
-    <string name="title_harold_rotor_item_voices">Voices</string>
-    <string name="title_harold_rotor_item_words">Words</string>
-    <string name="title_harold_rotor_item_zoom">Zoom</string>
-    <string name="title_harold_rotor_items">Rotor Items</string>
-    <string name="title_harold_section_cursor">Cursor</string>
-    <string name="title_harold_section_text">Text</string>
-    <string name="title_harold_sounds_and_haptics">Harold Sounds &amp; Haptics</string>
-    <string name="title_harold_speaking_rate">Speaking Rate</string>
-    <string name="title_harold_speech">Speech</string>
-    <string name="title_harold_text_exploration">Text Exploration</string>
-    <string name="title_harold_text_navigation">Text Navigation</string>
-    <string name="title_harold_tutorial">Harold Tutorial</string>
-    <string name="title_harold_typing">Typing</string>
-    <string name="title_harold_verbosity_actions">Actions</string>
-    <string name="title_harold_verbosity_capital_letters">Capital Letters</string>
-    <string name="title_harold_verbosity_container_descriptions">Container Descriptions</string>
-    <string name="title_harold_verbosity_controls">Controls</string>
-    <string name="title_harold_verbosity_custom_labels">Custom Labels</string>
-    <string name="title_harold_verbosity_deleting_text">Deleting Text</string>
-    <string name="title_harold_verbosity_emoji">Emoji</string>
-    <string name="title_harold_verbosity_hints">Hints</string>
-    <string name="title_harold_verbosity_links">Links</string>
-    <string name="title_harold_verbosity_list_position">List Position</string>
-    <string name="title_harold_verbosity_more_content">More Content</string>
-    <string name="title_harold_verbosity_numbers">Numbers</string>
-    <string name="title_harold_verbosity_punctuation">Punctuation</string>
-    <string name="title_harold_verbosity_rotor_actions">Rotor Actions</string>
-    <string name="title_harold_verbosity_speak_confirmation">Speak Confirmation</string>
-    <string name="title_harold_verbosity_system_notifications">System Notifications</string>
-    <string name="title_harold_verbosity_table_headers">Table Headers</string>
-    <string name="title_harold_verbosity_table_output">Table Output</string>
-    <string name="title_harold_verbosity_table_row_column">Row &amp; Column Numbers</string>
-    <string name="title_harold_whats_new">What\'s new in Harold</string>
-    <string name="title_pref_harold_change_rotor_with_item">Change Rotor with Item</string>
-    <string name="title_pref_harold_rotor">Rotor</string>
-    <string name="title_pref_harold_use_edit_rotor">Use Edit Rotor in Text Fields</string>
-    <string name="value_harold_master_off">Off</string>
-    <string name="value_harold_master_on">On</string>
-    <string name="value_harold_primary_voice_default">Default voice</string>
-    <string name="entry_harold_audio_ducking_never">Never</string>
-    <string name="entry_harold_audio_ducking_when_speaking">When Speaking</string>
-    <string name="entry_harold_braille_chord_01">0.1s</string>
-    <string name="entry_harold_braille_chord_02">0.2s</string>
-    <string name="entry_harold_braille_chord_03">0.3s</string>
-    <string name="entry_harold_braille_chord_04">0.4s</string>
-    <string name="entry_harold_braille_chord_05">0.5s</string>
-    <string name="entry_harold_braille_cursor_routing_off">Off</string>
-    <string name="entry_harold_braille_cursor_routing_snap">Snap to Print Text</string>
-    <string name="entry_harold_verbosity_change_pitch">Change Pitch</string>
-    <string name="entry_harold_verbosity_container_descriptions_full">Speak, Play Sound, Change Pitch, and Braille</string>
-    <string name="entry_harold_verbosity_digits">Digits</string>
-    <string name="entry_harold_verbosity_do_nothing">Do Nothing</string>
-    <string name="entry_harold_verbosity_play_sound">Play Sound</string>
-    <string name="entry_harold_verbosity_speak">Speak</string>
-    <string name="entry_harold_verbosity_speak_after">Speak After</string>
-    <string name="entry_harold_verbosity_speak_and_braille">Speak and Braille</string>
-    <string name="entry_harold_verbosity_words">Words</string>
+    <string name="pref_harold_verbosity_table_caption_key" translatable="false">pref_harold_verbosity_table_caption</string>
+    <string name="pref_harold_verbosity_table_headers_key" translatable="false">pref_harold_verbosity_table_headers</string>
+    <string name="pref_harold_verbosity_table_output_category_key" translatable="false">pref_harold_verbosity_table_output_category</string>
+    <string name="pref_harold_verbosity_table_row_column_key" translatable="false">pref_harold_verbosity_table_row_column</string>
+    <string name="pref_harold_whats_new_key" translatable="false">pref_harold_whats_new_key</string>
+    <string name="summary_harold_additional_voices_caption" translatable="false">Voices added here can be selected in the voice rotor.</string>
+    <string name="summary_harold_audio_auto_select_speaker" translatable="false">During audio calls, automatically switch to the speaker when you are not holding your phone to your ear.</string>
+    <string name="summary_harold_detect_languages_caption" translatable="false">Harold will switch voices when text in another language is detected.</string>
+    <string name="summary_harold_master_caption" translatable="false">Harold speaks items on the screen:\n• Tap once to select an item.\n• Double-tap to activate the selected item.</string>
+    <string name="summary_harold_quick_settings_caption" translatable="false">Quick settings allows you to access Harold settings at any time. Access quick settings with two-finger quadruple tap.</string>
+    <string name="summary_harold_rotor_item_articles_note" translatable="false">In web content this steps by list items; Harold has no separate articles step</string>
+    <string name="summary_harold_rotor_item_direct_touch_note" translatable="false">Steps turn Direct Touch on or off. While it\'s on, your touches go straight to the app and Harold steps back until you leave the app or turn it off.</string>
+    <string name="summary_harold_speaking_rate_hint" translatable="false">Adjusts the speaking rate of the current voice.</string>
+    <string name="summary_harold_verbosity_punctuation_caption" translatable="false">Customize how punctuation is output.</string>
+    <string name="summary_harold_verbosity_table_caption" translatable="false">Determines whether this information is output when navigating tables.</string>
+    <string name="summary_pref_harold_change_rotor_with_item" translatable="false">Changes the selected rotor based on the focused item.</string>
+    <string name="summary_pref_harold_rotor" translatable="false">Set which items the rotor offers and how it behaves</string>
+    <string name="summary_pref_harold_use_edit_rotor" translatable="false">When focus lands on an editable text field, automatically select the Edit rotor.</string>
+    <string name="template_harold_item_position" translatable="false">Item <xliff:g id="position" example="3">%1$d</xliff:g> of <xliff:g id="count" example="12">%2$d</xliff:g></string>
+    <string name="title_harold_add_rotor_voice" translatable="false">Add Rotor Voice...</string>
+    <string name="title_harold_additional_voices" translatable="false">Additional Voices</string>
+    <string name="title_harold_audio" translatable="false">Audio</string>
+    <string name="title_harold_audio_auto_select_speaker" translatable="false">Auto-select Speaker in Call</string>
+    <string name="title_harold_audio_ducking" translatable="false">Audio Ducking</string>
+    <string name="title_harold_braille" translatable="false">Braille</string>
+    <string name="title_harold_braille_access" translatable="false">Braille Access</string>
+    <string name="title_harold_braille_alert_messages" translatable="false">Braille Alert Messages</string>
+    <string name="title_harold_braille_auto_advance" translatable="false">Auto Advance Duration</string>
+    <string name="title_harold_braille_cursor_routing" translatable="false">Cursor Routing</string>
+    <string name="title_harold_braille_ignore_chord" translatable="false">Ignore Chord Duration</string>
+    <string name="title_harold_braille_input" translatable="false">Input</string>
+    <string name="title_harold_braille_match_tables" translatable="false">Match Input and Output Tables</string>
+    <string name="title_harold_braille_nemeth" translatable="false">Equations use Nemeth Code</string>
+    <string name="title_harold_braille_onscreen_keyboard" translatable="false">Show Onscreen Keyboard</string>
+    <string name="title_harold_braille_output" translatable="false">Output</string>
+    <string name="title_harold_braille_screen_input" translatable="false">Braille Screen Input</string>
+    <string name="title_harold_braille_tables" translatable="false">Braille Tables</string>
+    <string name="title_harold_braille_text_formatting" translatable="false">Text Formatting</string>
+    <string name="title_harold_braille_translate_delay" translatable="false">Translate after a Delay</string>
+    <string name="title_harold_braille_turn_pages" translatable="false">Turn Pages when Panning</string>
+    <string name="title_harold_braille_underline_cursor" translatable="false">Use Underline Cursor</string>
+    <string name="title_harold_braille_word_wrap" translatable="false">Word Wrap</string>
+    <string name="title_harold_caption_panel" translatable="false">Caption Panel</string>
+    <string name="title_harold_commands" translatable="false">Commands</string>
+    <string name="title_harold_cursor_visibility" translatable="false">Cursor Visibility</string>
+    <string name="title_harold_delay_before_selection" translatable="false">Delay before Selection</string>
+    <string name="title_harold_detect_languages" translatable="false">Detect Languages</string>
+    <string name="title_harold_double_tap_timeout" translatable="false">Double-tap Timeout</string>
+    <string name="title_harold_image_recognition_item_ask_about_image" translatable="false">Ask About Image</string>
+    <string name="title_harold_image_recognition_item_ask_about_screen" translatable="false">Ask About Screen</string>
+    <string name="title_harold_image_recognition_item_explore_image" translatable="false">Explore Image</string>
+    <string name="title_harold_image_recognition_item_explore_screen" translatable="false">Explore Screen</string>
+    <string name="title_harold_image_recognition_item_intelligent_image_description" translatable="false">Intelligent Image Description</string>
+    <string name="title_harold_image_recognition_item_intelligent_screen_description" translatable="false">Intelligent Screen Description</string>
+    <string name="title_harold_image_recognition_item_save_intelligent_image_description" translatable="false">Save Intelligent Image Description</string>
+    <string name="title_harold_image_recognition_rotor" translatable="false">Image Recognition Rotor</string>
+    <string name="title_harold_large_cursor" translatable="false">Large Cursor</string>
+    <string name="title_harold_learn_more" translatable="false">Learn more...</string>
+    <string name="title_harold_live_recognition_item_activities" translatable="false">Activities</string>
+    <string name="title_harold_live_recognition_item_ask" translatable="false">Ask</string>
+    <string name="title_harold_live_recognition_item_point_and_speak" translatable="false">Point and Speak</string>
+    <string name="title_harold_live_recognition_item_scenes" translatable="false">Scenes</string>
+    <string name="title_harold_live_recognition_item_text" translatable="false">Text</string>
+    <string name="title_harold_live_recognition_rotor" translatable="false">Live Recognition Rotor</string>
+    <string name="title_harold_master" translatable="false">Harold</string>
+    <string name="title_harold_navigate_images" translatable="false">Navigate Images</string>
+    <string name="title_harold_navigation_style" translatable="false">Navigation Style</string>
+    <string name="title_harold_pitch_change" translatable="false">Pitch Change</string>
+    <string name="title_harold_practice" translatable="false">Harold Practice</string>
+    <string name="title_harold_primary_voice" translatable="false">Primary Voice</string>
+    <string name="title_harold_pronunciations" translatable="false">Pronunciations</string>
+    <string name="title_harold_quick_settings" translatable="false">Quick Settings</string>
+    <string name="title_harold_recognition" translatable="false">Harold Recognition</string>
+    <string name="title_harold_reset_settings" translatable="false">Reset Harold Settings</string>
+    <string name="title_harold_rotor_item_activities" translatable="false">Activities</string>
+    <string name="title_harold_rotor_item_articles" translatable="false">Articles</string>
+    <string name="title_harold_rotor_item_audio_destination" translatable="false">Audio Destination</string>
+    <string name="title_harold_rotor_item_audio_ducking" translatable="false">Audio Ducking</string>
+    <string name="title_harold_rotor_item_audio_ducking_amount" translatable="false">Audio Ducking Amount</string>
+    <string name="title_harold_rotor_item_braille_auto_advance_speed" translatable="false">Braille Auto Advance Speed</string>
+    <string name="title_harold_rotor_item_braille_screen_input" translatable="false">Braille Screen Input</string>
+    <string name="title_harold_rotor_item_braille_table" translatable="false">Braille Table</string>
+    <string name="title_harold_rotor_item_buttons" translatable="false">Buttons</string>
+    <string name="title_harold_rotor_item_characters" translatable="false">Characters</string>
+    <string name="title_harold_rotor_item_checkboxes" translatable="false">Checkboxes</string>
+    <string name="title_harold_rotor_item_containers" translatable="false">Containers</string>
+    <string name="title_harold_rotor_item_copied_speech" translatable="false">Copied Speech</string>
+    <string name="title_harold_rotor_item_describe_images" translatable="false">Describe Images</string>
+    <string name="title_harold_rotor_item_direct_touch" translatable="false">Direct Touch</string>
+    <string name="title_harold_rotor_item_form_controls" translatable="false">Form Controls</string>
+    <string name="title_harold_rotor_item_handwriting" translatable="false">Handwriting</string>
+    <string name="title_harold_rotor_item_headings" translatable="false">Headings</string>
+    <string name="title_harold_rotor_item_hints" translatable="false">Hints</string>
+    <string name="title_harold_rotor_item_image_recognition" translatable="false">Image Recognition</string>
+    <string name="title_harold_rotor_item_images" translatable="false">Images</string>
+    <string name="title_harold_rotor_item_landmarks" translatable="false">Landmarks</string>
+    <string name="title_harold_rotor_item_lines" translatable="false">Lines</string>
+    <string name="title_harold_rotor_item_links" translatable="false">Links</string>
+    <string name="title_harold_rotor_item_lists" translatable="false">Lists</string>
+    <string name="title_harold_rotor_item_live_recognition" translatable="false">Live Recognition</string>
+    <string name="title_harold_rotor_item_misspelled_words" translatable="false">Misspelled Words</string>
+    <string name="title_harold_rotor_item_navigation_style" translatable="false">Navigation Style</string>
+    <string name="title_harold_rotor_item_non_visited_links" translatable="false">Non-Visited Links</string>
+    <string name="title_harold_rotor_item_punctuation" translatable="false">Punctuation</string>
+    <string name="title_harold_rotor_item_radio_groups" translatable="false">Radio Groups</string>
+    <string name="title_harold_rotor_item_same_item" translatable="false">Same Item</string>
+    <string name="title_harold_rotor_item_screen_recognition" translatable="false">Screen Recognition</string>
+    <string name="title_harold_rotor_item_search_fields" translatable="false">Search Fields</string>
+    <string name="title_harold_rotor_item_slide_to_type" translatable="false">Slide to Type</string>
+    <string name="title_harold_rotor_item_sounds" translatable="false">Sounds</string>
+    <string name="title_harold_rotor_item_speaking_rate" translatable="false">Speaking Rate</string>
+    <string name="title_harold_rotor_item_speech_volume" translatable="false">Speech Volume</string>
+    <string name="title_harold_rotor_item_static_text" translatable="false">Static Text</string>
+    <string name="title_harold_rotor_item_tables" translatable="false">Tables</string>
+    <string name="title_harold_rotor_item_text_fields" translatable="false">Text Fields</string>
+    <string name="title_harold_rotor_item_text_navigation" translatable="false">Text Navigation</string>
+    <string name="title_harold_rotor_item_text_selection" translatable="false">Text Selection</string>
+    <string name="title_harold_rotor_item_toggle_live_regions" translatable="false">Toggle Live Regions and Announcements</string>
+    <string name="title_harold_rotor_item_typing_mode" translatable="false">Typing Mode</string>
+    <string name="title_harold_rotor_item_vertical_navigation" translatable="false">Vertical Navigation</string>
+    <string name="title_harold_rotor_item_visited_links" translatable="false">Visited Links</string>
+    <string name="title_harold_rotor_item_voices" translatable="false">Voices</string>
+    <string name="title_harold_rotor_item_words" translatable="false">Words</string>
+    <string name="title_harold_rotor_item_zoom" translatable="false">Zoom</string>
+    <string name="title_harold_rotor_items" translatable="false">Rotor Items</string>
+    <string name="title_harold_section_cursor" translatable="false">Cursor</string>
+    <string name="title_harold_section_text" translatable="false">Text</string>
+    <string name="title_harold_sounds_and_haptics" translatable="false">Harold Sounds &amp; Haptics</string>
+    <string name="title_harold_speaking_rate" translatable="false">Speaking Rate</string>
+    <string name="title_harold_speech" translatable="false">Speech</string>
+    <string name="title_harold_text_exploration" translatable="false">Text Exploration</string>
+    <string name="title_harold_text_navigation" translatable="false">Text Navigation</string>
+    <string name="title_harold_tutorial" translatable="false">Harold Tutorial</string>
+    <string name="title_harold_typing" translatable="false">Typing</string>
+    <string name="title_harold_verbosity_actions" translatable="false">Actions</string>
+    <string name="title_harold_verbosity_capital_letters" translatable="false">Capital Letters</string>
+    <string name="title_harold_verbosity_container_descriptions" translatable="false">Container Descriptions</string>
+    <string name="title_harold_verbosity_controls" translatable="false">Controls</string>
+    <string name="title_harold_verbosity_custom_labels" translatable="false">Custom Labels</string>
+    <string name="title_harold_verbosity_deleting_text" translatable="false">Deleting Text</string>
+    <string name="title_harold_verbosity_emoji" translatable="false">Emoji</string>
+    <string name="title_harold_verbosity_hints" translatable="false">Hints</string>
+    <string name="title_harold_verbosity_links" translatable="false">Links</string>
+    <string name="title_harold_verbosity_list_position" translatable="false">List Position</string>
+    <string name="title_harold_verbosity_more_content" translatable="false">More Content</string>
+    <string name="title_harold_verbosity_numbers" translatable="false">Numbers</string>
+    <string name="title_harold_verbosity_punctuation" translatable="false">Punctuation</string>
+    <string name="title_harold_verbosity_rotor_actions" translatable="false">Rotor Actions</string>
+    <string name="title_harold_verbosity_speak_confirmation" translatable="false">Speak Confirmation</string>
+    <string name="title_harold_verbosity_system_notifications" translatable="false">System Notifications</string>
+    <string name="title_harold_verbosity_table_headers" translatable="false">Table Headers</string>
+    <string name="title_harold_verbosity_table_output" translatable="false">Table Output</string>
+    <string name="title_harold_verbosity_table_row_column" translatable="false">Row &amp; Column Numbers</string>
+    <string name="title_harold_whats_new" translatable="false">What\'s new in Harold</string>
+    <string name="title_pref_harold_change_rotor_with_item" translatable="false">Change Rotor with Item</string>
+    <string name="title_pref_harold_rotor" translatable="false">Rotor</string>
+    <string name="title_pref_harold_use_edit_rotor" translatable="false">Use Edit Rotor in Text Fields</string>
+    <string name="value_harold_master_off" translatable="false">Off</string>
+    <string name="value_harold_master_on" translatable="false">On</string>
+    <string name="value_harold_primary_voice_default" translatable="false">Default voice</string>
+    <string name="entry_harold_audio_ducking_never" translatable="false">Never</string>
+    <string name="entry_harold_audio_ducking_when_speaking" translatable="false">When Speaking</string>
+    <string name="entry_harold_braille_chord_01" translatable="false">0.1s</string>
+    <string name="entry_harold_braille_chord_02" translatable="false">0.2s</string>
+    <string name="entry_harold_braille_chord_03" translatable="false">0.3s</string>
+    <string name="entry_harold_braille_chord_04" translatable="false">0.4s</string>
+    <string name="entry_harold_braille_chord_05" translatable="false">0.5s</string>
+    <string name="entry_harold_braille_cursor_routing_off" translatable="false">Off</string>
+    <string name="entry_harold_braille_cursor_routing_snap" translatable="false">Snap to Print Text</string>
+    <string name="entry_harold_verbosity_change_pitch" translatable="false">Change Pitch</string>
+    <string name="entry_harold_verbosity_container_descriptions_full" translatable="false">Speak, Play Sound, Change Pitch, and Braille</string>
+    <string name="entry_harold_verbosity_digits" translatable="false">Digits</string>
+    <string name="entry_harold_verbosity_do_nothing" translatable="false">Do Nothing</string>
+    <string name="entry_harold_verbosity_play_sound" translatable="false">Play Sound</string>
+    <string name="entry_harold_verbosity_speak" translatable="false">Speak</string>
+    <string name="entry_harold_verbosity_speak_after" translatable="false">Speak After</string>
+    <string name="entry_harold_verbosity_speak_and_braille" translatable="false">Speak and Braille</string>
+    <string name="entry_harold_verbosity_words" translatable="false">Words</string>
     <string name="pref_harold_braille_value_chord_01" translatable="false">0.1</string>
     <string name="pref_harold_braille_value_chord_02" translatable="false">0.2</string>
     <string name="pref_harold_braille_value_chord_03" translatable="false">0.3</string>
@@ -5028,10 +5028,66 @@ Do not use any markdown in your response."</string>
     <string name="pref_harold_verbosity_value_speak_after" translatable="false">speak_after</string>
     <string name="pref_harold_verbosity_value_speak_and_braille" translatable="false">speak_and_braille</string>
     <string name="pref_harold_verbosity_value_words" translatable="false">words</string>
-    <string name="harold_charger_connected">Charger connected.</string>
-    <string name="harold_charger_disconnected">Charger disconnected.</string>
-    <string name="summary_harold_gesture_preset_with_changes">%1$s — with your changes.</string>
-    <string name="title_action_clear">Clear</string>
-    <string name="harold_template_launcher_window">Launcher, window %1$d of %2$d</string>
-    <string name="shortcut_toggle_direct_touch">Toggle Direct Touch</string>
+    <string name="harold_charger_connected" translatable="false">Charger connected.</string>
+    <string name="harold_charger_disconnected" translatable="false">Charger disconnected.</string>
+    <string name="summary_harold_gesture_preset_with_changes" translatable="false">%1$s — with your changes.</string>
+    <string name="title_action_clear" translatable="false">Clear</string>
+    <string name="harold_template_launcher_window" translatable="false">Launcher, window %1$d of %2$d</string>
+    <string name="shortcut_toggle_direct_touch" translatable="false">Toggle Direct Touch</string>
+    <string name="pref_harold_gesture_preset_key">pref_harold_gesture_preset_key</string>
+    <string name="pref_harold_gesture_preset_value_custom">custom</string>
+    <string name="pref_harold_gesture_preset_value_hybrid">hybrid</string>
+    <string name="pref_harold_gesture_preset_value_talkback">talkback</string>
+    <string name="pref_harold_gesture_preset_value_voiceover">voiceover</string>
+    <string name="pref_harold_gesture_preset_default">@string/pref_harold_gesture_preset_value_hybrid</string>
+  <string name="harold_announce_gesture_preset_applied">%1$s gesture preset applied</string>
+  <string name="pref_harold_back_mode_default">scrub</string>
+  <string-array name="pref_harold_back_mode_entries">
+      <item>Scrub</item>
+      <item>Angle</item>
+      <item>Both</item>
+    </string-array>
+  <string name="pref_harold_back_mode_key">pref_harold_back_mode_key</string>
+  <string name="pref_harold_back_mode_value_angle">angle</string>
+  <string name="pref_harold_back_mode_value_both">both</string>
+  <string name="pref_harold_back_mode_value_scrub">scrub</string>
+  <string-array name="pref_harold_back_mode_values">
+      <item>@string/pref_harold_back_mode_value_scrub</item>
+      <item>@string/pref_harold_back_mode_value_angle</item>
+      <item>@string/pref_harold_back_mode_value_both</item>
+    </string-array>
+  <string-array name="pref_harold_gesture_preset_entries">
+      <item>@string/title_harold_gesture_preset_hybrid</item>
+      <item>@string/title_harold_gesture_preset_talkback</item>
+      <item>@string/title_harold_gesture_preset_voiceover</item>
+      <item>@string/title_harold_gesture_preset_custom</item>
+    </string-array>
+  <string-array name="pref_harold_gesture_preset_values">
+      <item>@string/pref_harold_gesture_preset_value_hybrid</item>
+      <item>@string/pref_harold_gesture_preset_value_talkback</item>
+      <item>@string/pref_harold_gesture_preset_value_voiceover</item>
+      <item>@string/pref_harold_gesture_preset_value_custom</item>
+    </string-array>
+  <string name="shortcut_label_focused_item">Add or edit label</string>
+  <string name="shortcut_magic_tap">Magic Tap</string>
+  <string name="shortcut_scrub_back">Scrub (Back)</string>
+  <string name="shortcut_value_label_focused_item">label_focused_item</string>
+  <string name="shortcut_value_magic_tap">magic_tap</string>
+  <string name="shortcut_value_scrub_back">scrub_back</string>
+  <string name="shortcut_value_where_am_i">where_am_i</string>
+  <string name="shortcut_where_am_i">Where am I</string>
+  <string name="summary_harold_gesture_preset_custom">Your own gesture assignments.</string>
+  <string name="summary_harold_gesture_preset_hybrid">Harold\'s own gesture map, leaning VoiceOver. The shipped default.</string>
+  <string name="summary_harold_gesture_preset_talkback">TalkBack\'s gesture meanings, with the angle gesture for Back.</string>
+  <string name="summary_harold_gesture_preset_voiceover">VoiceOver\'s gesture meanings, with the scrub for Back.</string>
+  <string name="title_harold_gesture_preset_custom">Custom</string>
+  <string name="title_harold_gesture_preset_hybrid">Harold Hybrid</string>
+  <string name="title_harold_gesture_preset_talkback">TalkBack Familiar</string>
+  <string name="title_harold_gesture_preset_voiceover">VoiceOver Familiar</string>
+  <string name="title_pref_harold_back_mode">Back mode</string>
+  <string name="title_pref_harold_gesture_preset">Gesture preset</string>
+  <string name="title_pref_shortcut_2finger_4tap">Quadruple-tap with 2 fingers</string>
+  <string name="title_pref_shortcut_4finger_1tap_bottom">Four-finger tap, bottom</string>
+  <string name="title_pref_shortcut_4finger_1tap_top">Four-finger tap, top</string>
+  <string name="value_harold_nothing_to_label">Nothing to label</string>
 </resources>

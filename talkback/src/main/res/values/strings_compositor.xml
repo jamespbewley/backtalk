@@ -795,6 +795,6 @@
   <string name="drag_cancelled">Drag cancelled</string>
 
       <!-- HAROLD B2: D-42 activate templates (Stage J, fix-18 batch-7 final forms) -->
-<string name="template_hint_clickable_activate"><xliff:g id="action" example="Tap">%1$s</xliff:g> to activate</string>
-  <string name="template_hint_clickable_keyboard_activate">Press <xliff:g id="keyCombo" example="Alt+Enter">%1$s</xliff:g> to activate</string>
+<string name="template_hint_clickable_activate" translatable="false"><xliff:g id="action" example="Tap">%1$s</xliff:g> to activate</string>
+  <string name="template_hint_clickable_keyboard_activate" translatable="false">Press <xliff:g id="keyCombo" example="Alt+Enter">%1$s</xliff:g> to activate</string>
 </resources>

@@ -34,17 +34,17 @@
          verbatim wording; the dialog's two buttons are its "Yes" and "No",
          so the spoken prompt is the full sentence ending "Yes/No." -->
     <!-- Title of the Direct Touch prompt dialog. [CHAR LIMIT=40] -->
-    <string name="direct_touch_prompt_title">Direct Touch</string>
+    <string name="direct_touch_prompt_title" translatable="false">Direct Touch</string>
     <!-- Message of the Direct Touch prompt dialog, verbatim per James (D-45). [CHAR LIMIT=NONE] -->
-    <string name="direct_touch_prompt_message">Direct Touch is needed for this app to work properly with your screen reader. Would you like to turn it on now?</string>
+    <string name="direct_touch_prompt_message" translatable="false">Direct Touch is needed for this app to work properly with your screen reader. Would you like to turn it on now?</string>
 
     <!-- HAROLD Stage G (Batch O Q2): inactivity timeout rows. Default Never. -->
     <!-- Direct Touch settings: timeout row title. [CHAR LIMIT=60] -->
-    <string name="direct_touch_timeout_title">Direct Touch timeout</string>
+    <string name="direct_touch_timeout_title" translatable="false">Direct Touch timeout</string>
     <!-- Direct Touch settings: timeout summary when the timeout is off. [CHAR LIMIT=40] -->
-    <string name="direct_touch_timeout_never">Never</string>
+    <string name="direct_touch_timeout_never" translatable="false">Never</string>
     <!-- Direct Touch settings: timeout summary for one minute. [CHAR LIMIT=40] -->
-    <string name="direct_touch_timeout_one_minute">1 minute</string>
+    <string name="direct_touch_timeout_one_minute" translatable="false">1 minute</string>
     <!-- Direct Touch settings: timeout summary for several minutes. [CHAR LIMIT=40] -->
-    <string name="direct_touch_timeout_minutes">%1$d minutes</string>
+    <string name="direct_touch_timeout_minutes" translatable="false">%1$d minutes</string>
 </resources>
