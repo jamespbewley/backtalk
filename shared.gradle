@@ -24,7 +24,7 @@ android {
         ndk {
             // x86_64 for emulators on Intel and AMD computers, such as Windows PCs,
             // whose plain Android images can't run ARM code.
-            abiFilters "armeabi-v7a", "arm64-v8a", "x86_64"
+            abiFilters "arm64-v8a"
         }
         // We generate a build config field holding the application ID so that
         // Java code can reference it.
