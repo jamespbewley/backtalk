@@ -19,6 +19,7 @@ import static com.google.android.accessibility.talkback.compositor.Compositor.EV
 import static com.google.android.accessibility.utils.output.SpeechController.QUEUE_MODE_QUEUE;
 
 import android.content.Context;
+import android.text.TextUtils;
 import android.view.accessibility.AccessibilityEvent;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.compositor.AccessibilityEventFeedbackUtils;
@@ -60,14 +61,24 @@ public class ScrollPositionFeedbackRule {
           CharSequence ttsOutput =
               getScrollPositionText(eventOptions.eventObject, context, globalVariables);
           LogUtils.v(TAG, " ttsOutputRule= scrollPositionText ");
-          return EventFeedback.builder()
-              .setTtsOutput(Optional.of(ttsOutput))
-              .setQueueMode(QUEUE_MODE_QUEUE)
-              .setForceFeedbackEvenIfAudioPlaybackActive(true)
-              .setForceFeedbackEvenIfMicrophoneActive(true)
-              .setForceFeedbackEvenIfSsbActive(false)
-              .setTtsPitch(1.2d)
-              .build();
+          EventFeedback.Builder feedbackBuilder =
+              EventFeedback.builder()
+                  .setTtsOutput(Optional.of(ttsOutput))
+                  .setQueueMode(QUEUE_MODE_QUEUE)
+                  .setForceFeedbackEvenIfAudioPlaybackActive(true)
+                  .setForceFeedbackEvenIfMicrophoneActive(true)
+                  .setForceFeedbackEvenIfSsbActive(false)
+                  .setTtsPitch(1.2d);
+          if (!TextUtils.isEmpty(ttsOutput)) {
+            // HAROLD (layer 4, Batch H): the scroll earcon hook seam — the sound rides
+            // the position announcement. FLAG H-2: R.raw.harold_scroll staged here is
+            // the old placeholder asset; the real sound is Stage K's problem (James
+            // approves/replaces/kills it at the gates). The announcement WORDING
+            // (range form, "Rows %1$d to %2$d of %3$d") is Stage J's — this stage
+            // leaves the baseline's template branch untouched.
+            feedbackBuilder.setEarcon(R.raw.harold_scroll);
+          }
+          return feedbackBuilder.build();
         });
   }
 

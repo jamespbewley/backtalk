@@ -5040,4 +5040,54 @@ Do not use any markdown in your response."</string>
     <string name="pref_harold_gesture_preset_value_talkback" translatable="false">talkback</string>
     <string name="pref_harold_gesture_preset_value_voiceover" translatable="false">voiceover</string>
     <string name="pref_harold_gesture_preset_default" translatable="false">@string/pref_harold_gesture_preset_value_hybrid</string>
+  <string name="harold_announce_gesture_preset_applied">%1$s gesture preset applied</string>
+  <string name="pref_harold_back_mode_default">scrub</string>
+  <string-array name="pref_harold_back_mode_entries">
+      <item>Scrub</item>
+      <item>Angle</item>
+      <item>Both</item>
+    </string-array>
+  <string name="pref_harold_back_mode_key">pref_harold_back_mode_key</string>
+  <string name="pref_harold_back_mode_value_angle">angle</string>
+  <string name="pref_harold_back_mode_value_both">both</string>
+  <string name="pref_harold_back_mode_value_scrub">scrub</string>
+  <string-array name="pref_harold_back_mode_values">
+      <item>@string/pref_harold_back_mode_value_scrub</item>
+      <item>@string/pref_harold_back_mode_value_angle</item>
+      <item>@string/pref_harold_back_mode_value_both</item>
+    </string-array>
+  <string-array name="pref_harold_gesture_preset_entries">
+      <item>@string/title_harold_gesture_preset_hybrid</item>
+      <item>@string/title_harold_gesture_preset_talkback</item>
+      <item>@string/title_harold_gesture_preset_voiceover</item>
+      <item>@string/title_harold_gesture_preset_custom</item>
+    </string-array>
+  <string-array name="pref_harold_gesture_preset_values">
+      <item>@string/pref_harold_gesture_preset_value_hybrid</item>
+      <item>@string/pref_harold_gesture_preset_value_talkback</item>
+      <item>@string/pref_harold_gesture_preset_value_voiceover</item>
+      <item>@string/pref_harold_gesture_preset_value_custom</item>
+    </string-array>
+  <string name="shortcut_label_focused_item">Add or edit label</string>
+  <string name="shortcut_magic_tap">Magic Tap</string>
+  <string name="shortcut_scrub_back">Scrub (Back)</string>
+  <string name="shortcut_value_label_focused_item">label_focused_item</string>
+  <string name="shortcut_value_magic_tap">magic_tap</string>
+  <string name="shortcut_value_scrub_back">scrub_back</string>
+  <string name="shortcut_value_where_am_i">where_am_i</string>
+  <string name="shortcut_where_am_i">Where am I</string>
+  <string name="summary_harold_gesture_preset_custom">Your own gesture assignments.</string>
+  <string name="summary_harold_gesture_preset_hybrid">Harold\'s own gesture map, leaning VoiceOver. The shipped default.</string>
+  <string name="summary_harold_gesture_preset_talkback">TalkBack\'s gesture meanings, with the angle gesture for Back.</string>
+  <string name="summary_harold_gesture_preset_voiceover">VoiceOver\'s gesture meanings, with the scrub for Back.</string>
+  <string name="title_harold_gesture_preset_custom">Custom</string>
+  <string name="title_harold_gesture_preset_hybrid">Harold Hybrid</string>
+  <string name="title_harold_gesture_preset_talkback">TalkBack Familiar</string>
+  <string name="title_harold_gesture_preset_voiceover">VoiceOver Familiar</string>
+  <string name="title_pref_harold_back_mode">Back mode</string>
+  <string name="title_pref_harold_gesture_preset">Gesture preset</string>
+  <string name="title_pref_shortcut_2finger_4tap">Quadruple-tap with 2 fingers</string>
+  <string name="title_pref_shortcut_4finger_1tap_bottom">Four-finger tap, bottom</string>
+  <string name="title_pref_shortcut_4finger_1tap_top">Four-finger tap, top</string>
+  <string name="value_harold_nothing_to_label">Nothing to label</string>
 </resources>
