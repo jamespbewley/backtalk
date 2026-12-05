@@ -19,6 +19,8 @@ package com.google.android.accessibility.talkback.gesture;
 import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_2_FINGER_ROTATE_CLOCKWISE;
 import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_2_FINGER_ROTATE_COUNTERCLOCKWISE;
 import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_3_FINGER_QUADRUPLE_TAP;
+import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_2_FINGER_QUADRUPLE_TAP;
+import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_2_FINGER_SCRUB;
 import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_2_FINGER_SINGLE_TAP_AND_HOLD;
 import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_FAKED_SPLIT_TYPING;
 import static com.google.android.accessibility.utils.gestures.GestureManifold.GESTURE_SWIPE_DOWN_THEN_HOLD;
@@ -515,6 +517,28 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
         FINGERPRINT,
         R.string.pref_shortcut_fingerprint_right_key,
         R.string.pref_shortcut_fingerprint_right_default);
+    // HAROLD (layer 4, Batch G): the four-finger single tap split by screen half. The
+    // unsplit entry above stays as the fail-open landing: TouchInteractionMonitor
+    // substitutes the top/bottom virtual IDs before dispatch, and this pair is what
+    // the settings surface shows. (Adaptation: baseline keeps its own unsplit entry
+    // and its diagnosis-mode handling unchanged.)
+    FOUR_FINGER_SINGLE_TAP_TOP(
+        GESTURE_4_FINGER_SINGLE_TAP_TOP,
+        MULTI_FINGER,
+        R.string.pref_shortcut_4finger_1tap_top_key,
+        R.string.pref_shortcut_4finger_1tap_top_default),
+    FOUR_FINGER_SINGLE_TAP_BOTTOM(
+        GESTURE_4_FINGER_SINGLE_TAP_BOTTOM,
+        MULTI_FINGER,
+        R.string.pref_shortcut_4finger_1tap_bottom_key,
+        R.string.pref_shortcut_4finger_1tap_bottom_default),
+    // HAROLD (layer 4, Batch C): two-finger quadruple tap — no platform gesture ID;
+    // GestureManifold assigns its own (GESTURE_2_FINGER_QUADRUPLE_TAP).
+    TWO_FINGER_QUADRUPLE_TAP(
+        GESTURE_2_FINGER_QUADRUPLE_TAP,
+        MULTI_FINGER,
+        R.string.pref_shortcut_2finger_4tap_key,
+        R.string.pref_shortcut_2finger_4tap_default),
 
     TalkBackGesture(int gestureId, @GestureType int gestureType, int keyId, int defaultActionId) {
       this(gestureId, gestureType, RTL_UNRELATED, keyId, defaultActionId);
@@ -602,6 +626,18 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
     PAUSE_OR_RESUME_FEEDBACK(
         R.string.shortcut_value_pause_or_resume_feedback,
         R.string.shortcut_pause_or_resume_feedback),
+    // HAROLD: speech on/off toggle (layer 2, item 7; carried here because the
+    // three-finger double-tap row of every preset table names it).
+    TOGGLE_SPEECH(R.string.shortcut_value_toggle_speech, R.string.shortcut_toggle_speech),
+    // HAROLD: layer 4 actions (Batch B). WHERE_AM_I is the three-finger tap ("Where am
+    // I?"), MAGIC_TAP the two-finger double-tap, LABEL_FOCUSED_ITEM the two-finger
+    // double-tap-and-hold. SCRUB_BACK is performed by the Scrub gesture (Batch F
+    // detector) and can also be bound to a gesture or key directly.
+    WHERE_AM_I(R.string.shortcut_value_where_am_i, R.string.shortcut_where_am_i),
+    MAGIC_TAP(R.string.shortcut_value_magic_tap, R.string.shortcut_magic_tap),
+    SCRUB_BACK(R.string.shortcut_value_scrub_back, R.string.shortcut_scrub_back),
+    LABEL_FOCUSED_ITEM(
+        R.string.shortcut_value_label_focused_item, R.string.shortcut_label_focused_item),
     TOGGLE_VOICE_FEEDBACK(
         R.string.shortcut_value_toggle_voice_feedback, R.string.shortcut_toggle_voice_feedback),
     SHOW_LANGUAGE_OPTIONS(
@@ -693,9 +729,6 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
         R.string.shortcut_value_announce_current_title, R.string.shortcut_announce_current_title),
     ANNOUNCE_BATTERY_STATE(
         R.string.shortcut_value_announce_battery_state, R.string.shortcut_announce_battery_state),
-    // HAROLD: speech on/off toggle (layer 2, item 7). The three-finger double-tap gesture
-    // that calls it is layer 4; this action is its single entry point until then.
-    TOGGLE_SPEECH(R.string.shortcut_value_toggle_speech, R.string.shortcut_toggle_speech),
     ANNOUNCE_STATUS(R.string.shortcut_value_announce_status, R.string.shortcut_announce_status),
     INSPECT_ITEM(R.string.shortcut_value_inspect_item, R.string.shortcut_inspect_item),
     COPY_SCREEN_TREE(R.string.shortcut_value_copy_screen_tree, R.string.shortcut_copy_screen_tree),
@@ -938,6 +971,19 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
       // These 2 gestures are dedicated for switching gesture set.
       return gestureSetEnabled ? context.getString(R.string.switch_gesture_set) : actionUnassigned;
     }
+    // HAROLD (layer 4, Batch F, adapted): the scrub is a dedicated gesture, resolved
+    // here — it has no TalkBackGesture entry and is not user-remappable. The rotate
+    // steps need no block on Backtalk: the baseline resolves them through its own
+    // TWO_FINGER_ROTATE_CLOCKWISE / COUNTERCLOCKWISE TalkBackGesture entries, fed by
+    // TwoFingerRotationTracker. The scrub is Back's default door (decision 6); the
+    // Back-mode pref gates it here, mirroring the angle door's gate in
+    // loadGestureIdToActionKeyMap (Batch B): in Angle-only mode it resolves to
+    // unassigned, so the detector can fire and still do nothing.
+    if (gestureId == GESTURE_2_FINGER_SCRUB) {
+      return isBackModeScrubAllowed()
+          ? context.getString(R.string.shortcut_value_scrub_back)
+          : context.getString(R.string.shortcut_value_unassigned);
+    }
     String action = gestureIdToActionKey.get(index).get(gestureId);
     return action == null ? actionUnassigned : action;
   }
@@ -1104,6 +1150,18 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
           action = context.getString(R.string.shortcut_value_print_node_tree);
         }
 
+        // HAROLD: Back-mode pref (layer 4, Batch B; decision 6, default Scrub). When
+        // the mode excludes the angle gesture, a down-then-left binding to Back
+        // resolves to unassigned at mapping time. Only the Back binding is gated: a
+        // user's remap of down-then-left to any other action is untouched, because
+        // the pref governs Back's doors, not the gesture itself. The Scrub side is
+        // gated in getActionKeyFromGestureId, where the Scrub detector resolves.
+        if (gesture == TalkBackGesture.SWIPE_DOWN_AND_LEFT
+            && TextUtils.equals(action, context.getString(R.string.shortcut_value_back))
+            && !isBackModeAngleAllowed()) {
+          action = actionUnassigned;
+        }
+
         GestureCollector gestureCollector;
         if (actionToGestureMap.containsKey(action)) {
           gestureCollector = actionToGestureMap.get(action);
@@ -1203,6 +1261,38 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
   }
 
   /** Returns derived preference key which is affixed with gesture set. */
+  /**
+   * HAROLD: whether the Back-mode pref allows the angle (down-then-left) door for Back.
+   * The pref is a string — "scrub" (the default), "angle", or "both" — and the angle door
+   * is allowed in Angle and Both modes. Read on every map load; the map reloads on any
+   * preference change, so the Batch I settings row will take effect live.
+   */
+  private boolean isBackModeAngleAllowed() {
+    String mode =
+        prefs.getString(
+            context.getString(R.string.pref_harold_back_mode_key),
+            context.getString(R.string.pref_harold_back_mode_default));
+    return TextUtils.equals(mode, context.getString(R.string.pref_harold_back_mode_value_angle))
+        || TextUtils.equals(mode, context.getString(R.string.pref_harold_back_mode_value_both));
+  }
+
+  /**
+   * HAROLD: whether the Back-mode pref allows the Scrub door for Back (layer 4, Batch F;
+   * decision 6). The Scrub door is allowed in Scrub (the default) and Both modes. Read on
+   * every lookup — getActionKeyFromGestureId runs per completed gesture — so a mode
+   * change takes effect live, with no map reload needed. This is also the R2 fallback:
+   * if the scrub detector proves unreliable on device, Angle-only mode leaves it inert
+   * (it resolves to unassigned) without any code change.
+   */
+  private boolean isBackModeScrubAllowed() {
+    String mode =
+        prefs.getString(
+            context.getString(R.string.pref_harold_back_mode_key),
+            context.getString(R.string.pref_harold_back_mode_default));
+    return TextUtils.equals(mode, context.getString(R.string.pref_harold_back_mode_value_scrub))
+        || TextUtils.equals(mode, context.getString(R.string.pref_harold_back_mode_value_both));
+  }
+
   public static String getPrefKeyWithGestureSet(String key, int gestureSet) {
     if (gestureSet < 0 || gestureSet >= NUMBER_OF_GESTURE_SET) {
       gestureSet = 0;
@@ -1496,4 +1586,11 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
       return Integer.compare(g1.gestureType, g2.gestureType);
     }
   }
+  /** HAROLD (layer 4, Batch G): virtual ID, four-finger tap centroid in the top screen half
+   * (substituted by TouchInteractionMonitor; -30/-31 adapted — baseline manifold owns -16/-17). */
+  public static final int GESTURE_4_FINGER_SINGLE_TAP_TOP = -30;
+
+  /** HAROLD (layer 4, Batch G): bottom-half counterpart. */
+  public static final int GESTURE_4_FINGER_SINGLE_TAP_BOTTOM = -31;
 }
+

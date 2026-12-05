@@ -15,6 +15,10 @@
  */
 
 package com.google.android.accessibility.talkback.gesture;
+import com.google.android.accessibility.utils.labeling.Label;
+import com.google.android.accessibility.talkback.labeling.LabelDialogManager;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.CollectionItemInfoCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.CollectionInfoCompat;
 
 import static android.accessibilityservice.AccessibilityService.GESTURE_DOUBLE_TAP_AND_HOLD;
 import static android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_ACCESSIBILITY_ALL_APPS;
@@ -78,18 +82,22 @@ import android.accessibilityservice.AccessibilityService;
 import android.accessibilityservice.FingerprintGestureController;
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.content.pm.ResolveInfo;
 import android.media.AudioManager;
 import android.os.Handler;
 import android.os.Looper;
 import android.text.SpannableStringBuilder;
 import android.text.TextUtils;
+import android.view.accessibility.AccessibilityWindowInfo;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.core.view.accessibility.AccessibilityWindowInfoCompat;
 import com.google.android.accessibility.talkback.ActorState;
 import com.google.android.accessibility.talkback.Feedback;
 import com.google.android.accessibility.talkback.Feedback.GeminiRequest;
 import com.google.android.accessibility.talkback.Feedback.TalkBackUI;
 import com.google.android.accessibility.talkback.Feedback.TalkBackUI.Item;
 import com.google.android.accessibility.talkback.Feedback.TriggerIntent.Action;
+import com.google.android.accessibility.talkback.PackageNameProvider;
 import com.google.android.accessibility.talkback.Pipeline;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.TalkBackService;
@@ -123,6 +131,7 @@ import com.google.android.accessibility.talkback.utils.DebugProperties;
 import com.google.android.accessibility.talkback.utils.FocusIndicatorUtils;
 import com.google.android.accessibility.talkback.utils.GeminiCommandUtils;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
+import com.google.android.accessibility.utils.AccessibilityServiceCompatUtils;
 import com.google.android.accessibility.utils.monitor.RecentUserInput;
 import com.google.android.accessibility.utils.KeyboardUtils;
 import com.google.android.accessibility.utils.Performance;
@@ -142,6 +151,7 @@ import com.google.android.libraries.accessibility.utils.log.LogUtils;
 import com.google.common.collect.ImmutableMap;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Map;
 import org.checkerframework.checker.nullness.qual.NonNull;
 import org.checkerframework.checker.nullness.qual.Nullable;
@@ -153,6 +163,21 @@ import org.checkerframework.checker.nullness.qual.Nullable;
 public class GestureController {
 
   private static final String LOG_TAG = "GestureController";
+
+  // HAROLD (Decision 21): packages that can host the App Switcher (recents) surface.
+  // SystemUI hosts it on some devices; on Quickstep devices (Pixel Launcher, One UI
+  // Home) the HOME package hosts it, resolved through PackageNameProvider instead of
+  // a hardcoded launcher list. Same literal as DirectTouchController.SYSTEM_UI and
+  // LiftToActivate.SYSTEM_UI_PACKAGE in the base.
+  private static final String SYSTEM_UI_PACKAGE_NAME = "com.android.systemui";
+
+  // HAROLD (Decision 21): view id of SystemUI's notification stack. A dismissible
+  // node under it is a notification row, not an App Switcher card, even though both
+  // live in the SystemUI package. Id provenance: the fix-17 D-37 audit's
+  // NotificationRowGate design (project record), NOT present in this tree — the
+  // exclusion is fail-open and is a named device-gate check in F2-d21/STAGE.md.
+  private static final String NOTIFICATION_STACK_SCROLLER_VIEW_ID =
+      "com.android.systemui:id/notification_stack_scroller";
 
   ////////////////////////////////////////////////////////////////////////////////////////////////
   // Member variables
@@ -351,6 +376,21 @@ public class GestureController {
       if (FeatureFlagReader.enableVoiceDictationShortcut(service) && editor != null) {
         result = pipeline.returnFeedback(eventId, Feedback.edit(editor, TOGGLE_VOICE_DICTATION));
       }
+    } else if (action.equals(service.getString(R.string.shortcut_value_magic_tap))) {
+      // HAROLD: Magic Tap (layer 4, Batch B) — call, then dictation, then media.
+      result = magicTap(eventId);
+    } else if (action.equals(service.getString(R.string.shortcut_value_scrub_back))) {
+      // HAROLD: Scrub Back (layer 4, Batch B) — dismiss a Harold overlay first, else Back.
+      result = scrubBack(eventId);
+    } else if (action.equals(service.getString(R.string.shortcut_value_toggle_speech))) {
+      // HAROLD: speech on/off toggle (layer 2, item 7).
+      result = toggleSpeech(eventId);
+    } else if (action.equals(service.getString(R.string.shortcut_value_where_am_i))) {
+      // HAROLD: "Where am I?" (layer 4, Batch B) — window title + collection position.
+      result = whereAmI(eventId);
+    } else if (action.equals(service.getString(R.string.shortcut_value_label_focused_item))) {
+      // HAROLD: label the focused item (layer 4, Batch B).
+      result = labelFocusedItem(eventId);
       if (!result) {
         speak(service.getString(R.string.announcement_voice_input_when_gboard_not_onscreen));
       }
@@ -742,9 +782,6 @@ public class GestureController {
       result =
           pipeline.returnFeedback(
               eventId, Feedback.requestedSpeech(batteryMonitor.getBatteryStateDescription()));
-    } else if (action.equals(service.getString(R.string.shortcut_value_toggle_speech))) {
-      // HAROLD: speech on/off toggle (layer 2, item 7).
-      result = toggleSpeech(eventId);
     } else if (action.equals(service.getString(R.string.shortcut_value_announce_status))) {
       result =
           pipeline.returnFeedback(eventId, Feedback.requestedSpeech(statusReader.describe()));
@@ -817,39 +854,6 @@ public class GestureController {
     }
   }
 
-  /**
-   * HAROLD: toggles speech on and off (layer 2, item 7).
-   *
-   * <p>Turning off: "Speech off" is spoken first, and the mute is applied from the utterance's
-   * completion callback — muting first would swallow the announcement itself. Turning on: the
-   * mute is lifted first, then "Speech on" is spoken. Only speech is muted; Harold's sound
-   * feedback (earcons) keeps playing, per James. The mute is in-memory only, so a service
-   * restart comes back speaking.
-   */
-  private boolean toggleSpeech(EventId eventId) {
-    try {
-      if (speaker.isMute()) {
-        speaker.setMute(false);
-        return pipeline.returnFeedback(
-            eventId,
-            Feedback.speech(
-                service.getString(R.string.value_harold_speech_on),
-                SpeakOptions.create().setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)));
-      }
-      SpeakOptions options =
-          SpeakOptions.create()
-              .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
-              .setCompletedAction((int status) -> speaker.setMute(true));
-      return pipeline.returnFeedback(
-          eventId,
-          Feedback.speech(service.getString(R.string.value_harold_speech_off), options));
-    } catch (Exception e) {
-      // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
-      LogUtils.w(LOG_TAG, "Unable to toggle speech: %s", e);
-      return false;
-    }
-  }
-
   public boolean isFingerprintGestureAssigned(int fingerprintGestureId) {
     return !TextUtils.equals(
         service.getString(R.string.shortcut_value_unassigned),
@@ -889,6 +893,22 @@ public class GestureController {
         gestureId,
         GestureShortcutMapping.getGestureString(service, gestureId),
         action);
+    // HAROLD (Decision 21, surface-scoped three-finger swipes): in the App Switcher,
+    // a three-finger swipe up closes the focused app card instead of scrolling.
+    // The branch keys on the gesture id (not the action alone) so the other
+    // scroll_forward bindings — one-finger left-and-right and three-finger swipe
+    // left — can never trigger it, and it only pre-empts the gesture when the
+    // resolved action is the scroll-family binding the Hybrid / VoiceOver Familiar
+    // tables (and the resource defaults) give this gesture. When the helper
+    // declines (not the App Switcher, focus not on a dismissible card, dismiss
+    // refused), dispatch falls through to the normal action untouched, so page
+    // scrolling everywhere else — including elsewhere in the App Switcher — is
+    // unchanged.
+    if (gestureId == AccessibilityService.GESTURE_3_FINGER_SWIPE_UP
+        && service.getString(R.string.shortcut_value_scroll_forward).equals(action)
+        && dismissFocusedAppSwitcherCard(eventId)) {
+      return;
+    }
     String fallbackAction = action;
     if (!turnsScriptsOff(action)
         && Scripts.onGesture(gestureId, () -> performAction(fallbackAction, eventId))) {
@@ -1195,4 +1215,305 @@ public class GestureController {
       disabledGestures.remove(gesture);
     }
   }
+  /**
+   * HAROLD: toggles speech on and off (layer 2, item 7).
+   *
+   * <p>Turning off: "Speech off" is spoken first, and the mute is applied from the utterance's
+   * completion callback — muting first would swallow the announcement itself. Turning on: the
+   * mute is lifted first, then "Speech on" is spoken. Only speech is muted; Harold's sound
+   * feedback (earcons) keeps playing, per James. The mute is in-memory only, so a service
+   * restart comes back speaking.
+   */
+  private boolean toggleSpeech(EventId eventId) {
+    try {
+      if (speaker.isMute()) {
+        speaker.setMute(false);
+        return pipeline.returnFeedback(
+            eventId,
+            Feedback.speech(
+                service.getString(R.string.value_harold_speech_on),
+                SpeakOptions.create().setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)));
+      }
+      SpeakOptions options =
+          SpeakOptions.create()
+              .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)
+              .setCompletedAction((int status) -> speaker.setMute(true));
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.speech(service.getString(R.string.value_harold_speech_off), options));
+    } catch (Exception e) {
+      // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
+      LogUtils.w(LOG_TAG, "Unable to toggle speech: %s", e);
+      return false;
+    }
+  }
+
+  /**
+   * HAROLD: "Where am I?" (layer 4, Batch B). Speaks the context around the focused item —
+   * the current window title and, when the item sits in a collection, its position in the
+   * collection. The item itself is not re-read: the normal focus announcement already
+   * speaks it, and Where Am I only adds context. Fail-open: any missing piece is omitted,
+   * and if nothing can be composed the action reports failure like any other.
+   */
+  private boolean whereAmI(EventId eventId) {
+    try {
+      SpannableStringBuilder text = new SpannableStringBuilder();
+      CharSequence title = screenState.getActiveWindowTitle();
+      if (!TextUtils.isEmpty(title)) {
+        text.append(title);
+      }
+      CharSequence position =
+          getCollectionPosition(
+              accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false));
+      if (!TextUtils.isEmpty(position)) {
+        if (text.length() > 0) {
+          text.append(". ");
+        }
+        text.append(position);
+      }
+      if (text.length() == 0) {
+        return false;
+      }
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.speech(
+              text.toString(),
+              SpeakOptions.create().setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)));
+    } catch (Exception e) {
+      // Stability rule: a failed action logs and skips; it never blocks the event pipeline.
+      LogUtils.w(LOG_TAG, "Unable to compose Where Am I: %s", e);
+      return false;
+    }
+  }
+
+  /**
+   * HAROLD: returns "Item X of Y" for a node inside a collection (list or grid), composed
+   * from the node's collection item info and the nearest ancestor's collection info, or
+   * null when the node is not in a collection or the counts are unknown.
+   */
+  private @Nullable CharSequence getCollectionPosition(
+      @Nullable AccessibilityNodeInfoCompat node) {
+    if (node == null) {
+      return null;
+    }
+    CollectionItemInfoCompat itemInfo = node.getCollectionItemInfo();
+    if (itemInfo == null) {
+      return null;
+    }
+    int rowIndex = itemInfo.getRowIndex();
+    int columnIndex = itemInfo.getColumnIndex();
+    if (rowIndex < 0 || columnIndex < 0) {
+      return null;
+    }
+    AccessibilityNodeInfoCompat ancestor = node.getParent();
+    while (ancestor != null) {
+      CollectionInfoCompat collectionInfo = ancestor.getCollectionInfo();
+      if (collectionInfo != null) {
+        int rowCount = collectionInfo.getRowCount();
+        int columnCount = collectionInfo.getColumnCount();
+        if (rowCount <= 0 || columnCount <= 0) {
+          return null;
+        }
+        int position = rowIndex * columnCount + columnIndex + 1;
+        int total = rowCount * columnCount;
+        if (position > total) {
+          return null;
+        }
+        return service.getString(R.string.template_harold_item_position, position, total);
+      }
+      ancestor = ancestor.getParent();
+    }
+    return null;
+  }
+
+  /**
+   * HAROLD: Magic Tap (layer 4, Batch B) — the gesture map's cascade, in order, all from
+   * base machinery: (a) a call is active or ringing, so the headset hook answers or ends
+   * it — the same system action the base's media control sends, and {@code
+   * isPhoneCallActive()} covers both ringing and off-hook; (b) an edit field has input
+   * focus, so dictation starts, as in the base's voice-input branch; (c) otherwise the
+   * headset hook toggles media play/pause. Camera shutter and voice-record triggers have
+   * no generic Android API, so v1 falls back to (c) there; the gap is recorded as Q5 in
+   * the layer-4 plan. Fail-open: any exception falls back to the base media-control
+   * behavior.
+   */
+  private boolean magicTap(EventId eventId) {
+    try {
+      if (service.isPhoneCallActive()) {
+        return pipeline.returnFeedback(
+            eventId, Feedback.systemAction(GLOBAL_ACTION_KEYCODE_HEADSETHOOK));
+      }
+      AccessibilityNodeInfoCompat editor = getEditTextInputFocus();
+      if (FeatureFlagReader.enableVoiceDictationShortcut(service) && editor != null) {
+        boolean result =
+            pipeline.returnFeedback(eventId, Feedback.edit(editor, TOGGLE_VOICE_DICTATION));
+        if (result) {
+          return true;
+        }
+      }
+      return pipeline.returnFeedback(
+          eventId, Feedback.systemAction(GLOBAL_ACTION_KEYCODE_HEADSETHOOK));
+    } catch (Exception e) {
+      LogUtils.w(LOG_TAG, "Magic tap failed; falling back to media control: %s", e);
+      return pipeline.returnFeedback(
+          eventId, Feedback.systemAction(GLOBAL_ACTION_KEYCODE_HEADSETHOOK));
+    }
+  }
+
+  /**
+   * HAROLD: Scrub Back (layer 4, Batch B, v1). If a Harold overlay is showing — the Harold
+   * menu or the Item Chooser — the Scrub dismisses it and goes no further; otherwise it
+   * performs the global Back action. Dialogs need no special case: Back itself dismisses
+   * them. The audit for a deeper base order found none to match — the base's Back branches
+   * are the bare global action, and its one dismissal-first precedent is the Home branch,
+   * whose menu/search dismissals this mirrors.
+   */
+  private boolean scrubBack(EventId eventId) {
+    try {
+      if (menuManager.isMenuShowing() || actorState.getSearchState().isUiVisible()) {
+        menuManager.dismissAll();
+        pipeline.returnFeedback(eventId, Feedback.universalSearch(CANCEL_SEARCH));
+        return true;
+      }
+      return pipeline.returnFeedback(
+          eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_BACK));
+    } catch (Exception e) {
+      LogUtils.w(LOG_TAG, "Scrub back failed; falling back to Back: %s", e);
+      return pipeline.returnFeedback(
+          eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_BACK));
+    }
+  }
+
+  /**
+   * HAROLD: opens the existing label editor for the accessibility-focused node (layer 4,
+   * Batch B), following the same flow as the labeling context-menu rule: add when the node
+   * has no label yet, edit when it has one. If focus is absent or the node cannot take a
+   * label, a brief spoken notice is all that happens.
+   */
+  private boolean labelFocusedItem(EventId eventId) {
+    try {
+      AccessibilityNodeInfoCompat node =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
+      if (node == null || !actorState.getLabelManagerState().supportsLabel(node)) {
+        speak(service.getString(R.string.value_harold_nothing_to_label));
+        return true;
+      }
+      long viewLabelId = actorState.getLabelManagerState().getLabelIdForNode(node);
+      if (viewLabelId == Label.NO_ID) {
+        return LabelDialogManager.addLabel(
+            service, node.getViewIdResourceName(), /* needToRestoreFocus= */ true, pipeline);
+      }
+      return LabelDialogManager.editLabel(
+          service, viewLabelId, /* needToRestoreFocus= */ true, pipeline);
+    } catch (Exception e) {
+      LogUtils.w(LOG_TAG, "Unable to open the label editor: %s", e);
+      return false;
+    }
+  }
+
+  /**
+   * HAROLD (Decision 21): closes the focused app card in the App Switcher by
+   * performing the card node's {@code ACTION_DISMISS} — the same node action the
+   * base's custom-action menu performs for a dismissible node ({@code
+   * CustomActionMenu} dispatches it as {@code Feedback.nodeAction(node,
+   * ACTION_DISMISS)}). Returns {@code true} only when the dismiss was actually
+   * dispatched; every other outcome returns {@code false} and the caller falls
+   * through to the gesture's normal scroll action, so this method can only ever
+   * take over the one surface Decision 21 names.
+   *
+   * <p>All of these gates must hold, in order:
+   *
+   * <ol>
+   *   <li>An accessibility-focused node exists and its package hosts the App
+   *       Switcher: SystemUI, or the device's HOME package (Quickstep launchers
+   *       host recents) as resolved by the base's {@link PackageNameProvider} —
+   *       the same surface-identification machinery {@code FocusActorHelper}
+   *       uses for the home screen.
+   *   <li>The focused node lives in the active window (the base's {@code
+   *       AccessibilityServiceCompatUtils.getActiveWidow} route), which keeps
+   *       overlay surfaces in a host package — e.g. a heads-up notification —
+   *       out of the branch.
+   *   <li>Walking the focused node's ancestors finds a node that exposes {@code
+   *       ACTION_DISMISS} (the base's {@code
+   *       AccessibilityNodeInfoUtils.isDismissible} test) — that dismissible
+   *       node is the app card, whether focus sits on the card itself or on a
+   *       child of it. Home-screen icons and widgets expose no such action, so
+   *       three-finger swipe up on the home screen (same HOME package) still
+   *       scrolls/turns pages.
+   *   <li>The same walk does NOT pass through SystemUI's notification stack:
+   *       notification rows are SystemUI nodes that also expose {@code
+   *       ACTION_DISMISS}, but they are not app cards, and dismissing one is
+   *       not Decision 21's job.
+   * </ol>
+   *
+   * <p>Fail-open throughout, in the Harold helper pattern: any exception logs
+   * and returns {@code false}.
+   */
+  private boolean dismissFocusedAppSwitcherCard(EventId eventId) {
+    try {
+      AccessibilityNodeInfoCompat focus =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
+      if (focus == null || focus.getPackageName() == null) {
+        return false;
+      }
+      if (!isAppSwitcherHostPackage(focus.getPackageName().toString())) {
+        return false;
+      }
+      AccessibilityWindowInfo activeWindow =
+          AccessibilityServiceCompatUtils.getActiveWidow(service);
+      AccessibilityWindowInfoCompat focusWindow = focus.getWindow();
+      if (activeWindow == null
+          || focusWindow == null
+          || focusWindow.getId() != activeWindow.getId()) {
+        return false;
+      }
+      AccessibilityNodeInfoCompat dismissible = null;
+      AccessibilityNodeInfoCompat node = focus;
+      while (node != null) {
+        if (NOTIFICATION_STACK_SCROLLER_VIEW_ID.equals(node.getViewIdResourceName())) {
+          return false;
+        }
+        if (dismissible == null && AccessibilityNodeInfoUtils.isDismissible(node)) {
+          dismissible = node;
+        }
+        node = node.getParent();
+      }
+      if (dismissible == null) {
+        return false;
+      }
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.nodeAction(dismissible, AccessibilityNodeInfoCompat.ACTION_DISMISS));
+    } catch (Exception e) {
+      // Stability rule: a failed close logs and skips; the gesture keeps its
+      // normal scroll meaning and the event pipeline is never blocked.
+      LogUtils.w(LOG_TAG, "Unable to close App Switcher card: %s", e);
+      return false;
+    }
+  }
+
+  /**
+   * HAROLD (Decision 21): whether {@code packageName} can host the App Switcher —
+   * SystemUI, or one of the device's HOME packages (the Quickstep launcher that
+   * hosts recents on Pixel / One UI devices), per the base's {@link
+   * PackageNameProvider} (initialized by {@code TalkBackApplication} at process
+   * start, before any gesture can arrive).
+   */
+  private boolean isAppSwitcherHostPackage(String packageName) {
+    if (SYSTEM_UI_PACKAGE_NAME.equals(packageName)) {
+      return true;
+    }
+    List<ResolveInfo> homeActivities = PackageNameProvider.getHomeActivityResolvedInfo();
+    if (homeActivities == null) {
+      return false;
+    }
+    for (ResolveInfo resolveInfo : homeActivities) {
+      if (resolveInfo.activityInfo != null
+          && packageName.equals(resolveInfo.activityInfo.packageName)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
 }
