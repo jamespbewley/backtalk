@@ -206,13 +206,13 @@ class DirectTouchControllerTest {
 
     assertTranscript(
       "region [0,80][1080,2220] complex=false",
-      "say \"Direct touch on\"",
+      "say \"Direct Touch on\"",
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
       "region none",
-      "say \"Direct touch off\"",
+      "say \"Direct Touch off\"",
       "region [0,80][1080,2220] complex=false",
-      "say \"Direct touch on\"",
+      "say \"Direct Touch on\"",
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
     )
@@ -231,7 +231,7 @@ class DirectTouchControllerTest {
 
     assertTranscript(
       "region [0,80][1080,2220] complex=false",
-      "say \"Direct touch on\"",
+      "say \"Direct Touch on\"",
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
@@ -252,7 +252,7 @@ class DirectTouchControllerTest {
 
     assertTranscript(
       "region [0,1400][1080,2200] complex=false",
-      "say \"Direct touch on\"",
+      "say \"Direct Touch on\"",
       "region [0,1400][1080,2200] complex=false",
       "region [0,1400][1080,2200] complex=false",
     )
@@ -275,10 +275,10 @@ class DirectTouchControllerTest {
 
     assertTranscript(
       // Direct touch is on for the player as soon as it is in front, with nothing marked yet.
-      "say \"Direct touch on\"",
+      "say \"Direct Touch on\"",
       "region [0,1400][1080,2200] complex=false",
       "region none",
-      "say \"Direct touch off\"",
+      "say \"Direct Touch off\"",
     )
   }
 
@@ -372,9 +372,9 @@ class DirectTouchControllerTest {
 
     // Nothing is marked, so there is no region to clear, but direct touch still ends and starts.
     assertTranscript(
-      "say \"Direct touch on\"",
-      "say \"Direct touch off\"",
-      "say \"Direct touch on\"",
+      "say \"Direct Touch on\"",
+      "say \"Direct Touch off\"",
+      "say \"Direct Touch on\"",
     )
   }
 
