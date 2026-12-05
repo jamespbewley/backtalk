@@ -66,6 +66,9 @@ jobs:
             **/build/reports/tests/
             build/reports/lint-results-phoneDebug.html
             build/reports/lint-results-wearDebug.html
+            talkback/build/reports/lint-results-*.html
+            talkback/build/reports/lint-results-*.txt
+            **/lint-results-*.txt
 
       # The phone build with ML Kit's text recognition model, for phones without Google Play
       # services. It is built last, so that the tests and lint above check the usual build, and
