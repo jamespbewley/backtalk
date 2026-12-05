@@ -143,7 +143,7 @@
         Description: This is spoken to the user. [CHAR LIMIT=NONE]
     -->
     <!-- TODO: This template is used by both ScrollFeedbackManager and Compositor, clean up dependency if we move this string. -->
-    <string name="template_scroll_from_to_count">Showing items <xliff:g id="from_index">%1$d</xliff:g> to <xliff:g id="to_index">%2$d</xliff:g> of <xliff:g id="total_count">%3$d</xliff:g>.</string>
+    <string name="template_scroll_from_to_count">Rows %1$d to %2$d of %3$d</string>
     <!--
         Source: An utterance template for announcing the visible item within a list view.
         Description: This is spoken to the user. [CHAR LIMIT=NONE]

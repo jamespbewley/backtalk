@@ -1,29 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Spoken when direct touch turns on: touches now go straight to the app in front. [CHAR LIMIT=40] -->
-    <string name="direct_touch_on">Direct touch on</string>
-    <!-- Spoken when direct touch turns off: touches go back to the screen reader. [CHAR LIMIT=40] -->
-    <string name="direct_touch_off">Direct touch off</string>
+    <!-- HAROLD Stage G: entry/exit wording is exactly "Direct Touch on" /
+         "Direct Touch off" (Batch O Q7). The baseline's "Direct touch on/off"
+         casing is corrected here. -->
+    <!-- Spoken when Direct Touch turns on: touches now go straight to the app in front. [CHAR LIMIT=40] -->
+    <string name="direct_touch_on">Direct Touch on</string>
+    <!-- Spoken when Direct Touch turns off: touches go back to the screen reader. [CHAR LIMIT=40] -->
+    <string name="direct_touch_off">Direct Touch off</string>
 
-    <!-- Label of the quick settings tile that pauses and resumes direct touch. [CHAR LIMIT=20] -->
-    <string name="direct_touch_tile_label">Direct touch</string>
+    <!-- Label of the quick settings tile that pauses and resumes Direct Touch. [CHAR LIMIT=20] -->
+    <string name="direct_touch_tile_label">Direct Touch</string>
 
-    <!-- Title of the direct touch settings screen. [CHAR LIMIT=40] -->
-    <string name="title_pref_direct_touch">Direct touch</string>
-    <!-- Direct touch settings: master switch title. [CHAR LIMIT=40] -->
-    <string name="pref_direct_touch_master">Direct touch</string>
-    <!-- Direct touch settings: master switch summary. [CHAR LIMIT=NONE] -->
-    <string name="pref_direct_touch_master_summary">Pass touches straight to the apps you choose below, and give them back to Backtalk for dialogs, text fields, the keyboard and system screens.</string>
-    <!-- Direct touch settings: switch that makes Backtalk speak when direct touch changes. [CHAR LIMIT=60] -->
-    <string name="pref_direct_touch_speech">Speak when direct touch changes</string>
-    <!-- Direct touch settings: switch that makes the phone vibrate when direct touch changes. [CHAR LIMIT=60] -->
-    <string name="pref_direct_touch_haptics">Vibrate when direct touch changes</string>
-    <!-- Direct touch settings: heading of the list of apps. [CHAR LIMIT=30] -->
+    <!-- Title of the Direct Touch settings screen. [CHAR LIMIT=40] -->
+    <string name="title_pref_direct_touch">Direct Touch</string>
+    <!-- Direct Touch settings: master switch title. [CHAR LIMIT=40] -->
+    <string name="pref_direct_touch_master">Direct Touch</string>
+    <!-- Direct Touch settings: master switch summary. [CHAR LIMIT=NONE] -->
+    <string name="pref_direct_touch_master_summary">Pass touches straight to the apps you choose below, and give them back to Harold for dialogs, text fields, the keyboard and system screens.</string>
+    <!-- Direct Touch settings: switch that makes Harold speak when Direct Touch changes. [CHAR LIMIT=60] -->
+    <string name="pref_direct_touch_speech">Speak when Direct Touch changes</string>
+    <!-- Direct Touch settings: switch that makes the phone vibrate when Direct Touch changes. [CHAR LIMIT=60] -->
+    <string name="pref_direct_touch_haptics">Vibrate when Direct Touch changes</string>
+    <!-- Direct Touch settings: heading of the list of apps. [CHAR LIMIT=30] -->
     <string name="direct_touch_apps_category">Apps</string>
-    <!-- Direct touch settings: accessibility action that turns direct typing on for an app. [CHAR LIMIT=40] -->
+    <!-- Direct Touch settings: accessibility action that turns direct typing on for an app. [CHAR LIMIT=40] -->
     <string name="direct_touch_action_typing_on">Turn on direct typing</string>
-    <!-- Direct touch settings: accessibility action that turns direct typing off for an app. [CHAR LIMIT=40] -->
+    <!-- Direct Touch settings: accessibility action that turns direct typing off for an app. [CHAR LIMIT=40] -->
     <string name="direct_touch_action_typing_off">Turn off direct typing</string>
-    <!-- Direct touch settings: summary of an app that has direct typing on. [CHAR LIMIT=40] -->
+    <!-- Direct Touch settings: summary of an app that has direct typing on. [CHAR LIMIT=40] -->
     <string name="direct_touch_typing_summary_on">Direct typing on</string>
+
+    <!-- HAROLD Stage G (D-45): the node-poor prompt. The message is James's
+         verbatim wording; the dialog's two buttons are its "Yes" and "No",
+         so the spoken prompt is the full sentence ending "Yes/No." -->
+    <!-- Title of the Direct Touch prompt dialog. [CHAR LIMIT=40] -->
+    <string name="direct_touch_prompt_title">Direct Touch</string>
+    <!-- Message of the Direct Touch prompt dialog, verbatim per James (D-45). [CHAR LIMIT=NONE] -->
+    <string name="direct_touch_prompt_message">Direct Touch is needed for this app to work properly with your screen reader. Would you like to turn it on now?</string>
+
+    <!-- HAROLD Stage G (Batch O Q2): inactivity timeout rows. Default Never. -->
+    <!-- Direct Touch settings: timeout row title. [CHAR LIMIT=60] -->
+    <string name="direct_touch_timeout_title">Direct Touch timeout</string>
+    <!-- Direct Touch settings: timeout summary when the timeout is off. [CHAR LIMIT=40] -->
+    <string name="direct_touch_timeout_never">Never</string>
+    <!-- Direct Touch settings: timeout summary for one minute. [CHAR LIMIT=40] -->
+    <string name="direct_touch_timeout_one_minute">1 minute</string>
+    <!-- Direct Touch settings: timeout summary for several minutes. [CHAR LIMIT=40] -->
+    <string name="direct_touch_timeout_minutes">%1$d minutes</string>
 </resources>
