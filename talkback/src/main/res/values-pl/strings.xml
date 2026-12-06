@@ -97,7 +97,6 @@
   <string name="title_pref_category_manage_focus_indicator">Zmień wskaźnik zaznaczenia</string>
   <string name="title_pref_category_manage_gestures">Gesty</string>
   <string name="title_pref_manage_labels">Etykiety niestandardowe</string>
-  
   <string name="title_pref_category_context_menu">Dostosuj menu Backtalka</string>
   <string name="title_pref_category_selector_menu">Dostosuj elementy sterujące czytaniem</string>
   <string name="title_pref_category_navigation_menu">Edytuj opcje nawigacji</string>
@@ -367,27 +366,12 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="title_pref_talkback_gesture_detection">Rozpoznawaj gesty w Backtalku</string>
   <string name="toast_pref_talkback_gesture_detection">Aby uruchomić to ustawienie, wyłącz, a następnie włącz Backtalka.</string>
   <string name="title_pref_auto_image_captioning">Automatyczne opisy</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Otrzymuj szczegółowe opisy obrazów dzięki AI, wybierając „Opisz obraz” w menu Backtalka.\n\nMożesz też otrzymywać automatyczne opisy, gdy zaznaczysz obraz lub ikonę. Automatyczne opisy działają bez połączenia z internetem.</string>
   <string name="title_pref_icon_detection">Automatyczne opisy ikon</string>
   <string name="title_pref_image_description">Automatyczne opisy obrazów</string>
   <string name="title_pref_text_recognition">Automatyczne opisy tekstu na obrazach</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Gdy wybierzesz „%1$s” z menu Backtalka, usłyszysz dłuższe opisy</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Obrazy są przetwarzane na urządzeniu i nigdy nie są wysyłane do Google.\n\nGeneratywna AI ma charakter eksperymentalny, więc będzie popełniać błędy. Przechodząc dalej, akceptujesz %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Ikony, obrazy i tekst na obrazach</string>
   <string name="summary_pref_auto_image_captioning_text_only">Do tekstu na obrazach</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Do obrazów i tekstu na obrazach</string>
@@ -400,18 +384,11 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Włączone tylko w przypadku ikon bez etykiet</string>
   <string name="summary_pref_auto_icon_detection_disabled">Wyłączone</string>
   <string name="title_pref_enable_auto_image_caption">Wszystkie obrazy</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Tylko obrazy bez etykiet</string>
   <string name="title_pref_disable_auto_image_caption">Nie opisuj obrazów</string>
   <string name="title_pref_enable_auto_icon_detection">Wszystkie ikony</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Tylko ikony bez etykiet</string>
   <string name="title_pref_disable_auto_icon_detection">Nie opisuj ikon</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ekran jest ukryty</string>
   <string name="screen_brightness_restored">Ekran jest widoczny</string>
   <string name="screen_dimming_exit_instruction_line1">Usługa ułatwień dostępu Backtalka ukryła ekran</string>
@@ -622,7 +599,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="summary_support_change_a11y_volume">Zwiększanie lub zmniejszanie głośności dostępności</string>
   <string name="summary_support_change_touch_explore_latency">Zwiększ lub zmniejsz opóźnienie zaznaczenia podczas pisania</string>
   <string name="summary_support_change_touch_focus_latency">Zwiększ lub zmniejsz opóźnienie zaznaczenia</string>
-  
   <string name="summary_screen_overview_no_actions">Posłuchaj podsumowania treści wyświetlanych na ekranie</string>
   <string name="summary_image_caption">Odczytuje tekst i opisuje ikony na wybranym obrazie</string>
   <string name="summary_summarize_view">Podsumuj widok głosowo</string>
@@ -963,8 +939,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="update_welcome_text_content_with_link">Dowiedz się, jak używać monitora brajlowskiego z funkcją Backtalk.</string>
   <string name="update_welcome_talkback_16.1">Ta aktualizacja wprowadza obsługę większej liczby języków przez funkcję Opisz ekran i inne ulepszenia ułatwiające korzystanie z funkcji Backtalk.\n\nWięcej o tym, co się zmieniło, dowiesz się na kolejnych ekranach.\n\nMożesz zapoznać się z tymi informacjami później. W tym celu otwórz Ustawienia Backtalka i wybierz Nowe funkcje w Backtalku.</string>
   <string name="update_welcome_talkback_16.1_tts">Ta aktualizacja wprowadza obsługę większej liczby języków przez funkcję Opisz ekran i inne ulepszenia ułatwiające korzystanie z funkcji Backtalk.\n\nWięcej o tym, co się zmieniło, dowiesz się na kolejnych ekranach.\n\nMożesz zapoznać się z tymi informacjami później. W tym celu otwórz Ustawienia Backtalka i wybierz Nowe funkcje w Backtalku.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Skrót do pisania głosowego</string>
   <string name="shortcut_for_dictation_content">Gdy korzystasz z klawiatury Gboard, możesz teraz dwukrotnie kliknąć ekran 2 palcami, aby rozpocząć lub zatrzymać pisanie głosowe.
 &lt;br&gt;
@@ -1226,8 +1200,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="watch_remote_intent_success_confirmation_text">Otwarto na telefonie</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Sprawdź połączenie</string>
   <string name="watch_remote_intent_error_confirmation_text">Sprawdź, czy telefon jest połączony.</string>
-  
-  
   <string name="title_pref_thick_border">Grube obramowanie</string>
   <string name="title_pref_category_border_color">Kolor</string>
   <string name="title_pref_default_color">Domyślny</string>
@@ -1244,44 +1216,17 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="title_decrease_touch_focus_latency">Zmniejsz opóźnienie zaznaczenia</string>
   <string name="detected_result">Wykryto: %1$s</string>
   <string name="title_image_caption">Opisz obraz</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Otwórz Ustawienia</string>
-  
-  
   <string name="detected_recognized_text">Tekst, „%1$s”.</string>
   <string name="detected_icon_label">Ikona, „%1$s”.</string>
   <string name="detected_image_description">Obraz, „%1$s”</string>
   <string name="medium_confidence_image_description">%1$s. Średnia dokładność opisu.</string>
   <string name="low_confidence_image_description">%1$s. Niska dokładność opisu.</string>
   <string name="action_activate">Aktywuj</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Nie można opisać obrazu</string>
   <string name="image_caption_with_hide_screen">Gdy ekran jest ukryty, opisy obrazów są niedostępne. Pokaż ekran i spróbuj ponownie.</string>
   <string name="feedback_button_state_set">wybrano</string>
   <string name="feedback_button_state_unset">nie wybrano</string>
-  
-  
-  
-  
   <string name="action_not_supported">Czynność nie jest obsługiwana.</string>
   <string name="hint_select_action">Wybierz obsługiwaną czynność.</string>
   <string name="no_action_available">Brak czynności.</string>
@@ -1330,36 +1275,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="delete_icon_description_hint">Automatyczne opisy ikon zostały usunięte</string>
   <string name="delete_image_description_hint">Automatyczne opisy obrazów zostały usunięte</string>
   <string name="delete_all_image_captioning_hint">Automatyczne opisy obrazów i ikon zostały usunięte</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Zastąpiono tekst</string>
   <string name="switch_gesture_set">Przełącz zestaw gestów</string>
   <string name="switch_gesture_set_to">Przełącz na zestaw gestów %1$d</string>

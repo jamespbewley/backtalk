@@ -112,9 +112,6 @@
   <string name="value_audio_output_device_usb_headset">Zestaw słuchawkowy USB</string>
   <string name="value_audio_output_device_usb_device">Urządzenie audio USB</string>
   <string name="pref_reduce_window_delay_summary">Backtalk szybciej odczytuje nowe ekrany, gdy animacje są wyłączone. Ta opcja wyłącza animacje w całym telefonie.</string>
-  
-  
-  
   <string name="title_pref_brightness">Jasność</string>
   <string name="summary_support_change_brightness">Zwiększanie lub zmniejszanie jasności ekranu, także gdy ekran jest ukryty</string>
   <string name="title_pref_shortcut_3finger_4tap">Kliknij czterokrotnie 3 palcami</string>
@@ -169,13 +166,6 @@
   <string name="template_item_details_order_dropped">Zakończono przeciąganie: <xliff:g id="detail" example="Name">%1$s</xliff:g>. <xliff:g id="position" example="Position 2 of 3">%2$s</xliff:g></string>
   <string name="item_details_order_footer">Backtalk odczytuje informacje o elemencie w tej kolejności. Aby ją zmienić, dotknij wybranej pozycji i przytrzymaj, a następnie przeciągnij ją w górę lub w dół. Gdy Backtalk jest włączony, kliknij dwukrotnie, przytrzymaj i przeciągnij. Możesz też użyć czynności „Przenieś w górę” i „Przenieś w dół”.</string>
   <string name="title_pref_speak_items_before_scroll">Odczytuj elementy, zanim przewinięcie pokaże je na ekranie</string>
-  
-  
-  
-  
-  
-  
-  
   <string name="template_brightness_changed">Jasność <xliff:g id="percent">%1$d</xliff:g> procent.</string>
   <string name="brightness_needs_permission">Zezwól na zmianę ustawień systemowych, aby regulować jasność.</string>
   <string name="brightness_adaptive_on">Wyłącz jasność adaptacyjną, aby ustawić ją ręcznie.</string>
@@ -212,77 +202,12 @@
   <string name="direct_touch_action_typing_on">Włącz pisanie bezpośrednie</string>
   <string name="direct_touch_action_typing_off">Wyłącz pisanie bezpośrednie</string>
   <string name="direct_touch_typing_summary_on">Pisanie bezpośrednie włączone</string>
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="individual_vibration_braille_character">Klawiatura brajlowska: wpisywanie znaku</string>
   <string name="individual_vibration_braille_space">Klawiatura brajlowska: spacja lub usuwanie</string>
   <string name="individual_vibration_braille_new_line">Klawiatura brajlowska: nowy wiersz lub usuwanie słowa</string>
   <string name="individual_vibration_braille_hold">Klawiatura brajlowska: przytrzymywanie palców na ekranie</string>
   <string name="individual_vibration_braille_gesture">Klawiatura brajlowska: inne gesty</string>
   <string name="individual_vibration_braille_nothing_to_delete">Klawiatura brajlowska: brak tekstu do usunięcia</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="update_move_title">Backtalk będzie instalowany jako nowa aplikacja</string>
   <string name="update_move_notification_text">Kliknij, aby zainstalować nową aplikację Backtalk. Twoje ustawienia zostaną przeniesione.</string>
   <string name="update_move_dialog_message">Backtalk zmienia identyfikator aplikacji, aby można go było instalować na większej liczbie telefonów. Zainstaluj nową aplikację Backtalk. Twoje ustawienia zostaną przeniesione. Następnie ją włącz, a dotychczasowa wyłączy się automatycznie.</string>
@@ -291,15 +216,8 @@
   <string name="update_wrong_package">Pobrany plik nie jest aktualizacją Backtalka, więc nie został zainstalowany</string>
   <string name="migration_moved_title">Backtalk został przeniesiony do nowej aplikacji</string>
   <string name="migration_moved_text">Kliknij, aby odinstalować poprzednią aplikację.</string>
-  
-  
-  
-  
-  
   <string name="title_pref_on_device_ai_ignore_memory_limits">Ignoruj limity pamięci RAM dla AI na urządzeniu</string>
   <string name="summary_pref_on_device_ai_ignore_memory_limits">Pozwala wybrać model wymagający więcej pamięci RAM, niż ma telefon, i wczytać go bez sprawdzania ilości wolnej pamięci. Służy do testowania, co się stanie, gdy Android zatrzyma model.</string>
-  
-  
   <string name="title_pause_backtalk">Wstrzymaj Backtalka</string>
   <string name="summary_pause_backtalk">Wyłącz mowę, gesty i czytanie dotykiem do czasu wznowienia Backtalka</string>
   <string name="keycombo_menu_global_pause_backtalk">Wstrzymaj lub wznów Backtalka</string>
@@ -734,26 +652,6 @@
   <string name="title_pref_open_app_info">Informacje o aplikacji</string>
   <string name="template_media_volume_change_increase">Zwiększ głośność multimediów do <xliff:g id="percent">%1$d</xliff:g> procent.</string>
   <string name="template_media_volume_change_decrease">Zmniejsz głośność multimediów do <xliff:g id="percent">%1$d</xliff:g> procent.</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="individual_sound_actions_available">Dostępne czynności</string>
   <string name="script_needs_build">Wymaga kompilacji <xliff:g id="needed" example="400">%1$d</xliff:g> Backtalka lub nowszej. Używasz kompilacji <xliff:g id="current" example="393">%2$d</xliff:g>, więc niektóre części skryptu mogą nie działać.</string>
   <string name="script_unsupported">Niektóre części skryptu wymagają nowszej wersji Backtalka, dlatego zostały pominięte: <xliff:g id="fields" example="liftToActivate, longPressAfter">%1$s</xliff:g></string>
