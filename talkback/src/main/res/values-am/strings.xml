@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">የትኩረት አመልካችን ለውጥ</string>
   <string name="title_pref_category_manage_gestures">የጣት ሸርተቴዎች</string>
   <string name="title_pref_manage_labels">ብጁ መሰየሚያዎች</string>
-  
   <string name="title_pref_category_context_menu">የTalkback ምናሌን አብጅ</string>
   <string name="title_pref_category_selector_menu">የንባብ መቆጣጠሪያዎችን አብጅ</string>
   <string name="title_pref_category_navigation_menu">የዳሰሳ አማራጮችን አርትዕ</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">በTalkBack ውስጥ ምልክቶችን ይያዙ</string>
   <string name="toast_pref_talkback_gesture_detection">ቅንብሩን ለማግበር TalkBackን ያጥፉ እና ከዚያ ያብሩት።</string>
   <string name="title_pref_auto_image_captioning">ራስ-ሰር መግለጫዎች</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">ከTalkBack ምናሌ \«ምስልን ግለጽ» የሚለውን ሲመርጡ ዝርዝር የሰው ሠራሽ አስተውሎት ምስል መግለጫዎችን ያግኙ።\n\nnእንዲሁም በምስል ወይም አዶ ላይ ትኩረት ሲያደርጉ ራስ ሰር መግለጫዎችን ማግኘት ይችላሉ። ራስ ሰር መግለጫዎች ከበይነመረብ ግንኙነት ውጪ ይሠራሉ።</string>
   <string name="title_pref_icon_detection">ራስ-ሰር የአዶ መግለጫዎች</string>
   <string name="title_pref_image_description">ራስ-ሰር የምስል መግለጫዎች</string>
   <string name="title_pref_text_recognition">ራስ-ሰር መግለጫዎች ለጽሁፍ በምስሎች ውስጥ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">ከTalkBack ምናሌው ላይ «%1$s»ን ሲመርጡ ረዘም ያሉ መግለጫዎችን ይስሙ</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">ምስሎች በመሣሪያዎ ላይ ይሰናዳሉ እና መቼም ወደ Google አይላኩም።\n\nአመንጪ ሰው ሠራሽ አስተውሎት የሙከራ ነው፣ ስለዚህ ስህተቶች ይሠራል። በመቀጠል፣ በ%1$s ተስማምተዋል።</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">በምስሎች ውስጥ ላሉ አዶዎች፣ ምስሎች እና ጽሁፍ</string>
   <string name="summary_pref_auto_image_captioning_text_only">በምስሎች ውስጥ ላለ ጽሁፍ</string>
   <string name="summary_pref_auto_image_captioning_no_icon">በምስሎች ውስጥ ላሉ ምስሎች እና ጽሁፍ</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ላልተሰየሙ አዶዎች ብቻ በርቷል</string>
   <string name="summary_pref_auto_icon_detection_disabled">ጠፍቷል</string>
   <string name="title_pref_enable_auto_image_caption">ሁሉም ምስሎች</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ያልተሰየሙ ምስሎች ብቻ</string>
   <string name="title_pref_disable_auto_image_caption">ምስሎችን አትግለጽ</string>
   <string name="title_pref_enable_auto_icon_detection">ሁሉም አዶዎች</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ያልተሰየሙ አዶዎች ብቻ</string>
   <string name="title_pref_disable_auto_icon_detection">አዶዎችን አትግለጽ</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">የተደበቀ ማያ ገፅ</string>
   <string name="screen_brightness_restored">ማያ ገፅ በማሳየት ላይ</string>
   <string name="screen_dimming_exit_instruction_line1">የTalkBack ተደራሽነት አገልግሎት ማያ ገጹን አደብዝዞታል</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">የተደራሽነት መጠን ይጨምሩ ወይም ይቀንሱ</string>
   <string name="summary_support_change_touch_explore_latency">የመተየብ ትኩረት መዘግየትን ይጨምሩ ወይም ይቀንሱ</string>
   <string name="summary_support_change_touch_focus_latency">የትኩረት መዘግየትን ጨምር ወይም ቀንስ</string>
-  
   <string name="summary_screen_overview_no_actions">በማያ ገፁ ላይ የይዘቱን ማጠቃለያ ይስሙ</string>
   <string name="summary_image_caption">በተመረጠው ምስል ውስጥ ጽሁፍ እና አዶዎችን ይናገሩ</string>
   <string name="summary_summarize_view">የዕይታ ማጠቃለያን ተናገር</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">እንዴት በTalkBack የእርስዎን የብሬይል ማሳያ መጠቀም እንደሚቻል ይወቁ።</string>
   <string name="update_welcome_talkback_16.1">ይህ የTalkBack ዝማኔ ለመግለጫ ማያ ገፅ በተጨማሪ ቋንቋዎች እና TalkBackን ለአጠቃቀም ቀላል ለሚያደርጉት ሌሎች የጥራት ማሻሻያዎች ድጋፍን ያስተዋውቃል።\n\nበቀጣዮቹ ጥቂት ማያ ገፆች ስለእነዚህ ለውጦች የበለጠ ያውቃሉ።\n\nይህን መረጃ በኋላ ላይ TalkBack ቅንብሮች &gt; TalkBack ውስጥ አዳዲስ ባህሪያት ውስጥ ሊገመግሟቸው ይችላሉ።</string>
   <string name="update_welcome_talkback_16.1_tts">ይህ የTalkBack ዝማኔ ለመግለጫ ማያ ገፅ በተጨማሪ ቋንቋዎች እና TalkBackን ለአጠቃቀም ቀላል ለሚያደርጉት ሌሎች የጥራት ማሻሻያዎች ድጋፍን ያስተዋውቃል።\n\nበቀጣዮቹ ጥቂት ማያ ገፆች ስለነዚህ ለውጦች የበለጠ ያውቃሉ።\n\nይህን መረጃ በኋላ ላይ TalkBack ቅንብሮች ከዚያም TalkBack ውስጥ አዳዲስ ባህሪያት ውስጥ ሊገመግሟቸው ይችላሉ።</string>
-  
-  
   <string name="shortcut_for_dictation_title">ለድምፅ ትየባ አቋራጭ</string>
   <string name="shortcut_for_dictation_content">Gboard እየተጠቀሙ ሳለ፣ አሁን የድምፅ ትየባን ለመጀመር ወይም ለማቆም የሁለት ጣት ሁለቴ መታ ማድረግን መጠቀም ይችላሉ።
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">በስልክዎ ላይ ተከፍቷል</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ግንኙነትን ይፈትሹ</string>
   <string name="watch_remote_intent_error_confirmation_text">እባክህ ስልኩ መገናኘቱን ያረጋግጡ።</string>
-  
-  
   <string name="title_pref_thick_border">ወፍራም ክፈፎች</string>
   <string name="title_pref_category_border_color">ቀለም</string>
   <string name="title_pref_default_color">ነባሪ</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">የትኩረት መዘግየትን ይቀንሱ</string>
   <string name="detected_result">የተገኘ፦ %1$s</string>
   <string name="title_image_caption">ምስሉን ይግለጹት</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ወደ ቅንብሮች ሂድ</string>
-  
-  
   <string name="detected_recognized_text">ጽሁፍ፣ «%1$s»።</string>
   <string name="detected_icon_label">አዶ፣ «%1$s»።</string>
   <string name="detected_image_description">ምስል፣ «%1$s»።</string>
   <string name="medium_confidence_image_description">%1$s የመግለጫ ትክክለኛነት፦ መካከለኛ</string>
   <string name="low_confidence_image_description">%1$s የመግለጫ ትክክለኛነት፦ ዝቅተኛ</string>
   <string name="action_activate">አግብር</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ምስልን መግለጽ አይቻልም</string>
   <string name="image_caption_with_hide_screen">ማያ ገፁ ተደብቆ ሳለ የምስል መግለጫዎች አይገኙም። ማያ ገፅዎን ያሳዩ እና እንደገና ይሞክሩ።</string>
   <string name="feedback_button_state_set">ተመርጧል</string>
   <string name="feedback_button_state_unset">አልተመረጠም</string>
-  
-  
-  
-  
   <string name="action_not_supported">እርምጃ አይደገፍም።</string>
   <string name="hint_select_action">እባክዎ የሚደገፍ እርምጃ ይምረጡ።</string>
   <string name="no_action_available">ምንም እርምጃዎች የሉም።</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">ራስ-ሰር የአዶ መግለጫዎች ተሰርዘዋል</string>
   <string name="delete_image_description_hint">ራስ-ሰር የምስል መግለጫዎች ተሰርዘዋል</string>
   <string name="delete_all_image_captioning_hint">ራስ-ሰር የምስል እና አዶ መግለጫዎች ተሰርዘዋል</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">ጽሁፍ ተተክቷል</string>
   <string name="switch_gesture_set">የምልክት ስብስብን ይቀይሩ</string>
   <string name="switch_gesture_set_to">ወደ የምልክት ስብስብ %1$d ይቀይሩ</string>
