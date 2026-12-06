@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Змяніць індыкатар пераходу</string>
   <string name="title_pref_category_manage_gestures">Жэсты</string>
   <string name="title_pref_manage_labels">Карыстальніцкія меткі</string>
-  <string name="title_pref_manage_customize_menus">Рэдагаваць меню</string>
+  
   <string name="title_pref_category_context_menu">Наладзіць меню TalkBack</string>
   <string name="title_pref_category_selector_menu">Наладзіць элементы кіравання чытаннем</string>
   <string name="title_pref_category_navigation_menu">Змяніць параметры навігацыі</string>
@@ -363,27 +363,27 @@
   <string name="title_pref_talkback_gesture_detection">Уключыць распазнаванне жэстаў у TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Каб актываваць наладу, выключыце і зноў уключыце TalkBack.</string>
   <string name="title_pref_auto_image_captioning">Аўтаматычныя апісанні</string>
-  <string name="title_pref_gemini_settings">Налады Gemini</string>
-  <string name="title_pref_gemini_enabled">Галасавая каманда Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">AI будзе ствараць падрабязныя апісанні відарысаў, калі вы выбераце пункт \"Апісаць відарыс\" у меню TalkBack.\n\nТаксама аўтаматычныя апісанні могуць з’яўляцца, калі вы пяройдзеце да відарыса ці значка. Аўтаматычныя апісанні працуюць без падключэння да інтэрнэту.</string>
   <string name="title_pref_icon_detection">Аўтаматычнае апісанне значкоў</string>
   <string name="title_pref_image_description">Аўтаматычнае апісанне відарысаў</string>
   <string name="title_pref_text_recognition">Аўтаматычнае апісанне тэксту на відарысах</string>
-  <string name="dialog_title_turn_on_image_description">Уключыце апісанне відарысаў у наладах</string>
-  <string name="dialog_message_turn_on_image_description">Каб паўтарыць, спачатку ўключыце аўтаматычнае або падрабязнае апісанне відарысаў</string>
-  <string name="title_pref_detailed_image_description">Падрабязныя апісанні відарысаў</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Слухайце даўжэйшыя апісанні, выбраўшы пункт \"%1$s\" у меню TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Перайшоўшы да відарыса ў праграмах, якія падтрымліваюць гэту функцыю, вы пачуеце кароткае апісанне.\n\nВідарысы апрацоўваюцца на прыладзе і ніколі не адпраўляюцца ў Google. \n\nФункцыя генератыўнага штучнага інтэлекту з’яўляецца эксперыментальнай і можа рабіць памылкі. Працягваючы, вы прымаеце <a href="https://policies.google.com/terms/generative-ai">Умовы выкарыстання Google</a>.</string>
-  <string name="enable_gemini">Уключыць</string>
-  <string name="powered_by_gemini">Працуе на аснове генератыўнага AI</string>
-  <string name="detailed_image_description_ongoing_hint">Ідзе атрыманне апісання</string>
-  <string name="detailed_image_description_result_prefix">Выяўлена: відарыс. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Для працы функцыі аўтаматычнага апісання відарысаў патрабуецца спампоўванне</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Відарысы апрацоўваюцца на прыладзе і ніколі не адпраўляюцца ў Google.\n\nФункцыя генератыўнага штучнага інтэлекту з’яўляецца эксперыментальнай і можа рабіць памылкі. Працягваючы, вы прымаеце палажэнні наступнага дакумента: %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Умовы выкарыстання Google</string>
-  <string name="message_aifeature_downloading">Спампоўваецца мадэль штучнага інтэлекту. Гэта можа заняць некаторы час. Калі спампоўванне завершыцца, вы атрымаеце апавяшчэнне.</string>
-  <string name="message_aifeature_downloading_with_progress">Спампоўванне яшчэ не завершана. Спампавана %1$d з %2$d МБ.</string>
-  <string name="message_aifeature_download_complete">Мадэль штучнага інтэлекту спампавана. Цяпер TalkBack можа генерыраваць апісанні відарысаў.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Для значкоў, відарысаў і тэксту на відарысах</string>
   <string name="summary_pref_auto_image_captioning_text_only">Для тэксту на відарысах</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Для відарысаў і тэксту на відарысах</string>
@@ -396,18 +396,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Уключана толькі для значкоў без метак</string>
   <string name="summary_pref_auto_icon_detection_disabled">Выключана</string>
   <string name="title_pref_enable_auto_image_caption">Усе відарысы</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Усе відарысы\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Выкарыстанне зараду значна павысіцца</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Толькі відарысы без метак</string>
   <string name="title_pref_disable_auto_image_caption">Не апісваць відарысы</string>
   <string name="title_pref_enable_auto_icon_detection">Усе значкі</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Толькі значкі без метак</string>
   <string name="title_pref_disable_auto_icon_detection">Не апісваць значкі</string>
-  <string name="dialog_message_on_device_ai_model_download">Перайшоўшы да відарыса ў праграмах, якія падтрымліваюць гэту функцыю, вы пачуеце кароткае апісанне.\n\nВідарысы апрацоўваюцца на прыладзе і ніколі не адпраўляюцца ў Google.\n\nФункцыя генератыўнага штучнага інтэлекту з’яўляецца эксперыментальнай і можа рабіць памылкі. Працягваючы, вы прымаеце палажэнні наступнага дакумента: %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Уключыць</string>
-  <string name="title_pref_disable_gemini_support">Выключыць</string>
-  <string name="summary_pref_gemini_support_enabled">Сэрвіс Gemini уключаны</string>
-  <string name="summary_pref_gemini_support_disabled">Сэрвіс Gemini адключаны</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Экран зацемнены</string>
   <string name="screen_brightness_restored">Паказваецца экран</string>
   <string name="screen_dimming_exit_instruction_line1">Служба спецыяльных магчымасцей TalkBack зацямніла экран</string>
@@ -618,7 +618,7 @@
   <string name="summary_support_change_a11y_volume">Рэгуляванне гучнасці для спецыяльных магчымасцей</string>
   <string name="summary_support_change_touch_explore_latency">Павялічыць ці паменшыць час затрымкі фокуса пры ўводзе</string>
   <string name="summary_support_change_touch_focus_latency">Павялічыць ці паменшыць час затрымкі фокуса</string>
-  <string name="summary_screen_overview">Апісанне экрана з кнопкамі дзеянняў</string>
+  
   <string name="summary_screen_overview_no_actions">Праслухаць зводку змесціва на экране</string>
   <string name="summary_image_caption">Агучваць тэкст і значкі на выбраным відарысе</string>
   <string name="summary_summarize_view">Галасавое апісанне экрана</string>
@@ -959,8 +959,8 @@
   <string name="update_welcome_text_content_with_link">Даведайцеся, як выкарыстоўваць брайлеўскі дысплэй з TalkBack.</string>
   <string name="update_welcome_talkback_16.1">У гэтым абнаўленні TalkBack ёсць падтрымка большай колькасці моў для функцыі апісання экрана і іншыя паляпшэнні, якія павышаюць якасць і зручнасць выкарыстання TalkBack.\n\nБольш падрабязна пра гэтыя змены вы даведаецеся на наступных экранах.\n\nТаксама з гэтай інфармацыяй можна азнаёміцца пазней у меню TalkBack \"Налады TalkBack &gt; Новыя функцыі\".</string>
   <string name="update_welcome_talkback_16.1_tts">У гэтым абнаўленні TalkBack ёсць падтрымка большай колькасці моў для функцыі апісання экрана і іншыя паляпшэнні, якія павышаюць якасць і зручнасць выкарыстання TalkBack.\n\nБольш падрабязна пра гэтыя змены вы даведаецеся на наступных экранах.\n\nТаксама з гэтай інфармацыяй можна азнаёміцца пазней: адкрыйце налады TalkBack і выберыце \"Новыя функцыі\".</string>
-  <string name="describe_screen_and_qna_title">Новыя мовы для функцый \"Апісаць экран\" і \"Задаць пытанне Gemini\"</string>
-  <string name="describe_screen_and_qna_content">Цяпер функцыі \"Апісаць экран\" і \"Задаць пытанне Gemini\" даступныя на большай колькасці моў. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Больш інфармацыі можна атрымаць у Даведачным цэнтры.&lt;/a&gt;</string>
+  
+  
   <string name="shortcut_for_dictation_title">Спалучэнне клавіш для галасавога ўводу</string>
   <string name="shortcut_for_dictation_content">Цяпер падчас выкарыстання Gboard вы можаце двойчы націснуць двума пальцамі, каб пачаць ці спыніць галасавы ўвод.
 &lt;br&gt;
@@ -1222,8 +1222,8 @@
   <string name="watch_remote_intent_success_confirmation_text">Адкрыта на тэлефоне</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Праверце падключэнне</string>
   <string name="watch_remote_intent_error_confirmation_text">Праверце, ці падключаны тэлефон.</string>
-  <string name="image_qna_voice_input_empty">Маўленне не распазнана.</string>
-  <string name="image_qna_answer_unavailable">Даступнага адказу няма.</string>
+  
+  
   <string name="title_pref_thick_border">Тоўстыя межы</string>
   <string name="title_pref_category_border_color">Колер</string>
   <string name="title_pref_default_color">Стандартны</string>
@@ -1240,76 +1240,44 @@
   <string name="title_decrease_touch_focus_latency">Паменшыць час затрымкі фокуса</string>
   <string name="detected_result">Выяўлена на відарысе: \"%1$s\"</string>
   <string name="title_image_caption">Апісаць відарыс</string>
-  <string name="image_caption_with_gemini_prefix">Апішы гэты відарыс. Не выкарыстоўвай графіку ў адказе.</string>
-  <string name="image_qna_with_history">Гэта размова пра відарыс паміж карыстальнікам і AI-памочнікам. Працягвай размову на аснове гісторыі, паказанай ніжэй, адказваючы на апошняе паведамленне КАРЫСТАЛЬНІКА. Выконвай апісаныя ніжэй інструкцыі.
-**Інструкцыі:**
-* Пачні з аднаго сказа, які змяшчае адказ на пытанне.
-* Затым можаш даць больш падрабязныя звесткі, калі гэта можа быць карысна.
-* Падзяліся сваім меркаваннем, толькі калі карыстальнік просіць пра гэта. У адваротным выпадку прытрымлівайся фактаў.
-* Калі карыстальнік пытаецца пра месцазнаходжанне аб’екта на экране, апісвай яго адносна ўсяго экрана (напрыклад, \"на панэлі ўкладак уверсе справа\"), а не адносна іншых бачных элементаў на экране. Не спяшайся, каб не пераблытаць левы і правы бакі.
-* Калі карыстальнік просіць выканаць якое-небудзь дзеянне на экране (напрыклад, націснуць, прагартаць, дакрануцца, выканаць пошук), адказвай так: \"На жаль, я магу толькі адказваць на пытанні пра змесціва экрана\".
-* Калі карыстальнік запытвае інфармацыю пра тое, чаго няма на здымку экрана, скажы пра гэта, а затым дай адказ на аснове сваіх агульных ведаў.
-* Не выкарыстоўвай разметку ў адказе.
-**Гісторыя размовы:**</string>
-  <string name="screen_qna_with_history">Гэта размова пра экран паміж карыстальнікам і AI-памочнікам. Працягвай размову на аснове гісторыі, паказанай ніжэй, адказваючы на апошняе паведамленне КАРЫСТАЛЬНІКА. Выконвай апісаныя ніжэй інструкцыі.
-**Інструкцыі:**
-* Пачні з аднаго сказа, які змяшчае адказ на пытанне.
-* Затым можаш даць больш падрабязныя звесткі, калі гэта можа быць карысна.
-* Падзяліся сваім меркаваннем, толькі калі карыстальнік просіць пра гэта. У адваротным выпадку прытрымлівайся фактаў.
-* Калі карыстальнік пытаецца пра месцазнаходжанне аб’екта на экране, апісвай яго адносна ўсяго экрана (напрыклад, \"на панэлі ўкладак уверсе справа\"), а не адносна іншых бачных элементаў на экране. Не спяшайся, каб не пераблытаць левы і правы бакі.
-* Калі карыстальнік просіць выканаць якое-небудзь дзеянне на экране (напрыклад, націснуць, прагартаць, дакрануцца, выканаць пошук), адказвай так: \"На жаль, я магу толькі адказваць на пытанні пра змесціва экрана\".
-* Калі карыстальнік запытвае інфармацыю пра тое, чаго няма на здымку экрана, скажы пра гэта, а затым дай адказ на аснове сваіх агульных ведаў.
-* Не выкарыстоўвай разметку ў адказе.
-**Гісторыя размовы:**</string>
-  <string name="image_qna_question_prefix">КАРЫСТАЛЬНІК: %1$s</string>
-  <string name="image_qna_answer_prefix">МАДЭЛЬ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Працяг пераключэння паміж КАРЫСТАЛЬНІКАМ і МАДЭЛЛЮ] ...</string>
-  <string name="screen_overview_with_screenshot">Твая задача – дапамагчы карыстальніку, які не бачыць экран свайго тэлефона, зразумець, што на ім адлюстравана. Апішы гэты здымак экрана некалькімі сказамі.
-
-Інструкцыі
-Пачні адказ са слоў \"Экран паказвае\"
-Пачатак адказу павінен апісваць самае важнае і адметнае змесціва на экране. Прыклады найбольш важнага і адметнага змесціва, якое трэба згадаць у апісанні:
-* У праграме чата: імя адпраўшчыка і тэкст апошняга паведамлення.
-* У праграме сацыяльнай сеткі: першы запіс, уключаючы яго аўтара, тэкст і апісанне відарыса.
-* У праграме навін: назва артыкула і апісанне асноўнага відарыса.
-* У праграме для купляў: апісанне паказанага тавару і цана.
-* У праграме календара: наступная падзея і колькасць падзей, якія паказаны пасля яе.
-* У спісе паведамленняў: імя адпраўшчыка і тэкст з перадпрагляду першага паведамлення, а затым толькі імёны адпраўшчыкаў некалькіх наступных паведамленняў са спіса і колькасць непрачытаных паведамленняў.
-
-Пасля гэтага можна апісаць месцазнаходжанне і прызначэнне панэлей навігацыі і асноўных кнопак.
-Не трэба згадваць змесціва панэлі стану ў верхняй частцы экрана (напрыклад, час, стан сеткі і зарад акумулятара).
-Не выкарыстоўвай разметку ў адказе.</string>
-  <string name="title_gemini_opt_in_dialog">Ствараць падрабязнае апісанне відарысаў?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Ствараць апісанне відарысаў?</string>
-  <string name="title_gemini_result_dialog">Выяўлена: відарыс</string>
-  <string name="title_gemini_result_bottom_sheet">Апісанне відарыса</string>
-  <string name="title_gemini_screen_overview_result_dialog">Апісанне экрана</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Зводка</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Дзеянні</string>
-  <string name="positive_button_gemini_opt_in_dialog">Уключыць</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Я згаджаюся</string>
-  <string name="negative_button_gemini_opt_in_dialog">Не, дзякуй</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Перайсці ў налады</string>
-  <string name="positive_button_gemini_download_dialog">Спампаваць і ўключыць</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Тэкст, \"%1$s\".</string>
   <string name="detected_icon_label">Значок, \"%1$s\".</string>
   <string name="detected_image_description">Відарыс, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Дакладнасць апісання: сярэдняя.</string>
   <string name="low_confidence_image_description">%1$s Дакладнасць апісання: нізкая.</string>
   <string name="action_activate">Актываваць</string>
-  <string name="action_jump_focus">Хутка перайсці да элемента</string>
-  <string name="screen_overview_top_images_header">Асноўныя відарысы:</string>
-  <string name="screen_overview_heres_the_elements">Вось што было знойдзена ў праграме:</string>
-  <string name="screen_overview_no_result">Не ўдаецца апісаць экран</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Не ўдалося апісаць відарыс</string>
   <string name="image_caption_with_hide_screen">Апісанні відарысаў недаступныя пры схаваным экране. Зрабіце экран бачным і паўтарыце спробу.</string>
   <string name="feedback_button_state_set">выбрана</string>
   <string name="feedback_button_state_unset">не выбрана</string>
-  <string name="action_text_like_button">Пазначыць як добры адказ</string>
-  <string name="action_text_dislike_button">Пазначыць як дрэнны адказ</string>
-  <string name="action_text_clear_like_button">Выдаліць добры адказ</string>
-  <string name="action_text_clear_dislike_button">Выдаліць дрэнны адказ</string>
+  
+  
+  
+  
   <string name="action_not_supported">Дзеянне не падтрымліваецца.</string>
   <string name="hint_select_action">Выберыце дзеянне, якое падтрымліваецца.</string>
   <string name="no_action_available">Няма дзеянняў.</string>
@@ -1358,36 +1326,36 @@
   <string name="delete_icon_description_hint">Аўтаматычныя апісанні значкоў выдалены</string>
   <string name="delete_image_description_hint">Аўтаматычныя апісанні відарысаў выдалены</string>
   <string name="delete_all_image_captioning_hint">Аўтаматычныя апісанні відарысаў і значкоў выдалены</string>
-  <string name="gemini_enable_dialog_title">Выкарыстанне Gemini ў TalkBack</string>
-  <string name="gemini_disable_dialog_message">Улічванне сэрвісам Gemini даных з экрана</string>
-  <string name="disable_gemini_dialog_subtext">Уключыце, каб даць магчымасць Gemini улічваць даныя з экрана</string>
-  <string name="ai_services_update_dialog_title">Каб атрымліваць апісанні відарысаў, абнавіце праграму \"%1$s\"</string>
-  <string name="ai_services_update_dialog_message">Каб слухаць апісанні відарысаў, усталюйце апошнюю версію праграмы \"%1$s\" з Google Play.\n\nКалі спампоўванне завершыцца, вярніцеся ў налады TalkBack і паўторна ўключыце аўтаматычнае апісанне відарысаў.</string>
-  <string name="ai_services_update_dialog_button_text">Перайсці ў Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Сэрвісы канфідэнцыяльных вылічэнняў</string>
-  <string name="gemini_error_message">Адбылася памылка. Паўтарыце спробу.</string>
-  <string name="gemini_block_message">Не ўдаецца апрацаваць гэты відарыс</string>
-  <string name="gemini_network_error">Няма падключэння да інтэрнэту. Праверце падключэнне да Wi-Fi або да мабільнай сеткі і паўтарыце спробу.</string>
-  <string name="gemini_screenshot_unavailable">Здыманне экрана недаступнае</string>
-  <string name="gemini_error_parsing_result">Не ўдалося прааналізаваць адказ Gemini</string>
-  <string name="detailed_image_description_icon_result">Значок: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Тэкст на відарысе: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Не ўдалося атрымаць больш падрабязнае апісанне відарыса.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Каб атрымаць больш падрабязнае апісанне відарыса, падключыцеся да інтэрнэту.</string>
-  <string name="image_qna_button_text">Задаць пытанне Gemini</string>
-  <string name="image_qna_voice_input_listening">Гаварыце</string>
-  <string name="image_qna_voice_input_description">Спытаць пра відарыс</string>
-  <string name="image_qna_typing_button_text">Увесці пытанне для Gemini</string>
-  <string name="image_qna_send_button_text">Задаць пытанне</string>
-  <string name="image_qna_speak_question_description">Задаць пытанне ўголас</string>
-  <string name="overviews_summary_intro">Зводка па гэтым экране праграмы: %1$s</string>
-  <string name="overviews_node_not_found">На жаль, больш не ўдаецца знайсці гэту частку экрана.</string>
-  <string name="overviews_images_in_app">Знойдзеныя асноўныя відарысы</string>
-  <string name="overviews_list_item">%1$d. %2$s.</string>
-  <string name="overviews_actions_in_app">Дзеянні ў праграме</string>
-  <string name="overviews_actions_in_app_description">Асноўныя дзеянні, якія можна выканаць з дапамогай гэтага экрана праграмы:</string>
-  <string name="overviews_parent_type">Дзеянні ў праграме</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Тэкст заменены</string>
   <string name="switch_gesture_set">Пераключыць набор жэстаў</string>
   <string name="switch_gesture_set_to">Пераключыцца да набору жэстаў %1$d</string>
