@@ -2337,22 +2337,21 @@ public class TalkBackService extends AccessibilityServiceCompat
             "TALKBACK",
             FeatureFlagReader.hasLocalCacheCapability(this));
 
-    // HAROLD (layer 3): install the pronunciation dictionary at the speech choke point,
-    // as the first (and, at this stage, only) stage of the composite transformer.
-    // Every utterance the controller speaks or synthesizes into its cache passes through
-    // the dictionary exactly once, after composition, so focus feedback, hints, and
-    // Harold's own announcements are all pronounced the user's way. Later stages slot
-    // into this same composite in the final chain order (dictionary -> shade ->
-    // launcher -> battery) as their stages land.
-    // Fail-open at install time too (the layer-3 audit lesson: a dictionary failure at
-    // construction must degrade to stock pronunciation, never kill the service): any
-    // error here leaves the speech controller with no transformer installed.
+    // HAROLD (layer 3): construct the pronunciation dictionary — the first stage of
+    // the composite transformer whose single install sits below, after the letter
+    // speller (Stages E + J). Every utterance the controller speaks or synthesizes
+    // into its cache passes through the dictionary exactly once, after composition,
+    // so focus feedback, hints, and Harold's own announcements are all pronounced
+    // the user's way. The remaining stages slot into the same composite in the
+    // final chain order (dictionary -> shade -> launcher -> battery).
+    // Fail-open at construction too (the layer-3 audit lesson: a dictionary failure
+    // at construction must degrade to stock pronunciation, never kill the service):
+    // any error here nulls the field, and the composite installed below then runs
+    // without its dictionary stage (its per-stage fail-open covers the gap).
     try {
       pronunciationDictionary = new PronunciationDictionary(this);
-      speechController.setSpeechTextTransformer(
-          new CompositeSpeechTextTransformer(pronunciationDictionary));
     } catch (RuntimeException e) {
-      LogUtils.e(TAG, "Pronunciation dictionary failed to install; speech is untransformed.");
+      LogUtils.e(TAG, "Pronunciation dictionary failed to install; its stage is skipped.");
       pronunciationDictionary = null;
     }
 
@@ -2383,6 +2382,21 @@ public class TalkBackService extends AccessibilityServiceCompat
 
     processorPhoneticLetters = new ProcessorPhoneticLetters(this, globalVariables);
     speechController.setLetterSpeller(processorPhoneticLetters::getPhoneticForSpelling);
+
+    // HAROLD (Stages E + J): the speech transformer chain, installed at the speech
+    // controller's single choke point, in the final order — (1) the pronunciation
+    // dictionary (Stage E: its field declaration, import and construction lines sit
+    // immediately above this install at composition), (2) the shade-title
+    // substitution (D-34), (3) the launcher-page substitution (D-36 backstop),
+    // (4) the battery substitution (D-30 round 2). The whole-utterance stages run
+    // after the word-level dictionary and judge the final text; each stage's
+    // pattern is written so it cannot match an earlier stage's output.
+    speechController.setSpeechTextTransformer(
+        new CompositeSpeechTextTransformer(
+            pronunciationDictionary,
+            new ShadeTitleSpeechTransformer(),
+            new LauncherPageSpeechTransformer(),
+            new BatterySpeechTransformer(this)));
 
     compositor =
         new Compositor(
@@ -4492,6 +4506,17 @@ public class TalkBackService extends AccessibilityServiceCompat
   private final OnSharedPreferenceChangeListener sharedPreferenceChangeListener =
       (prefs, key) -> {
         LogUtils.d(TAG, "A shared preference changed: %s", key);
+        // HAROLD (Decision 24, VO-2): the recorded gesture preset governs two-finger
+        // passthrough. GesturePresetManager.applyPreset() writes the recorded key in
+        // the same editor transaction as the preset's gesture table, so observing
+        // the key here applies the machinery half of a preset switch in the same
+        // commit that applies its gesture table — deterministically, on every
+        // switch, without a service restart. The D-46 IME exemption is inside the
+        // derivation, so this re-apply can never turn passthrough off over a live
+        // keyboard. Falls through to the normal handling below.
+        if (getString(R.string.pref_harold_gesture_preset_key).equals(key)) {
+          applyTwoFingerPassthroughForRecordedPreset();
+        }
         // The prepared announcements may have been worked out with the setting as it was, such as
         // a verbosity setting changed from the reading controls.
         PreparedFocusSpeech.clear();
@@ -4798,7 +4823,16 @@ public class TalkBackService extends AccessibilityServiceCompat
               this::provisionTouchExplore,
               this::onGestureDebug);
       touchInteractionMonitor.setMultiFingerGesturesEnabled(true);
-      touchInteractionMonitor.setTwoFingerPassthroughEnabled(true);
+      // HAROLD (Decision 24, VO-2, REWORKED per D-46): two-finger passthrough is
+      // governed by the recorded gesture preset, not hard-wired on. Under
+      // VoiceOver Familiar passthrough is OFF, so Harold's own two-finger
+      // matchers stay live; under TalkBack Familiar, Hybrid and Custom it stays
+      // ON, exactly the base behavior. D-46 exemption: an IME window always
+      // keeps passthrough ON regardless of preset — see
+      // twoFingerPassthroughEnabledForRecordedPreset(). Re-applied live on
+      // every recorded-preset change; see applyTwoFingerPassthroughForRecordedPreset().
+      touchInteractionMonitor.setTwoFingerPassthroughEnabled(
+          twoFingerPassthroughEnabledForRecordedPreset());
       touchInteractionMonitor.setServiceHandlesDoubleTap(true);
       if (FeatureSupport.supportGestureDetection()
           && display.getDisplayId() == Display.DEFAULT_DISPLAY) {
@@ -4839,6 +4873,59 @@ public class TalkBackService extends AccessibilityServiceCompat
   }
 
   @SuppressLint("NewApi")
+  /**
+   * HAROLD (Decision 24, VO-2, REWORKED per D-46): whether two-finger passthrough is enabled
+   * for the gesture preset of record. The recorded preset key ({@code
+   * pref_harold_gesture_preset_key}) is the only source — never a derived or detected preset
+   * — so the machinery follows the preset the user actually holds, across restarts and
+   * updates. Passthrough is OFF only under VoiceOver Familiar; every other recorded value
+   * (TalkBack Familiar, Hybrid, Custom) keeps the base behavior, passthrough ON.
+   *
+   * <p>D-46 IME EXEMPTION (binding): if an input-method window is currently on screen,
+   * passthrough is ON regardless of the recorded preset. The 1.8 form of this governance —
+   * preset-derived with no exemption — is the prime suspect for the 1.8 voice-typing break:
+   * under VoiceOver Familiar it turned passthrough off inside the IME window and let
+   * Harold's own two-finger matchers go live on the keyboard's touch surface. The exemption
+   * is evaluated on every call, including the live re-apply on preset change, so a preset
+   * switch made while the keyboard is up can never re-register gesture detection over it.
+   */
+  private boolean twoFingerPassthroughEnabledForRecordedPreset() {
+    if (isImeWindowActive()) {
+      return true;
+    }
+    String preset =
+        SharedPreferencesUtils.getStringPref(
+            SharedPreferencesUtils.getSharedPreferences(this),
+            getResources(),
+            R.string.pref_harold_gesture_preset_key,
+            R.string.pref_harold_gesture_preset_default);
+    return !getString(R.string.pref_harold_gesture_preset_value_voiceover).equals(preset);
+  }
+
+  /**
+   * HAROLD (D-46): whether an input-method window is currently on screen, via the base's
+   * {@link InputMethodMonitor} seam ({@code getActiveInputWindow()}, monitor/InputMethodMonitor
+   * — it returns the onscreen input window or null). This is the detection the VO-2
+   * passthrough exemption is keyed on.
+   */
+  private boolean isImeWindowActive() {
+    return inputMethodMonitor != null && inputMethodMonitor.getActiveInputWindow() != null;
+  }
+
+  /**
+   * HAROLD (Decision 24, VO-2): pushes the recorded preset's two-finger passthrough state to
+   * every live touch interaction monitor. Called when the recorded preset key changes, so a
+   * preset switch takes full effect without a service restart. NOTE (Run #60 lesson, live on
+   * this base): {@code displayIdToTouchInteractionMonitors} is a {@code SparseArray}, which
+   * has no {@code .values()} — iteration is by {@code size()} / {@code valueAt(i)}.
+   */
+  private void applyTwoFingerPassthroughForRecordedPreset() {
+    boolean enabled = twoFingerPassthroughEnabledForRecordedPreset();
+    for (int i = 0; i < displayIdToTouchInteractionMonitors.size(); i++) {
+      displayIdToTouchInteractionMonitors.valueAt(i).setTwoFingerPassthroughEnabled(enabled);
+    }
+  }
+
   private void unregisterGestureDetection() {
     List<Display> displays = WindowUtils.getAllDisplays(getApplicationContext());
     for (Display display : displays) {

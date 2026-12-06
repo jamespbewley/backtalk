@@ -36,10 +36,10 @@ import org.checkerframework.checker.nullness.qual.Nullable;
  * their stock shape, so they must judge the final text — and each such stage's pattern
  * is written so it cannot match an earlier stage's output.
  *
- * <p>STAGED (Stage E): only the dictionary stage is wired at this point — {@code
- * TalkBackService} constructs the composite with the dictionary alone. The shade,
- * launcher, and battery stages slot into this same composite, in the order above, as
- * their stages land; no other code changes are needed when they do.
+ * <p>STAGED (Stage E): the class and the dictionary stage. STAGED (Stage J): {@code
+ * TalkBackService} now constructs the composite with all four stages in the order
+ * above — dictionary, shade (D-34), launcher (D-36), battery (D-30 round 2) — which
+ * is this class's final form.
  */
 public final class CompositeSpeechTextTransformer implements SpeechTextTransformer {
 
