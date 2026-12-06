@@ -28,7 +28,6 @@ import com.google.android.accessibility.talkback.Feedback;
 import com.google.android.accessibility.talkback.Pipeline;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.actor.ImageCaptioner;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiFunctionUtils;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics;
 import com.google.android.accessibility.talkback.contextmenu.AbstractOnContextMenuItemClickListener;
 import com.google.android.accessibility.talkback.contextmenu.ContextMenu;
@@ -117,8 +116,8 @@ public class RuleImageCaption extends NodeMenuRule {
 
     @Override
     public boolean onMenuItemClick(MenuItem item) {
-      Feedback.Part.Builder feedback =
-          GeminiFunctionUtils.getPreferredImageDescriptionFeedback(context, actorState, node);
+      // HAROLD (2.2): the AI describer is removed; describe image now reads text only.
+      Feedback.Part.Builder feedback = Feedback.confirmDownloadAndPerformCaptions(node);
       return feedback != null && pipeline.returnFeedback(EVENT_ID_UNTRACKED, feedback);
     }
   }

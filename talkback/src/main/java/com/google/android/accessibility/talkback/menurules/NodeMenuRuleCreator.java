@@ -64,7 +64,6 @@ public class NodeMenuRuleCreator {
   private final NodeMenuRule ruleGranularity;
   private final NodeMenuRule ruleImageCaption;
   private final NodeMenuRule ruleTextFormatting;
-  private final NodeMenuRule ruleScreenOverview;
 
   public NodeMenuRuleCreator(
       Pipeline.FeedbackReturner pipeline,
@@ -77,7 +76,6 @@ public class NodeMenuRuleCreator {
     ruleGranularity = new RuleGranularity(pipeline, actorState, analytics);
     ruleImageCaption = new RuleImageCaption(pipeline, actorState, analytics);
     ruleTextFormatting = new RuleTextFormatting(pipeline, analytics);
-    ruleScreenOverview = new RuleScreenOverview(pipeline, analytics);
   }
 
   /**
@@ -113,7 +111,6 @@ public class NodeMenuRuleCreator {
       case RULE_GRANULARITY -> ruleGranularity;
       case RULE_IMAGE_CAPTION -> ruleImageCaption;
       case RULE_TEXT_FORMATTING -> ruleTextFormatting;
-      case RULE_SUMMARIZE_VIEW -> ruleScreenOverview;
       default -> throw new AssertionError("Unsupported Menu Rule.");
     };
   }
