@@ -79,6 +79,27 @@ class DirectTouchFragment : TalkbackBaseFragment() {
         DirectTouchSettings.isHapticsEnabled(prefs),
       )
     )
+    // HAROLD Stage G (Batch O Q2, default Never): the inactivity timeout.
+    // Built as a click-to-cycle preference because this screen is built in
+    // code; each click advances Never -> 1 -> 5 -> 15 minutes -> Never.
+    screen.addPreference(
+      androidx.preference.Preference(context).apply {
+        key = DirectTouchSettings.PREF_TIMEOUT_MINUTES
+        isPersistent = false
+        layoutResource = R.layout.listitem_2texts
+        setTitle(R.string.direct_touch_timeout_title)
+        summary = timeoutSummary(context, DirectTouchSettings.getTimeoutMinutes(prefs))
+        isIconSpaceReserved = false
+        setOnPreferenceClickListener {
+          val options = DirectTouchSettings.TIMEOUT_OPTIONS_MINUTES
+          val current = DirectTouchSettings.getTimeoutMinutes(prefs)
+          val next = options[(options.indexOf(current) + 1) % options.size]
+          DirectTouchSettings.setTimeoutMinutes(prefs, next)
+          summary = timeoutSummary(context, next)
+          true
+        }
+      }
+    )
     val category =
       PreferenceCategory(context).apply {
         setTitle(R.string.direct_touch_apps_category)
@@ -193,5 +214,12 @@ class DirectTouchFragment : TalkbackBaseFragment() {
   private companion object {
     val ACTION_TYPING = R.id.accessibility_custom_action_0
     val executor = Executors.newSingleThreadExecutor()
+
+    fun timeoutSummary(context: Context, minutes: Int): String =
+      when (minutes) {
+        0 -> context.getString(R.string.direct_touch_timeout_never)
+        1 -> context.getString(R.string.direct_touch_timeout_one_minute)
+        else -> context.getString(R.string.direct_touch_timeout_minutes, minutes)
+      }
   }
 }

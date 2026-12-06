@@ -1875,7 +1875,11 @@ public abstract class Feedback {
       STOP_TIMER,
       LOCK_PASS_THROUGH,
       // Direct touch region: lower priority than the gesture and the braille lock.
-      DIRECT_TOUCH_REGION
+      DIRECT_TOUCH_REGION,
+      // HAROLD Stage G: toggle Direct Touch for the foreground app (rotor step,
+      // Harold menu, keyboard combo). Routed by Actors to PassThroughModeActor,
+      // which forwards to DirectTouchController's toggle handler.
+      DIRECT_TOUCH_TOGGLE
     }
 
     /**

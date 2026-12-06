@@ -154,7 +154,7 @@ public enum RotorItem {
   DESCRIBE_IMAGES("describe_images", R.string.title_harold_rotor_item_describe_images, false,
       Disposition.PARTIAL, EngineBinding.NONE),
   DIRECT_TOUCH("direct_touch", R.string.title_harold_rotor_item_direct_touch, true,
-      Disposition.PARTIAL, EngineBinding.NONE),
+      Disposition.ENGINE, EngineBinding.DIRECT_TOUCH),
   NAVIGATION_STYLE("navigation_style", R.string.title_harold_rotor_item_navigation_style,
       false, Disposition.STORE, EngineBinding.NONE),
   TEXT_NAVIGATION("text_navigation", R.string.title_harold_rotor_item_text_navigation, false,
@@ -210,10 +210,11 @@ public enum RotorItem {
     GRANULARITY_WEB_EDITFIELDS,
     GRANULARITY_WEB_CHECKBOXES,
     GRANULARITY_WEB_GRAPHICS,
-    GRANULARITY_TYPO
-    // HAROLD stage note (Stage F staging): Batch O adds a DIRECT_TOUCH binding here
-    // together with SelectorController.Setting.DIRECT_TOUCH; that pair is Stage G
-    // work and is deliberately not staged in this stage.
+    GRANULARITY_TYPO,
+    // HAROLD (Stage G): the DIRECT_TOUCH binding, added together with
+    // SelectorController.Setting.DIRECT_TOUCH, as the Stage F staging note
+    // anticipated; the pair is the Batch O final form.
+    DIRECT_TOUCH
   }
 
   private static final String TAG = "RotorItem";

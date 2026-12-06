@@ -708,6 +708,10 @@ public class KeyComboMapper {
               pipeline.returnFeedback(
                   eventId, Feedback.requestedSpeech(batteryMonitor.getBatteryStateDescription()));
       case TOGGLE_SPEECH -> result = toggleSpeech(eventId);
+      // HAROLD (Stage G, Batch O form): Direct Touch toggle — keyboard
+      // parity; the exit door that works mid-session because key events
+      // are never passed through.
+      case DIRECT_TOUCH_TOGGLE -> result = toggleDirectTouch(eventId);
       case ANNOUNCE_CURRENT_TITLE ->
           result =
               pipeline.returnFeedback(
@@ -918,6 +922,23 @@ public class KeyComboMapper {
     } catch (Exception e) {
       // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
       LogUtils.w(TAG, "Unable to toggle speech: %s", e);
+      return false;
+    }
+  }
+
+  /**
+   * HAROLD (Stage G, Batch O form): Direct Touch toggle — keyboard parity
+   * with the rotor step and the Harold-menu item. All assignment state and
+   * announcements live in DirectTouchController; this only routes it.
+   */
+  private boolean toggleDirectTouch(EventId eventId) {
+    try {
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.passThroughMode(Feedback.PassThroughMode.Action.DIRECT_TOUCH_TOGGLE));
+    } catch (Exception e) {
+      // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
+      LogUtils.w(TAG, "Unable to toggle Direct Touch: %s", e);
       return false;
     }
   }

@@ -618,7 +618,16 @@ public enum TalkBackPhysicalKeyboardShortcut {
   TOGGLE_SPEECH(
       /* KeyboardShortcut.KEYBOARD_SHORTCUT_TOGGLE_SPEECH */ 143,
       -1 /* no default key */,
-      R.string.shortcut_toggle_speech);
+      R.string.shortcut_toggle_speech),
+  // HAROLD (Stage G, Batch O form): Direct Touch toggle — the keyboard
+  // counterpart of the rotor step and the Harold-menu item, so Direct
+  // Touch can be entered and (critically) exited from a physical
+  // keyboard: key events are never passed through, so this door works
+  // mid-session. Ordinal 148 follows 147. No default key (-1).
+  DIRECT_TOUCH_TOGGLE(
+      /* KeyboardShortcut.KEYBOARD_SHORTCUT_DIRECT_TOUCH_TOGGLE */ 148,
+      -1 /* no default key */,
+      R.string.shortcut_toggle_direct_touch);
 
   private static Map<String, TalkBackPhysicalKeyboardShortcut> keyShortcutMap;
   private static Map<Integer, TalkBackPhysicalKeyboardShortcut> ordinalShortcutMap;

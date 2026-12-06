@@ -2962,6 +2962,11 @@ public class TalkBackService extends AccessibilityServiceCompat
       directTouchController =
           new DirectTouchController(
               this, prefs, pipeline.getFeedbackReturner(), windowEventInterpreter);
+      // HAROLD Stage G: wire the Direct Touch toggle (Feedback
+      // DIRECT_TOUCH_TOGGLE, dispatched by Actors to PassThroughModeActor)
+      // to the controller that owns the per-app assignments.
+      passThroughModeActor.setDirectTouchToggleHandler(
+          directTouchController::toggleForForegroundApp);
       windowEventInterpreter.addListener(directTouchController);
       ringerModeAndScreenMonitor.addScreenChangedListener(directTouchController);
       displayMonitor.addDisplayStateChangedListener(directTouchController);

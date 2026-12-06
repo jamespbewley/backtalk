@@ -106,7 +106,8 @@ public class ContextMenuItemClickProcessor {
         || (itemId == R.id.screen_search)
         || (itemId == R.id.voice_commands)
         || (itemId == R.id.braille_display_settings)
-        || (itemId == R.id.show_keyboard_shortcuts);
+        || (itemId == R.id.show_keyboard_shortcuts)
+        || (itemId == R.id.harold_direct_touch);
   }
 
   public boolean onMenuItemClicked(MenuItem menuItem) {
@@ -138,6 +139,12 @@ public class ContextMenuItemClickProcessor {
       Intent intent = createSettingsIntent();
       intent.putExtra(FRAGMENT_NAME, VerbosityPrefFragment.class.getName());
       service.startActivity(intent);
+    } else if (itemId == R.id.harold_direct_touch) {
+      // HAROLD (Stage G, Batch O form): Direct Touch in the Harold menu —
+      // the discoverable door to the same toggle the rotor step and the
+      // keyboard combo invoke. The item carries a static title (see M1);
+      // DirectTouchController announces the result.
+      toggleDirectTouch(eventId);
     } else if (itemId == R.id.audio_ducking) {
       switchValueAndEcho(
           R.string.audio_focus_state,
@@ -189,6 +196,22 @@ public class ContextMenuItemClickProcessor {
     }
 
     return true;
+  }
+
+  /**
+   * HAROLD (Stage G, Batch O form): toggles Direct Touch for the foreground
+   * app. All assignment state and the entry/exit announcements live in
+   * DirectTouchController; this only routes the toggle.
+   */
+  private void toggleDirectTouch(EventId eventId) {
+    try {
+      pipeline.returnFeedback(
+          eventId,
+          Feedback.passThroughMode(Feedback.PassThroughMode.Action.DIRECT_TOUCH_TOGGLE));
+    } catch (Exception e) {
+      // Stability rule: a failed toggle logs and skips; it never blocks the menu.
+      LogUtils.w(TAG, "Unable to toggle Direct Touch: %s", e);
+    }
   }
 
   private void onManuallyChangeSetting(@StringRes int key) {

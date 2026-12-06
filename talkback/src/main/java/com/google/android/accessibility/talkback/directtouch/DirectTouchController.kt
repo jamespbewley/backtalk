@@ -31,14 +31,12 @@ import android.view.WindowManager
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
 import android.view.accessibility.AccessibilityWindowInfo
-import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import com.google.android.accessibility.talkback.Feedback
 import com.google.android.accessibility.talkback.Feedback.PassThroughMode.Action.DIRECT_TOUCH_REGION
 import com.google.android.accessibility.talkback.Pipeline
 import com.google.android.accessibility.talkback.R
 import com.google.android.accessibility.talkback.focusmanagement.LiftToActivateMode
 import com.google.android.accessibility.talkback.monitor.RingerModeAndScreenMonitor
-import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils
 import com.google.android.accessibility.utils.AccessibilityWindowInfoUtils.WINDOW_ID_NONE
 import com.google.android.accessibility.utils.FeatureSupport
 import com.google.android.accessibility.utils.Performance
@@ -68,14 +66,36 @@ import com.google.android.accessibility.utils.output.ThemeVibrations
  * touch off. Direct touch is on, and said to be, for as long as the app may have it, whether or not
  * a marked view is showing, so the marked views coming and going are not announced.
  *
- * An app turned on for the whole screen that shows native items, such as buttons, over a game's
- * drawing surface is built for the screen reader there, so touch stays with Backtalk while they
- * show. That is the one look at an app's views, bounded to [MAX_NODES_LOOKED_AT] of them, and the
- * app's content changes make it again.
+ * HAROLD Stage G removes the baseline's native-items look: an app turned on
+ * for the whole screen keeps direct touch even when it shows native items
+ * over its surface (see DirectTouchPolicy) — never auto-off inside the app.
  *
  * Everything else comes from Backtalk's own window, screen and display monitors. A region mode app is asked for its marked views by ID, one call per window that the app
  * answers itself. Turning direct touch off takes effect at once. Turning it on waits [DEBOUNCE_MS] so that a
  * burst of window changes settles first. All callbacks arrive on the main thread.
+ *
+ * HAROLD Stage G (D-45) semantics layered on this controller — the assignment
+ * is the state, the region is only its current effect:
+ * - The per-app assignment (DirectTouchSettings' app set) is persistent: it
+ *   survives leaving the app, app switches and service restarts, and is
+ *   removed only by the user (the apps list, or the rotor / menu / keyboard
+ *   toggle for the foreground app). Nothing in this class ever removes it.
+ * - While another app is in front, passthrough for the assigned app is
+ *   simply not in effect (the region follows the foreground app); returning
+ *   to the assigned app restores it automatically. That is a suspension,
+ *   never an off, and it is not announced as one.
+ * - Inside the assigned app, the reader-needed surfaces the policy names
+ *   (dialogs, text fields, the shade, a foreign window) suspend the region
+ *   silently and it restores itself when they go. "Direct Touch off" is
+ *   spoken only when the assignment itself goes away for the foreground
+ *   app, or when the user's own inactivity timeout fires; "Direct Touch
+ *   on" is spoken once per foreground stint when passthrough engages.
+ * - A node-poor app with no assignment gets the D-45 Yes/No prompt, once
+ *   per foreground stint (see DirectTouchPromptDialog).
+ * - Direct Touch changes nothing about event delivery: this class only
+ *   ever sends a passthrough region, so Harold keeps reading the screen —
+ *   announcements, focus and content changes — throughout a session
+ *   (ship gate D11).
  */
 class DirectTouchController(
   private val service: AccessibilityService,
@@ -106,12 +126,27 @@ class DirectTouchController(
   // Asking for marked views by ID only needs the root, so it isn't fetched again for every look.
   private val regionRoots = HashMap<Int, AccessibilityNodeInfo>()
 
-  // The app in front while it is turned on for the whole screen, whose content changes can bring
-  // native items on screen or take them away.
-  private var wholeScreenPackage: String? = null
-  // The roots of the windows looked at for native items, kept while the windows are on screen, so
-  // that each is fetched from its app once.
-  private val nativeItemRoots = HashMap<Int, AccessibilityNodeInfo>()
+  // HAROLD Stage G: the package in front at the last evaluation, the package
+  // "Direct Touch on" was last announced for, and the per-stint prompt and
+  // timeout state. The assignment itself lives in DirectTouchSettings.
+  private var foregroundPackage: String? = null
+  private var announcedPackage: String? = null
+  private var promptShownForPackage: String? = null
+  private var timeoutSuspendedForPackage: String? = null
+  private var promptDialog: DirectTouchPromptDialog? = null
+  private val timeoutExpiry = Runnable {
+    val pkg = foregroundPackage
+    if (active && pkg != null && timeoutSuspendedForPackage != pkg) {
+      // The user's own timeout fired: passthrough suspends for the rest of
+      // this foreground stint and says so. The assignment is untouched; the
+      // rotor / menu / keyboard toggle, or leaving and returning, engages
+      // it again.
+      timeoutSuspendedForPackage = pkg
+      announcedPackage = null
+      announce(false)
+      evaluate()
+    }
+  }
 
   // The manifest of the last app it was read for. It is read again once another app was asked
   // about, so that an app updated in the meantime is read afresh.
@@ -123,9 +158,6 @@ class DirectTouchController(
   private var screenInteractive = true
   private var displayOn = true
   private var active = false
-  // Whether "Direct touch on" was the last thing said. In region mode it stays on while the region
-  // is empty, so it differs from [active].
-  private var announcedOn = false
   // Whether the passthrough region now holds just the navigation bar or a keyboard in the list,
   // while direct touch is off.
   private var partRegionSent = false
@@ -184,12 +216,17 @@ class DirectTouchController(
     if (regionApp && regionAllowed && DirectTouchRegions.movesMarkedAreas(event.eventType)) {
       onMarkedAreasMayHaveMoved()
     }
-    if (
-      wholeScreenPackage != null &&
-        event.packageName?.toString() == wholeScreenPackage &&
-        event.eventType == AccessibilityEvent.TYPE_WINDOW_CONTENT_CHANGED
-    ) {
-      onMarkedAreasMayHaveMoved()
+    // HAROLD Stage G: feed the inactivity timeout. A touch interaction that
+    // starts is activity, so any pending expiry is cancelled; one that ends
+    // restarts the clock. The events arrive even while passthrough is on —
+    // passthrough removes Harold's interception of the touches, not the
+    // framework's interaction start/end events.
+    if (active) {
+      when (event.eventType) {
+        AccessibilityEvent.TYPE_TOUCH_INTERACTION_START ->
+          handler.removeCallbacks(timeoutExpiry)
+        AccessibilityEvent.TYPE_TOUCH_INTERACTION_END -> scheduleTimeout()
+      }
     }
     // A region mode app keeps most of its screen with Backtalk, so a text field there can take and
     // lose focus while its region is empty, and that has to be followed too.
@@ -235,7 +272,11 @@ class DirectTouchController(
         clearRegion()
         partRegionSent = false
       }
-      setAnnounced(false)
+      // HAROLD Stage G: the screen going off suspends passthrough; it does
+      // not turn Direct Touch off, so nothing is announced. The next
+      // evaluation after the screen returns re-engages and re-announces.
+      announcedPackage = null
+      handler.removeCallbacks(timeoutExpiry)
       return
     }
     if (isNavBarDirect() || DirectTouchSettings.hasEnabledApps(prefs)) {
@@ -263,10 +304,12 @@ class DirectTouchController(
     handler.removeCallbacks(reevaluate)
     handler.removeCallbacks(recheck)
     handler.removeCallbacks(regionRecheck)
+    handler.removeCallbacks(timeoutExpiry)
     regionRecheckPending = false
     regionRoots.clear()
-    nativeItemRoots.clear()
-    announcedOn = false
+    announcedPackage = null
+    promptDialog?.dismissDialog()
+    promptDialog = null
     if (active || partRegionSent) {
       active = false
       partRegionSent = false
@@ -313,20 +356,29 @@ class DirectTouchController(
     }
     lastEvaluateTime = SystemClock.uptimeMillis()
     val windows = service.windows.orEmpty()
-    nativeItemRoots.keys.retainAll(windows.map { it.id }.toSet())
     val mainPackage = windows.firstOrNull { it.id == mainWindowId }?.let { rootPackage(it) }
+    // HAROLD Stage G: a new foreground app starts a new stint — the prompt
+    // may be asked again (James's No policy: the next open asks again) and
+    // a timeout suspension from a previous stint no longer applies.
+    if (mainPackage != foregroundPackage) {
+      foregroundPackage = mainPackage
+      promptShownForPackage = null
+      if (timeoutSuspendedForPackage != mainPackage) {
+        timeoutSuspendedForPackage = null
+      }
+      if (announcedPackage != mainPackage) {
+        // Leaving an app never announces "Direct Touch off": the
+        // assignment the announcement described is unchanged.
+        announcedPackage = null
+      }
+    }
     mainPackage?.let { noteFirstSight(it) }
     val directTyping = mainPackage != null && DirectTouchSettings.isDirectTyping(prefs, mainPackage)
     val regionMode = mainPackage != null && isRegionApp(mainPackage)
-    val allowed = mainPackage != null && shouldBeActive(windows, mainPackage, regionMode)
-    wholeScreenPackage =
-      mainPackage.takeIf {
-        !regionMode &&
-          it != null &&
-          it !in IGNORED_PACKAGES &&
-          DirectTouchSettings.isMasterEnabled(prefs) &&
-          DirectTouchSettings.isAppEnabled(prefs, it)
-      }
+    var allowed = mainPackage != null && shouldBeActive(windows, mainPackage, regionMode)
+    if (timeoutSuspendedForPackage != null && timeoutSuspendedForPackage == mainPackage) {
+      allowed = false
+    }
     regionPackage = mainPackage.takeIf { regionMode }
     regionAllowed = regionMode && allowed
     val navBarDirect = isNavBarDirect()
@@ -350,6 +402,7 @@ class DirectTouchController(
         applyRegion(windows, directTyping, navBarDirect, keyboards)
       }
     }
+    val becameActive = shouldBeActive && !active
     if (shouldBeActive != active) {
       active = shouldBeActive
       if (!active) {
@@ -360,16 +413,153 @@ class DirectTouchController(
     // A region mode app's direct touch starts when the app may have it and ends when it may not.
     // Its region going empty and back, as a marked view scrolls away or another screen of the app
     // shows, is not announced.
-    setAnnounced(if (regionMode) allowed else active)
+    updateAnnouncements(mainPackage, if (regionMode) allowed else active)
+    // The timeout clock starts when passthrough engages and is afterwards
+    // fed only by touch interactions (see onAccessibilityEvent); a plain
+    // re-evaluation must not keep a session alive by itself.
+    if (becameActive) {
+      scheduleTimeout()
+    } else if (!active) {
+      handler.removeCallbacks(timeoutExpiry)
+    }
     if (!active) {
       updatePartRegion(windows, navBarDirect, keyboards)
     }
+    maybePromptForNodePoorApp(windows, mainPackage)
   }
 
-  private fun setAnnounced(on: Boolean) {
-    if (on != announcedOn) {
-      announcedOn = on
-      announce(on)
+  /**
+   * HAROLD Stage G announcement bookkeeping. "Direct Touch on" is spoken
+   * once, when passthrough engages for the foreground app. "Direct Touch
+   * off" is spoken only when the assignment itself is gone for that app
+   * (the user turned it off, or the master switch went off) while it is in
+   * front. Suspensions — a dialog, a text field, the shade, the screen
+   * going off, another app coming in front — change neither announcement:
+   * the region comes and goes silently and the assignment is untouched.
+   */
+  private fun updateAnnouncements(mainPackage: String?, engaged: Boolean) {
+    if (mainPackage == null) {
+      return
+    }
+    if (engaged) {
+      if (announcedPackage != mainPackage) {
+        announcedPackage = mainPackage
+        announce(true)
+      }
+      return
+    }
+    if (announcedPackage == mainPackage) {
+      val assignmentOn =
+        DirectTouchSettings.isMasterEnabled(prefs) &&
+          DirectTouchSettings.isAppEnabled(prefs, mainPackage)
+      if (!assignmentOn) {
+        announcedPackage = null
+        announce(false)
+      }
+    }
+  }
+
+  /**
+   * HAROLD Stage G (D-45): when the foreground app has no assignment, is
+   * not one Harold never prompts for, and its main window is node-poor,
+   * ask — once per foreground stint — whether to turn Direct Touch on for
+   * it. Apps that declare the manifest capability never reach here:
+   * [noteFirstSight] has already enabled them. A reader-needed surface in
+   * front (a dialog, a focused text field) defers the prompt to a later
+   * evaluation rather than dropping it.
+   */
+  private fun maybePromptForNodePoorApp(
+    windows: List<AccessibilityWindowInfo>,
+    mainPackage: String?,
+  ) {
+    if (
+      mainPackage == null ||
+        active ||
+        !screenInteractive ||
+        !displayOn ||
+        textFieldFocused ||
+        mainPackage in IGNORED_PACKAGES ||
+        mainPackage == service.packageName ||
+        !DirectTouchSettings.isMasterEnabled(prefs) ||
+        DirectTouchSettings.isAppEnabled(prefs, mainPackage) ||
+        promptShownForPackage == mainPackage
+    ) {
+      return
+    }
+    val mainWindow = windows.firstOrNull { it.id == mainWindowId } ?: return
+    if (
+      windows.any {
+        it.type == AccessibilityWindowInfo.TYPE_APPLICATION && it.id != mainWindowId
+      }
+    ) {
+      return
+    }
+    if (!DirectTouchNodeProbe.isNodePoor(mainWindow.root)) {
+      return
+    }
+    promptShownForPackage = mainPackage
+    val dialog =
+      promptDialog
+        ?: DirectTouchPromptDialog(service) { pkg, yes ->
+            onDirectTouchPromptAnswer(pkg, yes)
+          }
+          .also { promptDialog = it }
+    dialog.showForPackage(mainPackage)
+  }
+
+  /**
+   * The prompt's answer. Yes records the per-app assignment — persistent,
+   * per D-45 — and the next evaluation engages passthrough and announces
+   * "Direct Touch on". No records nothing, so the next open asks again;
+   * the app is then sent away by going Home. An accessibility service has
+   * no API in this tree to finish another app's activity or remove its
+   * task, so Home is the closest honest form of James's "the app simply
+   * closes": the app leaves the foreground at once, Harold never engages
+   * passthrough for it, and re-opening it re-asks. The gap is flagged in
+   * Stage G's STAGE.md.
+   */
+  private fun onDirectTouchPromptAnswer(packageName: String, yes: Boolean) {
+    if (yes) {
+      DirectTouchSettings.setAppEnabled(prefs, packageName, /* enabled= */ true)
+      evaluate()
+    } else {
+      service.performGlobalAction(AccessibilityService.GLOBAL_ACTION_HOME)
+    }
+  }
+
+  /**
+   * HAROLD Stage G: the rotor / Harold-menu / keyboard toggle for the
+   * foreground app, reached through PassThroughModeActor's toggle handler.
+   * Toggling an unassigned app assigns it (persistent); toggling an
+   * assigned app removes its assignment; toggling an app whose passthrough
+   * is suspended by its own timeout re-engages it. The resulting
+   * announcement is spoken by the next evaluation.
+   */
+  fun toggleForForegroundApp(): Boolean {
+    val pkg = foregroundPackage ?: return false
+    if (pkg in IGNORED_PACKAGES || pkg == service.packageName) {
+      return false
+    }
+    if (timeoutSuspendedForPackage == pkg) {
+      timeoutSuspendedForPackage = null
+      evaluate()
+      return true
+    }
+    DirectTouchSettings.setAppEnabled(
+      prefs,
+      pkg,
+      /* enabled= */ !DirectTouchSettings.isAppEnabled(prefs, pkg),
+    )
+    evaluate()
+    return true
+  }
+
+  /** (Re)starts the inactivity timeout clock, if a timeout is set. */
+  private fun scheduleTimeout() {
+    handler.removeCallbacks(timeoutExpiry)
+    val minutes = DirectTouchSettings.getTimeoutMinutes(prefs)
+    if (active && minutes > 0) {
+      handler.postDelayed(timeoutExpiry, minutes * 60_000L)
     }
   }
 
@@ -613,51 +803,14 @@ class DirectTouchController(
         foreignAppWindow = { otherApplicationWindows.any { rootPackage(it) != mainPackage } },
         systemUiCoversHalf = { systemUiCoversHalf(windows) },
         regionMode = regionMode,
-        nativeItemsShowing = {
-          hasNativeItemsOverSurface(windows.firstOrNull { it.id == mainWindowId })
-        },
       )
     return DirectTouchPolicy.shouldBeActive(input)
   }
 
-  /**
-   * Whether the app's main window shows items of its own that the screen reader can use over a
-   * game's drawing surface. Items are visible views that Backtalk itself would give focus and that
-   * have something to say, such as buttons, or labels and images that have a description. The
-   * surface takes focus but says nothing. A game showing a menu over its play field is built for
-   * the screen reader there, so it keeps touch until the menu goes. An app with no surface, such as
-   * a launcher used for its gestures, shows labels all the time and still wants the whole screen
-   * (#288). Games give their items the bounds of the whole window, so size says nothing. Only the
-   * first [MAX_NODES_LOOKED_AT] views are looked at, so a big tree costs a bounded amount.
-   */
-  private fun hasNativeItemsOverSurface(window: AccessibilityWindowInfo?): Boolean {
-    window ?: return false
-    val root = nativeItemRoots[window.id] ?: window.root?.also { nativeItemRoots[window.id] = it }
-      ?: return false
-    val queue = ArrayDeque<AccessibilityNodeInfo>()
-    queue.add(root)
-    var looked = 0
-    var item = false
-    var surface = false
-    while (queue.isNotEmpty() && looked < MAX_NODES_LOOKED_AT) {
-      val node = queue.removeFirst()
-      looked++
-      if (node !== root && node.isVisibleToUser) {
-        val compat = AccessibilityNodeInfoCompat.wrap(node)
-        val focus = AccessibilityNodeInfoUtils.shouldFocusNode(compat)
-        val label = compat.text ?: compat.contentDescription ?: compat.stateDescription
-        item = item || DirectTouchPolicy.isNativeItem(focus, label)
-        surface = surface || DirectTouchPolicy.isDrawingSurface(focus, label)
-        if (item && surface) {
-          return true
-        }
-      }
-      for (i in 0 until node.childCount) {
-        node.getChild(i)?.let(queue::add)
-      }
-    }
-    return false
-  }
+  // HAROLD Stage G: the baseline's hasNativeItemsOverSurface look is gone
+  // with the policy condition it fed (see DirectTouchPolicy). The bounded
+  // node walk itself survives in DirectTouchNodeProbe, inverted: it now
+  // detects the node-poor apps Direct Touch is for, to surface the prompt.
 
   private fun systemUiCoversHalf(windows: List<AccessibilityWindowInfo>): Boolean {
     val displayHeight = displayBounds().height()
@@ -757,7 +910,6 @@ class DirectTouchController(
     const val DEBOUNCE_MS = 150L
     // Longer than the gap between the two reports of one press, shorter than a second tap.
     const val REPEAT_MS = 250L
-    const val MAX_NODES_LOOKED_AT = 300
     const val SYSTEM_UI = "com.android.systemui"
     // The names a sound theme replaces the on and off vibrations by.
     const val THEME_ON = "direct_touch_on"
