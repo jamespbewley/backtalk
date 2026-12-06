@@ -55,7 +55,6 @@ import static com.google.android.accessibility.talkback.analytics.TalkBackAnalyt
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_END_SELECT;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_FIND;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_FIRST;
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_GEMINI;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_GRANULARITY;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_HELP;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VOICE_COMMAND_TYPE_HIDE_SCREEN;
@@ -101,7 +100,6 @@ import com.google.android.accessibility.talkback.Pipeline;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.TalkBackService;
 import com.google.android.accessibility.talkback.actor.DimScreenActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.VoiceCommandTypeId;
 import com.google.android.accessibility.talkback.contextmenu.ContextMenuItem;
@@ -334,16 +332,6 @@ public class VoiceCommandProcessor {
     }
   }
 
-  private void performGeminiCommand(EventId eventId, String prompt) {
-    // TODO: Verify takeScreenshot by faking ScreenshotCapture.
-    ScreenshotCapture.takeScreenshot(
-        service,
-        (screenCapture, isFormatSupported) -> {
-          pipeline.returnFeedback(
-              eventId, Feedback.geminiRequest(/* requestId= */ -1, prompt, screenCapture));
-        });
-  }
-
   /** Tries built-in commands before falling back to app names. */
   @CanIgnoreReturnValue
   public boolean handleSpeechCommand(String command, boolean isPartialResult) {
@@ -394,19 +382,6 @@ public class VoiceCommandProcessor {
   private boolean handleBuiltInCommand(String command) {
     LogUtils.i(LOG_TAG, "handleSpeechCommand() command=\"%s\"", command);
     EventId eventId = EVENT_ID_UNTRACKED;
-
-    // Gemini voice command
-    // command format: Gemini
-    // TODO: When the code structure allows to test taking screenshot, add unit tests
-    // of Gemini voice command.
-    if (GeminiConfiguration.isGeminiVoiceCommandEnabled(service)
-        && startsWith(command, R.string.voice_commands_gemini)) {
-      performGeminiCommand(
-          eventId, command.substring(service.getString(R.string.voice_commands_gemini).length()));
-      pipeline.returnFeedback(eventId, Feedback.sound(R.raw.complete));
-      handleVoiceCommandRecognized(VOICE_COMMAND_TYPE_GEMINI);
-      return true;
-    }
 
     @Nullable AccessibilityNodeInfoCompat node = null;
     // select all voice command
