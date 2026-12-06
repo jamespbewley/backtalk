@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Schimbă indicatorul de focalizare</string>
   <string name="title_pref_category_manage_gestures">Gesturi</string>
   <string name="title_pref_manage_labels">Etichete personalizate</string>
-  <string name="title_pref_manage_customize_menus">Editează meniurile</string>
   <string name="title_pref_category_context_menu">Personalizează meniul TalkBack</string>
   <string name="title_pref_category_selector_menu">Personalizează comenzile de citire</string>
   <string name="title_pref_category_navigation_menu">Editează opțiunile de navigare</string>
@@ -365,27 +364,12 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="title_pref_talkback_gesture_detection">Gestionează gesturile în TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Dezactivează, apoi reactivează TalkBack pentru a activa setarea.</string>
   <string name="title_pref_auto_image_captioning">Descrieri automate</string>
-  <string name="title_pref_gemini_settings">Setări pentru Gemini</string>
-  <string name="title_pref_gemini_enabled">Comandă vocală pentru Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Obține descrieri detaliate ale imaginilor AI când selectezi Descrie imaginea din meniul TalkBack.\n\nPoți obține descrieri automate și când focalizezi pe o imagine sau o pictogramă. Descrierile automate funcționează fără conexiune la internet.</string>
   <string name="title_pref_icon_detection">Descrieri automate ale pictogramelor</string>
   <string name="title_pref_image_description">Descrieri automate ale imaginilor</string>
   <string name="title_pref_text_recognition">Descrieri automate pentru textul din imagini</string>
-  <string name="dialog_title_turn_on_image_description">Activează descrierile imaginilor din Setări</string>
-  <string name="dialog_message_turn_on_image_description">Poți să încerci din nou după ce activezi descrierile automate sau detaliate ale imaginilor</string>
-  <string name="title_pref_detailed_image_description">Descrieri detaliate ale imaginilor</string>
   <string name="summary_pref_ai_description">Auzi descrieri mai lungi când selectezi %1$s din meniul TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Vei auzi o scurtă descriere când focalizezi pe o imagine în aplicațiile acceptate.\n\nImaginile se procesează pe dispozitiv și nu se trimit niciodată la Google. \n\nAI-ul generativ este experimental, așa că va face greșeli. Dacă alegi să continui, accepți <a href="https://policies.google.com/terms/generative-ai">Termenii și condițiile</a> Google</string>
-  <string name="enable_gemini">Activează</string>
-  <string name="powered_by_gemini">Cu AI generativ</string>
-  <string name="detailed_image_description_ongoing_hint">Se preia descrierea</string>
-  <string name="detailed_image_description_result_prefix">S-a detectat: o imagine. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Pentru descrieri automate ale imaginilor, este necesară descărcarea</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Imaginile sunt procesate pe dispozitiv și nu se trimit niciodată la Google.\n\nAI-ul generativ este experimental, așa că va face greșeli. Dacă alegi să continui, ești de acord cu %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Termenii și condițiile Google</string>
-  <string name="message_aifeature_downloading">Se descarcă modelul AI. Poate dura un timp. Vei primi o notificare după finalizare.</string>
-  <string name="message_aifeature_downloading_with_progress">Încă se descarcă. Descărcat: %1$d din %2$d MB.</string>
-  <string name="message_aifeature_download_complete">Modelul AI a fost descărcat. TalkBack poate acum să genereze descrieri ale imaginilor.</string>
   <string name="summary_pref_auto_image_captioning">Pentru pictogramele, imaginile și textul din imagini</string>
   <string name="summary_pref_auto_image_captioning_text_only">Pentru textul din imagini</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Pentru imaginile și textul din imagini</string>
@@ -398,18 +382,11 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activată doar pentru pictogramele fără etichete</string>
   <string name="summary_pref_auto_icon_detection_disabled">Dezactivată</string>
   <string name="title_pref_enable_auto_image_caption">Toate imaginile</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Toate imaginile\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Mărește considerabil utilizarea bateriei</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Doar imaginile fără etichete</string>
   <string name="title_pref_disable_auto_image_caption">Nu descrie imaginile</string>
   <string name="title_pref_enable_auto_icon_detection">Toate pictogramele</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Doar pictogramele fără etichete</string>
   <string name="title_pref_disable_auto_icon_detection">Nu descrie pictogramele</string>
-  <string name="dialog_message_on_device_ai_model_download">Vei auzi o scurtă descriere când focalizezi pe o imagine în aplicațiile acceptate.\n\nImaginile se procesează pe dispozitivul tău și nu se trimit niciodată la Google.\n\nAI generativ este experimental, așa că va face greșeli. Dacă alegi să continui, ești de acord cu %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Activată</string>
-  <string name="title_pref_disable_gemini_support">Dezactivată</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini este activat</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini este dezactivat</string>
   <string name="screen_dimmed">Ecranul a fost ascuns</string>
   <string name="screen_brightness_restored">Se afișează ecranul</string>
   <string name="screen_dimming_exit_instruction_line1">Serviciul de accesibilitate TalkBack a ascuns ecranul</string>
@@ -620,7 +597,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="summary_support_change_a11y_volume">Mărește sau micșorează volumul pentru accesibilitate</string>
   <string name="summary_support_change_touch_explore_latency">Mărește sau redu decalajul focalizării pentru introducerea textului</string>
   <string name="summary_support_change_touch_focus_latency">Mărește sau redu decalajul focalizării</string>
-  <string name="summary_screen_overview">Rezumă ecranul cu butoane pentru acțiuni</string>
   <string name="summary_screen_overview_no_actions">Ascultă un rezumat al conținutului de pe ecran</string>
   <string name="summary_image_caption">Oferă feedback rostit pentru text și pictograme dintr-o imagine selectată</string>
   <string name="summary_summarize_view">Rostește rezumatul afișării</string>
@@ -961,8 +937,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="update_welcome_text_content_with_link">Află cum să folosești afișajul Braille cu TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Această actualizare pentru TalkBack introduce compatibilitatea cu funcția Descrie ecranul în mai multe limbi și alte îmbunătățiri ale calității care facilitează folosirea funcției TalkBack.\n\nVei afla mai multe despre aceste modificări în următoarele ecrane.\n\nPoți să consulți mai târziu aceste informații în Setări TalkBack &gt; Funcții noi în TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Această actualizare pentru TalkBack introduce compatibilitatea cu funcția Descrie ecranul în mai multe limbi și alte îmbunătățiri ale calității care facilitează folosirea funcției TalkBack.\n\nVei afla mai multe despre aceste modificări în următoarele ecrane.\n\nPoți să consulți mai târziu aceste informații în Setări TalkBack, apoi Funcții noi în TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Limbi noi pentru funcțiile Descrie ecranul și Întreabă Gemini</string>
-  <string name="describe_screen_and_qna_content">Funcțiile Descrie ecranul și Întreabă Gemini sunt acum disponibile în mai multe limbi. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Află mai multe din centrul de ajutor&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Comandă rapidă pentru tastarea vocală</string>
   <string name="shortcut_for_dictation_content">Când folosești Gboard, poți să atingi de două ori cu două degete ca să pornești sau să oprești tastarea vocală.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="watch_remote_intent_success_confirmation_text">S-a deschis pe telefon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verifică-ți conexiunea</string>
   <string name="watch_remote_intent_error_confirmation_text">Verifică dacă telefonul este conectat.</string>
-  <string name="image_qna_voice_input_empty">Nu s-a recunoscut niciun cuvânt.</string>
-  <string name="image_qna_answer_unavailable">Nu este disponibil niciun răspuns.</string>
   <string name="title_pref_thick_border">Chenare groase</string>
   <string name="title_pref_category_border_color">Culoare</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,76 +1214,17 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="title_decrease_touch_focus_latency">Redu decalajul focalizării</string>
   <string name="detected_result">S-a detectat: %1$s</string>
   <string name="title_image_caption">Descrie imaginea</string>
-  <string name="image_caption_with_gemini_prefix">Descrie imaginea. Nu folosi limbaj de markup în răspuns.</string>
-  <string name="image_qna_with_history">Aceasta este o conversație între un utilizator și un asistent AI despre imagine. Continuă conversația pe baza istoricului de mai jos, răspunzând la ultimul mesaj de la UTILIZATOR. Urmează instrucțiunile de mai jos.
-**Instrucțiuni:**
-* începe cu un răspuns dintr-o singură propoziție la întrebare;
-* apoi poți să oferi mai multe detalii, dacă ți se pare util;
-* exprimă opinii numai dacă intenția utilizatorului este să primească o opinie. În caz contrar, nu devia de la subiect.
-* dacă utilizatorul întreabă despre poziția unui element de pe ecran, descrie poziția acestuia în raport cu întregul ecran (de exemplu, „în bara de file din partea de sus, în dreapta”), nu în raport cu alte elemente vizibile pe ecran. Gândește-te bine pentru a nu confunda stânga cu dreapta.
-* dacă utilizatorul îți cere să interacționezi cu ecranul (de exemplu, să atingi, să derulezi, să cauți), trebuie să răspunzi cu „Îmi pare rău, momentan pot doar să răspund la întrebări despre ecran”;
-* dacă utilizatorul întreabă despre informații care nu sunt vizibile în captura de ecran, clarifică faptul că informațiile nu sunt afișate pe ecran, apoi răspunde la întrebare pe baza cunoștințelor tale generale;
-* nu folosi marcaje în răspuns.
-**Istoricul conversațiilor**</string>
-  <string name="screen_qna_with_history">Aceasta este o conversație între un utilizator și un asistent AI despre ecran. Continuă conversația pe baza istoricului de mai jos, răspunzând la ultimul mesaj de la UTILIZATOR. Urmează instrucțiunile de mai jos.
-**Instrucțiuni:**
-* începe cu un răspuns dintr-o singură propoziție la întrebare;
-* apoi poți să oferi mai multe detalii, dacă ți se pare util;
-* exprimă opinii numai dacă intenția utilizatorului este să primească o opinie. În caz contrar, nu devia de la subiect.
-* dacă utilizatorul întreabă despre poziția unui element de pe ecran, descrie poziția acestuia în raport cu întregul ecran (de exemplu, „în bara de file din partea de sus, în dreapta”), nu în raport cu alte elemente vizibile pe ecran. Gândește-te bine pentru a nu confunda stânga cu dreapta.
-* dacă utilizatorul îți cere să interacționezi cu ecranul (de exemplu, să atingi, să derulezi, să cauți), trebuie să răspunzi cu „Îmi pare rău, momentan pot doar să răspund la întrebări despre ecran”;
-* dacă utilizatorul întreabă despre informații care nu sunt vizibile în captura de ecran, clarifică faptul că informațiile nu sunt afișate pe ecran, apoi răspunde la întrebare pe baza cunoștințelor tale generale;
-* nu folosi marcaje în răspuns.
-**Istoricul conversațiilor**</string>
-  <string name="image_qna_question_prefix">UTILIZATOR: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Continuă să alternezi rândurile pentru UTILIZATOR și MODEL] ...</string>
-  <string name="screen_overview_with_screenshot">Trebuie să ajuți o persoană care nu își poate vedea telefonul să înțeleagă ce se află pe ecranul telefonului. Descrie această captură de ecran în câteva propoziții.
-
-Instrucțiuni
-Începe răspunsul cu „Ecranul arată”
-Începutul răspunsului trebuie să descrie cel mai important conținut de pe ecran. Iată câteva exemple de conținut important de descris:
-* într-o aplicație de chat: expeditorul și textul celui mai recent mesaj;
-* într-o aplicație de rețele sociale: primul mesaj, inclusiv cine l-a postat, textul și o descriere a imaginii;
-* într-o aplicație de știri: titlul articolului și o descriere a imaginii principale;
-* într-o aplicație de cumpărături: o descriere a produsului afișat și prețul;
-* într-o aplicație de calendar: următorul eveniment și numărul de evenimente afișate ulterior;
-* într-o listă de mesaje: numele și previzualizarea primului mesaj, apoi doar numele pentru următoarele câteva din listă și câte mesaje sunt necitite.
-
-După aceea, răspunsul poate descrie locația spațială și scopul barelor de navigare și al butoanelor vizibile.
-Nu menționa conținutul din bara de stare de sus (de exemplu, ora, starea rețelei, bateria).
-Nu folosi marcaje de formatare în răspuns.</string>
-  <string name="title_gemini_opt_in_dialog">Vrei să primești descrieri detaliate ale imaginilor?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Vrei să primești descrieri ale imaginilor?</string>
-  <string name="title_gemini_result_dialog">S-a detectat: o imagine</string>
-  <string name="title_gemini_result_bottom_sheet">Descrierea imaginii</string>
-  <string name="title_gemini_screen_overview_result_dialog">Descrierea ecranului</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Rezumat</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Acțiuni</string>
-  <string name="positive_button_gemini_opt_in_dialog">Activează</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Sunt de acord</string>
-  <string name="negative_button_gemini_opt_in_dialog">Nu, mulțumesc</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Accesează Setările</string>
-  <string name="positive_button_gemini_download_dialog">Descarcă și activează</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Text, „%1$s”.</string>
   <string name="detected_icon_label">Pictogramă, „%1$s”.</string>
   <string name="detected_image_description">Imagine, „%1$s”.</string>
   <string name="medium_confidence_image_description">%1$s Acuratețea descrierii: medie.</string>
   <string name="low_confidence_image_description">%1$s Acuratețea descrierii: redusă.</string>
   <string name="action_activate">Activează</string>
-  <string name="action_jump_focus">Treci focalizarea la element</string>
-  <string name="screen_overview_top_images_header">Imagini majore:</string>
-  <string name="screen_overview_heres_the_elements">Iată elementele pe care le-am găsit în aplicație:</string>
-  <string name="screen_overview_no_result">Nu se poate rezuma ecranul</string>
   <string name="image_caption_no_result">Nu se poate descrie imaginea</string>
   <string name="image_caption_with_hide_screen">Descrierile imaginilor nu sunt disponibile când ecranul este ascuns. Afișează ecranul și încearcă din nou.</string>
   <string name="feedback_button_state_set">selectat</string>
   <string name="feedback_button_state_unset">neselectat</string>
-  <string name="action_text_like_button">Marchează ca răspuns bun</string>
-  <string name="action_text_dislike_button">Marchează ca răspuns greșit</string>
-  <string name="action_text_clear_like_button">Șterge răspunsul bun</string>
-  <string name="action_text_clear_dislike_button">Șterge răspunsul greșit</string>
   <string name="action_not_supported">Acțiunea nu este acceptată.</string>
   <string name="hint_select_action">Selectează o acțiune acceptată.</string>
   <string name="no_action_available">Nicio acțiune.</string>
@@ -1360,36 +1273,6 @@ Nu folosi marcaje de formatare în răspuns.</string>
   <string name="delete_icon_description_hint">Descrierile automate ale pictogramelor au fost șterse</string>
   <string name="delete_image_description_hint">Descrierile automate ale imaginilor au fost șterse</string>
   <string name="delete_all_image_captioning_hint">Descrierile automate ale imaginilor și pictogramelor au fost șterse</string>
-  <string name="gemini_enable_dialog_title">Folosește Gemini în TalkBack</string>
-  <string name="gemini_disable_dialog_message">Înțelegerea conținutului de pe ecran cu ajutorul Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Activează pentru a permite înțelegerea conținutului de pe ecran cu ajutorul Gemini</string>
-  <string name="ai_services_update_dialog_title">Actualizează aplicația %1$s pentru a descrie imagini</string>
-  <string name="ai_services_update_dialog_message">Ca să auzi descrierile imaginilor, descarcă cea mai recentă versiune %1$s din Google Play.\n\nOdată încheiată descărcarea, revino la setările TalkBack și activează din nou descrierile automate ale imaginilor.</string>
-  <string name="ai_services_update_dialog_button_text">Accesează Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">A apărut o eroare. Încearcă din nou.</string>
-  <string name="gemini_block_message">Imaginea nu poate fi procesată</string>
-  <string name="gemini_network_error">Nu există conexiune la internet. Verifică rețeaua Wi-Fi sau mobilă și încearcă din nou.</string>
-  <string name="gemini_screenshot_unavailable">Captură de ecran indisponibilă</string>
-  <string name="gemini_error_parsing_result">Eroare la analizarea răspunsului de la Gemini</string>
-  <string name="detailed_image_description_icon_result">Pictogramă: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text în imagine: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Nu se poate obține o descriere mai detaliată a imaginii.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Conectează-te la internet pentru o descriere mai detaliată a imaginii.</string>
-  <string name="image_qna_button_text">Întreabă Gemini</string>
-  <string name="image_qna_voice_input_listening">Se ascultă</string>
-  <string name="image_qna_voice_input_description">Întreabă despre imagine</string>
-  <string name="image_qna_typing_button_text">Scrie o întrebare pentru Gemini</string>
-  <string name="image_qna_send_button_text">Întreabă</string>
-  <string name="image_qna_speak_question_description">Rostește întrebarea</string>
-  <string name="overviews_summary_intro">Rezumatul ecranului aplicației: %1$s</string>
-  <string name="overviews_node_not_found">Nu mai găsesc acea parte a ecranului.</string>
-  <string name="overviews_images_in_app">S-au găsit imagini majore</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Acțiuni în aplicație</string>
-  <string name="overviews_actions_in_app_description">Iată acțiunile principale pe care le poți face din acest ecran al aplicației:</string>
-  <string name="overviews_parent_type">Acțiuni în aplicație</string>
   <string name="text_replaced_feedback">Text înlocuit</string>
   <string name="switch_gesture_set">Schimbă setul de gesturi</string>
   <string name="switch_gesture_set_to">Treci la setul de gesturi %1$d</string>

@@ -97,7 +97,6 @@
   <string name="title_pref_category_manage_focus_indicator">Zmień wskaźnik zaznaczenia</string>
   <string name="title_pref_category_manage_gestures">Gesty</string>
   <string name="title_pref_manage_labels">Etykiety niestandardowe</string>
-  <string name="title_pref_manage_customize_menus">Edytuj menu</string>
   <string name="title_pref_category_context_menu">Dostosuj menu Backtalka</string>
   <string name="title_pref_category_selector_menu">Dostosuj elementy sterujące czytaniem</string>
   <string name="title_pref_category_navigation_menu">Edytuj opcje nawigacji</string>
@@ -367,27 +366,12 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="title_pref_talkback_gesture_detection">Rozpoznawaj gesty w Backtalku</string>
   <string name="toast_pref_talkback_gesture_detection">Aby uruchomić to ustawienie, wyłącz, a następnie włącz Backtalka.</string>
   <string name="title_pref_auto_image_captioning">Automatyczne opisy</string>
-  <string name="title_pref_gemini_settings">Ustawienia Gemini</string>
-  <string name="title_pref_gemini_enabled">Polecenia głosowe Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Otrzymuj szczegółowe opisy obrazów dzięki AI, wybierając „Opisz obraz” w menu Backtalka.\n\nMożesz też otrzymywać automatyczne opisy, gdy zaznaczysz obraz lub ikonę. Automatyczne opisy działają bez połączenia z internetem.</string>
   <string name="title_pref_icon_detection">Automatyczne opisy ikon</string>
   <string name="title_pref_image_description">Automatyczne opisy obrazów</string>
   <string name="title_pref_text_recognition">Automatyczne opisy tekstu na obrazach</string>
-  <string name="dialog_title_turn_on_image_description">Włącz opisy obrazów w Ustawieniach</string>
-  <string name="dialog_message_turn_on_image_description">Możesz spróbować ponownie po włączeniu automatycznych lub szczegółowych opisów obrazów</string>
-  <string name="title_pref_detailed_image_description">Szczegółowe opisy obrazów</string>
   <string name="summary_pref_ai_description">Gdy wybierzesz „%1$s” z menu Backtalka, usłyszysz dłuższe opisy</string>
-  <string name="dialog_message_on_device_ai_description">Gdy zaznaczysz obraz w obsługiwanej aplikacji, usłyszysz jego krótki opis.\n\nObrazy są przetwarzane na Twoim urządzeniu i nigdy nie są przesyłane do Google. \n\nGeneratywna AI ma charakter eksperymentalny, więc będzie popełniać błędy. Kontynuując, zgadzasz się na <a href="https://policies.google.com/terms/generative-ai">Warunki korzystania z usługi Google</a>.</string>
-  <string name="enable_gemini">Włącz</string>
-  <string name="powered_by_gemini">Technologia generatywnej AI</string>
-  <string name="detailed_image_description_ongoing_hint">Pobieram opis</string>
-  <string name="detailed_image_description_result_prefix">Wykryto: obraz. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Automatyczne opisy obrazów wymagają pobrania</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Obrazy są przetwarzane na urządzeniu i nigdy nie są wysyłane do Google.\n\nGeneratywna AI ma charakter eksperymentalny, więc będzie popełniać błędy. Przechodząc dalej, akceptujesz %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Warunki korzystania z usług Google</string>
-  <string name="message_aifeature_downloading">Pobieram model AI. To może chwilę potrwać. Po ukończeniu pobierania otrzymasz powiadomienie.</string>
-  <string name="message_aifeature_downloading_with_progress">Pobieranie nadal trwa. Pobrano %1$d z %2$d MB.</string>
-  <string name="message_aifeature_download_complete">Model AI został pobrany. Backtalk może teraz generować opisy obrazów.</string>
   <string name="summary_pref_auto_image_captioning">Ikony, obrazy i tekst na obrazach</string>
   <string name="summary_pref_auto_image_captioning_text_only">Do tekstu na obrazach</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Do obrazów i tekstu na obrazach</string>
@@ -400,18 +384,11 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Włączone tylko w przypadku ikon bez etykiet</string>
   <string name="summary_pref_auto_icon_detection_disabled">Wyłączone</string>
   <string name="title_pref_enable_auto_image_caption">Wszystkie obrazy</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Wszystkie obrazy\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Znacznie zwiększa wykorzystanie baterii</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Tylko obrazy bez etykiet</string>
   <string name="title_pref_disable_auto_image_caption">Nie opisuj obrazów</string>
   <string name="title_pref_enable_auto_icon_detection">Wszystkie ikony</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Tylko ikony bez etykiet</string>
   <string name="title_pref_disable_auto_icon_detection">Nie opisuj ikon</string>
-  <string name="dialog_message_on_device_ai_model_download">Gdy zaznaczysz obraz w obsługiwanej aplikacji, usłyszysz jego krótki opis.\n\nObrazy są przetwarzane na Twoim urządzeniu i nigdy nie są przesyłane do Google.\n\nGeneratywna AI ma charakter eksperymentalny, więc będzie popełniać błędy. Przechodząc dalej, akceptujesz %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Włączone</string>
-  <string name="title_pref_disable_gemini_support">Wyłączone</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini jest włączony</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini jest wyłączony</string>
   <string name="screen_dimmed">Ekran jest ukryty</string>
   <string name="screen_brightness_restored">Ekran jest widoczny</string>
   <string name="screen_dimming_exit_instruction_line1">Usługa ułatwień dostępu Backtalka ukryła ekran</string>
@@ -622,7 +599,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="summary_support_change_a11y_volume">Zwiększanie lub zmniejszanie głośności dostępności</string>
   <string name="summary_support_change_touch_explore_latency">Zwiększ lub zmniejsz opóźnienie zaznaczenia podczas pisania</string>
   <string name="summary_support_change_touch_focus_latency">Zwiększ lub zmniejsz opóźnienie zaznaczenia</string>
-  <string name="summary_screen_overview">Podsumuj widok ekranu za pomocą przycisków poleceń</string>
   <string name="summary_screen_overview_no_actions">Posłuchaj podsumowania treści wyświetlanych na ekranie</string>
   <string name="summary_image_caption">Odczytuje tekst i opisuje ikony na wybranym obrazie</string>
   <string name="summary_summarize_view">Podsumuj widok głosowo</string>
@@ -963,8 +939,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="update_welcome_text_content_with_link">Dowiedz się, jak używać monitora brajlowskiego z funkcją Backtalk.</string>
   <string name="update_welcome_talkback_16.1">Ta aktualizacja wprowadza obsługę większej liczby języków przez funkcję Opisz ekran i inne ulepszenia ułatwiające korzystanie z funkcji Backtalk.\n\nWięcej o tym, co się zmieniło, dowiesz się na kolejnych ekranach.\n\nMożesz zapoznać się z tymi informacjami później. W tym celu otwórz Ustawienia Backtalka i wybierz Nowe funkcje w Backtalku.</string>
   <string name="update_welcome_talkback_16.1_tts">Ta aktualizacja wprowadza obsługę większej liczby języków przez funkcję Opisz ekran i inne ulepszenia ułatwiające korzystanie z funkcji Backtalk.\n\nWięcej o tym, co się zmieniło, dowiesz się na kolejnych ekranach.\n\nMożesz zapoznać się z tymi informacjami później. W tym celu otwórz Ustawienia Backtalka i wybierz Nowe funkcje w Backtalku.</string>
-  <string name="describe_screen_and_qna_title">Nowe języki w funkcjach Opisz ekran i Zapytaj Gemini</string>
-  <string name="describe_screen_and_qna_content">Funkcje Opisz ekran i Zapytaj Gemini są teraz dostępne w dodatkowych językach. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Więcej informacji znajdziesz w Centrum pomocy&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Skrót do pisania głosowego</string>
   <string name="shortcut_for_dictation_content">Gdy korzystasz z klawiatury Gboard, możesz teraz dwukrotnie kliknąć ekran 2 palcami, aby rozpocząć lub zatrzymać pisanie głosowe.
 &lt;br&gt;
@@ -1226,8 +1200,6 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="watch_remote_intent_success_confirmation_text">Otwarto na telefonie</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Sprawdź połączenie</string>
   <string name="watch_remote_intent_error_confirmation_text">Sprawdź, czy telefon jest połączony.</string>
-  <string name="image_qna_voice_input_empty">Nie rozpoznano mowy.</string>
-  <string name="image_qna_answer_unavailable">Brak odpowiedzi.</string>
   <string name="title_pref_thick_border">Grube obramowanie</string>
   <string name="title_pref_category_border_color">Kolor</string>
   <string name="title_pref_default_color">Domyślny</string>
@@ -1244,76 +1216,17 @@ Wybranie opóźnienia poniżej 0,3 sekundy spowoduje zmianę sposobu aktywowani
   <string name="title_decrease_touch_focus_latency">Zmniejsz opóźnienie zaznaczenia</string>
   <string name="detected_result">Wykryto: %1$s</string>
   <string name="title_image_caption">Opisz obraz</string>
-  <string name="image_caption_with_gemini_prefix">Opisz ten obraz. Nie używaj znaczników w odpowiedzi.</string>
-  <string name="image_qna_with_history">To jest rozmowa użytkownika z asystentem AI na temat obrazu. Kontynuuj rozmowę na podstawie poniższej historii, odpowiadając na ostatnią wiadomość UŻYTKOWNIKA. Postępuj zgodnie z tymi instrukcjami:
-**Instrukcje:**
-* Na początku odpowiedz jednym zdaniem na pytanie.
-* Następnie możesz podać więcej szczegółów, jeśli uważasz, że będzie to pomocne.
-* Przekazuj opinie tylko wtedy, gdy użytkownik tego oczekuje. W przeciwnym razie trzymaj się faktów
-* Jeśli użytkownik zapyta o lokalizację czegoś na ekranie, opisz ją z uwzględnieniem całej zawartości (np. „na pasku kart u góry po prawej stronie”), a nie względem innych widocznych elementów. Zastanów się, aby nie pomylić lewej i prawej strony
-* Jeśli użytkownik poprosi o obsługę ekranu (np. kliknięcie, przewinięcie, dotknięcie, wyszukanie), musisz odpowiedzieć: „Przepraszam, obecnie mogę tylko odpowiadać na pytania dotyczące ekranu”.
-* Jeśli użytkownik zapyta o informacje, które nie są widoczne na zrzucie, wyjaśnij, że nie ma ich na ekranie, a następnie odpowiedz na pytanie na podstawie swojej ogólnej wiedzy.
-* Nie używaj w odpowiedzi języka formatowania Markdown.
-**Historia rozmowy:**</string>
-  <string name="screen_qna_with_history">To jest rozmowa użytkownika z asystentem AI na temat ekranu. Kontynuuj rozmowę na podstawie poniższej historii, odpowiadając na ostatnią wiadomość UŻYTKOWNIKA. Postępuj zgodnie z tymi instrukcjami:
-**Instrukcje:**
-* Na początku odpowiedz jednym zdaniem na pytanie.
-* Następnie możesz podać więcej szczegółów, jeśli uważasz, że będzie to pomocne.
-* Przekazuj opinie tylko wtedy, gdy użytkownik tego oczekuje. W przeciwnym razie trzymaj się faktów
-* Jeśli użytkownik zapyta o lokalizację czegoś na ekranie, opisz ją z uwzględnieniem całej zawartości (np. „na pasku kart u góry po prawej stronie”), a nie względem innych widocznych elementów. Zastanów się, aby nie pomylić lewej i prawej strony
-* Jeśli użytkownik poprosi o obsługę ekranu (np. kliknięcie, przewinięcie, dotknięcie, wyszukanie), musisz odpowiedzieć: „Przepraszam, obecnie mogę tylko odpowiadać na pytania dotyczące ekranu”.
-* Jeśli użytkownik zapyta o informacje, które nie są widoczne na zrzucie, wyjaśnij, że nie ma ich na ekranie, a następnie odpowiedz na pytanie na podstawie swojej ogólnej wiedzy.
-* Nie używaj w odpowiedzi języka formatowania Markdown.
-**Historia rozmowy:**</string>
-  <string name="image_qna_question_prefix">UŻYTKOWNIK: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Kontynuuj naprzemienne ruchy UŻYTKOWNIKA i MODELU] …</string>
-  <string name="screen_overview_with_screenshot">Twoim zadaniem jest pomóc osobie, która nie widzi ekranu telefonu, zrozumieć, co jest na nim widoczne. Opisz ten zrzut ekranu w kilku zdaniach.
-
-Instrukcje
-Zacznij odpowiedź od „Na ekranie widać”
-Na początku należy opisać najważniejsze treści, które są na pierwszym planie. Oto kilka przykładowych opisów takiej zawartości
-* W aplikacji do obsługi czatu: nadawca i tekst ostatniej wiadomości
-* W aplikacji do obsługi mediów społecznościowych: pierwszy post, w tym informacje o osobie, która go opublikowała, tekst i opis obrazu
-* W aplikacji do przeglądania wiadomości: tytuł artykułu i opis głównego obrazu
-* W aplikacji zakupowej: opis wyświetlanego produktu i cena
-* W aplikacji kalendarza: następne wydarzenie i wyświetlana po nim liczba innych wydarzeń
-* Na liście wiadomości: nazwa i podgląd pierwszej wiadomości, a następnie tylko nazwy kolejnych pozycji na liście oraz liczba nieprzeczytanych
-
-Odpowiedź może też zawierać opis położenia i funkcji pasków nawigacyjnych oraz widocznych przycisków.
-Nie podawaj zawartości paska stanu u góry (np. godziny, stanu sieci czy poziomu baterii).
-Nie używaj w odpowiedzi formatowania Markdown.</string>
-  <string name="title_gemini_opt_in_dialog">Włączyć szczegółowe opisy obrazów?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Włączyć opisy obrazów?</string>
-  <string name="title_gemini_result_dialog">Wykryto: obraz</string>
-  <string name="title_gemini_result_bottom_sheet">Opis obrazu</string>
-  <string name="title_gemini_screen_overview_result_dialog">Opis ekranu</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Podsumowanie</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Działania</string>
-  <string name="positive_button_gemini_opt_in_dialog">Włącz</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Zgadzam się</string>
-  <string name="negative_button_gemini_opt_in_dialog">Nie, dziękuję</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Otwórz Ustawienia</string>
-  <string name="positive_button_gemini_download_dialog">Pobierz i włącz</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Tekst, „%1$s”.</string>
   <string name="detected_icon_label">Ikona, „%1$s”.</string>
   <string name="detected_image_description">Obraz, „%1$s”</string>
   <string name="medium_confidence_image_description">%1$s. Średnia dokładność opisu.</string>
   <string name="low_confidence_image_description">%1$s. Niska dokładność opisu.</string>
   <string name="action_activate">Aktywuj</string>
-  <string name="action_jump_focus">Przejdź, aby zaznaczyć element</string>
-  <string name="screen_overview_top_images_header">Główne obrazy:</string>
-  <string name="screen_overview_heres_the_elements">Oto elementy, które udało mi się znaleźć w aplikacji:</string>
-  <string name="screen_overview_no_result">Nie można podsumować widoku ekranu</string>
   <string name="image_caption_no_result">Nie można opisać obrazu</string>
   <string name="image_caption_with_hide_screen">Gdy ekran jest ukryty, opisy obrazów są niedostępne. Pokaż ekran i spróbuj ponownie.</string>
   <string name="feedback_button_state_set">wybrano</string>
   <string name="feedback_button_state_unset">nie wybrano</string>
-  <string name="action_text_like_button">Oznacz jako dobrą odpowiedź</string>
-  <string name="action_text_dislike_button">Oznacz jako złą odpowiedź</string>
-  <string name="action_text_clear_like_button">Wyczyść dobrą odpowiedź</string>
-  <string name="action_text_clear_dislike_button">Wyczyść złą odpowiedź</string>
   <string name="action_not_supported">Czynność nie jest obsługiwana.</string>
   <string name="hint_select_action">Wybierz obsługiwaną czynność.</string>
   <string name="no_action_available">Brak czynności.</string>
@@ -1362,36 +1275,6 @@ Nie używaj w odpowiedzi formatowania Markdown.</string>
   <string name="delete_icon_description_hint">Automatyczne opisy ikon zostały usunięte</string>
   <string name="delete_image_description_hint">Automatyczne opisy obrazów zostały usunięte</string>
   <string name="delete_all_image_captioning_hint">Automatyczne opisy obrazów i ikon zostały usunięte</string>
-  <string name="gemini_enable_dialog_title">Używaj Gemini w Backtalku</string>
-  <string name="gemini_disable_dialog_message">Odczytywanie ekranu dzięki Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Włącz, aby umożliwić odczytywanie ekranu dzięki Gemini</string>
-  <string name="ai_services_update_dialog_title">Zaktualizuj aplikację %1$s, aby korzystać z opisów obrazów</string>
-  <string name="ai_services_update_dialog_message">Aby otrzymywać głosowe opisy obrazów, pobierz najnowszą wersję aplikacji %1$s z Google Play.\n\nPo zakończeniu pobierania wróć do ustawień Backtalka i ponownie włącz automatyczne opisy obrazów.</string>
-  <string name="ai_services_update_dialog_button_text">Otwórz Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Coś poszło nie tak. Spróbuj ponownie.</string>
-  <string name="gemini_block_message">Nie udało się przetworzyć tego obrazu</string>
-  <string name="gemini_network_error">Brak połączenia z internetem. Sprawdź Wi-Fi lub sieć komórkową i spróbuj jeszcze raz.</string>
-  <string name="gemini_screenshot_unavailable">Zrzut ekranu jest niedostępny</string>
-  <string name="gemini_error_parsing_result">Błąd przetwarzania odpowiedzi Gemini</string>
-  <string name="detailed_image_description_icon_result">Ikona: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Tekst na obrazie: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Nie można uzyskać bardziej szczegółowego opisu obrazu.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Aby wyświetlić bardziej szczegółowy opis obrazu, połącz się z internetem.</string>
-  <string name="image_qna_button_text">Zapytaj Gemini</string>
-  <string name="image_qna_voice_input_listening">Słucham</string>
-  <string name="image_qna_voice_input_description">Zapytaj o ten obraz</string>
-  <string name="image_qna_typing_button_text">Wpisz pytanie do Gemini</string>
-  <string name="image_qna_send_button_text">Zapytaj</string>
-  <string name="image_qna_speak_question_description">Wypowiedz pytanie</string>
-  <string name="overviews_summary_intro">Podsumowanie tego ekranu aplikacji: %1$s</string>
-  <string name="overviews_node_not_found">Nie mogę już znaleźć tej części ekranu.</string>
-  <string name="overviews_images_in_app">Znaleziono główne obrazy</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Działania w aplikacji</string>
-  <string name="overviews_actions_in_app_description">Oto najważniejsze działania, które możesz wykonać na tym ekranie aplikacji:</string>
-  <string name="overviews_parent_type">Działania w aplikacji</string>
   <string name="text_replaced_feedback">Zastąpiono tekst</string>
   <string name="switch_gesture_set">Przełącz zestaw gestów</string>
   <string name="switch_gesture_set_to">Przełącz na zestaw gestów %1$d</string>

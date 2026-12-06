@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Spreminjanje indikatorja fokusa</string>
   <string name="title_pref_category_manage_gestures">Poteze</string>
   <string name="title_pref_manage_labels">Oznake po meri</string>
-  <string name="title_pref_manage_customize_menus">Urejanje menijev</string>
   <string name="title_pref_category_context_menu">Prilagajanje menija funkcije TalkBack</string>
   <string name="title_pref_category_selector_menu">Prilagajanje kontrolnikov za branje</string>
   <string name="title_pref_category_navigation_menu">Urejanje možnosti pomikanja</string>
@@ -365,27 +364,12 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="title_pref_talkback_gesture_detection">Zaznava potez v funkciji TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Nastavitev aktivirate tako, da funkcijo TalkBack izklopite in jo znova vklopite.</string>
   <string name="title_pref_auto_image_captioning">Samodejni opisi</string>
-  <string name="title_pref_gemini_settings">Nastavitve Geminija</string>
-  <string name="title_pref_gemini_enabled">Glasovni ukaz za Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Ko v meniju funkcije TalkBack izberete »Opis slike«, si lahko ogledate podrobne opise slik, generirane z umetno inteligenco.\n\nKo fokus premaknete na sliko ali ikono, si lahko ogledate tudi samodejne opise. Samodejni opisi delujejo brez internetne povezave.</string>
   <string name="title_pref_icon_detection">Samodejni opisi ikon</string>
   <string name="title_pref_image_description">Samodejni opisi slik</string>
   <string name="title_pref_text_recognition">Samodejni opisi za besedilo na slikah</string>
-  <string name="dialog_title_turn_on_image_description">Vklopite opise slik v nastavitvah</string>
-  <string name="dialog_message_turn_on_image_description">Lahko poskusite znova, potem ko boste vklopili samodejne ali podrobne opise slik</string>
-  <string name="title_pref_detailed_image_description">Podrobni opisi slik</string>
   <string name="summary_pref_ai_description">Če v meniju funkcije TalkBack izberete »%1$s«, se predvajajo daljši opisi.</string>
-  <string name="dialog_message_on_device_ai_description">Ko v podprtih aplikacijah fokus premaknete na sliko, slišite kratek opis.\n\nSlike se obdelajo v napravi in se nikoli ne pošljejo Googlu. \n\nGenerativna umetna inteligenca je preizkusna, zato bo delala napake. Z nadaljevanjem potrjujete, da se strinjate z <a href="https://policies.google.com/terms/generative-ai">Googlovimi pogoji storitve</a>.</string>
-  <string name="enable_gemini">Vklopi</string>
-  <string name="powered_by_gemini">Uporablja generativno umetno inteligenco</string>
-  <string name="detailed_image_description_ongoing_hint">Pridobivanje opisa</string>
-  <string name="detailed_image_description_result_prefix">Zaznano: Slika. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Za samodejne opise slik je potreben prenos</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Slike se obdelajo v napravi in se nikoli ne pošljejo Googlu.\n\nGenerativna umetna inteligenca je preizkusna, zato bo delala napake. Z nadaljevanjem potrjujete, da se strinjate z naslednjim: %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Googlovi pogoji storitve</string>
-  <string name="message_aifeature_downloading">Prenašanje modela umetne inteligence. To lahko traja nekaj časa. Ko bo končano, boste prejeli obvestilo.</string>
-  <string name="message_aifeature_downloading_with_progress">Prenašanje še vedno poteka. Preneseno: %1$d od %2$d MB.</string>
-  <string name="message_aifeature_download_complete">Model umetne inteligence je prenesen. TalkBack lahko zdaj generira opise slik.</string>
   <string name="summary_pref_auto_image_captioning">Za ikone, slike in besedilo na slikah</string>
   <string name="summary_pref_auto_image_captioning_text_only">Za besedilo na slikah</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Za slike in besedilo na slikah</string>
@@ -398,18 +382,11 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Vklopljeno samo za ikone brez oznake</string>
   <string name="summary_pref_auto_icon_detection_disabled">Izklopljeno</string>
   <string name="title_pref_enable_auto_image_caption">Vse slike</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Vse slike\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Znatno poveča porabo energije baterije</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Samo slike brez oznake</string>
   <string name="title_pref_disable_auto_image_caption">Ne opisuj slik</string>
   <string name="title_pref_enable_auto_icon_detection">Vse ikone</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Samo ikone brez oznake</string>
   <string name="title_pref_disable_auto_icon_detection">Ne opisuj ikon</string>
-  <string name="dialog_message_on_device_ai_model_download">Ko v podprtih aplikacijah fokus premaknete na sliko, slišite kratek opis.\n\nSlike se obdelajo v napravi in se nikoli ne pošljejo Googlu.\n\nGenerativna umetna inteligenca je preizkusna, zato bo delala napake. Z nadaljevanjem potrjujete, da se strinjate z naslednjim: %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Vklopljeno</string>
-  <string name="title_pref_disable_gemini_support">Izklopljeno</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini je omogočen</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini je onemogočen</string>
   <string name="screen_dimmed">Zaslon je zatemnjen</string>
   <string name="screen_brightness_restored">Zaslon je znova osvetljen</string>
   <string name="screen_dimming_exit_instruction_line1">Storitev za dostopnost TalkBack je zatemnila zaslon</string>
@@ -620,7 +597,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="summary_support_change_a11y_volume">Povečanje ali zmanjšanje glasnosti funkcij dostopnosti</string>
   <string name="summary_support_change_touch_explore_latency">Podaljšanje ali skrajšanje zakasnitve fokusa za tipkanje</string>
   <string name="summary_support_change_touch_focus_latency">Podaljšanje ali skrajšanje zakasnitve fokusa</string>
-  <string name="summary_screen_overview">Povzetek vsebine zaslona z gumbi za dejanja</string>
   <string name="summary_screen_overview_no_actions">Poslušanje povzetka vsebine zaslona</string>
   <string name="summary_image_caption">Izgovorjeni so besedilo in ikone na izbrani sliki.</string>
   <string name="summary_summarize_view">Izgovarjanje povzetka pogleda</string>
@@ -961,8 +937,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="update_welcome_text_content_with_link">Preberite, kako uporabljate zaslon braille s funkcijo TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Ta posodobitev funkcije TalkBack prinaša podporo za funkcijo Opis vsebine zaslona v več jezikih in druge izboljšave kakovosti, ki olajšajo uporabo.\n\nNa naslednjih nekaj zaslonih boste izvedeli več o teh spremembah.\n\nTe informacije si lahko ogledate tudi pozneje v meniju »Nastavitve funkcije TalkBack« &gt; »Novosti funkcije TalkBack«.</string>
   <string name="update_welcome_talkback_16.1_tts">Ta posodobitev funkcije TalkBack prinaša podporo za funkcijo Opis vsebine zaslona v več jezikih in druge izboljšave kakovosti, ki olajšajo uporabo.\n\nNa naslednjih nekaj zaslonih boste izvedeli več o teh spremembah.\n\nTe informacije si lahko ogledate tudi pozneje v meniju »Nastavitve funkcije TalkBack« in nato »Novosti funkcije TalkBack«.</string>
-  <string name="describe_screen_and_qna_title">Novi jeziki za funkciji Opis vsebine zaslona in Vprašajte Geminija</string>
-  <string name="describe_screen_and_qna_content">Funkciji Opis vsebine zaslona in Vprašajte Geminija sta zdaj na voljo v dodatnih jezikih. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Več o tem lahko preberete v centru za pomoč&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Bližnjica za glasovno tipkanje</string>
   <string name="shortcut_for_dictation_content">Med uporabo tipkovnice Gboard lahko zdaj z dvakratnim dotikom z dvema prstoma začnete ali ustavite glasovno tipkanje.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="watch_remote_intent_success_confirmation_text">Odprto v telefonu</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Preveri povezavo</string>
   <string name="watch_remote_intent_error_confirmation_text">Preverite, ali je telefon povezan.</string>
-  <string name="image_qna_voice_input_empty">Govor ni prepoznan.</string>
-  <string name="image_qna_answer_unavailable">Odgovor ni na voljo.</string>
   <string name="title_pref_thick_border">Debele obrobe</string>
   <string name="title_pref_category_border_color">Barva</string>
   <string name="title_pref_default_color">Privzeto</string>
@@ -1242,76 +1214,17 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="title_decrease_touch_focus_latency">Skrajšanje zakasnitve fokusa</string>
   <string name="detected_result">Zaznano: %1$s</string>
   <string name="title_image_caption">Opis slike</string>
-  <string name="image_caption_with_gemini_prefix">Opiši to sliko. V odgovor ne vključi nobenih oznak.</string>
-  <string name="image_qna_with_history">To je pogovor o sliki med uporabnikom in pomočnikom z umetno inteligenco. Nadaljuj pogovor z upoštevanjem spodaj navedene zgodovine in odgovori na zadnje sporočilo UPORABNIKA. Upoštevaj ta navodila:
-**Navodila:**
-* Odgovor začni z enostavčnim odgovorom na vprašanje.
-* Nato lahko odgovor podrobneje razložiš, če se ti zdi koristno.
-* Mnenja navedi samo, če uporabnik želi pridobiti mnenje. V nasprotnem primeru se drži dejstev.
-* Če uporabnik vpraša o lokaciji nečesa na zaslonu, opiši položaj elementa glede na celotni zaslon (npr. »v vrstici z zavihki pri vrhu na desni strani«), ne glede na druge vidne elemente na zaslonu. Dobro premisli, da ne zamešaš leve in desne.
-* Če uporabnik želi, da izvedeš interakcije z zaslonom (npr. dotik, pomikanje, dotik, iskanje), moraš odgovoriti »Žal lahko trenutno odgovarjam samo na vprašanja o zaslonu«.
-* Če uporabnik vpraša o podatkih, ki niso vidni na posnetku zaslona, pojasni, da podatki niso prikazani na zaslonu, nato pa odgovori na vprašanje na podlagi splošnega znanja.
-* V odgovor ne vključi nobenih oznak.
-**Zgodovina pogovorov.**</string>
-  <string name="screen_qna_with_history">To je pogovor o zaslonu med uporabnikom in pomočnikom z umetno inteligenco. Nadaljuj pogovor z upoštevanjem spodaj navedene zgodovine in odgovori na zadnje sporočilo UPORABNIKA. Upoštevaj ta navodila:
-**Navodila:**
-* Odgovor začni z enostavčnim odgovorom na vprašanje.
-* Nato lahko odgovor podrobneje razložiš, če se ti zdi koristno.
-* Mnenja navedi samo, če uporabnik želi pridobiti mnenje. V nasprotnem primeru se drži dejstev.
-* Če uporabnik vpraša o lokaciji nečesa na zaslonu, opiši položaj elementa glede na celotni zaslon (npr. »v vrstici z zavihki pri vrhu na desni strani«), ne glede na druge vidne elemente na zaslonu. Dobro premisli, da ne zamešaš leve in desne.
-* Če uporabnik želi, da izvedeš interakcije z zaslonom (npr. dotik, pomikanje, dotik, iskanje), moraš odgovoriti »Žal lahko trenutno odgovarjam samo na vprašanja o zaslonu«.
-* Če uporabnik vpraša o podatkih, ki niso vidni na posnetku zaslona, pojasni, da podatki niso prikazani na zaslonu, nato pa odgovori na vprašanje na podlagi splošnega znanja.
-* V odgovor ne vključi nobenih oznak.
-**Zgodovina pogovorov.**</string>
-  <string name="image_qna_question_prefix">UPORABNIK: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Nadaljuj z izmeničnim menjavanjem UPORABNIKA in MODELA] …</string>
-  <string name="screen_overview_with_screenshot">Tvoja naloga je, da osebi, ki ne vidi telefona, pomagaš razumeti, kaj je prikazano na zaslonu telefona. V nekaj stavkih opiši ta posnetek zaslona.
-
-Navodila
-Odgovor začni z besedami »Zaslon prikazuje«.
-Na začetku odgovora opiši najpomembnejšo in najbolj opazno vsebino na zaslonu. Spodaj je nekaj primerov, kaj bi lahko bila najpomembnejša in najbolj opazna vsebina, ki jo je treba opisati:
-* V aplikaciji za klepet: pošiljatelj in besedilo najnovejšega sporočila.
-* V aplikaciji za družbena omrežja: prva objava, vključno s tem, kdo jo je objavil, besedilom in opisom slike.
-* V aplikaciji za novice: naslov članka in opis glavne slike.
-* V aplikaciji za nakupovanje: opis prikazanega izdelka in cena.
-* V aplikaciji za koledar: naslednji dogodek in število drugih dogodkov, ki so prikazani za njim.
-* Na seznamu sporočil: ime in predogled prvega sporočila, nato pa samo imena naslednjih nekaj sporočil na seznamu in število neprebranih sporočil.
-
-Nato je lahko v odgovoru opisano, kje na zaslonu so vrstice za krmarjenje in glavni gumbi ter kakšen je njihov namen.
-Ne omenjaj vsebine vrstice stanja na vrhu (npr. ure, stanja omrežja, napolnjenosti baterije).
-V odgovor ne vključi nobenih oznak.</string>
-  <string name="title_gemini_opt_in_dialog">Želite pridobiti podrobne opise slik?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Želite pridobiti opise slik?</string>
-  <string name="title_gemini_result_dialog">Zaznano: slika</string>
-  <string name="title_gemini_result_bottom_sheet">Opis slike</string>
-  <string name="title_gemini_screen_overview_result_dialog">Opis zaslona</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Povzetek</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Dejanja</string>
-  <string name="positive_button_gemini_opt_in_dialog">Vklopi</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Strinjam se</string>
-  <string name="negative_button_gemini_opt_in_dialog">Ne, hvala</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">V nastavitve</string>
-  <string name="positive_button_gemini_download_dialog">Prenesi in vklopi</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Besedilo, »%1$s«.</string>
   <string name="detected_icon_label">Ikona, »%1$s«.</string>
   <string name="detected_image_description">Slika, »%1$s«.</string>
   <string name="medium_confidence_image_description">%1$s Natančnost opisa: srednja.</string>
   <string name="low_confidence_image_description">%1$s Natančnost opisa: nizka.</string>
   <string name="action_activate">Aktiviranje</string>
-  <string name="action_jump_focus">Skok fokusa na element</string>
-  <string name="screen_overview_top_images_header">Glavne slike:</string>
-  <string name="screen_overview_heres_the_elements">To so elementi, najdeni v aplikaciji:</string>
-  <string name="screen_overview_no_result">Vsebine zaslona ni mogoče povzeti</string>
   <string name="image_caption_no_result">Slike ni mogoče opisati.</string>
   <string name="image_caption_with_hide_screen">Ko je zaslon skrit, opisi slik niso na voljo. Prikažite zaslon in poskusite znova.</string>
   <string name="feedback_button_state_set">izbrano</string>
   <string name="feedback_button_state_unset">ni izbrano</string>
-  <string name="action_text_like_button">Označi kot ustrezen odgovor</string>
-  <string name="action_text_dislike_button">Označi kot neustrezen odgovor</string>
-  <string name="action_text_clear_like_button">Počisti ustrezni odgovor</string>
-  <string name="action_text_clear_dislike_button">Počisti neustrezni odgovor</string>
   <string name="action_not_supported">Dejanje ni podprto.</string>
   <string name="hint_select_action">Izberite podprto dejanje.</string>
   <string name="no_action_available">Ni dejanj.</string>
@@ -1360,36 +1273,6 @@ V odgovor ne vključi nobenih oznak.</string>
   <string name="delete_icon_description_hint">Samodejni opisi ikon so izbrisani</string>
   <string name="delete_image_description_hint">Samodejni opisi slik so izbrisani</string>
   <string name="delete_all_image_captioning_hint">Samodejni opisi slik in ikon so izbrisani</string>
-  <string name="gemini_enable_dialog_title">Uporaba Geminija v funkciji TalkBack</string>
-  <string name="gemini_disable_dialog_message">Razumevanje zaslona z Geminijem</string>
-  <string name="disable_gemini_dialog_subtext">Vklopite, če želite omogočiti razumevanje zaslona z Geminijem</string>
-  <string name="ai_services_update_dialog_title">Posodobitev aplikacije %1$s za opisovanje slik</string>
-  <string name="ai_services_update_dialog_message">Če želite slišati opise slik, prenesite najnovejšo različico aplikacije %1$s iz Googla Play.\n\nKo je aplikacija prenesena, se vrnite v nastavitve funkcije TalkBack in znova vklopite samodejne opise slik.</string>
-  <string name="ai_services_update_dialog_button_text">Odpri Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Prišlo je do napake. Poskusite znova.</string>
-  <string name="gemini_block_message">Te slike ni mogoče obdelati</string>
-  <string name="gemini_network_error">Ni internetne povezave. Preverite povezavo z omrežjem Wi-Fi ali mobilnim omrežjem in poskusite znova.</string>
-  <string name="gemini_screenshot_unavailable">Zajem zaslonske slike ni na voljo</string>
-  <string name="gemini_error_parsing_result">Napaka pri razčlenjevanju odgovora Geminija</string>
-  <string name="detailed_image_description_icon_result">Ikona: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Besedilo na sliki: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Podrobnejši opis slike ni na voljo.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Če želite podrobnejši opis slike, vzpostavite internetno povezavo.</string>
-  <string name="image_qna_button_text">Vprašajte Geminija</string>
-  <string name="image_qna_voice_input_listening">Poslušanje</string>
-  <string name="image_qna_voice_input_description">Zastavite vprašanje o sliki</string>
-  <string name="image_qna_typing_button_text">Vnos vprašanja za Geminija</string>
-  <string name="image_qna_send_button_text">Vprašaj</string>
-  <string name="image_qna_speak_question_description">Izgovorjava vprašanja</string>
-  <string name="overviews_summary_intro">Povzetek tega zaslona aplikacije: %1$s</string>
-  <string name="overviews_node_not_found">Tega dela zaslona ne najdem več.</string>
-  <string name="overviews_images_in_app">Najdene so bile glavne slike</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Dejanja v aplikaciji</string>
-  <string name="overviews_actions_in_app_description">To so glavna dejanja, ki jih lahko izvedete na tem zaslonu aplikacije:</string>
-  <string name="overviews_parent_type">Dejanja v aplikaciji</string>
   <string name="text_replaced_feedback">Besedilo zamenjano</string>
   <string name="switch_gesture_set">Preklopi nabor potez</string>
   <string name="switch_gesture_set_to">Preklopi na nabor potez %1$d</string>
