@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">فوکس انڈیکیٹر کو تبدیل کریں</string>
   <string name="title_pref_category_manage_gestures">اشارے</string>
   <string name="title_pref_manage_labels">حسب ضرورت لیبلز</string>
-  
   <string name="title_pref_category_context_menu">‏TalkBack مینیو کو حسب ضرورت بنائیں</string>
   <string name="title_pref_category_selector_menu">ریڈنگ کنٹرولز کو حسب ضرورت بنائیں</string>
   <string name="title_pref_category_navigation_menu">نیویگیشن کے اختیارات میں ترمیم کریں</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">‏TalkBack میں اشاروں کو ہینڈل کریں</string>
   <string name="toast_pref_talkback_gesture_detection">‏ترتیب کو فعال کرنے کے لیے TalkBack کو آف کریں اور پھر دوبارہ آن کریں۔</string>
   <string name="title_pref_auto_image_captioning">خودکار تفصیلات</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">‏جب آپ TalkBack مینو سے /\"تصویر کی وضاحت کریں/\" کو منتخب کرتے ہیں تو تفصیلی AI سے تخلیق کردہ تصویر کی تفصیلات حاصل کریں۔\n\nجب آپ کسی تصویر یا آئیکن پر فوکس کرتے ہیں تو آپ خودکار تفصیلات بھی حاصل کر سکتے ہیں۔ خودکار تفصیلات انٹرنیٹ کنکشن کے بغیر کام نہیں کرتی ہیں۔</string>
   <string name="title_pref_icon_detection">خودکار آئیکن کی تفصیلات</string>
   <string name="title_pref_image_description">خودکار تصویر کی تفصیلات</string>
   <string name="title_pref_text_recognition">تصاویر میں ٹیکسٹ کی خودکار تفصیلات</string>
-  
-  
-  
   <string name="summary_pref_ai_description">‏جب آپ TalkBack مینو سے \"%1$s\" کو منتخب کرتے ہیں تو لمبی تفصیلات سنیں</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">‏تصاویر آپ کے آلہ پر پروسیس کی جاتی ہیں اور کبھی بھی Google کو نہیں بھیجی جاتی ہیں۔\n\nتخلیق کر سکنے والا AI تجرباتی ہے، اس لئے اس سے غلطیاں سرزد ہوں گی۔ جاری رکھ کر، آپ %1$s سے اتفاق کرتے ہیں۔</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">تصاویر میں موجود آئیکنز، تصاویر اور ٹیکسٹ کیلئے</string>
   <string name="summary_pref_auto_image_captioning_text_only">تصاویر میں موجود ٹیکسٹ کے لیے</string>
   <string name="summary_pref_auto_image_captioning_no_icon">تصاویر میں موجود تصاویر اور ٹیکسٹ کے لیے</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">صرف بغیر لیبل والے آئیکنز کے لیے آن ہے</string>
   <string name="summary_pref_auto_icon_detection_disabled">آف ہے</string>
   <string name="title_pref_enable_auto_image_caption">تمام تصاویر</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">صرف بغیر لیبل والی تصاویر</string>
   <string name="title_pref_disable_auto_image_caption">تصاویر کی وضاحت نہ کریں</string>
   <string name="title_pref_enable_auto_icon_detection">تمام آئیکنز</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">صرف بغیر لیبل والے آئیکنز</string>
   <string name="title_pref_disable_auto_icon_detection">آئیکنز کی وضاحت نہ کریں</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">اسکرین چھپا دی گئی</string>
   <string name="screen_brightness_restored">اسکرین دکھا رہا ہے</string>
   <string name="screen_dimming_exit_instruction_line1">‏TalkBack کی ایکسیسبیلٹی سروس نے اسکرین کو چھپا دیا ہے</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">ایکسیسبیلٹی والیوم کو بڑھائیں یا کم کریں</string>
   <string name="summary_support_change_touch_explore_latency">ٹائپنگ فوکس میں تاخیر کو کم یا زیادہ کریں</string>
   <string name="summary_support_change_touch_focus_latency">فوکس میں تاخیر کو بڑھائیں یا کم کریں</string>
-  
   <string name="summary_screen_overview_no_actions">اسکرین پر موجود مواد کا خلاصہ سنیں</string>
   <string name="summary_image_caption">منتخب تصویر کے اندر ٹیکسٹ اور آئیکنز بولیں</string>
   <string name="summary_summarize_view">منظر کا خلاصہ بولیں</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">‏‫TalkBack کے ساتھ اپنے بریل ڈسپلے کو استعمال کرنے کا طریقہ جانیں۔</string>
   <string name="update_welcome_talkback_16.1">‏اس TalkBack اپ ڈیٹ میں اسکرین کی وضاحت کرنے کی سہولت مزید زبانوں میں دستیاب ہے اور کوالٹی سے متعلق دیگر بہتریاں بھی کی گئی ہیں جو TalkBack کو استعمال میں آسان بناتی ہیں۔‎\n\nآپ اگلی چند اسکرینز میں ان تبدیلیوں کے بارے میں مزید جانیں گے۔‎\n\n‎آپ بعد میں TalkBack کی ترتیبات &gt; TalkBack میں نئی خصوصیات میں ان معلومات کا جائزہ لے سکتے ہیں۔</string>
   <string name="update_welcome_talkback_16.1_tts">‏اس TalkBack اپ ڈیٹ میں اسکرین کی وضاحت کرنے کی سہولت مزید زبانوں میں دستیاب ہے اور کوالٹی سے متعلق دیگر بہتریاں بھی کی گئی ہیں جو TalkBack کو استعمال میں آسان بناتی ہیں۔‎\n\nآپ اگلی چند اسکرینز میں ان تبدیلیوں کے بارے میں مزید جانیں گے۔‎\n\nآپ بعد میں TalkBack کی ترتیبات، پھر TalkBack میں نئی خصوصیات میں اس معلومات کا جائزہ لے سکتے ہیں۔</string>
-  
-  
   <string name="shortcut_for_dictation_title">صوتی ٹائپنگ کے لیے شارٹ کٹ</string>
   <string name="shortcut_for_dictation_content">‏‫Gboard استعمال کرنے کے دوران، اب آپ صوتی ٹائپنگ شروع کرنے یا بند کرنے کے لیے دو انگلیوں سے دو بار تھپتھپا سکتے ہیں۔
 ‫&lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">آپ کے فون پر کھول دیا گیا</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">کنکشن چیک کریں</string>
   <string name="watch_remote_intent_error_confirmation_text">براہ کرم چیک کریں کہ آیا فون منسلک ہے۔</string>
-  
-  
   <string name="title_pref_thick_border">موٹے بارڈرز</string>
   <string name="title_pref_category_border_color">رنگ</string>
   <string name="title_pref_default_color">ڈیفالٹ</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">فوکس میں تاخیر کو کم کریں</string>
   <string name="detected_result">پتا چلا: %1$s</string>
   <string name="title_image_caption">تصویر کی وضاحت کریں</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ترتیبات پر جائیں</string>
-  
-  
   <string name="detected_recognized_text">ٹیکسٹ، \"%1$s\"۔</string>
   <string name="detected_icon_label">آئیکن، \"%1$s\"۔</string>
   <string name="detected_image_description">تصویر، \"%1$s\"۔</string>
   <string name="medium_confidence_image_description">%1$sتفصیل کی درستگی: متوسط۔</string>
   <string name="low_confidence_image_description">%1$s تفصیل کی درستگی: کم۔</string>
   <string name="action_activate">فعال کریں</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">تصویر کی وضاحت نہیں کی جا سکتی</string>
   <string name="image_caption_with_hide_screen">اسکرین کے پوشیدہ ہونے پر تصویر کی تفصیلات دستیاب نہیں ہوتی ہیں۔ اپنی اسکرین دکھائیں اور دوبارہ کوشش کریں۔</string>
   <string name="feedback_button_state_set">منتخب کیا گیا</string>
   <string name="feedback_button_state_unset">غیر منتخب کردہ</string>
-  
-  
-  
-  
   <string name="action_not_supported">کارروائی تعاون یافتہ نہیں ہے۔</string>
   <string name="hint_select_action">براہ کرم تعاون یافتہ کارروائی منتخب کریں۔</string>
   <string name="no_action_available">کوئی کارروائی نہیں۔</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">خودکار آئیکن کی تفصیلات حذف ہو گئیں</string>
   <string name="delete_image_description_hint">خودکار تصویر کی تفصیلات حذف ہو گئیں</string>
   <string name="delete_all_image_captioning_hint">خودکار تصویر اور آئیکن کی تفصیلات حذف ہو گئیں</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">ٹیکسٹ کو تبدیل کیا گیا</string>
   <string name="switch_gesture_set">اشارے کے سیٹ پر سوئچ کریں</string>
   <string name="switch_gesture_set_to">اشارے کے سیٹ %1$d پر سوئچ کریں</string>
