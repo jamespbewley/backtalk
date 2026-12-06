@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ປ່ຽນສັນຍານບອກສະຖານະໂຟກັສ</string>
   <string name="title_pref_category_manage_gestures">ທ່າທາງ</string>
   <string name="title_pref_manage_labels">ປ້າຍກຳກັບແບບກຳນົດເອງ</string>
-  
   <string name="title_pref_category_context_menu">ປັບແຕ່ງເມນູ Talkback</string>
   <string name="title_pref_category_selector_menu">ປັບແຕ່ງການຄວບຄຸມການອ່ານ</string>
   <string name="title_pref_category_navigation_menu">ແກ້ໄຂຕົວເລືອກການນຳທາງ</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">ຈັດການທ່າທາງໃນ TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">ປິດ TalkBack ແລ້ວເປີດຄືນໃໝ່ເພື່ອເປີດໃຊ້ການຕັ້ງຄ່າ.</string>
   <string name="title_pref_auto_image_captioning">ຄຳອະທິບາຍອັດຕະໂນມັດ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">ຮັບຄຳອະທິບາຍຮູບ AI ແບບລະອຽດເມື່ອທ່ານເລືອກ \“ອະທິບາຍຮູບ\” ຈາກເມນູ TalkBack.\n\nທ່ານຍັງສາມາດຮັບຄຳອະທິບາຍອັດຕະໂນມັດໄດ້ນຳເມື່ອທ່ານໂຟກັສຢູ່ທີ່ຮູບ ຫຼື ໄອຄອນ. ຄໍາອະທິບາຍອັດຕະໂນມັດເຮັດວຽກໂດຍບໍ່ມີການເຊື່ອມຕໍ່ອິນເຕີເນັດ.</string>
   <string name="title_pref_icon_detection">ຄຳອະທິບາຍໄອຄອນອັດຕະໂນມັດ</string>
   <string name="title_pref_image_description">ຄຳອະທິບາຍຮູບອັດຕະໂນມັດ</string>
   <string name="title_pref_text_recognition">ຄຳອະທິບາຍສຳລັບຂໍ້ຄວາມໃນຮູບອັດຕະໂນມັດ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">ຟັງຄຳອະທິບາຍທີ່ຍາວຂຶ້ນເມື່ອທ່ານເລືອກ \"%1$s\" ຈາກເມນູ TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">ຮູບພາບໄດ້ຮັບການປະມວນຜົນຢູ່ອຸປະກອນຂອງທ່ານ ແລະ ຈະບໍ່ມີການສົ່ງໄປໃຫ້ Google.\n\nAI ສ້າງເນື້ອຫາເປັນເວີຊັນທົດລອງ, ດັ່ງນັ້ນຈຶ່ງອາດເຮັດວຽກຜິດພາດໄດ້. ໂດຍການສືບຕໍ່, ແມ່ນຖືວ່າທ່ານຍອມຮັບ %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">ສຳລັບໄອຄອນ, ຮູບ ແລະ ຂໍ້ຄວາມໃນຮູບ</string>
   <string name="summary_pref_auto_image_captioning_text_only">ສຳລັບຂໍ້ຄວາມໃນຮູບ</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ສຳລັບຮູບ ແລະ ຂໍ້ຄວາມໃນຮູບ</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ເປີດສຳລັບໄອຄອນທີ່ບໍ່ມີປ້າຍກຳກັບເທົ່ານັ້ນ</string>
   <string name="summary_pref_auto_icon_detection_disabled">ປິດ</string>
   <string name="title_pref_enable_auto_image_caption">ຮູບທັງໝົດ</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ຮູບທີ່ບໍ່ມີປ້າຍກຳກັບເທົ່ານັ້ນ</string>
   <string name="title_pref_disable_auto_image_caption">ຢ່າອະທິບາຍຮູບ</string>
   <string name="title_pref_enable_auto_icon_detection">ໄອຄອນທັງໝົດ</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ໄອຄອນທີ່ບໍ່ມີປ້າຍກຳກັບເທົ່ານັ້ນ</string>
   <string name="title_pref_disable_auto_icon_detection">ຢ່າອະທິບາຍໄອຄອນ</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">ເຊື່ອງໜ້າຈໍແລ້ວ</string>
   <string name="screen_brightness_restored">ກຳລັງສະແດງໜ້າຈໍ</string>
   <string name="screen_dimming_exit_instruction_line1">ບໍລິການຊ່ຍເຂົ້າເຖິງ TalkBack ໄດ້ເຊື່ອງໜ້າຈໍໄວ້ແລ້ວ</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">ເພີ່ມ ຫຼື ຫຼຸດລະດັບສຽງການຊ່ວຍເຂົ້າເຖິງ</string>
   <string name="summary_support_change_touch_explore_latency">ເພີ່ມ ຫຼື ຫຼຸດຄວາມຫຼ້າຊ້າໂຟກັສການພິມ</string>
   <string name="summary_support_change_touch_focus_latency">ເພີ່ມ ຫຼື ຫຼຸດຄວາມຫຼ້າຊ້າໂຟກັສ</string>
-  
   <string name="summary_screen_overview_no_actions">ຟັງສະຫຼຸບເນື້ອຫາຢູ່ໜ້າຈໍ</string>
   <string name="summary_image_caption">ເວົ້າຂໍ້ຄວາມ ແລະ ໄອຄອນພາຍໃນຮູບທີ່ເລືອກ</string>
   <string name="summary_summarize_view">ກ່າວການສະຫຼຸບການເບິ່ງ</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">ສຶກສາວິທີໃຊ້ຈໍສະແດງຜົນຕົວອັກສອນນູນຂອງທ່ານກັບ TalkBack.</string>
   <string name="update_welcome_talkback_16.1">ການອັບເດດ TalkBack ນີ້ແນະນຳການຮອງຮັບໜ້າຈໍອະທິບາຍເປັນພາສາເພີ່ມເຕີມ ແລະ ການປັບປຸງຄຸນນະພາບອື່ນໆທີ່ເຮັດໃຫ້ TalkBack ໃຊ້ງ່າຍຂຶ້ນ.\n\nທ່ານຈະໄດ້ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການປ່ຽນແປງເຫຼົ່ານີ້ໃນສອງສາມໜ້າຈໍຕໍ່ໄປ.\n\nທ່ານສາມາດກວດເບິ່ງຂໍ້ມູນນີ້ໄດ້ພາຍຫຼັງໃນການຕັ້ງຄ່າ TalkBack &gt; ຄຸນສົມບັດໃໝ່ໃນ TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">ການອັບເດດ TalkBack ນີ້ແນະນຳການຮອງຮັບໜ້າຈໍອະທິບາຍເປັນພາສາເພີ່ມເຕີມ ແລະ ການປັບປຸງຄຸນນະພາບອື່ນໆທີ່ເຮັດໃຫ້ TalkBack ໃຊ້ງ່າຍຂຶ້ນ.\n\nທ່ານຈະໄດ້ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການປ່ຽນແປງເຫຼົ່ານີ້ໃນສອງສາມໜ້າຈໍຕໍ່ໄປ.\n\nທ່ານສາມາດກວດເບິ່ງຂໍ້ມູນນີ້ໄດ້ພາຍຫຼັງໃນການຕັ້ງຄ່າ TalkBack ຈາກນັ້ນເລືອກຄຸນສົມບັດໃໝ່ໃນ TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">ທາງລັດສຳລັບການພິມດ້ວຍສຽງ</string>
   <string name="shortcut_for_dictation_content">ໃນຂະນະທີ່ໃຊ້ Gboard, ຕອນນີ້ທ່ານສາມາດໃຊ້ 2 ນິ້ວແຕະສອງເທື່ອເພື່ອເລີ່ມ ຫຼື ຢຸດການພິມດ້ວຍສຽງໄດ້ແລ້ວ.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">ເປີດຢູ່ໂທລະສັບຂອງທ່ານແລ້ວ</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ກວດສອບການເຊື່ອມຕໍ່</string>
   <string name="watch_remote_intent_error_confirmation_text">ກະລຸນາກວດສອບວ່າເຊື່ອມຕໍ່ໂທລະສັບແລ້ວຫຼືຍັງ.</string>
-  
-  
   <string name="title_pref_thick_border">ຂອບໜາ</string>
   <string name="title_pref_category_border_color">ສີ</string>
   <string name="title_pref_default_color">ຄ່າເລີ່ມຕົ້ນ</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ຫຼຸດຄວາມຫຼ້າຊ້າໂຟກັສ</string>
   <string name="detected_result">ກວດພົບ: %1$s</string>
   <string name="title_image_caption">ອະທິບາຍຮູບ</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ເຂົ້າໄປການຕັ້ງຄ່າ</string>
-  
-  
   <string name="detected_recognized_text">ຂໍ້ຄວາມ, \"%1$s\".</string>
   <string name="detected_icon_label">ໄອຄອນ, \"%1$s\".</string>
   <string name="detected_image_description">ຮູບ, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s ຄວາມຖືກຕ້ອງຂອງຄຳອະທິບາຍ: ປານກາງ.</string>
   <string name="low_confidence_image_description">%1$s ຄວາມຖືກຕ້ອງຂອງຄຳອະທິບາຍ: ຕ່ຳ.</string>
   <string name="action_activate">ເປີດນຳໃຊ້</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ບໍ່ສາມາດອະທິບາຍຮູບໄດ້</string>
   <string name="image_caption_with_hide_screen">ຄຳອະທິບາຍຮູບພາບຈະບໍ່ສາມາດນຳໃຊ້ໄດ້ເມື່ອມີການເຊື່ອງໜ້າຈໍ. ສະແດງໜ້າຈໍຂອງທ່ານແລ້ວລອງໃໝ່.</string>
   <string name="feedback_button_state_set">ເລືອກແລ້ວ</string>
   <string name="feedback_button_state_unset">ບໍ່ໄດ້ເລືອກ</string>
-  
-  
-  
-  
   <string name="action_not_supported">ບໍ່ຮອງຮັບຄຳສັ່ງ.</string>
   <string name="hint_select_action">ກະລຸນາເລືອກຄຳສັ່ງທີ່ຮອງຮັບ.</string>
   <string name="no_action_available">ບໍ່ມີຄຳສັ່ງ.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">ລຶບຄຳອະທິບາຍໄອຄອນອັດຕະໂນມັດແລ້ວ</string>
   <string name="delete_image_description_hint">ລຶບຄຳອະທິບາຍຮູບອັດຕະໂນມັດແລ້ວ</string>
   <string name="delete_all_image_captioning_hint">ລຶບຄຳອະທິບາຍຮູບ ແລະ ໄອຄອນອັດຕະໂນມັດແລ້ວ</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">ແທນທີ່ຂໍ້ຄວາມແລ້ວ</string>
   <string name="switch_gesture_set">ສະຫຼັບຊຸດທ່າທາງ</string>
   <string name="switch_gesture_set_to">ສະຫຼັບໄປຫາຊຸດທ່າທາງ %1$d</string>
