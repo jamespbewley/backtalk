@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">ଫୋକସ ସୂଚକ ପରିବର୍ତ୍ତନ କରନ୍ତୁ</string>
   <string name="title_pref_category_manage_gestures">ଜେଶ୍ଚର</string>
   <string name="title_pref_manage_labels">କଷ୍ଟମ ଲେବଲ</string>
-  <string name="title_pref_manage_customize_menus">ମେନୁଗୁଡ଼ିକୁ ଏଡିଟ କରନ୍ତୁ</string>
+  
   <string name="title_pref_category_context_menu">TalkBack ମେନୁ କଷ୍ଟମାଇଜ୍ କରନ୍ତୁ</string>
   <string name="title_pref_category_selector_menu">ପଢ଼ିବା ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକୁ କଷ୍ଟମାଇଜ କରନ୍ତୁ</string>
   <string name="title_pref_category_navigation_menu">ନାଭିଗେସନ ବିକଳ୍ପଗୁଡ଼ିକୁ ଏଡିଟ କରନ୍ତୁ</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">TalkBackରେ ଥିବା ଜେଶ୍ଚରଗୁଡ଼ିକୁ ପରିଚାଳନା କରନ୍ତୁ</string>
   <string name="toast_pref_talkback_gesture_detection">ସେଟିଂକୁ ସକ୍ରିୟ କରିବା ପାଇଁ TalkBackକୁ ବନ୍ଦ କରି ତା\'ପରେ ପୁଣି ଚାଲୁ କରନ୍ତୁ।</string>
   <string name="title_pref_auto_image_captioning">ସ୍ୱତଃ ବର୍ଣ୍ଣନା</string>
-  <string name="title_pref_gemini_settings">Gemini ସେଟିଂସ</string>
-  <string name="title_pref_gemini_enabled">Gemini ଭଏସ କମାଣ୍ଡ</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">ଆପଣ TalkBack ମେନୁରୁ \\"ଇମେଜର ବର୍ଣ୍ଣନା କରନ୍ତୁ\\"କୁ ଚୟନ କଲେ ବିସ୍ତୃତ AI ଇମେଜ ବର୍ଣ୍ଣନା ପାଆନ୍ତୁ।\n\nଆପଣ ଏକ ଇମେଜ କିମ୍ୱା ଆଇକନ ଉପରେ ଫୋକସ କଲେ ଆପଣ ସ୍ୱତଃ ବର୍ଣ୍ଣନା ମଧ୍ୟ ପାଇପାରିବେ। ଏକ ଇଣ୍ଟର୍ନେଟ କନେକ୍ସନ ବିନା ସ୍ୱତଃ ବର୍ଣ୍ଣନା କାର୍ଯ୍ୟ କରେ।</string>
   <string name="title_pref_icon_detection">ସ୍ୱତଃ ଆଇକନ ବର୍ଣ୍ଣନା</string>
   <string name="title_pref_image_description">ସ୍ୱତଃ ଇମେଜ ବର୍ଣ୍ଣନା</string>
   <string name="title_pref_text_recognition">ଇମେଜଗୁଡ଼ିକରେ ଟେକ୍ସଟ ପାଇଁ ସ୍ୱତଃ ବର୍ଣ୍ଣନା</string>
-  <string name="dialog_title_turn_on_image_description">ସେଟିଂସରେ ଇମେଜ ବର୍ଣ୍ଣନାକୁ ଚାଲୁ କରନ୍ତୁ</string>
-  <string name="dialog_message_turn_on_image_description">ଆପଣ ଇମେଜର ସ୍ୱତଃ କିମ୍ବା ସବିଶେଷ ବର୍ଣ୍ଣନାକୁ ଚାଲୁ କରିବା ପରେ ପୁଣି ଚେଷ୍ଟା କରିପାରିବେ</string>
-  <string name="title_pref_detailed_image_description">ସବିଶେଷ ଇମେଜ ବର୍ଣ୍ଣନା</string>
+  
+  
+  
   <string name="summary_pref_ai_description">ଆପଣ TalkBack ମେନୁରୁ \"%1$s\" ଚୟନ କଲେ ଲମ୍ବା ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ</string>
-  <string name="dialog_message_on_device_ai_description">ସପୋର୍ଟ କରୁଥିବା ଆପ୍ସରେ ଆପଣ ଏକ ଇମେଜ ଉପରେ ଫୋକସ କଲେ ଏକ ସଂକ୍ଷିପ୍ତ ବର୍ଣ୍ଣନା ଶୁଣିବେ।\n\nଇମେଜଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରକ୍ରିୟାନ୍ୱିତ କରାଯାଏ ଏବଂ ସେଗୁଡ଼ିକୁ କେବେ ବି Googleକୁ ପଠାଯାଏ ନାହିଁ। \n\nଜେନେରେଟିଭ AI ପରୀକ୍ଷାମୂଳକ ଅଟେ, ତେଣୁ ଏହା ଭୁଲ କରିବ। ଜାରି ରଖି ଆପଣ <a href="https://policies.google.com/terms/generative-ai">Googleର ସେବାର ସର୍ତ୍ତାବଳୀ</a>ରେ ସମ୍ମତ ହୁଅନ୍ତି।</string>
-  <string name="enable_gemini">ଚାଲୁ କରନ୍ତୁ</string>
-  <string name="powered_by_gemini">ଜେନେରେଟିଭ AI ଦ୍ଵାରା ପରିଚାଳିତ</string>
-  <string name="detailed_image_description_ongoing_hint">ବର୍ଣ୍ଣନା ପ୍ରାପ୍ତ କରାଯାଉଛି</string>
-  <string name="detailed_image_description_result_prefix">ଚିହ୍ନଟ କରାଯାଇଛି: ଇମେଜ। %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">ସ୍ୱତଃ ଇମେଜ ବର୍ଣ୍ଣନା ପାଇଁ ଡାଉନଲୋଡ ଆବଶ୍ୟକ</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">ଇମେଜଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରକ୍ରିୟାନ୍ୱିତ କରାଯାଏ ଏବଂ ସେଗୁଡ଼ିକୁ କେବେ ବି Googleକୁ ପଠାଯାଏ ନାହିଁ।\n\nଜେନେରେଟିଭ AI ପରୀକ୍ଷାମୂଳକ ଅଟେ, ତେଣୁ ଏହା ଭୁଲ କରିବ। ଜାରି ରଖି, ଆପଣ %1$sରେ ସମ୍ମତ ହୁଅନ୍ତି।</string>
-  <string name="dialog_message_gen_ai_tos_link">Googleର ସେବାର ସର୍ତ୍ତାବଳୀ</string>
-  <string name="message_aifeature_downloading">AI ମଡେଲ ଡାଉନଲୋଡ କରାଯାଉଛି। ଏଥିପାଇଁ କିଛି ସମୟ ଲାଗିପାରେ। ଏହା ସମ୍ପୂର୍ଣ୍ଣ ହେଲେ ଆପଣଙ୍କୁ ସୂଚିତ କରାଯିବ।</string>
-  <string name="message_aifeature_downloading_with_progress">ଏବେ ବି ଡାଉନଲୋଡ ହେଉଛି। %2$dMBରୁ %1$d ଡାଉନଲୋଡ କରାଯାଇଛି।</string>
-  <string name="message_aifeature_download_complete">AI ମଡେଲ ଡାଉନଲୋଡ କରାଯାଇଛି। TalkBack ବର୍ତ୍ତମାନ ଇମେଜର ବର୍ଣ୍ଣନାକୁ ଜେନେରେଟ କରିପାରିବ।</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">ଆଇକନ, ଇମେଜ ଏବଂ ଇମେଜଗୁଡ଼ିକରେ ଥିବା ଟେକ୍ସଟ ପାଇଁ</string>
   <string name="summary_pref_auto_image_captioning_text_only">ଇମେଜଗୁଡ଼ିକରେ ଥିବା ଟେକ୍ସଟ ପାଇଁ</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ଇମେଜଗୁଡ଼ିକରେ ଥିବା ଇମେଜ ଏବଂ ଟେକ୍ସଟ ପାଇଁ</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">କେବଳ ଲେବଲ କରାଯାଇନଥିବା ଆଇକନଗୁଡ଼ିକ ପାଇଁ ଚାଲୁ ଅଛି</string>
   <string name="summary_pref_auto_icon_detection_disabled">ବନ୍ଦ ଅଛି</string>
   <string name="title_pref_enable_auto_image_caption">ସମସ୍ତ ଇମେଜ</string>
-  <string name="title_pref_enable_auto_image_caption_arg">ସମସ୍ତ ଇମେଜ\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">ବେଟେରୀର ବ୍ୟବହାରକୁ ଉଲ୍ଲେଖନୀୟ ଭାବେ ବୃଦ୍ଧି କରେ</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">କେବଳ ଲେବଲ କରାଯାଇନଥିବା ଇମେଜ</string>
   <string name="title_pref_disable_auto_image_caption">ଇମେଜକୁ ବର୍ଣ୍ଣନା କରନ୍ତୁ ନାହିଁ</string>
   <string name="title_pref_enable_auto_icon_detection">ସମସ୍ତ ଆଇକନ</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">କେବଳ ଲେବଲ କରାଯାଇନଥିବା ଆଇକନ</string>
   <string name="title_pref_disable_auto_icon_detection">ଆଇକନକୁ ବର୍ଣ୍ଣନା କରନ୍ତୁ ନାହିଁ</string>
-  <string name="dialog_message_on_device_ai_model_download">ସପୋର୍ଟ କରୁଥିବା ଆପ୍ସରେ ଆପଣ ଏକ ଇମେଜ ଉପରେ ଫୋକସ କଲେ ଏକ ସଂକ୍ଷିପ୍ତ ବର୍ଣ୍ଣନା ଶୁଣିବେ।\n\nଇମେଜଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରକ୍ରିୟାନ୍ୱିତ କରାଯାଏ ଏବଂ ସେଗୁଡ଼ିକୁ କେବେ ବି Googleକୁ ପଠାଯାଏ ନାହିଁ।\n\nଜେନେରେଟିଭ AI ପରୀକ୍ଷାମୂଳକ ଅଟେ, ତେଣୁ ଏହା ଭୁଲ କରିବ। ଜାରି ରଖି, ଆପଣ %1$sରେ ସମ୍ମତ ହୁଅନ୍ତି।</string>
-  <string name="title_pref_enable_gemini_support">ଚାଲୁ ଅଛି</string>
-  <string name="title_pref_disable_gemini_support">ବନ୍ଦ ଅଛି</string>
-  <string name="summary_pref_gemini_support_enabled">Geminiକୁ ସକ୍ଷମ କରାଯାଇଛି</string>
-  <string name="summary_pref_gemini_support_disabled">Geminiକୁ ଅକ୍ଷମ କରାଯାଇଛି</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">ସ୍କ୍ରିନ୍ ଲୁଚାଯାଇଛି</string>
   <string name="screen_brightness_restored">ସ୍କ୍ରିନ୍ ଦେଖାଯାଉଛି</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack ଆକ୍ସେସିବିଲିଟୀ ସେବା ସ୍କ୍ରିନକୁ ଲୁଚାଇ ଦେଇଛି</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">ଆକ୍ସେସିବିଲିଟୀ ଭଲ୍ୟୁମ ବଢ଼ାନ୍ତୁ କିମ୍ବା କମାନ୍ତୁ</string>
   <string name="summary_support_change_touch_explore_latency">ଟାଇପିଂ ଫୋକସ ବିଳମ୍ବ ବଢ଼ାନ୍ତୁ କିମ୍ବା କମାନ୍ତୁ</string>
   <string name="summary_support_change_touch_focus_latency">ଫୋକସ ବିଳମ୍ବ ବଢ଼ାନ୍ତୁ କିମ୍ବା କମାନ୍ତୁ</string>
-  <string name="summary_screen_overview">ଆକ୍ସନ ବଟନଗୁଡ଼ିକ ସହ ସ୍କ୍ରିନର ସାରାଂଶ ତିଆରି କରନ୍ତୁ</string>
+  
   <string name="summary_screen_overview_no_actions">ସ୍କ୍ରିନରେ ବିଷୟବସ୍ତୁର ଏକ ସାରାଂଶ ଶୁଣନ୍ତୁ</string>
   <string name="summary_image_caption">ଏକ ଚୟନିତ ଇମେଜ ମଧ୍ୟରେ ଥିବା ଟେକ୍ସଟ ଏବଂ ଆଇକନଗୁଡ଼ିକୁ କୁହନ୍ତୁ</string>
   <string name="summary_summarize_view">ଭ୍ୟୁର ସାରାଂଶ କୁହନ୍ତୁ</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">TalkBack ସହ ଆପଣଙ୍କ ବ୍ରେଲି ଡିସପ୍ଲେକୁ କିପରି ବ୍ୟବହାର କରିବେ ତାହା ଜାଣନ୍ତୁ।</string>
   <string name="update_welcome_talkback_16.1">ଏହି TalkBack ଅପଡେଟ ଅଧିକ ଭାଷାରେ \'ସ୍କ୍ରିନର ବର୍ଣ୍ଣନା କରନ୍ତୁ\' ପାଇଁ ସପୋର୍ଟ ଏବଂ ଅନ୍ୟ ଗୁଣବତ୍ତା ଉନ୍ନତି ଆଣିଥାଏ ଯାହା TalkBackକୁ ବ୍ୟବହାର କରିବା ସହଜ କରିଥାଏ।\n\nଆପଣ ପରବର୍ତ୍ତୀ କିଛି ସ୍କ୍ରିନରେ ଏହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ବିଷୟରେ ଅଧିକ ଜାଣିବେ।\n\nଆପଣ ପରେ TalkBack ସେଟିଂସ &gt; TalkBackରେ ନୂଆ ଫିଚରରେ ଏହି ସୂଚନାର ରିଭ୍ୟୁ କରିପାରିବେ।</string>
   <string name="update_welcome_talkback_16.1_tts">ଏହି TalkBack ଅପଡେଟ ଅଧିକ ଭାଷାରେ \'ସ୍କ୍ରିନର ବର୍ଣ୍ଣନା କରନ୍ତୁ\' ପାଇଁ ସପୋର୍ଟ ଏବଂ ଅନ୍ୟ ଗୁଣବତ୍ତା ଉନ୍ନତି ଆଣିଥାଏ ଯାହା TalkBackକୁ ବ୍ୟବହାର କରିବା ସହଜ କରିଥାଏ।\n\nଆପଣ ପରବର୍ତ୍ତୀ କିଛି ସ୍କ୍ରିନରେ ଏହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ବିଷୟରେ ଅଧିକ ଜାଣିବେ।\n\nଆପଣ ପରେ TalkBack ସେଟିଂସ ତା\'ପରେ TalkBackରେ ନୂଆ ଫିଚରରେ ଏହି ସୂଚନାର ରିଭ୍ୟୁ କରିପାରିବେ।</string>
-  <string name="describe_screen_and_qna_title">ସ୍କ୍ରିନର ବର୍ଣ୍ଣନା କରନ୍ତୁ ଏବଂ Geminiକୁ ପଚାରନ୍ତୁ ପାଇଁ ନୂଆ ଭାଷା</string>
-  <string name="describe_screen_and_qna_content">ସ୍କ୍ରିନର ବର୍ଣ୍ଣନା କରନ୍ତୁ ଏବଂ Geminiକୁ ପଚାରନ୍ତୁ ବର୍ତ୍ତମାନ ଅତିରିକ୍ତ ଭାଷାରେ ଉପଲବ୍ଧ। &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;ସହାୟତା କେନ୍ଦ୍ରରେ ଅଧିକ ଜାଣନ୍ତୁ&lt;/a&gt;।</string>
+  
+  
   <string name="shortcut_for_dictation_title">ଭଏସ ଟାଇପିଂ ପାଇଁ ସର୍ଟକଟ</string>
   <string name="shortcut_for_dictation_content">Gboard ବ୍ୟବହାର କରିବା ସମୟରେ, ଆପଣ ବର୍ତ୍ତମାନ ଭଏସ ଟାଇପିଂ ଆରମ୍ଭ କିମ୍ବା ବନ୍ଦ କରିବାକୁ ଦୁଇ ଆଙ୍ଗୁଠିରେ ଦୁଇଥର-ଟାପ କରିପାରିବେ।
 &lt;br&gt;
@@ -1223,8 +1223,8 @@
   <string name="watch_remote_intent_success_confirmation_text">ଆପଣଙ୍କ ଫୋନରେ ଖୋଲାଯାଇଛି</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">କନେକ୍ସନ ଯାଞ୍ଚ କରନ୍ତୁ</string>
   <string name="watch_remote_intent_error_confirmation_text">ଫୋନ ସଂଯୁକ୍ତ ଅଛି ନା ନାହିଁ ତାହା ଦୟାକରି ଯାଞ୍ଚ କରନ୍ତୁ।</string>
-  <string name="image_qna_voice_input_empty">କୌଣସି ସ୍ପିଚ ଚିହ୍ନଟ ହୋଇନାହିଁ</string>
-  <string name="image_qna_answer_unavailable">କୌଣସି ଉତ୍ତର ଉପଲବ୍ଧ ନାହିଁ</string>
+  
+  
   <string name="title_pref_thick_border">ମୋଟା ବର୍ଡର୍</string>
   <string name="title_pref_category_border_color">ରଙ୍ଗ</string>
   <string name="title_pref_default_color">ଡିଫଲ୍ଟ</string>
@@ -1241,76 +1241,44 @@
   <string name="title_decrease_touch_focus_latency">ଫୋକସ ବିଳମ୍ବକୁ କମାନ୍ତୁ</string>
   <string name="detected_result">ଚିହ୍ନଟ କରାଯାଇଛି: %1$s</string>
   <string name="title_image_caption">ଇମେଜର ବର୍ଣ୍ଣନା କରନ୍ତୁ</string>
-  <string name="image_caption_with_gemini_prefix">ଇମେଜର ବର୍ଣ୍ଣନା କର। ଉତ୍ତରରେ କୌଣସି ମାର୍କଅପ ବ୍ୟବହାର କର ନାହିଁ।</string>
-  <string name="image_qna_with_history">ଏହା ଜଣେ ୟୁଜର ଏବଂ ଏକ AI ଆସିଷ୍ଟାଣ୍ଟ ମଧ୍ୟରେ ଇମେଜ ବିଷୟରେ ଏକ ବାର୍ତ୍ତାଳାପ। ଦୟାକରି ନିମ୍ନରେ ଦିଆଯାଇଥିବା ଇତିହାସ ଆଧାରରେ ଫାଇନାଲ ୟୁଜର ମେସେଜର ଉତ୍ତର ଦେଇ ବାର୍ତ୍ତାଳାପ ଜାରି ରଖନ୍ତୁ। ଏହି ନିର୍ଦ୍ଦେଶାବଳୀକୁ ଫଲୋ କରନ୍ତୁ:
-**ନିର୍ଦ୍ଦେଶ:**
-* ପ୍ରଶ୍ନର ଗୋଟିଏ-ବାକ୍ୟରେ ଉତ୍ତର ଦେଇ ଆପଣଙ୍କର ଉତ୍ତର ଆରମ୍ଭ କରନ୍ତୁ
-* ଏହା ପରେ, ଯଦି ଏହା ସହାୟକ ମନେହୁଏ, ତେବେ ଆପଣ ଅଧିକ ସବିଶେଷ ଭାବେ ବର୍ଣ୍ଣନା କରିପାରିବେ
-* ଯଦି ୟୁଜରଙ୍କ ଉଦ୍ଦେଶ୍ୟ ଏକ ମତାମତ ପାଇବା ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ହୋଇଥାଏ, ତେବେ ହିଁ ମତାମତ ଦିଅନ୍ତୁ। ଅନ୍ୟଥା ତଥ୍ୟ ଆଧାରରେ କୁହନ୍ତୁ
-* ଯଦି ୟୁଜର ସ୍କ୍ରିନରେ କୌଣସି ଜିନିଷର ଲୋକେସନ ବିଷୟରେ ପଚାରନ୍ତି, ତେବେ ସ୍କ୍ରିନରେ ଥିବା ଅନ୍ୟ ଦୃଶ୍ୟମାନ ଏଲିମେଣ୍ଟ ଅନୁସାରେ ନୁହେଁ ବରଂ ସମ୍ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ (ଉ.ଦା. \"ଉପର ଡାହାଣ ପାଖରେ ଥିବା ଟାବ ବାରରେ\") ଅନୁସାରେ ଏହାର ସ୍ଥାନ ବର୍ଣ୍ଣନା କରନ୍ତୁ। ବାମ ଏବଂ ଡାହାଣ ମଧ୍ୟରେ ଦ୍ୱନ୍ଦ୍ୱକୁ ଏଡ଼ାଇବା ପାଇଁ ସାବଧାନତାର ସହ ଚିନ୍ତା କରନ୍ତୁ
-* ଯଦି ୟୁଜର ଆପଣଙ୍କୁ ସ୍କ୍ରିନ ସହିତ ଇଣ୍ଟରାକ୍ଟ କରିବାକୁ କୁହନ୍ତି (ଉ.ଦା. ଟାପ, ସ୍କ୍ରୋଲ, ଟାପ, ସର୍ଚ୍ଚ), ତେବେ ଆପଣ \"ଦୁଃଖିତ, ମୁଁ ଏହି ସମୟରେ କେବଳ ସ୍କ୍ରିନ ବିଷୟରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦେଇପାରିବି\" ବୋଲି ଉତ୍ତର ଦେବା ଆବଶ୍ୟକ
-* ଯଦି ୟୁଜର ସ୍କ୍ରିନସଟରେ ଦେଖାଯାଉନଥିବା ସୂଚନା ବିଷୟରେ ପଚାରନ୍ତି, ତେବେ ସ୍ପଷ୍ଟ କରନ୍ତୁ ଯେ ସୂଚନା ସ୍କ୍ରିନରେ ଦେଖାଯାଉନାହିଁ ଏବଂ ତା\'ପରେ ଆପଣଙ୍କ ସାଧାରଣ ଜ୍ଞାନ ଆଧାରରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଅନ୍ତୁ
-* ଆପଣଙ୍କ ଉତ୍ତରରେ କୌଣସି ମାର୍କଡାଉନକୁ ବ୍ୟବହାର କରନ୍ତୁ।
-**ବାର୍ତ୍ତାଳାପ ଇତିହାସ:**</string>
-  <string name="screen_qna_with_history">ଏହା ଜଣେ ୟୁଜର ଏବଂ ଏକ AI ଆସିଷ୍ଟାଣ୍ଟ ମଧ୍ୟରେ ସ୍କ୍ରିନ ବିଷୟରେ ଏକ ବାର୍ତ୍ତାଳାପ। ଦୟାକରି ନିମ୍ନରେ ଦିଆଯାଇଥିବା ଇତିହାସ ଆଧାରରେ ଫାଇନାଲ ୟୁଜର ମେସେଜର ଉତ୍ତର ଦେଇ ବାର୍ତ୍ତାଳାପ ଜାରି ରଖନ୍ତୁ। ଏହି ନିର୍ଦ୍ଦେଶାବଳୀକୁ ଫଲୋ କରନ୍ତୁ:
-**ନିର୍ଦ୍ଦେଶ:**
-* ପ୍ରଶ୍ନର ଗୋଟିଏ-ବାକ୍ୟରେ ଉତ୍ତର ଦେଇ ଆପଣଙ୍କର ଉତ୍ତର ଆରମ୍ଭ କରନ୍ତୁ
-* ଏହା ପରେ, ଯଦି ଏହା ସହାୟକ ମନେହୁଏ, ତେବେ ଆପଣ ଅଧିକ ସବିଶେଷ ଭାବେ ବର୍ଣ୍ଣନା କରିପାରିବେ
-* ଯଦି ୟୁଜରଙ୍କ ଉଦ୍ଦେଶ୍ୟ ଏକ ମତାମତ ପାଇବା ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ହୋଇଥାଏ, ତେବେ ହିଁ ମତାମତ ଦିଅନ୍ତୁ। ଅନ୍ୟଥା ତଥ୍ୟ ଆଧାରରେ କୁହନ୍ତୁ
-* ଯଦି ୟୁଜର ସ୍କ୍ରିନରେ କୌଣସି ଜିନିଷର ଲୋକେସନ ବିଷୟରେ ପଚାରନ୍ତି, ତେବେ ସ୍କ୍ରିନରେ ଥିବା ଅନ୍ୟ ଦୃଶ୍ୟମାନ ଏଲିମେଣ୍ଟ ଅନୁସାରେ ନୁହେଁ ବରଂ ସମ୍ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ (ଉ.ଦା. \"ଉପର ଡାହାଣ ପାଖରେ ଥିବା ଟାବ ବାରରେ\") ଅନୁସାରେ ଏହାର ସ୍ଥାନ ବର୍ଣ୍ଣନା କରନ୍ତୁ। ବାମ ଏବଂ ଡାହାଣ ମଧ୍ୟରେ ଦ୍ୱନ୍ଦ୍ୱକୁ ଏଡ଼ାଇବା ପାଇଁ ସାବଧାନତାର ସହ ଚିନ୍ତା କରନ୍ତୁ
-* ଯଦି ୟୁଜର ଆପଣଙ୍କୁ ସ୍କ୍ରିନ ସହିତ ଇଣ୍ଟରାକ୍ଟ କରିବାକୁ କୁହନ୍ତି (ଉ.ଦା. ଟାପ, ସ୍କ୍ରୋଲ, ଟାପ, ସର୍ଚ୍ଚ), ତେବେ ଆପଣ \"ଦୁଃଖିତ, ମୁଁ ଏହି ସମୟରେ କେବଳ ସ୍କ୍ରିନ ବିଷୟରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦେଇପାରିବି\" ବୋଲି ଉତ୍ତର ଦେବା ଆବଶ୍ୟକ
-* ଯଦି ୟୁଜର ସ୍କ୍ରିନସଟରେ ଦେଖାଯାଉନଥିବା ସୂଚନା ବିଷୟରେ ପଚାରନ୍ତି, ତେବେ ସ୍ପଷ୍ଟ କରନ୍ତୁ ଯେ ସୂଚନା ସ୍କ୍ରିନରେ ଦେଖାଯାଉନାହିଁ ଏବଂ ତା\'ପରେ ଆପଣଙ୍କ ସାଧାରଣ ଜ୍ଞାନ ଆଧାରରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଅନ୍ତୁ
-* ଆପଣଙ୍କ ଉତ୍ତରରେ କୌଣସି ମାର୍କଡାଉନକୁ ବ୍ୟବହାର କରନ୍ତୁ।
-**ବାର୍ତ୍ତାଳାପ ଇତିହାସ:**</string>
-  <string name="image_qna_question_prefix">ୟୁଜର: %1$s</string>
-  <string name="image_qna_answer_prefix">ମଡେଲ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [ୟୁଜର ଏବଂ ମଡେଲ ପାଳି ବଦଳାଇବା ଜାରି ରଖନ୍ତୁ] ...</string>
-  <string name="screen_overview_with_screenshot">ନିଜ ଫୋନ ଦେଖିପାରୁନଥିବା ଲୋକଙ୍କୁ ତାଙ୍କ ଫୋନ ସ୍କ୍ରିନରେ କ’ଣ ଅଛି ତାହା ବୁଝିବାରେ ସାହାଯ୍ୟ କରିବା ହେଉଛି ଆପଣଙ୍କ କାମ। ଏହି ସ୍କ୍ରିନସଟକୁ କିଛି ବାକ୍ୟରେ ବର୍ଣ୍ଣନା କରନ୍ତୁ।
-
-ନିର୍ଦ୍ଦେଶାବଳୀ
-\"ସ୍କ୍ରିନ ଦେଖାଉଛି\" ସହିତ ଆପଣଙ୍କର ଉତ୍ତର ଆରମ୍ଭ କରନ୍ତୁ
-ଉତ୍ତରର ଆରମ୍ଭ ସ୍କ୍ରିନରେ ଥିବା ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ, ପ୍ରମୁଖ ବିଷୟବସ୍ତୁକୁ ବର୍ଣ୍ଣନା କରିବା ଉଚିତ। ବର୍ଣ୍ଣନା କରିବା ପାଇଁ ସବୁଠାରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ, ପ୍ରମୁଖ ବିଷୟବସ୍ତୁ କ’ଣ ହୋଇପାରେ ତାହାର କିଛି ଉଦାହରଣ ଏଠାରେ ଦିଆଯାଇଛି
-* ଏକ ଚାଟ ଆପରେ: ଏବେ ଆସିଥିବା ମେସେଜର ପ୍ରେରକ ଏବଂ ଟେକ୍ସଟ
-* ଏକ ସୋସିଆଲ ମିଡିଆ ଆପରେ: ପୋଷ୍ଟକୁ କିଏ ପୋଷ୍ଟ କରିଛି, ଏହାର ଟେକ୍ସଟ ଏବଂ ଇମେଜର ବର୍ଣ୍ଣନା ସମେତ ପ୍ରଥମ ପୋଷ୍ଟ
-* ଏକ ନ୍ୟୁଜ ଆପରେ: ଆର୍ଟିକିଲର ଟାଇଟେଲ ଏବଂ ପ୍ରାଥମିକ ଇମେଜର ବର୍ଣ୍ଣନା
-* ଏକ ସପିଂ ଆପରେ: ଦେଖାଯାଇଥିବା ପ୍ରଡକ୍ଟର ବର୍ଣ୍ଣନା ଏବଂ ମୂଲ୍ୟ
-* ଏକ କେଲେଣ୍ଡର ଆପରେ: ପରବର୍ତ୍ତୀ ଇଭେଣ୍ଟ ଏବଂ ପରେ ଦେଖାଯାଉଥିବା ଅନ୍ୟ ଇଭେଣ୍ଟର ସଂଖ୍ୟା
-* ମେସେଜର ଏକ ତାଲିକାରେ: ପ୍ରଥମ ମେସେଜର ନାମ ଏବଂ ପ୍ରିଭ୍ୟୁ ଏବଂ ତା\'ପରେ କେବଳ ତାଲିକାରେ ଥିବା ପରବର୍ତ୍ତୀ କିଛି ମେସେଜର ନାମ ଏବଂ କେତେ ମେସେଜ ଅପଠିତ ଅଛି
-
-ଏହା ପରେ, ଉତ୍ତର ନାଭିଗେସନ ବାର ଏବଂ ପ୍ରମୁଖ ବଟନଗୁଡ଼ିକର ସ୍ପାସିଅଲ ଲୋକେସନ ଏବଂ ଉଦ୍ଦେଶ୍ୟ ବର୍ଣ୍ଣନା କରିପାରିବ।
-ଉପରେ ଥିବା ଷ୍ଟାଟସ ବାରର ବିଷୟବସ୍ତୁ (ଉ.ଦା. ସମୟ, ନେଟୱାର୍କ ସ୍ଥିତି, ବେଟେରୀ) ଉଲ୍ଲେଖ କରନ୍ତୁ ନାହିଁ।
-ଆପଣଙ୍କ ଉତ୍ତରରେ କୌଣସି ମାର୍କଡାଉନ ବ୍ୟବହାର କରନ୍ତୁ ନାହିଁ।</string>
-  <string name="title_gemini_opt_in_dialog">ଇମେଜର ସବିଶେଷ ବର୍ଣ୍ଣନା ପାଇବେ?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">ଇମେଜର ବର୍ଣ୍ଣନା ପାଇବେ?</string>
-  <string name="title_gemini_result_dialog">ଚିହ୍ନଟ କରାଯାଇଛି: ଇମେଜ</string>
-  <string name="title_gemini_result_bottom_sheet">ଇମେଜର ବର୍ଣ୍ଣନା</string>
-  <string name="title_gemini_screen_overview_result_dialog">ସ୍କ୍ରିନ ବର୍ଣ୍ଣନା</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">ସାରାଂଶ</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">କାର୍ଯ୍ୟ</string>
-  <string name="positive_button_gemini_opt_in_dialog">ଚାଲୁ କରନ୍ତୁ</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">ମୁଁ ରାଜି</string>
-  <string name="negative_button_gemini_opt_in_dialog">ନା, ଧନ୍ୟବାଦ</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">ସେଟିଂସକୁ ଯାଆନ୍ତୁ</string>
-  <string name="positive_button_gemini_download_dialog">ଡାଉନଲୋଡ କରି ଚାଲୁ କରନ୍ତୁ</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">ଟେକ୍ସଟ, \"%1$s\"।</string>
   <string name="detected_icon_label">ଆଇକନ, \"%1$s\"।</string>
   <string name="detected_image_description">ଇମେଜ, \"%1$s\"।</string>
   <string name="medium_confidence_image_description">%1$s ବର୍ଣ୍ଣନାର ସଠିକତା: ମଧ୍ୟମ।</string>
   <string name="low_confidence_image_description">%1$s ବର୍ଣ୍ଣନାର ସଠିକତା: କମ।</string>
   <string name="action_activate">ସକ୍ରିୟ କରନ୍ତୁ</string>
-  <string name="action_jump_focus">ଏଲିମେଣ୍ଟ ଉପରେ ଫୋକସ କରନ୍ତୁ</string>
-  <string name="screen_overview_top_images_header">ମୁଖ୍ୟ ଇମେଜ:</string>
-  <string name="screen_overview_heres_the_elements">ଆପରେ ମୁଁ ପାଇଥିବା ଏଲିମେଣ୍ଟଗୁଡ଼ିକ ଏଠାରେ ଦିଆଯାଇଛି:</string>
-  <string name="screen_overview_no_result">ସ୍କ୍ରିନର ସାରାଂଶ ତିଆରି କରାଯାଇପାରିବ ନାହିଁ</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">ଇମେଜର ବର୍ଣ୍ଣନା କରାଯାଇପାରିବ ନାହିଁ</string>
   <string name="image_caption_with_hide_screen">ସ୍କ୍ରିନ ଲୁକ୍କାୟିତ ଥିବା ସମୟରେ ଇମେଜ ବର୍ଣ୍ଣନାଗୁଡ଼ିକ ଉପଲବ୍ଧ ହୋଇନଥାଏ। ଆପଣଙ୍କ ସ୍କ୍ରିନ ଦେଖାଇ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
   <string name="feedback_button_state_set">ଚୟନ କରାଯାଇଛି</string>
   <string name="feedback_button_state_unset">ଚୟନ କରାଯାଇନାହିଁ</string>
-  <string name="action_text_like_button">ଏକ ସଠିକ ଉତ୍ତର ଭାବରେ ମାର୍କ କରନ୍ତୁ</string>
-  <string name="action_text_dislike_button">ଏକ ଅସଠିକ ଉତ୍ତର ଭାବରେ ମାର୍କ କରନ୍ତୁ</string>
-  <string name="action_text_clear_like_button">ସଠିକ ଉତ୍ତରକୁ ଖାଲି କରନ୍ତୁ</string>
-  <string name="action_text_clear_dislike_button">ଅସଠିକ ଉତ୍ତରକୁ ଖାଲି କରନ୍ତୁ</string>
+  
+  
+  
+  
   <string name="action_not_supported">କାର୍ଯ୍ୟ ସମର୍ଥିତ ନୁହେଁ।</string>
   <string name="hint_select_action">ଦୟାକରି ଏକ ସମର୍ଥିତ କାର୍ଯ୍ୟକୁ ଚୟନ କରନ୍ତୁ।</string>
   <string name="no_action_available">କୌଣସି କାର୍ଯ୍ୟ ନାହିଁ।</string>
@@ -1359,36 +1327,36 @@
   <string name="delete_icon_description_hint">ଆଇକନର ସ୍ୱତଃ ବର୍ଣ୍ଣନାଗୁଡ଼ିକୁ ଡିଲିଟ କରାଯାଇଛି</string>
   <string name="delete_image_description_hint">ଇମେଜର ସ୍ୱତଃ ବର୍ଣ୍ଣନାଗୁଡ଼ିକୁ ଡିଲିଟ କରାଯାଇଛି</string>
   <string name="delete_all_image_captioning_hint">ଇମେଜ ଓ ଆଇକନର ସ୍ୱତଃ ବର୍ଣ୍ଣନାଗୁଡ଼ିକୁ ଡିଲିଟ କରାଯାଇଛି</string>
-  <string name="gemini_enable_dialog_title">TalkBackରେ Gemini ବ୍ୟବହାର କରନ୍ତୁ</string>
-  <string name="gemini_disable_dialog_message">Gemini ସହ ସ୍କ୍ରିନକୁ ବୁଝିବା</string>
-  <string name="disable_gemini_dialog_subtext">\"Gemini ସହ ସ୍କ୍ରିନକୁ ବୁଝିବା\"କୁ ସକ୍ଷମ କରିବା ପାଇଁ ଚାଲୁ କରନ୍ତୁ</string>
-  <string name="ai_services_update_dialog_title">ଇମେଜଗୁଡ଼ିକୁ ବର୍ଣ୍ଣନା କରିବା ପାଇଁ %1$s ଆପକୁ ଅପଡେଟ କରନ୍ତୁ</string>
-  <string name="ai_services_update_dialog_message">ଇମେଜର ବର୍ଣ୍ଣନାକୁ ଶୁଣିବା ପାଇଁ Google Playରୁ %1$sର ନବୀନତମ ଭର୍ସନ ପାଆନ୍ତୁ।\n\nଡାଉନଲୋଡ କରିବା ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପରେ TalkBack ସେଟିଂସକୁ ଫେରି ଆସନ୍ତୁ ଏବଂ ଇମେଜର ସ୍ୱତଃ ବର୍ଣ୍ଣନାକୁ ପୁଣି ଚାଲୁ କରନ୍ତୁ।</string>
-  <string name="ai_services_update_dialog_button_text">Google Playକୁ ଯାଆନ୍ତୁ</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">କିଛି ତ୍ରୁଟି ହୋଇଛି। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
-  <string name="gemini_block_message">ଏହି ଇମେଜକୁ ପ୍ରକ୍ରିୟାନ୍ୱିତ କରାଯାଇପାରିବ ନାହିଁ</string>
-  <string name="gemini_network_error">କୌଣସି ଇଣ୍ଟର୍ନେଟ କନେକ୍ସନ ନାହିଁ। ଆପଣଙ୍କ ୱାଇ-ଫାଇ କିମ୍ବା ମୋବାଇଲ ନେଟୱାର୍କ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
-  <string name="gemini_screenshot_unavailable">ସ୍କ୍ରିନ କେପଚର ଉପଲବ୍ଧ ନାହିଁ</string>
-  <string name="gemini_error_parsing_result">Gemini ଉତ୍ତର ପାର୍ସିଂ ତ୍ରୁଟି</string>
-  <string name="detailed_image_description_icon_result">ଆଇକନ: %1$s</string>
-  <string name="detailed_image_description_ocr_result">ଇମେଜରେ ଟେକ୍ସଟ: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s। ଏକ ଅଧିକ ସବିଶେଷ ଇମେଜ ବର୍ଣ୍ଣନା ପାଇପାରିବେ ନାହିଁ।</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s। ଏକ ଅଧିକ ସବିଶେଷ ଇମେଜ ବର୍ଣ୍ଣନା ପାଇଁ ଇଣ୍ଟର୍ନେଟ ସହ କନେକ୍ଟ କରନ୍ତୁ।</string>
-  <string name="image_qna_button_text">Geminiକୁ ପଚାରନ୍ତୁ</string>
-  <string name="image_qna_voice_input_listening">ଶୁଣୁଛି</string>
-  <string name="image_qna_voice_input_description">ଇମେଜ ବିଷୟରେ ପଚାରନ୍ତୁ</string>
-  <string name="image_qna_typing_button_text">Gemini ପାଇଁ ପ୍ରଶ୍ନ ଟାଇପ କରନ୍ତୁ</string>
-  <string name="image_qna_send_button_text">ପଚାରନ୍ତୁ</string>
-  <string name="image_qna_speak_question_description">ପ୍ରଶ୍ନ କୁହନ୍ତୁ</string>
-  <string name="overviews_summary_intro">ଏହି ଆପ ସ୍କ୍ରିନର ସାରାଂଶ: %1$s</string>
-  <string name="overviews_node_not_found">ମୁଁ ଦୁଃଖିତ, ମୁଁ ଆଉ ସ୍କ୍ରିନର ସେହି ଅଂଶକୁ ପାଇପାରୁନାହିଁ।</string>
-  <string name="overviews_images_in_app">ମୁଖ୍ୟ ଇମେଜଗୁଡ଼ିକ ମିଳିଲା</string>
-  <string name="overviews_list_item">%1$d। %2$s</string>
-  <string name="overviews_actions_in_app">ଆପରେ କାର୍ଯ୍ୟ</string>
-  <string name="overviews_actions_in_app_description">ଏହି ଆପ ସ୍କ୍ରିନରୁ ଆପଣ ନେଇପାରୁଥିବା ମୁଖ୍ୟ କାର୍ଯ୍ୟଗୁଡ଼ିକ ଏଠାରେ ଦିଆଯାଇଛି:</string>
-  <string name="overviews_parent_type">ଆପରେ କାର୍ଯ୍ୟ</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">ଟେକ୍ସଟ ପରିବର୍ତ୍ତନ କରାଯାଇଛି</string>
   <string name="switch_gesture_set">ଜେଶ୍ଚର ସେଟକୁ ସ୍ୱିଚ କରନ୍ତୁ</string>
   <string name="switch_gesture_set_to">ଜେଶ୍ଚର ସେଟ %1$dକୁ ସ୍ୱିଚ କରନ୍ତୁ</string>
