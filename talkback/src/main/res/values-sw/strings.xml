@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Badilisha kiashirio cha uangaziaji</string>
   <string name="title_pref_category_manage_gestures">Ishara</string>
   <string name="title_pref_manage_labels">Lebo maalum</string>
-  
   <string name="title_pref_category_context_menu">Badili menyu ya Talkback upendavyo</string>
   <string name="title_pref_category_selector_menu">Badilisha vidhibiti vya kusoma</string>
   <string name="title_pref_category_navigation_menu">Badilisha chaguo za kusogeza</string>
@@ -365,27 +364,12 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="title_pref_talkback_gesture_detection">Shughulikia ishara katika TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Zima kisha uwashe tena TalkBack ili kuweka mipangilio.</string>
   <string name="title_pref_auto_image_captioning">Maelezo ya kiotomatiki</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Pata maelezo ya kina ya picha ya AI unapochagua \“Fafanua picha\” kwenye menyu ya TalkBack.\n\nUnaweza pia kupata maelezo ya kiotomatiki ukiangazia picha au aikoni. Kipengele cha maelezo ya kiotomatiki hufanya kazi bila muunganisho wa intaneti.</string>
   <string name="title_pref_icon_detection">Maelezo ya aikoni yanayowekwa kiotomatiki</string>
   <string name="title_pref_image_description">Maelezo ya picha yanayowekwa kiotomatiki</string>
   <string name="title_pref_text_recognition">Maelezo ya maandishi katika picha yanayowekwa kiotomatiki</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Sikiliza maelezo marefu unapochagua \"%1$s\" kwenye menyu ya TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Picha huchakatwa katika kifaa chako na hazitumwi kamwe kwa Google.\n\nAI zalishi inafanyiwa majaribio, kwa hivyo itafanya makosa. Kwa kuendelea, unakubali %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Kwa aikoni, picha na maandishi yaliyo kwenye picha</string>
   <string name="summary_pref_auto_image_captioning_text_only">Kwa maandishi kwenye picha</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Kwa picha na maandishi kwenye picha</string>
@@ -398,18 +382,11 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Kwa aikoni zisizo na lebo pekee</string>
   <string name="summary_pref_auto_icon_detection_disabled">Kimezimwa</string>
   <string name="title_pref_enable_auto_image_caption">Picha zote</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Picha zisizo na lebo pekee</string>
   <string name="title_pref_disable_auto_image_caption">Usifafanue picha</string>
   <string name="title_pref_enable_auto_icon_detection">Aikoni zote</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Aikoni zisizo na lebo pekee</string>
   <string name="title_pref_disable_auto_icon_detection">Usifafanue aikoni</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Skrini imefichwa</string>
   <string name="screen_brightness_restored">Inaonyesha skrini</string>
   <string name="screen_dimming_exit_instruction_line1">Huduma ya zana za ufikivu ya TalkBack imeficha skrini</string>
@@ -620,7 +597,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="summary_support_change_a11y_volume">Ongeza au upunguze kiwango cha ufikivu</string>
   <string name="summary_support_change_touch_explore_latency">Ongeza au upunguze muda wa kusubiri kabla ya kutekeleza</string>
   <string name="summary_support_change_touch_focus_latency">Ongeza au upunguze muda wa kusubiri kabla ya kutekeleza</string>
-  
   <string name="summary_screen_overview_no_actions">Sikia muhtasari wa maudhui yaliyo kwenye skrini</string>
   <string name="summary_image_caption">Tamka maandishi na aikoni zilizo ndani ya picha iliyochaguliwa</string>
   <string name="summary_summarize_view">Tamka muhtasari wa mwonekano</string>
@@ -961,8 +937,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="update_welcome_text_content_with_link">Pata maelezo kuhusu jinsi ya kutumia skrini yako ya nukta nundu ukitumia TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Sasisho hili la TalkBack linakuwezesha utumie kipengele cha Kufafanua maudhui yaliyo kwenye skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya TalkBack iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya TalkBack &gt; Vipengele vipya kwenye TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Sasisho hili la TalkBack linakuwezesha utumie kipengele cha Kufafanua maudhui yaliyo kwenye skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya TalkBack iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya TalkBack kisha Vipengele vipya kwenye TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Njia ya mkato ya kuandika kwa kutamka</string>
   <string name="shortcut_for_dictation_content">Sasa unaweza kugusa mara mbili ukitumia vidole viwili ili uanze au uache kuandika kwa kutamka unapotumia Gboard.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="watch_remote_intent_success_confirmation_text">Imefunguliwa kwenye simu yako</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kagua muunganisho</string>
   <string name="watch_remote_intent_error_confirmation_text">Tafadhali angalia iwapo simu imeunganishwa.</string>
-  
-  
   <string name="title_pref_thick_border">Mipaka minene</string>
   <string name="title_pref_category_border_color">Rangi</string>
   <string name="title_pref_default_color">Chaguomsingi</string>
@@ -1242,44 +1214,17 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="title_decrease_touch_focus_latency">Punguza muda wa kusubiri kabla ya kutekeleza</string>
   <string name="detected_result">Imetambuliwa: %1$s</string>
   <string name="title_image_caption">Toa maelezo kuhusu picha</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Nenda kwenye Mipangilio</string>
-  
-  
   <string name="detected_recognized_text">Maandishi, \"%1$s\".</string>
   <string name="detected_icon_label">Aikoni, \"%1$s\".</string>
   <string name="detected_image_description">Picha, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Usahihi wa maelezo: wastani.</string>
   <string name="low_confidence_image_description">%1$s Usahihi wa maelezo: chini.</string>
   <string name="action_activate">Washa</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Imeshindwa kufafanua picha</string>
   <string name="image_caption_with_hide_screen">Maelezo yaliyo kwenye picha hayapatikani wakati umeficha skrini. Onyesha skrini yako kisha ujaribu tena.</string>
   <string name="feedback_button_state_set">imechaguliwa</string>
   <string name="feedback_button_state_unset">haijachaguliwa</string>
-  
-  
-  
-  
   <string name="action_not_supported">Kitendo hakitumiki.</string>
   <string name="hint_select_action">Tafadhali chagua kitendo kinachotumika.</string>
   <string name="no_action_available">Hamna vitendo.</string>
@@ -1328,36 +1273,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="delete_icon_description_hint">Imefuta maelezo ya kiotomatiki kuhusu aikoni</string>
   <string name="delete_image_description_hint">Imefuta maelezo ya kiotomatiki kuhusu picha</string>
   <string name="delete_all_image_captioning_hint">Imefuta maelezo ya kiotomatiki kuhusu picha na aikoni</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Maandishi yamebadilishwa</string>
   <string name="switch_gesture_set">Badilisha Kikundi cha Ishara</string>
   <string name="switch_gesture_set_to">Badilisha utumia kikundi %1$d cha ishara</string>
