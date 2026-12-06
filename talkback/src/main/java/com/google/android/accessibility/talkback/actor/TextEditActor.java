@@ -26,7 +26,6 @@ import static com.google.android.accessibility.talkback.utils.ClipboardUtils.cop
 import static com.google.android.accessibility.utils.output.FeedbackItem.FLAG_FORCE_FEEDBACK_ALL;
 import static com.google.android.accessibility.utils.output.FeedbackItem.FLAG_NO_HISTORY;
 import static com.google.android.accessibility.utils.output.SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH;
-import static java.lang.Math.abs;
 import static java.lang.Math.max;
 
 import android.accessibilityservice.AccessibilityService;
@@ -520,20 +519,15 @@ public class TextEditActor implements VoiceDictationDelegate {
         PerformActionUtils.performAction(node, AccessibilityNodeInfoCompat.ACTION_CUT, eventId);
     turnOffSelectionMode(node, eventId, /* clearSelection= */ false);
     editTextActionHistory.afterCut();
-    boolean textCleared =
-        abs(node.getTextSelectionEnd() - node.getTextSelectionStart())
-                - (TextUtils.isEmpty(node.getText()) ? 0 : node.getText().length())
-            == 0;
     CharSequence cutText = CompositorUtils.refineInputText(service, cutData);
     CharSequence cutFeedback =
         SpannableUtils.getSpannedFormattedString(
             service.getString(R.string.template_text_cut), cutText);
+    // HAROLD (D-28): no "Cleared text" appendage when the cut empties the field —
+    // Harold does not say "Cleared text" (James's ruling). The cut feedback stands
+    // alone.
     CharSequence textToSpeak =
-        !TextUtils.isEmpty(cutText)
-            ? textCleared
-                ? joinCharSequences(cutFeedback, service.getString(R.string.value_text_cleared))
-                : cutFeedback
-            : service.getString(R.string.cannot_cut_feedback);
+        !TextUtils.isEmpty(cutText) ? cutFeedback : service.getString(R.string.cannot_cut_feedback);
     pipeline.returnFeedback(eventId, Feedback.speech(textToSpeak, SPEAK_OPTIONS));
     return result;
   }
