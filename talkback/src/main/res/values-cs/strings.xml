@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Indikátor výběru</string>
   <string name="title_pref_category_manage_gestures">Gesta</string>
   <string name="title_pref_manage_labels">Vlastní štítky</string>
-  <string name="title_pref_manage_customize_menus">Upravit nabídky</string>
+  
   <string name="title_pref_category_context_menu">Upravit nabídku čtečky Backtalk</string>
   <string name="title_pref_category_selector_menu">Upravit ovládání čtení</string>
   <string name="title_pref_category_navigation_menu">Upravit možnosti navigace</string>
@@ -365,27 +365,27 @@ Při nastavení prodlevy kratší než 0,3 sekundy se aktivace dvojitým klepnu
   <string name="title_pref_talkback_gesture_detection">Zpracování gest v aplikaci Backtalk</string>
   <string name="toast_pref_talkback_gesture_detection">Pokud toto nastavení chcete aktivovat, vypněte a pak zapněte Backtalk.</string>
   <string name="title_pref_auto_image_captioning">Automatické popisy</string>
-  <string name="title_pref_gemini_settings">Nastavení Gemini</string>
-  <string name="title_pref_gemini_enabled">Hlasové příkazy Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Když v nabídce Backtalk vyberete možnost Popsat obrázek, získáte podrobné popisy obrázků od AI.\n\nAutomatické popisy můžete také získat, když vyberete obrázek nebo ikonu. Automatické popisy fungují bez připojení k internetu.</string>
   <string name="title_pref_icon_detection">Automatické popisy ikon</string>
   <string name="title_pref_image_description">Automatické popisy obrázků</string>
   <string name="title_pref_text_recognition">Automatické popisy textu v obrázcích</string>
-  <string name="dialog_title_turn_on_image_description">Zapněte popisy obrázků v Nastavení</string>
-  <string name="dialog_message_turn_on_image_description">Po zapnutí automatických nebo detailních popisů obrázků to můžete zkusit znovu</string>
-  <string name="title_pref_detailed_image_description">Podrobné popisy obrázků</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Při výběru možnosti %1$s v nabídce Backtalk přehrát delší popis</string>
-  <string name="dialog_message_on_device_ai_description">Když v podporovaných aplikacích vyberete obrázek, uslyšíte krátký popis.\n\nObrázky se zpracovávají v zařízení a nikdy se neodesílají do Googlu. \n\nGenerativní umělá inteligence je experimentální, takže bude dělat chyby. Pokračováním vyjadřujete souhlas se <a href="https://policies.google.com/terms/generative-ai">smluvními podmínkami společnosti Google</a>.</string>
-  <string name="enable_gemini">Zapnout</string>
-  <string name="powered_by_gemini">Využívá generativní umělou inteligenci</string>
-  <string name="detailed_image_description_ongoing_hint">Získávání popisu</string>
-  <string name="detailed_image_description_result_prefix">Zjišteno: Obrázek. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Automatické popisy obrázků vyžadují stažení</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Obrázky se zpracovávají v zařízení a nikdy se neodesílají do Googlu.\n\nGenerativní umělá inteligence je experimentální, takže bude dělat chyby. Pokračováním vyjadřujete souhlas s dokumentem %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Smluvní podmínky společnosti Google</string>
-  <string name="message_aifeature_downloading">Stahování AI modelu. Může to chvíli trvat. Po dokončení dostanete oznámení.</string>
-  <string name="message_aifeature_downloading_with_progress">Stahování stále probíhá. Staženo %1$d z %2$d MB.</string>
-  <string name="message_aifeature_download_complete">AI model byl stažen. Backtalk teď dokáže generovat popisky k obrázkům.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Ikony, obrázky a text na obrázcích</string>
   <string name="summary_pref_auto_image_captioning_text_only">Text na obrázcích</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Obrázky a text na nich</string>
@@ -398,18 +398,18 @@ Při nastavení prodlevy kratší než 0,3 sekundy se aktivace dvojitým klepnu
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Zapnuto pouze pro ikony bez štítků</string>
   <string name="summary_pref_auto_icon_detection_disabled">Vypnuto</string>
   <string name="title_pref_enable_auto_image_caption">Všechny obrázky</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Všechny obrázky\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Výrazně zvyšuje využití baterie</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Pouze obrázky bez štítků</string>
   <string name="title_pref_disable_auto_image_caption">Obrázky nepopisovat</string>
   <string name="title_pref_enable_auto_icon_detection">Všechny ikony</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Pouze ikony bez štítků</string>
   <string name="title_pref_disable_auto_icon_detection">Ikony nepopisovat</string>
-  <string name="dialog_message_on_device_ai_model_download">Když v podporovaných aplikacích vyberete obrázek, uslyšíte krátký popis.\n\nObrázky se zpracovávají v zařízení a nikdy se neodesílají do Googlu.\n\nGenerativní umělá inteligence je experimentální, takže bude dělat chyby. Pokračováním vyjadřujete souhlas s dokumentem %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Zapnuto</string>
-  <string name="title_pref_disable_gemini_support">Vypnuto</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini je aktivní</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini není aktivní</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Obrazovka byla skryta</string>
   <string name="screen_brightness_restored">Obrazovka se zobrazuje</string>
   <string name="screen_dimming_exit_instruction_line1">Služba usnadnění Backtalk skryla obrazovku</string>
@@ -620,7 +620,7 @@ Při nastavení prodlevy kratší než 0,3 sekundy se aktivace dvojitým klepnu
   <string name="summary_support_change_a11y_volume">Zvýšit nebo snížit hlasitost zvuků pro usnadnění přístupu</string>
   <string name="summary_support_change_touch_explore_latency">Prodloužení nebo zkrácení prodlevy po označení při psaní</string>
   <string name="summary_support_change_touch_focus_latency">Zvýšit nebo snížit prodlevu po označení</string>
-  <string name="summary_screen_overview">Shrnout obrazovku s tlačítky akcí</string>
+  
   <string name="summary_screen_overview_no_actions">Poslechněte si souhrn obsahu na obrazovce</string>
   <string name="summary_image_caption">Číst text a ikony ve vybraném obrázku</string>
   <string name="summary_summarize_view">Hlasově shrnout zobrazení</string>
@@ -961,8 +961,8 @@ Při nastavení prodlevy kratší než 0,3 sekundy se aktivace dvojitým klepnu
   <string name="update_welcome_text_content_with_link">Přečtěte si, jak s funkcí Backtalk používat hmatový displej.</string>
   <string name="update_welcome_talkback_16.1">Tato aktualizace aplikace Backtalk přináší podporu funkce Popis obrazovky ve více jazycích a další vylepšení kvality, která usnadňují používání.\n\nVíce se o těchto změnách dozvíte na několika dalších obrazovkách.\n\nTyto informace si můžete kdykoli později přečíst v nastavení aplikace Backtalk &gt; Nové funkce aplikace Backtalk.</string>
   <string name="update_welcome_talkback_16.1_tts">Tato aktualizace aplikace Backtalk přináší podporu funkce Popis obrazovky ve více jazycích a další vylepšení kvality, která usnadňují používání.\n\nVíce se o těchto změnách dozvíte na několika dalších obrazovkách.\n\nTyto informace si můžete kdykoli přečíst v nastavení aplikace Backtalk v sekci Nové funkce aplikace Backtalk.</string>
-  <string name="describe_screen_and_qna_title">Podpora funkcí Popis obrazovky a Zeptat se Gemini v dalších jazycích</string>
-  <string name="describe_screen_and_qna_content">Funkce Popis obrazovky a Zeptat se Gemini jsou teď k dispozici v dalších jazycích. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Další informace najdete v centru nápovědy&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Zkratka pro hlasové zadávání</string>
   <string name="shortcut_for_dictation_content">Při používání Gboardu teď můžete dvojitým klepnutím dvěma prsty spustit nebo zastavit hlasové zadávání.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Při nastavení prodlevy kratší než 0,3 sekundy se aktivace dvojitým klepnu
   <string name="watch_remote_intent_success_confirmation_text">Otevřeno v telefonu</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Zkontrolujte připojení</string>
   <string name="watch_remote_intent_error_confirmation_text">Zkontrolujte, zda je telefon připojen.</string>
-  <string name="image_qna_voice_input_empty">Nebyla rozpoznána žádná řeč.</string>
-  <string name="image_qna_answer_unavailable">Není k dispozici žádná odpověď.</string>
+  
+  
   <string name="title_pref_thick_border">Tlusté ohraničení</string>
   <string name="title_pref_category_border_color">Barva</string>
   <string name="title_pref_default_color">Výchozí</string>
@@ -1242,76 +1242,44 @@ Při nastavení prodlevy kratší než 0,3 sekundy se aktivace dvojitým klepnu
   <string name="title_decrease_touch_focus_latency">Snížit prodlevu po označení</string>
   <string name="detected_result">Zjištěno: %1$s</string>
   <string name="title_image_caption">Popsat obrázek</string>
-  <string name="image_caption_with_gemini_prefix">Popiš tenhle obrázek. V odpovědi nepoužívej žádné značky.</string>
-  <string name="image_qna_with_history">Tohle je rozhovor mezi uživatelem a AI asistentem ohledně obrázku. Pokračuj v konverzaci na základě historie uvedené níže a odpověz na poslední zprávu od uživatele. Postupuj podle následujících instrukcí:
-**Instrukce:**
-* Nejdřív jednou větou odpověz na otázku.
-* Pak můžeš odpověď rozvést o další podrobnosti, pokud ti to bude připadat užitečné.
-* Názory vyjadřuj, jen pokud o to uživatel požádal. Jinak se drž faktů.
-* Pokud se uživatel ptá na umístění něčeho na obrazovce, popiš polohu dané položky vzhledem k celé obrazovce (např. „na liště se záložkami blízko horního okraje, vpravo“), ne vzhledem k jiným viditelným prvkům na obrazovce. Odpověď si dobře rozmysli, ať nepopleteš levou a pravou stranu.
-* Pokud uživatel žádá o interakci s obrazovkou (např. klepnutí, posunutí, vyhledání), musíš odpovědět: „Omlouvám se, zatím dokážu jen odpovídat na otázky ohledně obrazovky“.
-* Pokud se uživatel zeptá na informace, které na snímku obrazovky nejsou vidět, uveď, že dané informace na obrazovce nejsou, a pak na otázku odpověz na základě svých obecných znalostí.
-* V odpovědi nepoužívej žádné formátování, například Markdown.
-**Historie konverzace:**</string>
-  <string name="screen_qna_with_history">Tohle je rozhovor mezi uživatelem a AI asistentem ohledně obrazovky. Pokračuj v konverzaci na základě historie uvedené níže a odpověz na poslední zprávu od uživatele. Postupuj podle následujících instrukcí:
-**Instrukce:**
-* Nejdřív jednou větou odpověz na otázku.
-* Pak můžeš odpověď rozvést o další podrobnosti, pokud ti to bude připadat užitečné.
-* Názory vyjadřuj, jen pokud o to uživatel požádal. Jinak se drž faktů.
-* Pokud se uživatel ptá na umístění něčeho na obrazovce, popiš polohu dané položky vzhledem k celé obrazovce (např. „na liště se záložkami blízko horního okraje, vpravo“), ne vzhledem k jiným viditelným prvkům na obrazovce. Odpověď si dobře rozmysli, ať nepopleteš levou a pravou stranu.
-* Pokud uživatel žádá o interakci s obrazovkou (např. klepnutí, posunutí, vyhledání), musíš odpovědět: „Omlouvám se, zatím dokážu jen odpovídat na otázky ohledně obrazovky“.
-* Pokud se uživatel zeptá na informace, které na snímku obrazovky nejsou vidět, uveď, že dané informace na obrazovce nejsou, a pak na otázku odpověz na základě svých obecných znalostí.
-* V odpovědi nepoužívej žádné formátování, například Markdown.
-**Historie konverzace:**</string>
-  <string name="image_qna_question_prefix">UŽIVATEL: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Pokračuj ve střídání zpráv od uživatele a modelu] …</string>
-  <string name="screen_overview_with_screenshot">Máš za úkol popsat někomu, kdo nevidí na telefon, co má na obrazovce telefonu. Několika větami popiš tenhle snímek obrazovky.
-
-Pokyny
-Odpověď uveď frází „Na obrazovce je vidět“.
-Začni popisem nejdůležitějšího a nejvýraznějšího obsahu na obrazovce. Tady je několik příkladů, co by takovým nejdůležitějším a nejvýraznějším obsahem mohlo být
-* V chatovací aplikaci: odesílatel a text poslední zprávy
-* V aplikaci sociálních médií: první příspěvek včetně autora, textu a popisu obrázku
-* Ve zpravodajské aplikaci: název článku a popis hlavního obrázku
-* V nákupní aplikaci: popis zobrazeného produktu a cena
-* V kalendářové aplikaci: nejbližší událost a počet dalších zobrazených událostí po ní
-* V seznamu zpráv: název a náhled první zprávy a pak jen názvy dalších zpráv v seznamu a počet nepřečtených zpráv
-
-Pak v odpovědi popiš prostorové umístění a účel navigačních panelů a výrazných tlačítek.
-Obsah stavového řádku u horního okraje (např. čas, stav sítě a baterie) neuváděj.
-V odpovědi nepoužívej žádné formátování, například Markdown.</string>
-  <string name="title_gemini_opt_in_dialog">Zobrazovat podrobné popisy obrázků?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Zobrazovat popisy obrázků?</string>
-  <string name="title_gemini_result_dialog">Zjišteno: Obrázek</string>
-  <string name="title_gemini_result_bottom_sheet">Popis obrázku</string>
-  <string name="title_gemini_screen_overview_result_dialog">Popis obrazovky</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Souhrn</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Akce</string>
-  <string name="positive_button_gemini_opt_in_dialog">Zapnout</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Souhlasím</string>
-  <string name="negative_button_gemini_opt_in_dialog">Ne, díky</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Přejít do Nastavení</string>
-  <string name="positive_button_gemini_download_dialog">Stáhnout a zapnout</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Text, „%1$s“.</string>
   <string name="detected_icon_label">Ikona, „%1$s“.</string>
   <string name="detected_image_description">Obrázek, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Přesnost popisu: střední.</string>
   <string name="low_confidence_image_description">%1$s Přesnost popisu: nízká.</string>
   <string name="action_activate">Aktivovat</string>
-  <string name="action_jump_focus">Přejít s výběrem na prvek</string>
-  <string name="screen_overview_top_images_header">Hlavní obrázky:</string>
-  <string name="screen_overview_heres_the_elements">Tady jsou objevené prvky aplikace:</string>
-  <string name="screen_overview_no_result">Obrazovku nelze shrnout</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Obrázek nelze popsat</string>
   <string name="image_caption_with_hide_screen">Když je obrazovka skrytá, nejsou popisy obrázků dispozici. Zobrazte obrazovku a zkuste to znovu.</string>
   <string name="feedback_button_state_set">vybráno</string>
   <string name="feedback_button_state_unset">nevybráno</string>
-  <string name="action_text_like_button">Označit jako dobrou odpověď</string>
-  <string name="action_text_dislike_button">Označit jako špatnou odpověď</string>
-  <string name="action_text_clear_like_button">Vymazat dobrou odpověď</string>
-  <string name="action_text_clear_dislike_button">Vymazat špatnou odpověď</string>
+  
+  
+  
+  
   <string name="action_not_supported">Akce není podporována.</string>
   <string name="hint_select_action">Vyberte podporovanou akci.</string>
   <string name="no_action_available">Žádné akce.</string>
@@ -1360,36 +1328,36 @@ V odpovědi nepoužívej žádné formátování, například Markdown.</string
   <string name="delete_icon_description_hint">Automatické popisy ikon byly smazány</string>
   <string name="delete_image_description_hint">Automatické popisy obrázků byly smazány</string>
   <string name="delete_all_image_captioning_hint">Automatické popisy obrázků a ikon byly smazány</string>
-  <string name="gemini_enable_dialog_title">Použití Gemini v aplikaci Backtalk</string>
-  <string name="gemini_disable_dialog_message">Porozumění obrazovce s Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Zapnutím aktivujete porozumění obrazovce s Gemini</string>
-  <string name="ai_services_update_dialog_title">Pokud chcete získat popisy obrázků, aktualizujte aplikaci %1$s</string>
-  <string name="ai_services_update_dialog_message">Pokud chcete získat hlasové popisy obrázků, stáhněte si z Google Play nejnovější verzi aplikace %1$s.\n\nPo dokončení stahování se vraťte do nastavení aplikace Backtalk a znovu zapněte automatické popisy obrázků.</string>
-  <string name="ai_services_update_dialog_button_text">Přejít na Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Něco se pokazilo. Zkuste to znovu.</string>
-  <string name="gemini_block_message">Tento obrázek nelze zpracovat</string>
-  <string name="gemini_network_error">Nejste připojeni k internetu. Zkontrolujte připojení k Wi-Fi nebo k mobilní síti a zkuste to znovu</string>
-  <string name="gemini_screenshot_unavailable">Záznam obrazovky je nedostupný</string>
-  <string name="gemini_error_parsing_result">Chyba analýzy odpovědi Gemini</string>
-  <string name="detailed_image_description_icon_result">Ikona: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text na obrázku: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Podrobnější popis obrázku nelze načíst.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Podrobnější popis obrázku vyžaduje připojení k internetu.</string>
-  <string name="image_qna_button_text">Zeptat se Gemini</string>
-  <string name="image_qna_voice_input_listening">Poslouchám</string>
-  <string name="image_qna_voice_input_description">Zeptejte se ohledně obrázku</string>
-  <string name="image_qna_typing_button_text">Zadejte otázku pro Gemini</string>
-  <string name="image_qna_send_button_text">Zeptat se</string>
-  <string name="image_qna_speak_question_description">Položit otázku slovy</string>
-  <string name="overviews_summary_intro">Souhrn téhle obrazovky aplikace: %1$s</string>
-  <string name="overviews_node_not_found">Pardon, příslušnou část obrazovky už se nepodařilo najít.</string>
-  <string name="overviews_images_in_app">Objevené hlavní obrázky</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Akce v aplikaci</string>
-  <string name="overviews_actions_in_app_description">Tady jsou hlavní akce, které můžete na téhle obrazovce aplikace provést:</string>
-  <string name="overviews_parent_type">Akce v aplikaci</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Text byl nahrazen</string>
   <string name="switch_gesture_set">Přepnout sadu gest</string>
   <string name="switch_gesture_set_to">Přepnout na sadu gest %1$d</string>
