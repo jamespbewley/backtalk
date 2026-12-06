@@ -48,11 +48,14 @@ import com.google.android.accessibility.talkback.actor.FullScreenReadDialog;
 import com.google.android.accessibility.talkback.eventprocessor.PhoneticLetterMode;
 import com.google.android.accessibility.talkback.focusmanagement.FocusProcessorForTapAndTouchExploration;
 import com.google.android.accessibility.talkback.gesture.GesturePresetManager;
+import com.google.android.accessibility.talkback.keyboard.DefaultKeyComboModel;
 import com.google.android.accessibility.talkback.keyboard.KeyComboManager;
+import com.google.android.accessibility.talkback.keyboard.NewKeyComboModel;
 import com.google.android.accessibility.talkback.preference.GestureChangeNotificationActivity;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
 import com.google.android.accessibility.talkback.selector.SelectorController;
 import com.google.android.accessibility.talkback.utils.NotificationUtils;
+import com.google.android.accessibility.talkback.utils.TalkBackSharedPreferencesUtils;
 import com.google.android.accessibility.talkback.utils.VerbosityPreferences;
 import com.google.android.accessibility.utils.AccessibilityEventUtils;
 import com.google.android.accessibility.utils.BuildVersionUtils;
@@ -64,6 +67,7 @@ import com.google.android.accessibility.utils.output.FailoverTextToSpeech;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 
 // TODO: Replace versionCode with versionName in TalkBackUpdateHelper.
 /** Class provides Talkback update information */
@@ -101,6 +105,55 @@ public class TalkBackUpdateHelper {
   private static final String PREF_HAROLD_VOICEOVER_TABLE_MIGRATION_DONE =
       "pref_harold_voiceover_table_migration_done";
 
+  /** Harold one-shot flag for the B13 stale-pref purge (2.2). */
+  private static final String PREF_HAROLD_STALE_PREFS_PURGE_DONE =
+      "pref_harold_stale_prefs_purge_done";
+
+  /**
+   * Pref keys owned by the Gemini / AiCore / other-AI-service subsystem excised in B12,
+   * listed by the literal key strings the deleted code stored them under (the string
+   * resources are gone with the subsystem, so there is nothing to reference — cf. the
+   * surviving {@code "pref_gemini_api_key"} literal in SettingsBackup). Includes the
+   * user's own Gemini and AI-service API keys: 2.2 does not keep credentials for a
+   * feature that no longer exists. Purged by {@link #purgeStaleDictionaryAndGeminiPrefs}.
+   */
+  private static final String[] STALE_GEMINI_PREF_KEYS = {
+    "pref_gemini_api_key",
+    "pref_gemini_model",
+    "pref_gemini_enabled_key",
+    "pref_gemini_settings_key",
+    "pref_gemini_repeat_opt_in_count_key",
+    "pref_gemini_repeat_opt_in_pop_key",
+    "pref_gemini_opt_in_show_dialog_key",
+    "pref_gemini_opt_in_consent_key",
+    "pref_gemini_opt_in_dissent_key",
+    "pref_gemini_aicore_opt_in_show_dialog_key",
+    "pref_gemini_aicore_opt_in_consent_key",
+    "pref_gemini_aicore_opt_in_dissent_key",
+    "pref_ai_service",
+    "pref_ai_service_address",
+    "pref_ai_service_model",
+    "pref_ai_service_api_key",
+    "pref_ai_core_update_accept_key",
+    "pref_ai_core_update_request_key",
+    "pref_ai_feature_download_accept_key",
+    "pref_ai_feature_download_request_key",
+    "pref_astrea_update_accept_key",
+    "pref_astrea_update_request_key",
+    "pref_auto_on_device_image_description_unlabelled_only_key",
+    "pref_auto_on_devices_image_description_key",
+    "pref_auto_summarize_view_key",
+    "pref_detailed_image_description_key",
+    "pref_opt_in_screen_overview_key",
+    "pref_on_device_ai",
+    "pref_on_device_ai_gpu",
+    "pref_on_device_ai_ignore_memory_limits",
+    "pref_on_device_ai_model",
+    "pref_on_device_ai_provider",
+    "pref_on_device_ai_short_prompts",
+    "pref_on_device_ai_timeout_seconds",
+  };
+
   /**
    * Harold rebuild gate bound (E-4): the Harold blocks below fire for any recorded previous
    * version below this value. The old fork's gates were {@code < 8} (the 1.7 migration; 1.7
@@ -109,14 +162,17 @@ public class TalkBackUpdateHelper {
    * below. On THIS repo's lineage they could never fire: the only previous versions that can
    * actually occur are {@link #VERSION_CODE_UNKNOWN} (a fresh install — old-fork installs
    * cannot cross repos; an Obtainium source switch arrives as a fresh install of this repo's
-   * build, and fresh installs must take the UNKNOWN path so no migration runs) and 10 (Harold
-   * 2.0, this repo's first release; the 2.1 build carrying these blocks is versionCode 11). The
-   * bound is therefore the current lineage's next code, 11: it subsumes the old {@code < 9}
-   * semantics for any hypothetical 1-9 value while actually firing for the 2.0 -\u003e 2.1
-   * upgrade, which is the only upgrade that exists. Each block's own one-shot flag bounds it to
-   * exactly one run regardless.
+   * build, and fresh installs must take the UNKNOWN path so no migration runs), 10 (Harold
+   * 2.0, this repo's first release; the 2.1 build carrying these blocks is versionCode 11)
+   * and 11 (Harold 2.1; the 2.2 build carrying them is versionCode 12). The bound is
+   * therefore the current lineage's next code, 12: it subsumes the old {@code < 9}
+   * semantics for any hypothetical 1-9 value while actually firing for the 2.0 -> 2.1 and
+   * 2.1 -> 2.2 upgrades. Blocks (1)-(4) are one-shot-flagged, so the widened bound does not
+   * re-run them for anyone who already ran them under 2.1; block (5), the B13 stale-pref
+   * purge, is the block the 11 -> 12 upgrade exists for. Each block's own one-shot flag
+   * bounds it to exactly one run regardless.
    */
-  private static final int HAROLD_REPAIR_PREVIOUS_VERSION_MAX_EXCLUSIVE = 11;
+  private static final int HAROLD_REPAIR_PREVIOUS_VERSION_MAX_EXCLUSIVE = 12;
 
   /** The undefined previous version indicating that a user haven't upgraded TalkBack yet. */
   public static final int VERSION_CODE_UNKNOWN = -1;
@@ -175,15 +231,17 @@ public class TalkBackUpdateHelper {
     editor.putInt(PREF_APP_VERSION, currentVersion);
     editor.putString(PREF_APP_PREV_VERSION_NAME, packageInfo.versionName);
 
-    // HAROLD (Stage J) — the four Harold one-shot blocks run HERE, ahead of the Backtalk
+    // HAROLD (Stage J) — the five Harold one-shot blocks run HERE, ahead of the Backtalk
     // early return below, and that placement is load-bearing on this base: the early return
     // fires for every previousVersion below BACKTALK_VERSION_CODE_MIN that is not UNKNOWN,
-    // which includes Harold's own 10, so any Harold block placed in the ladder body below
-    // would never execute for the only upgraders who exist (2.0 -> 2.1). The blocks queue
+    // which includes Harold's own 10 and 11, so any Harold block placed in the ladder
+    // body below would never execute for the only upgraders who exist (2.0 -> 2.1,
+    // 2.1 -> 2.2). The blocks queue
     // into this same shared editor: on the early-return path its apply() commits them, and
     // on the UNKNOWN path the ladder's final apply() does. Block order is the merged 1.8
     // final form's order: (1) 1.7 typing migration, (2) D-41 v2, (3) D-40 selector-clobber
-    // repair, (4) VO-1 migration. Fresh installs (VERSION_CODE_UNKNOWN) skip all four.
+    // repair, (4) VO-1 migration, (5) B13 stale-pref purge. Fresh installs
+    // (VERSION_CODE_UNKNOWN) skip all five.
     if ((previousVersion != VERSION_CODE_UNKNOWN)
         && (previousVersion < HAROLD_REPAIR_PREVIOUS_VERSION_MAX_EXCLUSIVE)) {
       // (1) Harold 1.7 typing migration (D-25). Old-fork gate was previousVersion < 8.
@@ -199,6 +257,10 @@ public class TalkBackUpdateHelper {
       // preset, preserves deliberate overrides, never preserves the ladder clobber.
       // Old-fork gate < 9.
       migrateVoiceOverGestureTable(editor);
+      // (5) Harold stale-pref purge (B13, 2.2): removes the stored prefs, key combos and
+      // gesture assignments the excised dictionary (B11) and Gemini (B12) builds left
+      // behind. This block is why the gate bound is 12: it must fire for 2.1 -> 2.2.
+      purgeStaleDictionaryAndGeminiPrefs(editor);
     }
 
     // Earlier Backtalk builds used small version codes, which look like very old TalkBack versions.
@@ -547,6 +609,70 @@ public class TalkBackUpdateHelper {
     }
     GesturePresetManager.migrateVoiceOverAssignments(service, sharedPreferences, editor);
     editor.putBoolean(PREF_HAROLD_VOICEOVER_TABLE_MIGRATION_DONE, true);
+  }
+
+  /**
+   * Harold one-time stale-pref purge (B13, 2.2): removes what the builds before 2.2 left in
+   * the shared preferences that 2.2 no longer owns.
+   *
+   * <p>The pronunciation dictionary: the 2.1 build's dictionary implementation is excised
+   * (B11) and 2.2 ships a new engine (B13) under the same two pref keys, so the values the
+   * 2.1 build stored are removed and the new engine starts from its factory state (no
+   * stored entries means the Bata -> beta seed applies at read time; the switch defaults
+   * to on).
+   *
+   * <p>Gemini: the whole subsystem is excised (B12), resources and all, so its pref keys
+   * are removed by literal name — see {@link #STALE_GEMINI_PREF_KEYS}. Stored Gemini key
+   * combos go too: the key-combo models persist one entry per shortcut under derived
+   * keys, and {@code KeyComboModel.updateVersion()} never runs on this upgrade path (it
+   * sits below the early return), so the describe-image and screen-overview entries of
+   * both models are removed here by their derived keys — the code key plus both
+   * trigger-modifier variants, since which variant is live depends on a feature flag.
+   * Stored Gemini gesture assignments: gesture prefs store the action value itself, and
+   * the {@code SCREEN_OVERVIEW} / {@code DESCRIBE_IMAGE} values (their string resources
+   * were deleted in B12) are dead assignments, so any pref still holding one is removed,
+   * returning that gesture to its default.
+   *
+   * <p>The one-shot flag is stamped into the same editor commit whether or not anything
+   * was present to remove. Note, this method does not commit the Editor.
+   */
+  private void purgeStaleDictionaryAndGeminiPrefs(Editor editor) {
+    if (sharedPreferences.getBoolean(PREF_HAROLD_STALE_PREFS_PURGE_DONE, false)) {
+      return;
+    }
+    // The dictionary's two prefs: the new engine owns the keys, not the 2.1 values.
+    editor.remove(service.getString(R.string.pref_harold_pronunciation_enabled_key));
+    editor.remove(service.getString(R.string.pref_harold_pronunciation_entries_key));
+    // Gemini / AiCore / other-AI-service prefs, by the literal keys the deleted code used.
+    for (String key : STALE_GEMINI_PREF_KEYS) {
+      editor.remove(key);
+    }
+    // Stored Gemini key combos, under both key-combo models' derived keys.
+    for (String prefix :
+        new String[] {NewKeyComboModel.PREF_KEY_PREFIX, DefaultKeyComboModel.PREF_KEY_PREFIX}) {
+      for (int shortcutResId :
+          new int[] {
+            R.string.keycombo_shortcut_global_describe_image,
+            R.string.keycombo_shortcut_global_screen_overview
+          }) {
+        String shortcutKey = service.getString(shortcutResId);
+        editor.remove(TalkBackSharedPreferencesUtils.getKeyForKeyComboCode(prefix, shortcutKey));
+        editor.remove(
+            TalkBackSharedPreferencesUtils.getKeyForTriggerModifierUsed(
+                prefix, shortcutKey, /* isBrowseModeFlagElabned= */ true));
+        editor.remove(
+            TalkBackSharedPreferencesUtils.getKeyForTriggerModifierUsed(
+                prefix, shortcutKey, /* isBrowseModeFlagElabned= */ false));
+      }
+    }
+    // Stored Gemini gesture assignments: any pref whose value is one of the dead actions.
+    for (Map.Entry<String, ?> entry : sharedPreferences.getAll().entrySet()) {
+      if ("SCREEN_OVERVIEW".equals(entry.getValue())
+          || "DESCRIBE_IMAGE".equals(entry.getValue())) {
+        editor.remove(entry.getKey());
+      }
+    }
+    editor.putBoolean(PREF_HAROLD_STALE_PREFS_PURGE_DONE, true);
   }
 
   /**
