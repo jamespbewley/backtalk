@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Change focus indicator</string>
   <string name="title_pref_category_manage_gestures">Gestures</string>
   <string name="title_pref_manage_labels">Custom labels</string>
-  <string name="title_pref_manage_customize_menus">Edit menus</string>
+  
   <string name="title_pref_category_context_menu">Customise Harold menu</string>
   <string name="title_pref_category_selector_menu">Customise reading controls</string>
   <string name="title_pref_category_navigation_menu">Edit navigation options</string>
@@ -365,27 +365,27 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="title_pref_talkback_gesture_detection">Handle gestures in Harold</string>
   <string name="toast_pref_talkback_gesture_detection">Turn Harold off then on again to activate the setting.</string>
   <string name="title_pref_auto_image_captioning">Automatic descriptions</string>
-  <string name="title_pref_gemini_settings">Gemini settings</string>
-  <string name="title_pref_gemini_enabled">Gemini voice command</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Get detailed AI image descriptions when you select \'Describe image\' from the Harold menu.\n\nYou can also get automatic descriptions when you focus on an image or icon. Automatic descriptions work without an Internet connection.</string>
   <string name="title_pref_icon_detection">Automatic icon descriptions</string>
   <string name="title_pref_image_description">Automatic image descriptions</string>
   <string name="title_pref_text_recognition">Automatic descriptions for text in images</string>
-  <string name="dialog_title_turn_on_image_description">Turn on image descriptions in Settings</string>
-  <string name="dialog_message_turn_on_image_description">You can try again after turning on either automatic or detailed image descriptions</string>
-  <string name="title_pref_detailed_image_description">Detailed image descriptions</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Hear longer descriptions when you select \'%1$s\' from the Harold menu</string>
-  <string name="dialog_message_on_device_ai_description">You’ll hear a brief description when you focus on an image in supported apps.\n\nImages are processed on your device and never sent to Google. \n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to <a href="https://policies.google.com/terms/generative-ai">Google\'s Terms of Service</a>.</string>
-  <string name="enable_gemini">Turn on</string>
-  <string name="powered_by_gemini">Powered by generative AI</string>
-  <string name="detailed_image_description_ongoing_hint">Getting description</string>
-  <string name="detailed_image_description_result_prefix">Detected: Image. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Download needed for automatic image descriptions</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Images are processed on your device and never sent to Google.\n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to the %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google\'s Terms of Service</string>
-  <string name="message_aifeature_downloading">Downloading AI model. This may take a while. You\'ll be notified when it\'s complete.</string>
-  <string name="message_aifeature_downloading_with_progress">Downloading still in progress. %1$d of %2$d MB downloaded.</string>
-  <string name="message_aifeature_download_complete">AI model downloaded. Harold can now generate image descriptions.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">For icons, images and text in images</string>
   <string name="summary_pref_auto_image_captioning_text_only">For text in images</string>
   <string name="summary_pref_auto_image_captioning_no_icon">For images and text in images</string>
@@ -398,18 +398,18 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">On for unlabelled icons only</string>
   <string name="summary_pref_auto_icon_detection_disabled">Off</string>
   <string name="title_pref_enable_auto_image_caption">All images</string>
-  <string name="title_pref_enable_auto_image_caption_arg">All images\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Significantly increases battery usage</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Unlabelled images only</string>
   <string name="title_pref_disable_auto_image_caption">Don\'t describe images</string>
   <string name="title_pref_enable_auto_icon_detection">All icons</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Unlabelled icons only</string>
   <string name="title_pref_disable_auto_icon_detection">Don\'t describe icons</string>
-  <string name="dialog_message_on_device_ai_model_download">You’ll hear a brief description when you focus on an image in supported apps.\n\nImages are processed on your device and never sent to Google.\n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to the %1$s.</string>
-  <string name="title_pref_enable_gemini_support">On</string>
-  <string name="title_pref_disable_gemini_support">Off</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini is enabled</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini is disabled</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Screen hidden</string>
   <string name="screen_brightness_restored">Showing screen</string>
   <string name="screen_dimming_exit_instruction_line1">Harold accessibility service has hidden the screen</string>
@@ -620,7 +620,7 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="summary_support_change_a11y_volume">Increase or decrease accessibility volume</string>
   <string name="summary_support_change_touch_explore_latency">Increase or decrease typing focus delay</string>
   <string name="summary_support_change_touch_focus_latency">Increase or decrease focus delay</string>
-  <string name="summary_screen_overview">Summarise the screen with action buttons</string>
+  
   <string name="summary_screen_overview_no_actions">Hear a summary of the content on the screen</string>
   <string name="summary_image_caption">Speak text and icons within a selected image</string>
   <string name="summary_summarize_view">Speak summary of view</string>
@@ -961,8 +961,8 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="update_welcome_text_content_with_link">Learn how to use your braille display with Harold.</string>
   <string name="update_welcome_talkback_16.1">This Harold update introduces support for Describe screen in more languages and other quality improvements that make Harold easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Harold settings &gt; New features in Harold.</string>
   <string name="update_welcome_talkback_16.1_tts">This Harold update introduces support for Describe screen in more languages and other quality improvements that make Harold easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Harold settings, then New features in Harold.</string>
-  <string name="describe_screen_and_qna_title">New languages for Describe screen and Ask Gemini</string>
-  <string name="describe_screen_and_qna_content">Describe screen and Ask Gemini are now available in additional languages. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Learn more in the Help Centre&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Shortcut for voice typing</string>
   <string name="shortcut_for_dictation_content">While using Gboard, you can now use a two-finger double-tap to start or stop voice typing.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="watch_remote_intent_success_confirmation_text">Opened on your phone</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Check connection</string>
   <string name="watch_remote_intent_error_confirmation_text">Please check if the phone is connected.</string>
-  <string name="image_qna_voice_input_empty">No speech recognised.</string>
-  <string name="image_qna_answer_unavailable">No answer available.</string>
+  
+  
   <string name="title_pref_thick_border">Thick borders</string>
   <string name="title_pref_category_border_color">Colour</string>
   <string name="title_pref_default_color">Default</string>
@@ -1242,76 +1242,44 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="title_decrease_touch_focus_latency">Decrease focus delay</string>
   <string name="detected_result">Detected: %1$s</string>
   <string name="title_image_caption">Describe image</string>
-  <string name="image_caption_with_gemini_prefix">Describe this image. Do not use any markup in the response.</string>
-  <string name="image_qna_with_history">This is a conversation between a user and an AI assistant about the image. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
-**Instructions:**
-* Start your response with a one-sentence answer to the question
-* After that, you can elaborate with more detail if it seems helpful
-* Only give opinions if the user\'s intent is to get an opinion. Otherwise, stick to facts
-* If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \'in the tab bar near the top on the right side\') not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \'Sorry, I can only answer questions about the screen at this time\'
-* If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
-* Do not use any markdown in your response.
-**Conversation history:**</string>
-  <string name="screen_qna_with_history">This is a conversation between a user and an AI assistant about the screen. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
-**Instructions:**
-* Start your response with a one-sentence answer to the question
-* After that, you can elaborate with more detail if it seems helpful
-* Only give opinions if the user\'s intent is to get an opinion. Otherwise, stick to facts
-* If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \'in the tab bar near the top on the right side\') not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \'Sorry, I can only answer questions about the screen at this time\'
-* If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
-* Do not use any markdown in your response.
-**Conversation history:**</string>
-  <string name="image_qna_question_prefix">USER: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Continue alternating USER and MODEL turns] …</string>
-  <string name="screen_overview_with_screenshot">Your job is to help someone who cannot see their phone to understand what is on their phone screen. Describe this screenshot in a few sentences.
-
-Instructions
-Start your response with \'The screen shows\'
-The beginning of the response should describe the most important, salient content on the screen. Here are some examples of what the most important, salient content to describe might be
-* In a chat app: The sender and text of the most recent message
-* In a social media app: The first post, including who posted it, the text and a description of the image
-* In a news app: The article title and a description of the primary image
-* In a shopping app: A description of the product shown and the price
-* In a calendar app: The next event and the number of other events that are shown afterwards
-* In a list of messages: The name and preview for the first message and then only the names for the next few in the list, and how many messages are unread
-
-After that, the response can describe the spatial location and purpose of navigation bars and prominent buttons.
-Do not mention the contents of the status bar at the top (e.g. time, network status, battery).
-Do not use any markdown in your response.</string>
-  <string name="title_gemini_opt_in_dialog">Get detailed image descriptions?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Get image descriptions?</string>
-  <string name="title_gemini_result_dialog">Detected: image</string>
-  <string name="title_gemini_result_bottom_sheet">Image description</string>
-  <string name="title_gemini_screen_overview_result_dialog">Screen description</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Summary</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Actions</string>
-  <string name="positive_button_gemini_opt_in_dialog">Turn on</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">I agree</string>
-  <string name="negative_button_gemini_opt_in_dialog">No, thanks</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Go to Settings</string>
-  <string name="positive_button_gemini_download_dialog">Download and turn on</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Text, \'%1$s\'.</string>
   <string name="detected_icon_label">Icon, \'%1$s\'.</string>
   <string name="detected_image_description">Image, \'%1$s\'.</string>
   <string name="medium_confidence_image_description">%1$s Description accuracy: medium.</string>
   <string name="low_confidence_image_description">%1$s Description accuracy: low.</string>
   <string name="action_activate">Activate</string>
-  <string name="action_jump_focus">Jump focus to element</string>
-  <string name="screen_overview_top_images_header">Major images:</string>
-  <string name="screen_overview_heres_the_elements">Here are the elements that I found in the app:</string>
-  <string name="screen_overview_no_result">Cannot summarise screen</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Cannot describe image</string>
   <string name="image_caption_with_hide_screen">Image descriptions aren\'t available when the screen is hidden. Show your screen and try again.</string>
   <string name="feedback_button_state_set">selected</string>
   <string name="feedback_button_state_unset">not selected</string>
-  <string name="action_text_like_button">Mark as a good response</string>
-  <string name="action_text_dislike_button">Mark as a bad response</string>
-  <string name="action_text_clear_like_button">Clear good response</string>
-  <string name="action_text_clear_dislike_button">Clear bad response</string>
+  
+  
+  
+  
   <string name="action_not_supported">Action not supported.</string>
   <string name="hint_select_action">Please select a supported action.</string>
   <string name="no_action_available">No actions.</string>
@@ -1360,36 +1328,36 @@ Do not use any markdown in your response.</string>
   <string name="delete_icon_description_hint">Automatic icon descriptions deleted</string>
   <string name="delete_image_description_hint">Automatic image descriptions deleted</string>
   <string name="delete_all_image_captioning_hint">Automatic image and icon descriptions deleted</string>
-  <string name="gemini_enable_dialog_title">Use Gemini in Harold</string>
-  <string name="gemini_disable_dialog_message">Screen understanding with Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Turn on to enable screen understanding with Gemini</string>
-  <string name="ai_services_update_dialog_title">Update %1$s app to describe images</string>
-  <string name="ai_services_update_dialog_message">To hear image descriptions, get the latest version of %1$s from Google Play.\n\nOnce downloading is complete, come back to Harold settings and turn on automatic image descriptions again.</string>
-  <string name="ai_services_update_dialog_button_text">Go to Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Something went wrong. Try again.</string>
-  <string name="gemini_block_message">Can\'t process this image</string>
-  <string name="gemini_network_error">No Internet connection. Check your Wi-Fi or mobile network and try again.</string>
-  <string name="gemini_screenshot_unavailable">Screen capture unavailable</string>
-  <string name="gemini_error_parsing_result">Gemini response parsing error</string>
-  <string name="detailed_image_description_icon_result">Icon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text in image: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Can\'t get a more detailed image description.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Connect to the Internet for a more detailed image description.</string>
-  <string name="image_qna_button_text">Ask Gemini</string>
-  <string name="image_qna_voice_input_listening">Listening</string>
-  <string name="image_qna_voice_input_description">Ask about the image</string>
-  <string name="image_qna_typing_button_text">Type question for Gemini</string>
-  <string name="image_qna_send_button_text">Ask</string>
-  <string name="image_qna_speak_question_description">Speak question</string>
-  <string name="overviews_summary_intro">Summary of this app screen: %1$s</string>
-  <string name="overviews_node_not_found">I\'m sorry, I can\'t find that part of the screen any more.</string>
-  <string name="overviews_images_in_app">Major images found</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Actions in app</string>
-  <string name="overviews_actions_in_app_description">Here are the major actions that you can take from this app screen:</string>
-  <string name="overviews_parent_type">Actions in app</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Text replaced</string>
   <string name="switch_gesture_set">Switch gesture set</string>
   <string name="switch_gesture_set_to">Switch to gesture set %1$d</string>
