@@ -720,8 +720,6 @@ public class GestureShortcutMapping implements GestureShortcutProvider {
     REPORT_GESTURE(R.string.shortcut_value_report_gesture, R.string.shortcut_report_gesture),
     TOGGLE_BRAILLE_DISPLAY_ON_OFF(
         R.string.shortcut_value_toggle_braille_display, R.string.shortcut_toggle_braille_display),
-    SCREEN_OVERVIEW(R.string.shortcut_value_screen_overview, R.string.title_summarize_view),
-    DESCRIBE_IMAGE(R.string.shortcut_value_describe_image, R.string.title_image_caption),
     ANNOUNCE_CURRENT_TIME_AND_DATE(
         R.string.shortcut_value_announce_current_time_and_date,
         R.string.shortcut_announce_current_time_and_date),
