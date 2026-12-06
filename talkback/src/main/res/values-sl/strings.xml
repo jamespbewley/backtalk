@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Spreminjanje indikatorja fokusa</string>
   <string name="title_pref_category_manage_gestures">Poteze</string>
   <string name="title_pref_manage_labels">Oznake po meri</string>
-  
   <string name="title_pref_category_context_menu">Prilagajanje menija funkcije TalkBack</string>
   <string name="title_pref_category_selector_menu">Prilagajanje kontrolnikov za branje</string>
   <string name="title_pref_category_navigation_menu">Urejanje možnosti pomikanja</string>
@@ -365,27 +364,12 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="title_pref_talkback_gesture_detection">Zaznava potez v funkciji TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Nastavitev aktivirate tako, da funkcijo TalkBack izklopite in jo znova vklopite.</string>
   <string name="title_pref_auto_image_captioning">Samodejni opisi</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Ko v meniju funkcije TalkBack izberete »Opis slike«, si lahko ogledate podrobne opise slik, generirane z umetno inteligenco.\n\nKo fokus premaknete na sliko ali ikono, si lahko ogledate tudi samodejne opise. Samodejni opisi delujejo brez internetne povezave.</string>
   <string name="title_pref_icon_detection">Samodejni opisi ikon</string>
   <string name="title_pref_image_description">Samodejni opisi slik</string>
   <string name="title_pref_text_recognition">Samodejni opisi za besedilo na slikah</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Če v meniju funkcije TalkBack izberete »%1$s«, se predvajajo daljši opisi.</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Slike se obdelajo v napravi in se nikoli ne pošljejo Googlu.\n\nGenerativna umetna inteligenca je preizkusna, zato bo delala napake. Z nadaljevanjem potrjujete, da se strinjate z naslednjim: %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Za ikone, slike in besedilo na slikah</string>
   <string name="summary_pref_auto_image_captioning_text_only">Za besedilo na slikah</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Za slike in besedilo na slikah</string>
@@ -398,18 +382,11 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Vklopljeno samo za ikone brez oznake</string>
   <string name="summary_pref_auto_icon_detection_disabled">Izklopljeno</string>
   <string name="title_pref_enable_auto_image_caption">Vse slike</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Samo slike brez oznake</string>
   <string name="title_pref_disable_auto_image_caption">Ne opisuj slik</string>
   <string name="title_pref_enable_auto_icon_detection">Vse ikone</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Samo ikone brez oznake</string>
   <string name="title_pref_disable_auto_icon_detection">Ne opisuj ikon</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Zaslon je zatemnjen</string>
   <string name="screen_brightness_restored">Zaslon je znova osvetljen</string>
   <string name="screen_dimming_exit_instruction_line1">Storitev za dostopnost TalkBack je zatemnila zaslon</string>
@@ -620,7 +597,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="summary_support_change_a11y_volume">Povečanje ali zmanjšanje glasnosti funkcij dostopnosti</string>
   <string name="summary_support_change_touch_explore_latency">Podaljšanje ali skrajšanje zakasnitve fokusa za tipkanje</string>
   <string name="summary_support_change_touch_focus_latency">Podaljšanje ali skrajšanje zakasnitve fokusa</string>
-  
   <string name="summary_screen_overview_no_actions">Poslušanje povzetka vsebine zaslona</string>
   <string name="summary_image_caption">Izgovorjeni so besedilo in ikone na izbrani sliki.</string>
   <string name="summary_summarize_view">Izgovarjanje povzetka pogleda</string>
@@ -961,8 +937,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="update_welcome_text_content_with_link">Preberite, kako uporabljate zaslon braille s funkcijo TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Ta posodobitev funkcije TalkBack prinaša podporo za funkcijo Opis vsebine zaslona v več jezikih in druge izboljšave kakovosti, ki olajšajo uporabo.\n\nNa naslednjih nekaj zaslonih boste izvedeli več o teh spremembah.\n\nTe informacije si lahko ogledate tudi pozneje v meniju »Nastavitve funkcije TalkBack« &gt; »Novosti funkcije TalkBack«.</string>
   <string name="update_welcome_talkback_16.1_tts">Ta posodobitev funkcije TalkBack prinaša podporo za funkcijo Opis vsebine zaslona v več jezikih in druge izboljšave kakovosti, ki olajšajo uporabo.\n\nNa naslednjih nekaj zaslonih boste izvedeli več o teh spremembah.\n\nTe informacije si lahko ogledate tudi pozneje v meniju »Nastavitve funkcije TalkBack« in nato »Novosti funkcije TalkBack«.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Bližnjica za glasovno tipkanje</string>
   <string name="shortcut_for_dictation_content">Med uporabo tipkovnice Gboard lahko zdaj z dvakratnim dotikom z dvema prstoma začnete ali ustavite glasovno tipkanje.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="watch_remote_intent_success_confirmation_text">Odprto v telefonu</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Preveri povezavo</string>
   <string name="watch_remote_intent_error_confirmation_text">Preverite, ali je telefon povezan.</string>
-  
-  
   <string name="title_pref_thick_border">Debele obrobe</string>
   <string name="title_pref_category_border_color">Barva</string>
   <string name="title_pref_default_color">Privzeto</string>
@@ -1242,44 +1214,17 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="title_decrease_touch_focus_latency">Skrajšanje zakasnitve fokusa</string>
   <string name="detected_result">Zaznano: %1$s</string>
   <string name="title_image_caption">Opis slike</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">V nastavitve</string>
-  
-  
   <string name="detected_recognized_text">Besedilo, »%1$s«.</string>
   <string name="detected_icon_label">Ikona, »%1$s«.</string>
   <string name="detected_image_description">Slika, »%1$s«.</string>
   <string name="medium_confidence_image_description">%1$s Natančnost opisa: srednja.</string>
   <string name="low_confidence_image_description">%1$s Natančnost opisa: nizka.</string>
   <string name="action_activate">Aktiviranje</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Slike ni mogoče opisati.</string>
   <string name="image_caption_with_hide_screen">Ko je zaslon skrit, opisi slik niso na voljo. Prikažite zaslon in poskusite znova.</string>
   <string name="feedback_button_state_set">izbrano</string>
   <string name="feedback_button_state_unset">ni izbrano</string>
-  
-  
-  
-  
   <string name="action_not_supported">Dejanje ni podprto.</string>
   <string name="hint_select_action">Izberite podprto dejanje.</string>
   <string name="no_action_available">Ni dejanj.</string>
@@ -1328,36 +1273,6 @@ Nadzoruje, kako hitro funkcija TalkBack govori po premiku fokusa. S krajšo zaka
   <string name="delete_icon_description_hint">Samodejni opisi ikon so izbrisani</string>
   <string name="delete_image_description_hint">Samodejni opisi slik so izbrisani</string>
   <string name="delete_all_image_captioning_hint">Samodejni opisi slik in ikon so izbrisani</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Besedilo zamenjano</string>
   <string name="switch_gesture_set">Preklopi nabor potez</string>
   <string name="switch_gesture_set_to">Preklopi na nabor potez %1$d</string>
