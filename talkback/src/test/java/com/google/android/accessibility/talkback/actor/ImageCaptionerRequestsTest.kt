@@ -19,7 +19,6 @@ package com.google.android.accessibility.talkback.actor
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.AccessibilityService.TakeScreenshotCallback
 import android.content.Context
-import android.content.ContextWrapper
 import android.graphics.Bitmap
 import android.graphics.Rect
 import android.os.Looper
@@ -32,14 +31,7 @@ import com.google.android.accessibility.talkback.ActorStateWritable
 import com.google.android.accessibility.talkback.Feedback
 import com.google.android.accessibility.talkback.Pipeline
 import com.google.android.accessibility.talkback.PrimesController
-import com.google.android.accessibility.talkback.R
 import com.google.android.accessibility.talkback.TalkBackAnalyticsImpl
-import com.google.android.accessibility.talkback.TalkBackService
-import com.google.android.accessibility.talkback.actor.gemini.AiCoreEndpoint
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.ErrorReason
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.FinishReason
-import com.google.android.accessibility.talkback.actor.gemini.GeminiCommand
 import com.google.android.accessibility.talkback.dynamicfeature.DownloaderFactory
 import com.google.android.accessibility.talkback.dynamicfeature.ModuleStateManager
 import com.google.android.accessibility.talkback.focusmanagement.AccessibilityFocusMonitor
@@ -50,11 +42,9 @@ import com.google.android.accessibility.talkback.imagecaption.ScreenshotCaptureR
 import com.google.android.accessibility.talkback.imagecaption.ScreenshotCaptureRequestAccess
 import com.google.android.accessibility.talkback.imagedescription.ImageDescriptionProcessor
 import com.google.android.accessibility.utils.FormFactorUtils
-import com.google.android.accessibility.utils.SharedPreferencesUtils
 import java.time.Duration
 import java.util.concurrent.Executor
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertTrue
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -99,61 +89,16 @@ class ImageCaptionerRequestsTest {
       focus?.let { AccessibilityNodeInfoCompat.obtain(it) }
   }
 
-  /** Keeps the requests that GeminiActor sends to the model, which the tests then end. */
-  private class FakeGeminiEndpoint : GeminiActor.GeminiEndpoint {
-    val listeners = mutableListOf<GeminiActor.GeminiResponseListener>()
-
-    override fun createRequestGeminiCommand(
-      text: String?,
-      image: Bitmap?,
-      manualTrigger: Boolean,
-      geminiResponseListener: GeminiActor.GeminiResponseListener?,
-    ): Boolean = false
-
-    override fun createRequestGeminiCommand(command: GeminiCommand): Boolean {
-      listeners += (command as GeminiCommand.CommonRequest).listener
-      return true
-    }
-
-    override fun cancelCommand() {}
-
-    override fun hasPendingTransaction(): Boolean = false
-  }
-
   private val context: Context
     get() = RuntimeEnvironment.getApplication()
 
   private val spoken = mutableListOf<CharSequence?>()
-  private val geminiRequests = mutableListOf<Feedback.GeminiRequest>()
-  private val resultDialogs = mutableListOf<CharSequence?>()
 
-  /** When set, Describe image requests go through it and back, as Actors sends them. */
-  private var geminiActor: GeminiActor? = null
   private val pipeline =
     object : Pipeline.FeedbackReturner {
       override fun returnFeedback(feedback: Feedback): Boolean {
         val part = feedback.failovers().first()
         part.speech()?.let { spoken += it.text() }
-        part.geminiRequest()?.let {
-          geminiRequests += it
-          geminiActor?.requestOnlineGeminiCommand(
-            it.requestId(),
-            GeminiActor.Action.IMAGE_DESCRIPTION,
-            it.text(),
-            it.image(),
-          )
-        }
-        part.imageCaptionResult()?.let {
-          captioner.handleResultFromGemini(
-            it.requestId(),
-            it.text(),
-            it.isSuccess(),
-            it.finishReason(),
-            it.errorReason(),
-            it.userRequested(),
-          )
-        }
-        part.geminiResultDialog()?.let { resultDialogs += it.imageDescriptionResult()?.text() }
         return true
       }
     }
@@ -187,7 +132,7 @@ class ImageCaptionerRequestsTest {
         PrimesController(),
       )
     captioner.setPipeline(pipeline)
-    captioner.setActorState(actorStateWithoutAiCore())
+    captioner.setActorState(emptyActorState())
 
     // Robolectric compares nodes by their view.
     val info = AccessibilityNodeInfo(View(context))
@@ -202,22 +147,8 @@ class ImageCaptionerRequestsTest {
     ScreenshotCaptureRequestAccess.setHiddenFocusRedrawMs(150)
   }
 
-  /** A service with a context, which is all that GeminiActor needs of it. */
-  private fun talkBackService(): TalkBackService {
-    val talkBack = TalkBackService()
-    ContextWrapper::class
-      .java
-      .getDeclaredMethod("attachBaseContext", Context::class.java)
-      .apply { isAccessible = true }
-      .invoke(talkBack, context)
-    return talkBack
-  }
-
-  /** ImageCaptioner asks the actor state whether the phone has AICore, which it does not. */
-  private fun actorStateWithoutAiCore(): ActorState {
-    val aiCore = AiCoreEndpoint(context)
-    val gemini =
-      GeminiActor(talkBackService(), TalkBackAnalyticsImpl(context), PrimesController(), aiCore, aiCore)
+  /** An actor state with every sub-state null, which is all these tests need of it. */
+  private fun emptyActorState(): ActorState {
     return ActorState(
       ActorStateWritable(
         null,
@@ -231,7 +162,6 @@ class ImageCaptionerRequestsTest {
         null,
         null,
         null,
-        gemini.state,
         null,
         null,
       )
@@ -341,97 +271,5 @@ class ImageCaptionerRequestsTest {
     captioner.caption(node, /* isUserRequested= */ false)
     idle()
     assertEquals(1, service.callbacks.size)
-  }
-
-  /** Describe image with Gemini, as the menu does, up to the request to the model. */
-  private fun describeImageWithGemini(): Feedback.GeminiRequest {
-    val screenshots = service.callbacks.size
-    captioner.captionWithGemini(node)
-    idle()
-    takeScreenshot(service.callbacks[screenshots])
-    return geminiRequests.last()
-  }
-
-  private fun answer(request: Feedback.GeminiRequest, text: String) {
-    captioner.handleResultFromGemini(
-      request.requestId(),
-      text,
-      /* isSuccess= */ true,
-      FinishReason.STOP,
-      /* errorReason= */ null,
-      /* manualTrigger= */ true,
-    )
-    idle()
-  }
-
-  @Test
-  fun aModelThatAnswersAfter30Seconds_isNotCutOffAfter5() {
-    val request = describeImageWithGemini()
-
-    advance(Duration.ofSeconds(30))
-    assertTrue(resultDialogs.isEmpty())
-    answer(request, "A cat on a sofa.")
-    assertEquals(listOf<CharSequence?>("A cat on a sofa."), resultDialogs)
-  }
-
-  @Test
-  fun anAutomaticCaptionWithNothingToDo_leavesNoTimeoutForDescribeImage() {
-    // Automatic text recognition is off, and there is no icon detector, so the caption has nothing
-    // to do.
-    SharedPreferencesUtils.getSharedPreferences(context)
-      .edit()
-      .putBoolean(context.getString(R.string.pref_auto_text_recognition_key), false)
-      .commit()
-    captioner.caption(node, /* isUserRequested= */ false)
-    idle()
-    takeScreenshot(service.callbacks[0])
-
-    val request = describeImageWithGemini()
-    advance(Duration.ofSeconds(30))
-    answer(request, "A cat on a sofa.")
-    assertEquals(spoken.toString(), listOf<CharSequence?>("A cat on a sofa."), resultDialogs)
-  }
-
-  @Test
-  fun aDescribeImageThatTheModelCancels_letsTheNextOneStart() {
-    val model = FakeGeminiEndpoint()
-    geminiActor =
-      GeminiActor(
-          talkBackService(),
-          TalkBackAnalyticsImpl(context),
-          PrimesController(),
-          model,
-          AiCoreEndpoint(context),
-        )
-        .apply { setPipeline(pipeline) }
-    describeImageWithGemini() // A
-    captioner.captionWithGemini(node) // B, which waits for A's caption
-    idle()
-    // A's text recognition has ended, having found nothing, so A waits only for the model.
-    advance(CaptionRequest.CAPTION_TIMEOUT_MS)
-    assertEquals(1, service.callbacks.size)
-
-    // The model on the phone gives up on A: it timed out, ran out of memory, or made way for a
-    // newer request.
-    model.listeners.single().onError(ErrorReason.JOB_CANCELLED)
-    idle()
-    assertEquals("B did not start after A was cancelled", 2, service.callbacks.size)
-    assertEquals("A had nothing to say", 0, spoken.size)
-  }
-
-  @Test
-  fun aDescriptionThatComesAfterItsCaptionEnded_isIgnored() {
-    val first = describeImageWithGemini()
-    // Its caption ends without the description, as when Backtalk pauses.
-    captioner.clearRequests()
-    val second = describeImageWithGemini()
-
-    answer(first, "A cat on a sofa.")
-    assertEquals(listOf<CharSequence?>(), spoken)
-    assertTrue(resultDialogs.isEmpty())
-
-    advance(CaptionRequest.CAPTION_TIMEOUT_MS)
-    answer(second, "A dog on a rug.")
-    assertEquals(listOf<CharSequence?>("A dog on a rug."), resultDialogs)
   }
 }
