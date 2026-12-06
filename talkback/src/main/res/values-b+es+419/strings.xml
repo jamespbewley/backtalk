@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Cambiar el indicador de enfoque</string>
   <string name="title_pref_category_manage_gestures">Gestos</string>
   <string name="title_pref_manage_labels">Etiquetas personalizadas</string>
-  
   <string name="title_pref_category_context_menu">Personalizar menú de TalkBack</string>
   <string name="title_pref_category_selector_menu">Personalizar controles de lectura</string>
   <string name="title_pref_category_navigation_menu">Editar opciones de navegación</string>
@@ -365,27 +364,12 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="title_pref_talkback_gesture_detection">Controlar gestos en TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Desactiva y vuelve a activar TalkBack para habilitar la opción.</string>
   <string name="title_pref_auto_image_captioning">Descripciones automáticas</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Obtén descripciones detalladas de imágenes generadas por IA cuando selecciones \“Describir imagen\” en el menú de TalkBack.\n\nTambién puedes obtener descripciones automáticas cuando enfoques una imagen o un ícono. Las descripciones automáticas funcionan sin conexión a Internet.</string>
   <string name="title_pref_icon_detection">Descripciones automáticas de íconos</string>
   <string name="title_pref_image_description">Descripciones automáticas de imágenes</string>
   <string name="title_pref_text_recognition">Descripciones automáticas de texto en imágenes</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Escucha descripciones más largas cuando seleccionas \"%1$s\" del menú de TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Las imágenes se procesan en tu dispositivo y no se envían en ningún momento a Google.\n\nLa IA generativa es experimental, por lo que puede cometer errores. Si continúas, significa que aceptas las %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Para íconos, imágenes y texto en imágenes</string>
   <string name="summary_pref_auto_image_captioning_text_only">Para texto en imágenes</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Para imágenes y texto en imágenes</string>
@@ -398,18 +382,11 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activada solo para los íconos sin etiqueta</string>
   <string name="summary_pref_auto_icon_detection_disabled">Desactivada</string>
   <string name="title_pref_enable_auto_image_caption">Todas las imágenes</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Solo imágenes sin etiqueta</string>
   <string name="title_pref_disable_auto_image_caption">No describir imágenes</string>
   <string name="title_pref_enable_auto_icon_detection">Todos los íconos</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Solo íconos sin etiqueta</string>
   <string name="title_pref_disable_auto_icon_detection">No describir íconos</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Se ocultó la pantalla</string>
   <string name="screen_brightness_restored">Mostrando pantalla</string>
   <string name="screen_dimming_exit_instruction_line1">El servicio de accesibilidad TalkBack ocultó la pantalla</string>
@@ -620,7 +597,6 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="summary_support_change_a11y_volume">Aumenta o disminuye el volumen de accesibilidad</string>
   <string name="summary_support_change_touch_explore_latency">Aumentar o disminuir el retraso de foco al escribir</string>
   <string name="summary_support_change_touch_focus_latency">Aumentar o disminuir el retraso del foco</string>
-  
   <string name="summary_screen_overview_no_actions">Escucha un resumen del contenido en pantalla</string>
   <string name="summary_image_caption">Lee el texto y los íconos en una imagen seleccionada</string>
   <string name="summary_summarize_view">Lee un resumen de la vista</string>
@@ -961,8 +937,6 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="update_welcome_text_content_with_link">Consulta cómo usar la pantalla braille con TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Esta actualización de TalkBack incorpora la compatibilidad con Describir pantalla en más idiomas y otras mejoras de calidad que facilitan su uso.\n\nObtendrás más información sobre estos cambios en las siguientes pantallas.\n\nPuedes consultar esta información más adelante en la configuración de TalkBack &gt; Nuevas funciones de TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Esta actualización de TalkBack incorpora la compatibilidad con Describir pantalla en más idiomas y otras mejoras de calidad que facilitan su uso.\n\nObtendrás más información sobre estos cambios en las siguientes pantallas.\n\nPuedes consultar esta información más adelante en la sección Nuevas funciones de TalkBack en la configuración de TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Acceso directo para el dictado por voz</string>
   <string name="shortcut_for_dictation_content">Ahora, puedes presionar dos veces con dos dedos para iniciar o detener el dictado por voz mientras usas Gboard.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="watch_remote_intent_success_confirmation_text">Se abrió en el teléfono</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verificar conexión</string>
   <string name="watch_remote_intent_error_confirmation_text">Verifica que el teléfono esté conectado.</string>
-  
-  
   <string name="title_pref_thick_border">Bordes anchos</string>
   <string name="title_pref_category_border_color">Color</string>
   <string name="title_pref_default_color">Predeterminado</string>
@@ -1242,44 +1214,17 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="title_decrease_touch_focus_latency">Disminuir el retraso del foco</string>
   <string name="detected_result">Se detectó: %1$s</string>
   <string name="title_image_caption">Describir imagen</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ir a Configuración</string>
-  
-  
   <string name="detected_recognized_text">Texto, \"%1$s\"</string>
   <string name="detected_icon_label">Ícono, \"%1$s\"</string>
   <string name="detected_image_description">Imagen, \"%1$s\"</string>
   <string name="medium_confidence_image_description">Exactitud de la descripción %1$s: media.</string>
   <string name="low_confidence_image_description">Exactitud de la descripción %1$s: baja.</string>
   <string name="action_activate">Activar</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">No se puede describir la imagen</string>
   <string name="image_caption_with_hide_screen">Las descripciones de las imágenes no están disponibles cuando la pantalla está oculta. Muestra tu pantalla y vuelve a intentarlo.</string>
   <string name="feedback_button_state_set">seleccionado</string>
   <string name="feedback_button_state_unset">no seleccionado</string>
-  
-  
-  
-  
   <string name="action_not_supported">No se admite la acción.</string>
   <string name="hint_select_action">Selecciona una acción admitida.</string>
   <string name="no_action_available">Sin acciones.</string>
@@ -1328,36 +1273,6 @@ Los retrasos inferiores a 0.3 segundos cambiarán la acción de presionar dos ve
   <string name="delete_icon_description_hint">Se borraron las descripciones automáticas de los íconos</string>
   <string name="delete_image_description_hint">Se borraron las descripciones automáticas de las imágenes</string>
   <string name="delete_all_image_captioning_hint">Se borraron las descripciones automáticas de imágenes y de íconos</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Se reemplazó texto</string>
   <string name="switch_gesture_set">Cambiar conjunto de gestos</string>
   <string name="switch_gesture_set_to">Cambiar al conjunto de gestos %1$d</string>
