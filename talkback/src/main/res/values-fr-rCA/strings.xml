@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Modifier l\'indicateur de mise en évidence</string>
   <string name="title_pref_category_manage_gestures">Gestes</string>
   <string name="title_pref_manage_labels">Étiquettes personnalisées</string>
-  
   <string name="title_pref_category_context_menu">Personnaliser le menu TalkBack</string>
   <string name="title_pref_category_selector_menu">Personnaliser les commandes de lecture</string>
   <string name="title_pref_category_navigation_menu">Modifier les options de navigation</string>
@@ -365,27 +364,12 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="title_pref_talkback_gesture_detection">Prendre en charge les gestes dans TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Désactivez et réactivez TalkBack pour activer le paramètre.</string>
   <string name="title_pref_auto_image_captioning">Descriptions automatiques</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Obtenez des descriptions d\'images détaillées générées par l\'IA lorsque vous sélectionnez « Décrire l\'image » dans le menu TalkBack.\n\nVous pouvez également obtenir des descriptions automatiques en mettant en évidence une image ou une icône. Les descriptions automatiques fonctionnent sans connexion Internet.</string>
   <string name="title_pref_icon_detection">Descriptions automatiques d\'icônes</string>
   <string name="title_pref_image_description">Descriptions automatiques d\'images</string>
   <string name="title_pref_text_recognition">Descriptions automatiques de texte dans les images</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Écoutez des descriptions plus longues lorsque vous sélectionnez « %1$s » dans le menu TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Les images sont traitées sur votre appareil et ne sont jamais envoyées à Google.\n\nL\'IA générative est expérimentale, elle est donc susceptible de se tromper. En continuant, vous acceptez les %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Pour les icônes, les images et le texte dans les images</string>
   <string name="summary_pref_auto_image_captioning_text_only">Pour le texte dans les images</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Pour les images et le texte dans les images</string>
@@ -398,18 +382,11 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activée uniquement pour les icônes non étiquetées</string>
   <string name="summary_pref_auto_icon_detection_disabled">Désactivées</string>
   <string name="title_pref_enable_auto_image_caption">Toutes les images</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Images non étiquetées uniquement</string>
   <string name="title_pref_disable_auto_image_caption">Ne pas décrire les images</string>
   <string name="title_pref_enable_auto_icon_detection">Toutes les icônes</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Icônes non étiquetées uniquement</string>
   <string name="title_pref_disable_auto_icon_detection">Ne pas décrire les icônes</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Écran masqué</string>
   <string name="screen_brightness_restored">Écran affiché</string>
   <string name="screen_dimming_exit_instruction_line1">Le service d\'accessibilité TalkBack a masqué l\'écran</string>
@@ -620,7 +597,6 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="summary_support_change_a11y_volume">Augmentez ou diminuez le volume d\'accessibilité</string>
   <string name="summary_support_change_touch_explore_latency">Augmentez ou diminuez le délai de mise en évidence de la saisie</string>
   <string name="summary_support_change_touch_focus_latency">Augmenter ou diminuer le délai de mise en évidence</string>
-  
   <string name="summary_screen_overview_no_actions">Écouter un résumé du contenu à l\'écran</string>
   <string name="summary_image_caption">Dicter le texte et décrire les icônes apparaissant dans une image sélectionnée</string>
   <string name="summary_summarize_view">Énoncer le résumé de l\'affichage</string>
@@ -961,8 +937,6 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="update_welcome_text_content_with_link">Découvrez comment utiliser votre afficheur braille avec TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Cette mise à jour de TalkBack présente la prise en charge de la fonctionnalité Décrire l\'écran dans plus de langues et d\'autres améliorations de la qualité qui facilitent son utilisation.\n\nVous en apprendrez plus sur ces modifications en consultant les prochains écrans.\n\nVous pourrez examiner ces informations plus tard dans les paramètres de TalkBack &gt; Nouvelles fonctionnalités de TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Cette mise à jour de TalkBack présente la prise en charge de la fonctionnalité Décrire l\'écran dans plus de langues et d\'autres améliorations de la qualité qui facilitent son utilisation.\n\nVous en apprendrez plus sur ces modifications en consultant les prochains écrans.\n\nVous pourrez examiner ces informations plus tard dans les paramètres de TalkBack, sous Nouvelles fonctionnalités de TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Raccourci pour l\'entrée vocale</string>
   <string name="shortcut_for_dictation_content">Lorsque vous utilisez Gboard, vous pouvez désormais toucher l\'écran deux fois avec deux doigts pour démarrer ou arrêter l\'entrée vocale.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="watch_remote_intent_success_confirmation_text">Ouverte sur votre téléphone</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Vérifiez la connexion</string>
   <string name="watch_remote_intent_error_confirmation_text">Veuillez vérifier si le téléphone est connecté.</string>
-  
-  
   <string name="title_pref_thick_border">Bordures épaisses</string>
   <string name="title_pref_category_border_color">Couleur</string>
   <string name="title_pref_default_color">Par défaut</string>
@@ -1242,44 +1214,17 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="title_decrease_touch_focus_latency">Diminuer le délai de mise en évidence</string>
   <string name="detected_result">Détecté : %1$s</string>
   <string name="title_image_caption">Décrire l\'image</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Accéder aux paramètres</string>
-  
-  
   <string name="detected_recognized_text">Texte, « %1$s ».</string>
   <string name="detected_icon_label">Icône, « %1$s ».</string>
   <string name="detected_image_description">Image, « %1$s ».</string>
   <string name="medium_confidence_image_description">%1$s Exactitude de la description : moyenne.</string>
   <string name="low_confidence_image_description">%1$s Exactitude de la description : faible.</string>
   <string name="action_activate">Activer</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Impossible de décrire l\'image</string>
   <string name="image_caption_with_hide_screen">Les descriptions d\'images ne sont pas accessibles lorsque l\'écran est masqué. Affichez votre écran et réessayez.</string>
   <string name="feedback_button_state_set">Sélectionné</string>
   <string name="feedback_button_state_unset">Non sélectionné</string>
-  
-  
-  
-  
   <string name="action_not_supported">Action incompatible.</string>
   <string name="hint_select_action">Veuillez sélectionner une action compatible.</string>
   <string name="no_action_available">Aucune action.</string>
@@ -1328,36 +1273,6 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="delete_icon_description_hint">Descriptions automatiques d\'icônes supprimées</string>
   <string name="delete_image_description_hint">Descriptions automatiques d\'images supprimées</string>
   <string name="delete_all_image_captioning_hint">Descriptions automatiques d\'images et d\'icônes supprimées</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Texte remplacé</string>
   <string name="switch_gesture_set">Changer d\'ensemble de gestes</string>
   <string name="switch_gesture_set_to">Passer à l\'ensemble de gestes %1$d</string>
