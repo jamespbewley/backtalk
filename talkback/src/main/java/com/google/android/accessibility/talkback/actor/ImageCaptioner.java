@@ -28,10 +28,6 @@ import static com.google.android.accessibility.talkback.PrimesController.TimerAc
 import static com.google.android.accessibility.talkback.actor.ImageCaptioner.CaptionNodeType.IMAGE;
 import static com.google.android.accessibility.talkback.actor.ImageCaptioner.CaptionNodeType.NONE;
 import static com.google.android.accessibility.talkback.actor.ImageCaptioner.CaptionNodeType.UNLABELLED_VIEW;
-import static com.google.android.accessibility.talkback.actor.gemini.GeminiFunctionUtils.GEMINI_REPEAT_OPT_IN_CONFIRMED_COUNT;
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.GEMINI_OPT_IN_CONSENT;
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.GEMINI_OPT_IN_DISSENT;
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.GEMINI_OPT_IN_SHOW_DIALOG;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.IMAGE_CAPTION_EVENT_CANNOT_PERFORM_WHEN_SCREEN_HIDDEN;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.IMAGE_CAPTION_EVENT_CAPTION_REQUEST;
 import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.IMAGE_CAPTION_EVENT_CAPTION_REQUEST_MANUAL;
@@ -68,7 +64,6 @@ import static com.google.android.accessibility.utils.output.SpeechController.QUE
 
 import android.accessibilityservice.AccessibilityService;
 import android.content.Context;
-import android.content.DialogInterface;
 import android.content.SharedPreferences;
 import android.content.SharedPreferences.OnSharedPreferenceChangeListener;
 import android.graphics.Bitmap;
@@ -79,10 +74,8 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
 import android.os.SystemClock;
-import android.text.TextUtils;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.accessibility.AccessibilityWindowInfo;
-import androidx.annotation.IntDef;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
@@ -91,7 +84,6 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import androidx.core.view.accessibility.AccessibilityWindowInfoCompat;
 import com.google.android.accessibility.talkback.ActorState;
 import com.google.android.accessibility.talkback.Feedback;
-import com.google.android.accessibility.talkback.Feedback.GeminiRequest;
 import com.google.android.accessibility.talkback.Feedback.TriggerIntent.Action;
 import com.google.android.accessibility.talkback.Interpretation;
 import com.google.android.accessibility.talkback.Pipeline;
@@ -99,10 +91,6 @@ import com.google.android.accessibility.talkback.PrimesController;
 import com.google.android.accessibility.talkback.PrimesController.TimerAction;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.UserInterface.UserInputEventListener;
-import com.google.android.accessibility.talkback.actor.gemini.DataFieldUtils;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.ErrorReason;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.FinishReason;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiOptInDialog;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.ImageCaptionLogKeys;
 import com.google.android.accessibility.talkback.dynamicfeature.DownloaderFactory;
@@ -148,8 +136,6 @@ import com.google.android.libraries.accessibility.utils.bitmap.BitmapUtils;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
 import com.google.auto.value.AutoValue;
 import com.google.errorprone.annotations.CanIgnoreReturnValue;
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -159,7 +145,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Map.Entry;
-import java.util.Objects;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -168,19 +153,6 @@ import java.util.concurrent.Future;
 /** Performs image caption and manages related state. */
 public class ImageCaptioner extends Handler
     implements WindowEventHandler, OnSharedPreferenceChangeListener, UserInputEventListener {
-
-  /** These constants of Gemini feature types. */
-  public static final int GEMINI_DESCRIBE_IMAGE = 0;
-
-  public static final int GEMINI_DESCRIBE_SCREEN = 1;
-
-  /** Defines types of Gemini features Talkback uses. */
-  @IntDef({
-    GEMINI_DESCRIBE_IMAGE,
-    GEMINI_DESCRIBE_SCREEN,
-  })
-  @Retention(RetentionPolicy.SOURCE)
-  public @interface GeminiFeatureType {}
 
   /** The type of the captioning node. */
   enum CaptionNodeType {
@@ -243,11 +215,6 @@ public class ImageCaptioner extends Handler
       new RequestList<>(CAPTION_REQUEST_CAPACITY);
   private final RequestList<ImageDescriptionRequest> imageDescriptionRequests =
       new RequestList<>(CAPTION_REQUEST_CAPACITY);
-  private GeminiOptInDialog geminiOptInDialog;
-  private GeminiOptInDialog geminiNanoOptInDialog;
-  private GeminiOptInDialog configImageDescriptionDialog;
-  private GeminiOptInDialog screenOverviewOptInDialog;
-  private AccessibilityNodeInfoCompat nodeToBeDetailDescribed;
 
   @VisibleForTesting
   ImageCaptioner(
@@ -325,175 +292,6 @@ public class ImageCaptioner extends Handler
     if (!initImageDescription()) {
       LogUtils.v(TAG, "Image description is not initialized in ImageCaptioner()");
     }
-    geminiOptInDialog =
-        new GeminiOptInDialog(
-            service,
-            R.string.title_gemini_opt_in_dialog,
-            false,
-            R.string.dialog_message_detailed_ai_promotion,
-            R.string.positive_button_gemini_opt_in_dialog,
-            R.string.negative_button_gemini_opt_in_dialog) {
-          @Override
-          public void handleDialogClick(int buttonClicked) {
-            switch (buttonClicked) {
-              case DialogInterface.BUTTON_POSITIVE, DialogInterface.BUTTON_NEGATIVE -> {
-                prefs
-                    .edit()
-                    .putBoolean(
-                        context.getString(R.string.pref_detailed_image_description_key),
-                        buttonClicked == DialogInterface.BUTTON_POSITIVE)
-                    .apply();
-                analytics.onGeminiOptInEvent(
-                    buttonClicked == DialogInterface.BUTTON_POSITIVE
-                        ? GEMINI_OPT_IN_CONSENT
-                        : GEMINI_OPT_IN_DISSENT,
-                    /* serverSide= */ true);
-
-                int optInCount =
-                    prefs.getInt(
-                        context.getString(R.string.pref_gemini_repeat_opt_in_count_key), 0);
-                if (optInCount < GEMINI_REPEAT_OPT_IN_CONFIRMED_COUNT) {
-                  SharedPreferencesUtils.putIntPref(
-                      prefs,
-                      context.getResources(),
-                      R.string.pref_gemini_repeat_opt_in_count_key,
-                      ++optInCount);
-                }
-              }
-              default -> {}
-            }
-          }
-
-          @Override
-          public void handleDialogDismiss() {
-            if (nodeToBeDetailDescribed == null) {
-              return;
-            }
-            if (SharedPreferencesUtils.getBooleanPref(
-                prefs,
-                context.getResources(),
-                R.string.pref_detailed_image_description_key,
-                R.bool.pref_detailed_image_description_default)) {
-              pipeline.returnFeedback(
-                  EVENT_ID_UNTRACKED,
-                  Feedback.performDetailedImageCaption(nodeToBeDetailDescribed));
-            }
-          }
-        };
-    screenOverviewOptInDialog =
-        new GeminiOptInDialog(
-            service,
-            R.string.title_gemini_screen_overview_result_dialog,
-            true,
-            R.string.dialog_message_screen_overview_promotion,
-            R.string.positive_button_gemini_opt_in_dialog,
-            -1) {
-          @Override
-          public void handleDialogClick(int buttonClicked) {
-            switch (buttonClicked) {
-              case DialogInterface.BUTTON_POSITIVE, DialogInterface.BUTTON_NEGATIVE -> {
-                prefs
-                    .edit()
-                    .putBoolean(
-                        context.getString(R.string.pref_opt_in_screen_overview_key),
-                        buttonClicked == DialogInterface.BUTTON_POSITIVE)
-                    .apply();
-                analytics.onScreenOverviewOptInEvent(
-                    buttonClicked == DialogInterface.BUTTON_POSITIVE
-                        ? GEMINI_OPT_IN_CONSENT
-                        : GEMINI_OPT_IN_DISSENT);
-              }
-              default -> {}
-            }
-          }
-
-          @Override
-          public void handleDialogDismiss() {
-            if (nodeToBeDetailDescribed == null) {
-              return;
-            }
-            if (SharedPreferencesUtils.getBooleanPref(
-                prefs,
-                context.getResources(),
-                R.string.pref_opt_in_screen_overview_key,
-                R.bool.pref_opt_in_screen_overview_default)) {
-              pipeline.returnFeedback(
-                  EVENT_ID_UNTRACKED, Feedback.performScreenOverview(nodeToBeDetailDescribed));
-            }
-          }
-        };
-    geminiNanoOptInDialog =
-        new GeminiOptInDialog(
-            service,
-            R.string.title_on_device_gemini_opt_in_dialog,
-            true,
-            R.string.dialog_message_on_device_detailed_ai_promotion,
-            R.string.positive_button_gemini_nano_opt_in_dialog,
-            /* negativeButtonResId= */ -1) {
-          @Override
-          public void handleDialogClick(int buttonClicked) {
-            switch (buttonClicked) {
-              case DialogInterface.BUTTON_POSITIVE -> {
-                prefs
-                    .edit()
-                    .putBoolean(
-                        context.getString(R.string.pref_auto_on_devices_image_description_key),
-                        true)
-                    .apply();
-                analytics.onGeminiOptInEvent(GEMINI_OPT_IN_CONSENT, /* serverSide= */ false);
-              }
-              case DialogInterface.BUTTON_NEGATIVE -> {
-                prefs
-                    .edit()
-                    .putBoolean(
-                        context.getString(R.string.pref_auto_on_devices_image_description_key),
-                        false)
-                    .apply();
-                analytics.onGeminiOptInEvent(GEMINI_OPT_IN_DISSENT, /* serverSide= */ false);
-              }
-              default -> {}
-            }
-          }
-
-          @Override
-          public void handleDialogDismiss() {
-            if (nodeToBeDetailDescribed == null) {
-              return;
-            }
-            if (SharedPreferencesUtils.getBooleanPref(
-                prefs,
-                context.getResources(),
-                R.string.pref_auto_on_devices_image_description_key,
-                R.bool.pref_auto_on_device_image_description_default)) {
-              pipeline.returnFeedback(
-                  EVENT_ID_UNTRACKED,
-                  Feedback.performDetailedOnDeviceImageCaption(nodeToBeDetailDescribed));
-            }
-          }
-        };
-    configImageDescriptionDialog =
-        new GeminiOptInDialog(
-            service,
-            R.string.dialog_title_turn_on_image_description,
-            false,
-            -1,
-            R.string.positive_button_turn_on_image_descriptions_dialog,
-            R.string.delete_dialog_negative_button_text) {
-          @Override
-          public void handleDialogClick(int buttonClicked) {
-            switch (buttonClicked) {
-              case DialogInterface.BUTTON_POSITIVE ->
-                  pipeline.returnFeedback(
-                      EVENT_ID_UNTRACKED,
-                      Feedback.triggerIntent(Action.TRIGGER_IMAGE_DESCRIPTIONS_SETTINGS));
-              case DialogInterface.BUTTON_NEGATIVE -> {}
-              default -> {}
-            }
-          }
-
-          @Override
-          public void handleDialogDismiss() {}
-        };
   }
 
   public static boolean supportsImageCaption(Context context) {
@@ -506,12 +304,12 @@ public class ImageCaptioner extends Handler
    * Image Description Settings page.
    */
   public static boolean needAutomaticCaptioning(
-      Context context, AccessibilityNodeInfoCompat node, boolean hasAiCore) {
+      Context context, AccessibilityNodeInfoCompat node) {
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
     CaptionNodeType captionNodeType = getCaptionNodeType(context, node, /* needSizeCheck= */ false);
     return needAutomaticIconDetection(context, prefs, captionNodeType)
         || needAutomaticImageDescription(
-            context, prefs, getCaptionNodeType(context, node, true), hasAiCore)
+            context, prefs, getCaptionNodeType(context, node, true))
         || needAutomaticTextRecognition(context, prefs, captionNodeType);
   }
 
@@ -771,10 +569,6 @@ public class ImageCaptioner extends Handler
     if (currentCaption == null || currentCaption.isFinished()) {
       return;
     }
-    if (!currentCaption.isUserRequest) {
-      pipeline.returnFeedback(
-          EVENT_ID_UNTRACKED, Feedback.geminiAction(GeminiRequest.Action.MUTE_GEMINI_SOUND));
-    }
   }
 
   /**
@@ -827,52 +621,6 @@ public class ImageCaptioner extends Handler
   }
 
   /**
-   * Shows the Gemini opt-in dialog.
-   *
-   * @param node The focused node which is the potential target to be detailed described.
-   * @param featureType to specify which Gemini service TalkBack user's opt-in now.
-   */
-  public boolean geminiOptInForManualTrigger(
-      AccessibilityNodeInfoCompat node, @GeminiFeatureType int featureType) {
-    nodeToBeDetailDescribed = node;
-    if (featureType == GEMINI_DESCRIBE_IMAGE) {
-      geminiOptInDialog.showDialog();
-      int optInPopCount =
-          prefs.getInt(service.getString(R.string.pref_gemini_repeat_opt_in_pop_key), 0);
-      SharedPreferencesUtils.putIntPref(
-          prefs,
-          service.getResources(),
-          R.string.pref_gemini_repeat_opt_in_pop_key,
-          ++optInPopCount);
-      analytics.onGeminiOptInEvent(GEMINI_OPT_IN_SHOW_DIALOG, /* serverSide= */ true);
-    } else {
-      screenOverviewOptInDialog.showDialog();
-      analytics.onScreenOverviewOptInEvent(GEMINI_OPT_IN_SHOW_DIALOG);
-    }
-
-    return true;
-  }
-
-  /**
-   * Shows the Gemini On-device opt-in dialog.
-   *
-   * @param node The focused node which is the potential target to be detailed described.
-   */
-  public boolean geminiOnDeviceOptInForManualTrigger(AccessibilityNodeInfoCompat node) {
-    nodeToBeDetailDescribed = node;
-    geminiNanoOptInDialog.showDialog();
-    analytics.onGeminiOptInEvent(GEMINI_OPT_IN_SHOW_DIALOG, /* serverSide= */ false);
-
-    return true;
-  }
-
-  public boolean geminiConfigDetailedImageDescriptionTrigger(AccessibilityNodeInfoCompat node) {
-    configImageDescriptionDialog.showDialog();
-
-    return true;
-  }
-
-  /**
    * Creates a {@link CaptionRequest} to perform corresponding image caption or reads out the result
    * if it exists in the cache.
    */
@@ -915,191 +663,6 @@ public class ImageCaptioner extends Handler
             this::handleScreenshotCaptureResponse,
             isUserRequested));
     return true;
-  }
-
-  /** Performs image captioning on the given {@link AccessibilityNodeInfoCompat} by Gemini. */
-  public boolean captionWithGemini(AccessibilityNodeInfoCompat node) {
-    if (!canTakeScreenshot()) {
-      returnFeedback(R.string.image_caption_with_hide_screen);
-      return false;
-    }
-
-    ScreenshotCaptureRequest screenshotCaptureRequest =
-        new ScreenshotCaptureRequest(
-            service,
-            node,
-            this::onScreenshotCapturePending,
-            (request, focusedNode, screenCapture, isUserRequested, captureByWindow) -> {
-              processImageCaptioningWithGemini(
-                  request,
-                  focusedNode,
-                  screenCapture,
-                  isUserRequested,
-                  captureByWindow,
-                  /* isToAiCore= */ false);
-            },
-            /* isUserRequested= */ true);
-    screenshotRequests.addRequest(screenshotCaptureRequest);
-    return true;
-  }
-
-  public boolean geminiScreenOverview(AccessibilityNodeInfoCompat node) {
-    if (!canTakeScreenshot()) {
-      returnFeedback(R.string.image_caption_with_hide_screen);
-      return false;
-    }
-
-    ScreenshotCaptureRequest screenshotCaptureRequest =
-        new ScreenshotCaptureRequest(
-            service,
-            node,
-            this::onScreenshotCapturePending,
-            this::processScreenDescription,
-            /* isUserRequested= */ true);
-    screenshotRequests.addRequest(screenshotCaptureRequest);
-    return true;
-  }
-
-  /** Performs image captioning on the given {@link AccessibilityNodeInfoCompat} by Gemini Nano. */
-  public boolean captionWithOnDeviceGemini(AccessibilityNodeInfoCompat node) {
-    if (!canTakeScreenshot()) {
-      returnFeedback(R.string.image_caption_with_hide_screen);
-      return false;
-    }
-
-    ScreenshotCaptureRequest screenshotCaptureRequest =
-        new ScreenshotCaptureRequest(
-            service,
-            node,
-            this::onScreenshotCapturePending,
-            (request, focusedNode, screenCapture, isUserRequested, captureByWindow) -> {
-              processImageCaptioningWithGemini(
-                  request,
-                  focusedNode,
-                  screenCapture,
-                  isUserRequested,
-                  captureByWindow,
-                  /* isToAiCore= */ true);
-            },
-            /* isUserRequested= */ true);
-    screenshotRequests.addRequest(screenshotCaptureRequest);
-    return true;
-  }
-
-  private void processImageCaptioningWithGemini(
-      ScreenshotCaptureRequest request,
-      AccessibilityNodeInfoCompat focusedNode,
-      Bitmap screenCapture,
-      boolean isUserRequested,
-      boolean captureByWindow,
-      boolean isToAiCore) {
-    if (screenCapture == null) {
-      handleScreenshotCaptureFailure(request, isUserRequested);
-      return;
-    }
-
-    requestId++;
-    ProcessedScreens screens =
-        processImageForNodeCaption(
-            focusedNode,
-            screenCapture,
-            getTalkBackFocusStrokeWidth(prefs, service.getResources()),
-            captureByWindow);
-    CaptionResult captionResult =
-        new CaptionResult(
-            request,
-            AccessibilityNode.takeOwnership(focusedNode),
-            isUserRequested,
-            /* isImageDescriptionByGemini= */ true);
-    captionResults.addResultAndCleanOldOnes(requestId, captionResult, isUserRequested);
-    // For Bitmap recycle.
-    captionResult.addUsedScreenshot(screens.croppedScreenCapture());
-    if (!screens.croppedScreenCapture().equals(screens.blockedScreenCapture())) {
-      // To avoid recycle the same image twice, check if the two images are the same objects.
-      captionResult.addUsedScreenshot(screens.blockedScreenCapture());
-    }
-
-    boolean hasCaptionRequest = false;
-    CaptionNodeType captionNodeType =
-        getCaptionNodeType(service, focusedNode, /* needSizeCheck= */ false);
-    // Text recognition
-    if (isUserRequested || needAutomaticTextRecognition(service, prefs, captionNodeType)) {
-      addCaptionRequest(requestId, focusedNode, screens.croppedScreenCapture(), isUserRequested);
-      hasCaptionRequest = true;
-    } else {
-      // No need to perform text recognition.
-      captionResult.setOcrText(null);
-    }
-
-    // Icon detection
-    if (iconAnnotationsDetector != null
-        && (isUserRequested || needAutomaticIconDetection(service, prefs, captionNodeType))) {
-      addIconDetectionRequest(
-          requestId, focusedNode, screens.blockedScreenCapture(), isUserRequested);
-      hasCaptionRequest = true;
-    } else {
-      // No need to perform icon detection
-      captionResult.setIconLabel(null);
-    }
-
-    // Image description with Gemini
-    if (isUserRequested
-        || needAutomaticImageDescription(
-            service,
-            prefs,
-            getCaptionNodeType(service, focusedNode, /* needSizeCheck= */ true),
-            /* hasAiCore= */ true)) {
-      if (isToAiCore) {
-        pipeline.returnFeedback(
-            EVENT_ID_UNTRACKED,
-            Feedback.geminiOnDeviceImageCaptioning(
-                requestId, screens.croppedScreenCapture(), isUserRequested));
-      } else {
-        pipeline.returnFeedback(
-            EVENT_ID_UNTRACKED,
-            Feedback.geminiRequest(
-                requestId,
-                service.getResources().getString(R.string.image_caption_with_gemini_prefix),
-                screens.croppedScreenCapture()));
-      }
-      hasCaptionRequest = true;
-    } else {
-      // No need to perform image description
-      captionResult.setImageDescription(null);
-    }
-
-    if (hasCaptionRequest) {
-      return;
-    }
-
-    screenshotRequests.performNextRequest(request);
-  }
-
-  private void processScreenDescription(
-      ScreenshotCaptureRequest request,
-      AccessibilityNodeInfoCompat focusedNode,
-      Bitmap screenCapture,
-      boolean isUserRequested,
-      boolean captureByWindow) {
-    if (screenCapture == null) {
-      handleScreenshotCaptureFailure(request, isUserRequested);
-      return;
-    }
-    byte[] imageBytes = DataFieldUtils.encodeImageToByteArray(screenCapture);
-    if (imageBytes == null) {
-      handleScreenshotCaptureFailure(request, isUserRequested);
-      return;
-    }
-
-    requestId++;
-    pipeline.returnFeedback(
-        EVENT_ID_UNTRACKED, Feedback.geminiScreenOverview(requestId, focusedNode, imageBytes));
-
-    if (!screenCapture.isRecycled()) {
-      screenCapture.recycle();
-    }
-
-    screenshotRequests.performNextRequest(request);
   }
 
   /**
@@ -1323,23 +886,6 @@ public class ImageCaptioner extends Handler
 
     LogUtils.v(TAG, "onScreenCaptureFinish() taking screenshot is successful.");
 
-    // Image captioning with Gemini(auto-triggered).
-    if (actorState.getGeminiState().hasAiCore()) {
-      if (!isUserRequested) {
-        LogUtils.v(TAG, "onScreenCaptureFinish(): auto-caption with Gemini");
-        processImageCaptioningWithGemini(
-            request,
-            node,
-            screenCapture,
-            /* isUserRequested= */ false,
-            captureByWindow,
-            /* isToAiCore= */ true);
-        return;
-      } else {
-        LogUtils.w(TAG, "Shouldn't trigger manual image description with AiCore here.");
-      }
-    }
-
     requestId++;
 
     ProcessedScreens screens =
@@ -1402,10 +948,7 @@ public class ImageCaptioner extends Handler
       }
     } else if (!isUserRequested
         && !needAutomaticImageDescription(
-            service,
-            prefs,
-            getCaptionNodeType(service, node, /* needSizeCheck= */ true),
-            /* hasAiCore= */ false)) {
+            service, prefs, getCaptionNodeType(service, node, /* needSizeCheck= */ true))) {
       // Automatic image description is disabled.
       captionResult.setImageDescription(null);
     } else {
@@ -1431,7 +974,7 @@ public class ImageCaptioner extends Handler
     LogUtils.e(TAG, "onScreenCaptureFinish() taking screenshot has failed.");
 
     if (isUserRequested) {
-      returnFeedback(R.string.gemini_screenshot_unavailable);
+      returnFeedback(R.string.image_caption_no_result);
     }
 
     screenshotRequests.performNextRequest(request);
@@ -1606,18 +1149,9 @@ public class ImageCaptioner extends Handler
   }
 
   private static boolean needAutomaticImageDescription(
-      Context context,
-      SharedPreferences prefs,
-      CaptionNodeType captionNodeType,
-      boolean hasAiCore) {
-    return hasAiCore
-        ? needAutomaticImageCaptioning(
-            context,
-            prefs,
-            FeatureSwitchDialogResources.IMAGE_DESCRIPTION_AICORE_OPT_IN,
-            captionNodeType)
-        : needAutomaticImageCaptioning(
-            context, prefs, FeatureSwitchDialogResources.IMAGE_DESCRIPTION, captionNodeType);
+      Context context, SharedPreferences prefs, CaptionNodeType captionNodeType) {
+    return needAutomaticImageCaptioning(
+        context, prefs, FeatureSwitchDialogResources.IMAGE_DESCRIPTION, captionNodeType);
   }
 
   private static boolean needAutomaticTextRecognition(
@@ -1721,30 +1255,21 @@ public class ImageCaptioner extends Handler
                   result,
                   /* iconLabelResult= */ null,
                   /* imageDescriptionResult= */ null,
-                  isUserRequested,
-                  /* isImageDescriptionByGemini= */ false,
-                  /* isGeminiFinishedWithError= */ false,
-                  /* isNetworkError= */ false);
+                  isUserRequested);
           case ICON_LABEL ->
               returnCaptionResult(
                   id,
                   /* ocrTextResult= */ null,
                   result,
                   /* imageDescriptionResult= */ null,
-                  isUserRequested,
-                  /* isImageDescriptionByGemini= */ false,
-                  /* isGeminiFinishedWithError= */ false,
-                  /* isNetworkError= */ false);
+                  isUserRequested);
           case IMAGE_DESCRIPTION ->
               returnCaptionResult(
                   id,
                   /* ocrTextResult= */ null,
                   /* iconLabelResult= */ null,
                   result,
-                  isUserRequested,
-                  /* isImageDescriptionByGemini= */ false,
-                  /* isGeminiFinishedWithError= */ false,
-                  /* isNetworkError= */ false);
+                  isUserRequested);
           default -> {}
         }
       }
@@ -1766,9 +1291,7 @@ public class ImageCaptioner extends Handler
         }
         case IMAGE_DESCRIPTION -> {
           captionResult.setImageDescription(result);
-          if (!needFeedbackToUser
-              && imageDescriptionProcessor != null
-              && !captionResult.isImageDescriptionByGemini) {
+          if (!needFeedbackToUser && imageDescriptionProcessor != null) {
             analytics.onImageCaptionEvent(IMAGE_CAPTION_EVENT_IMAGE_DESCRIBE_ABORT);
           }
         }
@@ -1801,69 +1324,13 @@ public class ImageCaptioner extends Handler
     }
   }
 
-  /** Handles the image caption result from Gemini. */
-  public boolean handleResultFromGemini(
-      int requestId,
-      String text,
-      boolean isSuccess,
-      @Nullable FinishReason finishReason,
-      @Nullable ErrorReason errorReason,
-      boolean manualTrigger) {
-    LogUtils.d(
-        TAG,
-        "handleResultFromGemini, id = %d, isSuccess= %s, manualTrigger= %s",
-        requestId,
-        isSuccess,
-        manualTrigger);
-    @Nullable CaptionResult captionResult = captionResults.getCaptionResult(requestId);
-    if (captionResult == null) {
-      // The caption ended before its description came, such as when Backtalk paused. Like any
-      // result that comes after its request ended, the description is ignored.
-      LogUtils.w(TAG, "Ignore the description of a caption that has ended, id = %d", requestId);
-      return true;
-    }
-    AccessibilityNode targetNode = captionResult.node;
-    captionResult.isGeminiFinishedWithError = !isSuccess;
-
-    if (Objects.equals(errorReason, ErrorReason.NETWORK_ERROR)) {
-      captionResult.isNetworkError = true;
-    }
-
-    if (manualTrigger) {
-      handleResult(
-          requestId,
-          targetNode,
-          Result.create(IMAGE_DESCRIPTION, text),
-          /* isUserRequested= */ true);
-      return true;
-    } else {
-      // For auto-trigger, no need to announce the error message expect the ERROR_BLOCKED case.
-      if (isSuccess || Objects.equals(finishReason, FinishReason.ERROR_BLOCKED)) {
-        handleResult(
-            requestId,
-            targetNode,
-            Result.create(IMAGE_DESCRIPTION, text),
-            /* isUserRequested= */ false);
-        return true;
-      }
-    }
-
-    // Set the result text to empty to ignore the unused message. It's for recycling the images in
-    // #handleResult.
-    handleResult(requestId, targetNode, Result.create(IMAGE_DESCRIPTION, ""), manualTrigger);
-    return true;
-  }
-
   private void returnCaptionResult(int requestId, CaptionResult captionResult) {
     returnCaptionResult(
         requestId,
         captionResult.ocrTextResult,
         captionResult.iconLabelResult,
         captionResult.imageDescriptionResult,
-        captionResult.isUserRequest,
-        captionResult.isImageDescriptionByGemini,
-        captionResult.isGeminiFinishedWithError,
-        captionResult.isNetworkError);
+        captionResult.isUserRequest);
   }
 
   private void returnCaptionResult(
@@ -1871,10 +1338,7 @@ public class ImageCaptioner extends Handler
       @Nullable Result ocrTextResult,
       @Nullable Result iconLabelResult,
       @Nullable Result imageDescriptionResult,
-      boolean isUserRequested,
-      boolean isImageDescriptionByGemini,
-      boolean isGeminiFinishedWithError,
-      boolean isNetworkError) {
+      boolean isUserRequested) {
     if (Result.isEmpty(iconLabelResult)) {
       if (iconAnnotationsDetector != null) {
         analytics.onImageCaptionEvent(IMAGE_CAPTION_EVENT_ICON_DETECT_NO_RESULT);
@@ -1884,82 +1348,9 @@ public class ImageCaptioner extends Handler
       analytics.onImageCaptionEvent(IMAGE_CAPTION_EVENT_OCR_PERFORM_SUCCEED_EMPTY);
     }
     if (Result.isEmpty(imageDescriptionResult)) {
-      if (imageDescriptionProcessor != null && !isImageDescriptionByGemini) {
+      if (imageDescriptionProcessor != null) {
         analytics.onImageCaptionEvent(IMAGE_CAPTION_EVENT_IMAGE_DESCRIBE_NO_RESULT);
       }
-    }
-
-    if (isUserRequested && isImageDescriptionByGemini) {
-      if (isGeminiFinishedWithError) {
-        LogUtils.d(TAG, "Detailed image description finished with an error.");
-        CharSequence fallbackResult = ""; // Fallback result from icon label and ocr text.
-        if (!Result.isEmpty(iconLabelResult)) {
-          fallbackResult =
-              TextUtils.concat(
-                  fallbackResult,
-                  service.getString(
-                      R.string.detailed_image_description_icon_result, iconLabelResult.text()));
-        }
-
-        if (!Result.isEmpty(ocrTextResult)) {
-          fallbackResult =
-              TextUtils.concat(
-                  fallbackResult,
-                  service.getString(
-                      R.string.detailed_image_description_ocr_result, ocrTextResult.text()));
-        }
-
-        if (TextUtils.isEmpty(fallbackResult)) {
-          // Fallback result is empty, so only announce the Gemini error result, which a cancelled
-          // request does not have.
-          if (!Result.isEmpty(imageDescriptionResult)) {
-            returnFeedback(imageDescriptionResult.text());
-          }
-        } else {
-          // Gemini error with a fallback result.
-          @Nullable CharSequence reason =
-              Result.isEmpty(imageDescriptionResult) ? null : imageDescriptionResult.text();
-          if (isNetworkError) {
-            returnFeedback(
-                service.getString(
-                    R.string.detailed_image_description_fallback_result_network_error,
-                    fallbackResult));
-          } else if (!TextUtils.isEmpty(reason)
-              && !TextUtils.equals(reason, service.getString(R.string.gemini_error_message))) {
-            // Say why, such as a rejected key or a busy server.
-            returnFeedback(
-                service.getString(
-                    R.string.detailed_image_description_fallback_result_with_reason,
-                    fallbackResult,
-                    reason));
-          } else {
-            returnFeedback(
-                service.getString(
-                    R.string.detailed_image_description_fallback_result, fallbackResult));
-          }
-        }
-      } else {
-        LogUtils.d(TAG, "Request success, show the result dialog.");
-        pipeline.returnFeedback(
-            EVENT_ID_UNTRACKED,
-            Feedback.displayImageCaptionResultDialog(
-                requestId,
-                imageDescriptionResult,
-                iconLabelResult,
-                ocrTextResult,
-                /* isScreenDescription= */ false));
-      }
-
-      return;
-    }
-
-    // Customize the feedback if the only available result is the error message from Gemini.
-    if (isGeminiFinishedWithError
-        && !Result.isEmpty(imageDescriptionResult)
-        && Result.isEmpty(iconLabelResult)
-        && Result.isEmpty(ocrTextResult)) {
-      returnFeedback(imageDescriptionResult.text());
-      return;
     }
 
     String result =
@@ -2157,24 +1548,11 @@ public class ImageCaptioner extends Handler
     private boolean isImageDescriptionFinished;
     @Nullable private Result imageDescriptionResult;
     private final List<Bitmap> screenshots = new ArrayList<>();
-    private boolean isImageDescriptionByGemini;
-    private boolean isGeminiFinishedWithError;
-    private boolean isNetworkError;
-
     private CaptionResult(
         ScreenshotCaptureRequest screenshotRequest, AccessibilityNode node, boolean isUserRequest) {
-      this(screenshotRequest, node, isUserRequest, /* isImageDescriptionByGemini= */ false);
-    }
-
-    private CaptionResult(
-        ScreenshotCaptureRequest screenshotRequest,
-        AccessibilityNode node,
-        boolean isUserRequest,
-        boolean isImageDescriptionByGemini) {
       this.screenshotRequest = screenshotRequest;
       this.node = node;
       this.isUserRequest = isUserRequest;
-      this.isImageDescriptionByGemini = isImageDescriptionByGemini;
     }
 
     /**
