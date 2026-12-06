@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">අවධානය යොමු කිරීමේ දර්ශකය වෙනස් කරන්න</string>
   <string name="title_pref_category_manage_gestures">ඉංගිත</string>
   <string name="title_pref_manage_labels">අභිරුචි ලේබල</string>
-  
   <string name="title_pref_category_context_menu">Talkback මෙනුව අභිරුචිකරණය කරන්න</string>
   <string name="title_pref_category_selector_menu">කියවීම් පාලන අභිරුචිකරණය කරන්න</string>
   <string name="title_pref_category_navigation_menu">සංචාලන විකල්ප සංස්කරණය කරන්න</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack හි ඉංගිත හසුරුවන්න</string>
   <string name="toast_pref_talkback_gesture_detection">සැකසීම සක්‍රිය කිරීමට TalkBack ක්‍රියාවිරහිත කර නැවත ක්‍රියාත්මක කරන්න.</string>
   <string name="title_pref_auto_image_captioning">ස්වයංක්‍රීය විස්තර</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">ඔබ TalkBack මෙනුවෙන් \“රූපය විස්තර කරන්න\” තේරූ විට සවිස්තරාත්මක AI රූප විස්තර ලබා ගන්න.\n\nඔබ රූපයක් හෝ නිරූපකයක් වෙත අවධානය යොමු කරන විට ඔබට ස්වයංක්‍රීය විස්තර ලබා ගත හැක. ස්වයංක්‍රීය විස්තර අන්තර්ජාල සම්බන්ධතාවයකින් තොරව ක්‍රියා කරයි.</string>
   <string name="title_pref_icon_detection">ස්වයංක්‍රීය නිරූපක විස්තර</string>
   <string name="title_pref_image_description">ස්වයංක්‍රීය රූප විස්තර</string>
   <string name="title_pref_text_recognition">රූපවල පෙළ සඳහා ස්වයංක්‍රීය විස්තර</string>
-  
-  
-  
   <string name="summary_pref_ai_description">ඔබ TalkBack මෙනුවෙන් \"%1$s\" තෝරන විට ඉතා දීර්ඝ විස්තර කිරීම්වලට සවන් දෙන්න</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">රූප ඔබේ උපාංගයෙහි සැකසෙන අතර කිසිදා Google වෙත නොයවනු ලැබේ.\n\nඋත්පාදක AI පර්යේෂණාත්මක වන බැවින්, එය වැරදි සිදු කරනු ඇත. ඉදිරියට යාමෙන්, ඔබ %1$s හට එකඟ වෙයි.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">රූප තුළ නිරූපක, රූප සහ පෙළ සඳහා</string>
   <string name="summary_pref_auto_image_captioning_text_only">රූපවල පෙළ සඳහා</string>
   <string name="summary_pref_auto_image_captioning_no_icon">රූපවල රූප සහ පෙළ සඳහා</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ලේබල් නොකළ නිරූපක සඳහා පමණක් ක්‍රියාත්මකයි</string>
   <string name="summary_pref_auto_icon_detection_disabled">ක්‍රියාවිරහිතයි</string>
   <string name="title_pref_enable_auto_image_caption">සියලු රූප</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ලේබල් නොකළ රූප පමණයි</string>
   <string name="title_pref_disable_auto_image_caption">රූප විස්තර නොකරන්න</string>
   <string name="title_pref_enable_auto_icon_detection">සියලු නිරූපක</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ලේබල් නොකළ නිරූපක පමණයි</string>
   <string name="title_pref_disable_auto_icon_detection">නිරූපක විස්තර නොකරන්න</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">තිරය සඟවා ඇත</string>
   <string name="screen_brightness_restored">තිරය පෙන්වමින්</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack ප්‍රවේශ්‍යතා සේවාව තිරය අඳුරු කර ඇත</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">ප්‍රවේශ්‍යතා හඬ පරිමාව වැඩි හෝ අඩු කරන්න</string>
   <string name="summary_support_change_touch_explore_latency">ටයිප් කිරීමේ අවධානය යොමු කිරීමේ ප්‍රමාදය වැඩි කිරීම හෝ අඩු කිරීම</string>
   <string name="summary_support_change_touch_focus_latency">නාභිගත කිරීමේ ප්‍රමාදය වැඩි කිරීම හෝ අඩු කිරීම</string>
-  
   <string name="summary_screen_overview_no_actions">අන්තර්ගතයෙහි සාරාංශයක් තිරය මත අසන්න</string>
   <string name="summary_image_caption">තෝරාගත් රූපයක් තුළ පෙළ සහ නිරූපක කථනය</string>
   <string name="summary_summarize_view">දසුනෙහි සාරාංශය කථා කරන්න</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack සමඟින් ඔබේ බ්‍රේල් සංදර්ශකය භාවිතා කරන ආකාරය ඉගෙන ගන්න.</string>
   <string name="update_welcome_talkback_16.1">මෙම TalkBack යාවත්කාලීනය මඟින් තවත් භාෂාවලින් තිරය විස්තර කිරීම සඳහා සහය සහ TalkBack භාවිතය පහසු කරන අනෙකුත් ගුණාත්මක වැඩි දියුණු කිරීම් හඳුන්වා දෙයි.\n\nඔබට මෙම වෙනස්කම් පිළිබඳව ඉදිරි තිර කිහිපය තුළ වැඩිදුර දැන ගත හැක.\n\nඔබට මෙම තොරතුරු පසුව TalkBack සැකසීම් &gt; TalkBack හි නව විශේෂාංග තුළ සමාලෝචනය කළ හැක.</string>
   <string name="update_welcome_talkback_16.1_tts">මෙම TalkBack යාවත්කාලීනය මඟින් තවත් භාෂාවලින් තිරය විස්තර කිරීම සඳහා සහය සහ TalkBack භාවිතය පහසු කරන අනෙකුත් ගුණාත්මක වැඩි දියුණු කිරීම් හඳුන්වා දෙයි.\n\nඔබට මෙම වෙනස්කම් පිළිබඳව ඉදිරි තිර කිහිපය තුළ වැඩිදුර දැන ගත හැක.\n\nඔබට මෙම තොරතුරු පසුව TalkBack සැකසීම් තුළ සමාලෝචනය කළ හැකි අතර පසුව TalkBack හි නව විශේෂාංග තුළ සමාලෝචනය කළ හැක.</string>
-  
-  
   <string name="shortcut_for_dictation_title">හඬ ටයිප් කිරීම සඳහා කෙටිමඟ</string>
   <string name="shortcut_for_dictation_content">Gboard භාවිත කරන අතරතුර, ඔබට දැන් හඬ ටයිප් කිරීම ආරම්භ කිරීමට හෝ නැවැත්වීමට ඇඟිලි දෙකකින් දෙවරක්-තට්ටු කළ හැක.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">ඔබේ දුරකථනයෙහි විවෘත කරන ලදි</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">සම්බන්ධතාව පරීක්ෂා කරන්න</string>
   <string name="watch_remote_intent_error_confirmation_text">කරුණාකර දුරකථනය සම්බන්ධ කර ඇත්දැයි පරීක්ෂා කරන්න.</string>
-  
-  
   <string name="title_pref_thick_border">ඝන බෝඩර</string>
   <string name="title_pref_category_border_color">වර්ණය</string>
   <string name="title_pref_default_color">පෙරනිමි</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">නාභිගත කිරීමේ ප්‍රමාදය අඩු කරන්න</string>
   <string name="detected_result">අනාවරණය කර ඇත: %1$s</string>
   <string name="title_image_caption">රූපය විස්තර කරන්න</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">සැකසීම් වෙත යන්න</string>
-  
-  
   <string name="detected_recognized_text">පෙළ, \"%1$s\".</string>
   <string name="detected_icon_label">නිරූපකය, \"%1$s\".</string>
   <string name="detected_image_description">රූපය, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s විස්තර නිරවද්‍යතාව: මධ්‍යම.</string>
   <string name="low_confidence_image_description">%1$s විස්තර නිරවද්‍යතාව: අවම.</string>
   <string name="action_activate">සක්‍රිය කරන්න</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">රූපය විස්තර කළ නොහැකිය</string>
   <string name="image_caption_with_hide_screen">තිරය සැඟවී ඇති විට රූප විස්තර ලබා ගත නොහැක. ඔබේ තිරය පෙන්වා නැවත උත්සාහ කරන්න.</string>
   <string name="feedback_button_state_set">තෝරන ලද</string>
   <string name="feedback_button_state_unset">තෝරා නොමැත</string>
-  
-  
-  
-  
   <string name="action_not_supported">ක්‍රියාවට සහාය නොදේ.</string>
   <string name="hint_select_action">කරුණාකර සහාය දක්වන ක්‍රියාවක් තෝරන්න.</string>
   <string name="no_action_available">ක්‍රියා නැත</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">ස්වයංක්‍රීය නිරූපක විස්තර මකා ඇත</string>
   <string name="delete_image_description_hint">ස්වයංක්‍රීය රූප විස්තර මකා ඇත</string>
   <string name="delete_all_image_captioning_hint">ස්වයංක්‍රීය රූප සහ නිරූපක විස්තර මකා ඇත</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">පෙළ ප්‍රතිස්ථාපනය විය</string>
   <string name="switch_gesture_set">අභින කට්ටලය මාරු කරන්න</string>
   <string name="switch_gesture_set_to">%1$d අභින කට්ටලයට මාරු වන්න</string>
