@@ -111,7 +111,7 @@ class FocusActorForScreenStateChangeTest {
     actor.setActorState(
       ActorState(
         ActorStateWritable(
-          null, null, null, null, history.reader, null, null, null, null, null, null, null, null,
+          null, null, null, null, history.reader, null, null, null, null, null, null, null,
           null,
         )
       )
