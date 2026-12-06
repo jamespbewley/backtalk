@@ -23,7 +23,6 @@ import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.actor.ImageCaptioner;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.trainingcommon.tv.TvTutorialInitiator;
 import com.google.android.accessibility.talkback.trainingcommon.tv.VendorConfigReader;
@@ -63,11 +62,8 @@ public class TalkBackPreferenceFilter {
     HIDDEN_ON_RELEASE_BUILD,
     HIDE_ICON_DETECTION,
     HIDE_MULTIPLE_GESTURE_SET,
-    HIDE_GEMINI_SETTINGS,
-    HIDE_SERVER_SIDE_GEMINI,
     HIDE_FEATURE_TABLE_NAVIGATION_ROW_OR_COLUMN,
     HIDE_FEATURE_TABLE_NAVIGATION_ROW_AND_COLUMN,
-    HIDE_SCREEN_OVERVIEW,
     HIDE_FEATURE_FORMATTING_SUMMARY,
     HIDE_FEATURE_FORMATTING_INLINE,
     HIDDEN_ON_XR,
@@ -120,9 +116,6 @@ public class TalkBackPreferenceFilter {
   private static final int HIDE_ICON_DETECTION = 0x200000;
 
   private static final int HIDE_MULTIPLE_GESTURE_SET = 0x400000;
-  private static final int HIDE_GEMINI_SETTINGS = 0x800000;
-  private static final int HIDE_SERVER_SIDE_GEMINI = 0x1000000;
-  private static final int HIDE_SCREEN_OVERVIEW = 0x2000000;
   public static final boolean DISABLE_FREQUENT_UPDATE_UI = true;
   private static final int HIDE_FREQUENT_UPDATE_UI_FLAG =
       (DISABLE_FREQUENT_UPDATE_UI ? HIDDEN : HIDDEN_ON_WATCH);
@@ -240,10 +233,6 @@ public class TalkBackPreferenceFilter {
     CUSTOMIZE_TALKBACK_MENU_BRAILLE_DISPLAY(
         R.string.pref_show_context_menu_braille_display_settings_setting_key, HIDDEN_ON_XR),
 
-    CUSTOMIZE_TALKBACK_SERVER_SIDE_GEMINI(
-        R.string.pref_detailed_image_description_key,
-        HIDDEN_ON_TV | HIDE_SERVER_SIDE_GEMINI | HIDDEN_ON_XR),
-
     CUSTOMIZE_READING_MENU_ADJUST_VOLUME(
         R.string.pref_selector_change_a11y_volume_key, HIDE_NO_ACCESSIBILITY_AUDIO_STREAM),
     CUSTOMIZE_READING_MENU_DIM_OR_BRIGHTEN(R.string.pref_selector_hide_screen_key, HIDDEN_ON_XR),
@@ -341,10 +330,8 @@ public class TalkBackPreferenceFilter {
     CUSTOMIZE_FOCUS_INDICATOR(
         R.string.pref_category_manage_focus_indicator_key, SHOW_FOCUS_INDICATOR),
     AUTOMATIC_DESCRIPTIONS(R.string.pref_auto_image_captioning_key, HIDDEN_ON_TV | HIDDEN_ON_XR),
-    GEMINI_SUPPORT(
-        R.string.pref_gemini_settings_key, HIDDEN_ON_WATCH | HIDDEN_ON_TV | HIDE_GEMINI_SETTINGS),
     ICON_DETECTION(R.string.pref_icon_detection_key, HIDDEN_ON_WATCH | HIDE_ICON_DETECTION),
-    // A watch cannot hold an on-device model, so descriptions there use the Gemini API.
+    // A watch cannot hold an on-device model.
     ON_DEVICE_AI(R.string.pref_on_device_ai_key, HIDDEN_ON_WATCH),
     ROW_COLUMN_SELECTOR(
         R.string.pref_selector_granularity_row_column_key,
@@ -521,21 +508,6 @@ public class TalkBackPreferenceFilter {
     if (hasFlag(pref.get(), HIDE_MULTIPLE_GESTURE_SET)
         && !(FeatureSupport.supportMultipleGestureSet()
             && FeatureFlagReader.useMultipleGestureSet(context))) {
-      return true;
-    }
-
-    if (hasFlag(pref.get(), HIDE_GEMINI_SETTINGS)
-        && !GeminiConfiguration.isGeminiVoiceCommandEnabled(context)) {
-      return true;
-    }
-
-    if (hasFlag(pref.get(), HIDE_SERVER_SIDE_GEMINI)
-        && !GeminiConfiguration.isServerSideGeminiImageCaptioningEnabled(context)) {
-      return true;
-    }
-
-    if (hasFlag(pref.get(), HIDE_SCREEN_OVERVIEW)
-        && !GeminiConfiguration.screenOverviewEnabled(context)) {
       return true;
     }
 
