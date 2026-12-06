@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Mainīt fokusa indikatoru</string>
   <string name="title_pref_category_manage_gestures">Žesti</string>
   <string name="title_pref_manage_labels">Pielāgotās iezīmes</string>
-  
   <string name="title_pref_category_context_menu">Pielāgot TalkBack izvēlni</string>
   <string name="title_pref_category_selector_menu">Pielāgot lasīšanas vadīklas</string>
   <string name="title_pref_category_navigation_menu">Rediģēt navigācijas opcijas</string>
@@ -364,27 +363,12 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="title_pref_talkback_gesture_detection">Žestu apstrāde funkcijā TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Izslēdziet un atkal ieslēdziet TalkBack, lai aktivizētu šo iestatījumu.</string>
   <string name="title_pref_auto_image_captioning">Automātiskie apraksti</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Saņemiet detalizētus MI attēlu aprakstus, TalkBack izvēlnē atlasot vienumu “Aprakstīt attēlu”.\n\nVarat arī saņemt automātiskus aprakstus, izceļot attēlu vai ikonu. Automātiskie apraksti darbojas bez interneta savienojuma.</string>
   <string name="title_pref_icon_detection">Automātiski ikonu apraksti</string>
   <string name="title_pref_image_description">Automātiski attēlu apraksti</string>
   <string name="title_pref_text_recognition">Automātiski apraksti tekstam attēlos</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Ja TalkBack izvēlnē atlasīsiet opciju “%1$s”, tiks atskaņoti detalizētāki apraksti</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Attēli tiek apstrādāti jūsu ierīcē un nekad netiek sūtīti uzņēmumam Google.\n\nĢeneratīvais MI ir eksperimentāls rīks un pieļauj kļūdas. Turpinot jūs piekrītat šiem noteikumiem: %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Ikonām, attēliem un attēlos ietvertajam tekstam</string>
   <string name="summary_pref_auto_image_captioning_text_only">Tekstam attēlos</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Attēliem un tekstam attēlos</string>
@@ -397,18 +381,11 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Ieslēgta tikai ikonām bez iezīmēm</string>
   <string name="summary_pref_auto_icon_detection_disabled">Izslēgta</string>
   <string name="title_pref_enable_auto_image_caption">Visi attēli</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Tikai attēli bez iezīmēm</string>
   <string name="title_pref_disable_auto_image_caption">Neaprakstīt attēlus</string>
   <string name="title_pref_enable_auto_icon_detection">Visas ikonas</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Tikai ikonas bez iezīmēm</string>
   <string name="title_pref_disable_auto_icon_detection">Neaprakstīt ikonas</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ekrāns paslēpts</string>
   <string name="screen_brightness_restored">Ekrāns tiek rādīts</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack pieejamības pakalpojumā tika paslēpts ekrāns.</string>
@@ -619,7 +596,6 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="summary_support_change_a11y_volume">Palieliniet vai samaziniet pieejamības paziņojumu skaļumu.</string>
   <string name="summary_support_change_touch_explore_latency">Palieliniet vai samaziniet rakstīšanas fokusa aizkavi</string>
   <string name="summary_support_change_touch_focus_latency">Fokusa aizkaves palielināšana vai samazināšana</string>
-  
   <string name="summary_screen_overview_no_actions">Klausieties ekrānā redzamā satura kopsavilkumu</string>
   <string name="summary_image_caption">Nosaukt tekstu un ikonas atlasītajā attēlā</string>
   <string name="summary_summarize_view">Izrunāt skata apkopojumu</string>
@@ -960,8 +936,6 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="update_welcome_text_content_with_link">Uzziniet, kā izmantot Braila displeju kopā ar TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Šajā TalkBack atjauninājumā ir ieviests atbalsts funkcijai “Aprakstīt ekrānā redzamo saturu” papildu valodās un citi kvalitātes uzlabojumi, kas atvieglo TalkBack lietošanu.\n\nNākamajos ekrānos uzzināsiet vairāk par šīm izmaiņām.\n\nVēlāk varēsiet pārskatīt šo informāciju funkcijas TalkBack sadaļā TalkBack iestatījumi &gt; Jaunas funkcijas.</string>
   <string name="update_welcome_talkback_16.1_tts">Šajā TalkBack atjauninājumā ir ieviests atbalsts funkcijai “Aprakstīt ekrānā redzamo saturu” papildu valodās un citi kvalitātes uzlabojumi, kas atvieglo TalkBack lietošanu.\n\nNākamajos ekrānos uzzināsiet vairāk par šīm izmaiņām.\n\nVēlāk varēsiet pārskatīt šo informāciju, funkcijā TalkBack pārejot uz sadaļu “TalkBack iestatījumi” un pēc tam — uz sadaļu “Jaunas funkcijas”.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Saīsne rakstīšanai ar balsi</string>
   <string name="shortcut_for_dictation_content">Tagad, izmantojot lietotni Gboard, varat veikt dubultskārienu ar diviem pirkstiem, lai sāktu vai apturētu rakstīšanu ar balsi.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="watch_remote_intent_success_confirmation_text">Atvērts jūsu tālrunī</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Pārbaudiet savienojumu</string>
   <string name="watch_remote_intent_error_confirmation_text">Lūdzu, pārbaudiet, vai ir izveidots tālruņa savienojums.</string>
-  
-  
   <string name="title_pref_thick_border">Biezas apmales</string>
   <string name="title_pref_category_border_color">Krāsa</string>
   <string name="title_pref_default_color">Noklusējums</string>
@@ -1242,44 +1214,17 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="title_decrease_touch_focus_latency">Samazināt fokusa aizkavi</string>
   <string name="detected_result">Noteiktais objekts: %1$s</string>
   <string name="title_image_caption">Aprakstīt attēlu</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Pāriet uz iestatījumiem</string>
-  
-  
   <string name="detected_recognized_text">teksts, “%1$s”.</string>
   <string name="detected_icon_label">ikona, “%1$s”.</string>
   <string name="detected_image_description">attēls, “%1$s”.</string>
   <string name="medium_confidence_image_description">%1$s Apraksta precizitāte: vidēja.</string>
   <string name="low_confidence_image_description">%1$s Apraksta precizitāte: zema.</string>
   <string name="action_activate">Aktivizēt</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Nevar aprakstīt attēlu</string>
   <string name="image_caption_with_hide_screen">Ja ekrāns ir paslēpts, attēlu apraksti nav pieejami. Iestatiet ekrāna rādīšanu un mēģiniet vēlreiz.</string>
   <string name="feedback_button_state_set">atlasīta</string>
   <string name="feedback_button_state_unset">nav atlasīta</string>
-  
-  
-  
-  
   <string name="action_not_supported">Darbība netiek atbalstīta.</string>
   <string name="hint_select_action">Lūdzu, atlasiet atbalstītu darbību.</string>
   <string name="no_action_available">Nav darbību.</string>
@@ -1328,36 +1273,6 @@ Kontrolē, cik drīz pēc fokusa pārvietošanas tiek atskaņots TalkBack paziņ
   <string name="delete_icon_description_hint">Automātiskie ikonu apraksti ir izdzēsti.</string>
   <string name="delete_image_description_hint">Automātiskie attēlu apraksti ir izdzēsti.</string>
   <string name="delete_all_image_captioning_hint">Automātiskie attēlu un ikonu apraksti ir izdzēsti.</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Teksts ir aizstāts</string>
   <string name="switch_gesture_set">Pārslēgt žestu kopu</string>
   <string name="switch_gesture_set_to">Pārslēgt uz žestu kopu numur %1$d</string>
