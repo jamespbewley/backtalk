@@ -22,6 +22,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.os.BatteryManager;
+import android.os.Handler;
+import android.os.Looper;
 import android.os.PowerManager;
 import androidx.annotation.VisibleForTesting;
 import com.google.android.accessibility.talkback.Interpretation;
@@ -37,6 +39,15 @@ import org.checkerframework.checker.nullness.qual.NonNull;
 /** Monitor battery charging status changes. Start charging Stop changing */
 public class BatteryMonitor extends SameThreadBroadcastReceiver {
   private static final String TAG = "BatteryMonitor";
+
+  // HAROLD (D-29/D-31, Stage I batch 1): how long a power-connected announcement waits
+  // for a usable battery level and plug type before speaking with whatever it has. The
+  // BATTERY_CHANGED broadcast that follows a plug event normally completes it well
+  // inside this window. (On the old base this hold waited for the plug TYPE, which
+  // chose the charger phrase; Stage I's baseline adaptation waited for the LEVEL —
+  // Stage D's plug-typed monitor carries both, so the composed hold waits for both:
+  // see onReceiveIntent.)
+  private static final long LEVEL_REREAD_DELAY_MS = 1500;
 
   // HAROLD: keys for the battery intent extras Android uses to report the charger's maximum
   // current (microamps) and voltage (microvolts). They are not public SDK constants, so they
@@ -57,6 +68,28 @@ public class BatteryMonitor extends SameThreadBroadcastReceiver {
   private int batteryLevel = UNKNOWN_LEVEL;
   private boolean powerConnected;
   private boolean powerSaveMode;
+
+  // HAROLD (D-29): a power-connected announcement held briefly because no usable
+  // battery level or plug type is known yet. Exactly one Power interpretation is
+  // emitted per plug event: either the follow-up BATTERY_CHANGED broadcast completes
+  // it, or the delayed runnable emits it after a last sticky re-read.
+  private final Handler handler = new Handler(Looper.getMainLooper());
+  private boolean powerAnnouncementPending;
+  private final Runnable pendingPowerAnnouncementRunnable =
+      () -> {
+        if (!powerAnnouncementPending) {
+          return;
+        }
+        powerAnnouncementPending = false;
+        // Last chance: re-read the sticky intent (level + plug type + limits) and
+        // backstop the level from CAPACITY before speaking with whatever is available.
+        Intent stickyBatteryIntent = getStickyBatteryIntent();
+        if (stickyBatteryIntent != null) {
+          updateFromBatteryIntent(stickyBatteryIntent);
+        }
+        backstopLevelFromCapacity();
+        emitPowerInterpretation();
+      };
 
   // HAROLD: the last non-zero BatteryManager plug type seen. Mandatory for disconnect
   // announcements: by the time ACTION_POWER_DISCONNECTED arrives, the live plugged value
@@ -79,6 +112,30 @@ public class BatteryMonitor extends SameThreadBroadcastReceiver {
     if (stickyBatteryIntent != null) {
       updateFromBatteryIntent(stickyBatteryIntent);
       previousBatteryLevel = batteryLevel;
+    }
+    // HAROLD (D-29/D-31): if the sticky read yielded no level, backstop from
+    // BATTERY_PROPERTY_CAPACITY so the first announcements have a real value.
+    backstopLevelFromCapacity();
+  }
+
+  /**
+   * HAROLD (D-29/D-31): backstops {@link #batteryLevel} from {@code
+   * BatteryManager.BATTERY_PROPERTY_CAPACITY} when no intent read has produced a
+   * level. The sticky intent is not reliable on every device (One UI); CAPACITY is
+   * synchronous and always available, and is accepted only in 0–100 so the
+   * "unsupported" sentinel can never leak in.
+   */
+  private void backstopLevelFromCapacity() {
+    if (batteryLevel != UNKNOWN_LEVEL) {
+      return;
+    }
+    BatteryManager batteryManager =
+        (BatteryManager) context.getSystemService(Context.BATTERY_SERVICE);
+    if (batteryManager != null) {
+      int capacity = batteryManager.getIntProperty(BatteryManager.BATTERY_PROPERTY_CAPACITY);
+      if (capacity >= 0 && capacity <= 100) {
+        batteryLevel = capacity;
+      }
     }
   }
 
@@ -108,10 +165,20 @@ public class BatteryMonitor extends SameThreadBroadcastReceiver {
     switch (action) {
       case Intent.ACTION_BATTERY_CHANGED -> {
         updateFromBatteryIntent(intent);
+        if (powerAnnouncementPending && batteryLevel != UNKNOWN_LEVEL && lastPluggedType != 0) {
+          // HAROLD (D-29): this broadcast completes the held power-connected
+          // announcement; cancel the delayed fallback. Exactly one announcement.
+          powerAnnouncementPending = false;
+          handler.removeCallbacks(pendingPowerAnnouncementRunnable);
+          emitPowerInterpretation();
+        }
         announceBatteryLevelThresholdCrossings();
       }
       case Intent.ACTION_POWER_DISCONNECTED -> {
         powerConnected = false;
+        // A disconnect supersedes any held connect announcement.
+        powerAnnouncementPending = false;
+        handler.removeCallbacks(pendingPowerAnnouncementRunnable);
         emitPowerInterpretation();
       }
       case Intent.ACTION_POWER_CONNECTED -> {
@@ -122,7 +189,19 @@ public class BatteryMonitor extends SameThreadBroadcastReceiver {
         if (stickyBatteryIntent != null) {
           updateFromBatteryIntent(stickyBatteryIntent);
         }
-        emitPowerInterpretation();
+        backstopLevelFromCapacity();
+        if (batteryLevel != UNKNOWN_LEVEL && lastPluggedType != 0) {
+          emitPowerInterpretation();
+        } else {
+          // HAROLD (D-29): never speak a plug announcement from stale extras — if the
+          // level or the plug type (which chooses the charger phrase) is not usable
+          // yet, hold the announcement briefly; the BATTERY_CHANGED broadcast that
+          // follows a plug event completes it, and the delayed runnable emits it if
+          // nothing usable ever arrives.
+          powerAnnouncementPending = true;
+          handler.removeCallbacks(pendingPowerAnnouncementRunnable);
+          handler.postDelayed(pendingPowerAnnouncementRunnable, LEVEL_REREAD_DELAY_MS);
+        }
       }
       case PowerManager.ACTION_POWER_SAVE_MODE_CHANGED -> powerSaveMode = getPowerSaveModeState();
       default -> {
@@ -211,18 +290,44 @@ public class BatteryMonitor extends SameThreadBroadcastReceiver {
     previousBatteryLevel = batteryLevel;
   }
 
-  /** HAROLD: announces the current level once, right after "Harold starting". */
-  public void announceLevelAtServiceStart() {
-    if (pipeline == null || batteryLevel == UNKNOWN_LEVEL) {
-      return;
+  /**
+   * HAROLD (D-31): announces the current level once, as part of the composed
+   * service-start line.
+   *
+   * @return true if the SERVICE_START interpretation was emitted — the caller
+   *     (TalkBackService) then skips the plain spoken-feedback-on event, because
+   *     Mappers composes the start line ("Harold starting, battery level 45%.") as one
+   *     utterance from this interpretation; false if no level is available even after
+   *     a re-read and the CAPACITY backstop, in which case the caller speaks the plain
+   *     start line on its own.
+   */
+  public boolean announceLevelAtServiceStart() {
+    if (pipeline == null) {
+      return false;
+    }
+    if (batteryLevel == UNKNOWN_LEVEL) {
+      // D-31: the level was seeded exactly once, in the constructor; a start whose
+      // seed failed must not stay silent — re-read and backstop before giving up.
+      Intent stickyBatteryIntent = getStickyBatteryIntent();
+      if (stickyBatteryIntent != null) {
+        updateFromBatteryIntent(stickyBatteryIntent);
+      }
+      backstopLevelFromCapacity();
+    }
+    if (batteryLevel == UNKNOWN_LEVEL) {
+      // A genuinely unreadable battery is the only silent case, and it logs.
+      LogUtils.w(TAG, "No battery level available at service start; start line has no battery.");
+      return false;
     }
     try {
       pipeline.input(
           EVENT_ID_UNTRACKED,
           new Interpretation.BatteryLevel(
               batteryLevel, Interpretation.BatteryLevel.Reason.SERVICE_START));
+      return true;
     } catch (Exception e) {
       LogUtils.w(TAG, "Unable to announce the battery level at service start: %s", e);
+      return false;
     }
   }
 
@@ -244,17 +349,40 @@ public class BatteryMonitor extends SameThreadBroadcastReceiver {
    * later stages (the status-bar battery transformer) call this same method, so the phrasing
    * can never drift between them. (In the 1.x program the phrasing logic lived in Mappers
    * during layer 2 and was extracted to this exact seam by the D-30 fix; the rebuild stages
-   * the seam at its final location from the start, with layer-2 phrasing logic — the
-   * preset-derived Decision 23 default is Stage I's delta, not staged here.)
+   * the seam at its final location from the start. The preset-derived Decision 23 default
+   * below is Stage I's delta, applied at composition: in the 1.x form the derivation lived
+   * in Mappers.haroldBatterySentence reading the preference keys as literals; here it lives
+   * inside the seam, reading the same keys through their R.string resources — whose values
+   * are those exact literals ("pref_harold_battery_phrasing_key",
+   * "pref_harold_gesture_preset_key", "voiceover"), so the behavior is identical and the
+   * derivation can never drift between callers.)
    */
   public static String batterySentence(Context context, int percent) {
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
-    String phrasing =
-        SharedPreferencesUtils.getStringPref(
-            prefs,
-            context.getResources(),
-            R.string.pref_harold_battery_phrasing_key,
-            R.string.pref_harold_battery_phrasing_default);
+    String phrasing;
+    // HAROLD (Decision 23): an explicit stored phrasing always wins. Until the user
+    // picks one, the default follows the recorded gesture preset: VoiceOver Familiar
+    // defaults to "power", every other style to "level". Nothing is written here, so
+    // the derivation keeps following the preset until a phrasing is picked.
+    if (prefs.contains(context.getString(R.string.pref_harold_battery_phrasing_key))) {
+      phrasing =
+          SharedPreferencesUtils.getStringPref(
+              prefs,
+              context.getResources(),
+              R.string.pref_harold_battery_phrasing_key,
+              R.string.pref_harold_battery_phrasing_default);
+    } else {
+      String preset =
+          SharedPreferencesUtils.getStringPref(
+              prefs,
+              context.getResources(),
+              R.string.pref_harold_gesture_preset_key,
+              R.string.pref_harold_gesture_preset_default);
+      phrasing =
+          context.getString(R.string.pref_harold_gesture_preset_value_voiceover).equals(preset)
+              ? "power"
+              : "level";
+    }
     int templateRes =
         "power".equals(phrasing)
             ? R.string.template_harold_battery_power
