@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ఫోకస్ ఇండికేటర్‌‌ను మార్చండి</string>
   <string name="title_pref_category_manage_gestures">సంజ్ఞలు</string>
   <string name="title_pref_manage_labels">అనుకూల లేబుళ్లు</string>
-  
   <string name="title_pref_category_context_menu">TalkBack మెనూను అనుకూలంగా మార్చండి</string>
   <string name="title_pref_category_selector_menu">రీడింగ్ కంట్రోల్స్‌ను అనుకూలంగా మార్చండి</string>
   <string name="title_pref_category_navigation_menu">నావిగేషన్ ఆప్షన్‌లను ఎడిట్ చేయండి</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBackలో సంజ్ఞలను హ్యాండిల్ చేయండి</string>
   <string name="toast_pref_talkback_gesture_detection">సెట్టింగ్‌ను యాక్టివేట్ చేయడానికి TalkBackను ఆఫ్ చేసి మళ్లీ ఆన్ చేయండి.</string>
   <string name="title_pref_auto_image_captioning">ఆటోమేటిక్ వివరణలు</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">మీరు TalkBack మెనూ నుండి \“ఇమేజ్‌ను వివరించండి\” అనే ఆప్షన్‌ను ఎంచుకున్నప్పుడు డిటైల్డ్ AI ఇమేజ్ వివరణలను పొందండి.\n\nమీరు ఇమేజ్‌పై లేదా చిహ్నంపై ఫోకస్ చేసినప్పుడు మీరు ఆటోమేటిక్ వివరణలను కూడా పొందుతారు. ఆటోమేటిక్ వివరణలు ఇంటర్నెట్ కనెక్షన్ లేకుండా కూడా పని చేస్తాయి.</string>
   <string name="title_pref_icon_detection">ఆటోమేటిక్ చిహ్నం వివరణలు</string>
   <string name="title_pref_image_description">ఆటోమేటిక్ ఇమేజ్ వివరణలు</string>
   <string name="title_pref_text_recognition">టెక్స్ట్ ఇమేజ్‌లకు సంబంధించిన ఆటోమేటిక్ వివరణలు</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack మెనూలోని \"%1$s\"ను ఎంచుకోవడం ద్వారా వివరణాత్మక సమాచారాన్ని పొందండి</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">ఇమేజ్‌లు మీ పరికరంలో ప్రాసెస్ చేయబడతాయి, ఎప్పటికీ Googleకు పంపబడవు.\n\nజెనరేటివ్ AI అనేది ప్రయోగాత్మక టెక్నాలజీ, కాబట్టి ఇది పొరపాట్లు చేస్తుంది. కొనసాగించడం ద్వారా, మీరు %1$s‌కు అంగీకరిస్తున్నారు.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">చిహ్నాలు, ఇమేజ్‌లు, ఇమేజ్‌లలోని టెక్స్ట్ కోసం</string>
   <string name="summary_pref_auto_image_captioning_text_only">ఇమేజ్‌లలోని టెక్స్ట్ కోసం</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ఇమేజ్‌లలోని ఇమేజ్‌లు, టెక్స్ట్ కోసం</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">లేబుల్ చేయని చిహ్నాలకు మాత్రమే ఆన్‌లో ఉంటుంది</string>
   <string name="summary_pref_auto_icon_detection_disabled">ఆఫ్‌లో ఉంది</string>
   <string name="title_pref_enable_auto_image_caption">అన్ని ఇమేజ్‌లు</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">లేబుల్ చేయని ఇమేజ్‌లు మాత్రమే</string>
   <string name="title_pref_disable_auto_image_caption">ఇమేజ్‌లను వివరించవద్దు</string>
   <string name="title_pref_enable_auto_icon_detection">అన్ని చిహ్నాలు</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">లేబుల్ లేని చిహ్నాలు మాత్రమే</string>
   <string name="title_pref_disable_auto_icon_detection">చిహ్నాలను వివరించవద్దు</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">స్క్రీన్ దాచబడించి</string>
   <string name="screen_brightness_restored">స్క్రీన్ చూపబడుతోంది</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack యాక్సెస్ సామర్థ్య సర్వీస్, స్క్రీన్‌ను దాచి ఉంచింది</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">యాక్సెసిబిలిటీ వాల్యూమ్‌ను పెంచండి లేదా తగ్గించండి</string>
   <string name="summary_support_change_touch_explore_latency">\'టైపింగ్ చేసేటప్పుడు వచ్చే ఫోకస్ డిలే\'ను పెంచండి లేదా తగ్గించండి</string>
   <string name="summary_support_change_touch_focus_latency">ఫోకస్ డిలేను పెంచండి లేదా తగ్గించండి</string>
-  
   <string name="summary_screen_overview_no_actions">స్క్రీన్‌పై ఉన్న కంటెంట్ సారాంశాన్ని వినండి</string>
   <string name="summary_image_caption">ఎంపిక చేసిన ఇమేజ్‌లోని టెక్స్ట్, ఇంకా చిహ్నాల గురించి మాటల ప్రతిస్పందనను అందిస్తుంది</string>
   <string name="summary_summarize_view">కనిపిస్తున్న కంటెంట్ తాలూకు సారాంశాన్ని మాటలలో పొందండి</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBackతో మీ బ్రెయిలీ డిస్‌ప్లేను ఎలా ఉపయోగించాలో తెలుసుకోండి.</string>
   <string name="update_welcome_talkback_16.1">ఈ TalkBack అప్‌డేట్, \'స్క్రీన్‌ను వివరించే\' ఫీచర్‌ను మరిన్ని భాషల్లో అందిస్తుంది. అలాగే TalkBack వినియోగాన్ని సులభతరం చేసే ఇతర క్వాలిటీ ఇంప్రూవ్‌మెంట్స్‌ను కూడా తీసుకువస్తుంది.\n\nమీరు ఈ మార్పుల గురించి మరిన్ని వివరాలను తదుపరి స్క్రీన్‌లలో తెలుసుకుంటారు.\n\nమీరు ఈ సమాచారాన్ని తర్వాత TalkBackలోని TalkBack సెట్టింగ్స్ &gt; కొత్త ఫీచర్లు అనే ఆప్షన్‌కు వెళ్లి రివ్యూ చేయవచ్చు.</string>
   <string name="update_welcome_talkback_16.1_tts">ఈ TalkBack అప్‌డేట్, \'స్క్రీన్‌ను వివరించే\' ఫీచర్‌ను మరిన్ని భాషల్లో అందిస్తుంది. అలాగే TalkBack వినియోగాన్ని సులభతరం చేసే ఇతర క్వాలిటీ ఇంప్రూవ్‌మెంట్స్‌ను కూడా తీసుకువస్తుంది.\n\nమీరు ఈ మార్పుల గురించి మరిన్ని వివరాలను తదుపరి స్క్రీన్‌లలో తెలుసుకుంటారు.\n\nమీరు ఈ సమాచారాన్ని తర్వాత TalkBackలోని TalkBack సెట్టింగ్స్‌కు, ఆపై కొత్త ఫీచర్లు అనే ఆప్షన్‌కు వెళ్లి రివ్యూ చేయవచ్చు.</string>
-  
-  
   <string name="shortcut_for_dictation_title">వాయిస్ టైపింగ్‌కు షార్ట్‌కట్</string>
   <string name="shortcut_for_dictation_content">Gboardను ఉపయోగిస్తున్నప్పుడు, మీరు ఇప్పుడు రెండు వేళ్లతో డబుల్-ట్యాప్ చేసి వాయిస్ టైపింగ్‌ను ప్రారంభించవచ్చు లేదా ఆపివేయవచ్చు.
 &lt;br&gt;
@@ -1215,8 +1189,6 @@
   <string name="watch_remote_intent_success_confirmation_text">మీ ఫోన్‌లో తెరవబడింది</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">కనెక్షన్‌ను చెక్ చేయండి</string>
   <string name="watch_remote_intent_error_confirmation_text">దయచేసి ఫోన్ కనెక్ట్ చేయబడిందో లేదో చెక్ చేయండి.</string>
-  
-  
   <string name="title_pref_thick_border">మందపాటి అంచులు</string>
   <string name="title_pref_category_border_color">రంగు</string>
   <string name="title_pref_default_color">ఆటోమేటిక్ సెట్టింగ్</string>
@@ -1233,44 +1205,17 @@
   <string name="title_decrease_touch_focus_latency">ఫోకస్ డిలేను తగ్గించండి</string>
   <string name="detected_result">గుర్తించినది: %1$s</string>
   <string name="title_image_caption">ఇమేజ్‌ను వివరించండి</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">సెట్టింగ్‌లకు వెళ్లండి</string>
-  
-  
   <string name="detected_recognized_text">టెక్స్ట్, \"%1$s\".</string>
   <string name="detected_icon_label">చిహ్నం, \"%1$s\".</string>
   <string name="detected_image_description">ఇమేజ్, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s వివరణ ఖచ్చితత్వం: మధ్యస్థం.</string>
   <string name="low_confidence_image_description">%1$s వివరణ ఖచ్చితత్వం: తక్కువ.</string>
   <string name="action_activate">యాక్టివేట్ చేయండి</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ఇమేజ్‌ను వర్ణించడం సాధ్యపడలేదు</string>
   <string name="image_caption_with_hide_screen">స్క్రీన్ దాచి ఉన్నప్పుడు ఇమేజ్ వివరణలు అందుబాటులో ఉండవు. మీ స్క్రీన్‌ను చూపి, మళ్లీ ట్రై చేయండి.</string>
   <string name="feedback_button_state_set">ఎంచుకోబడింది</string>
   <string name="feedback_button_state_unset">ఎంచుకోబడలేదు</string>
-  
-  
-  
-  
   <string name="action_not_supported">చర్యకు సపోర్ట్ లేదు.</string>
   <string name="hint_select_action">దయచేసి సపోర్ట్ చేసే చర్యను ఎంచుకోండి.</string>
   <string name="no_action_available">చర్యలు ఏవీ లేవు.</string>
@@ -1319,36 +1264,6 @@
   <string name="delete_icon_description_hint">ఆటోమేటిక్ చిహ్నం వివరణలు తొలగించబడ్డాయి</string>
   <string name="delete_image_description_hint">ఆటోమేటిక్ ఇమేజ్ వివరణలు తొలగించబడ్డాయి</string>
   <string name="delete_all_image_captioning_hint">ఆటోమేటిక్ ఇమేజ్ &amp; చిహ్నం వివరణలు తొలగించబడ్డాయి</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">టెక్స్ట్ రీప్లేస్ చేయబడింది</string>
   <string name="switch_gesture_set">సంజ్ఞ సెట్‌ను స్విచ్ అవ్వండి</string>
   <string name="switch_gesture_set_to">సంజ్ఞ సెట్ %1$dకు స్విచ్ అవ్వండి</string>
