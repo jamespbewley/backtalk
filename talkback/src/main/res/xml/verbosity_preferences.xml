@@ -1,55 +1,210 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH K: Harold's Verbosity settings page, rebuilt to
+  decision 16 — the photographed VoiceOver Verbosity page (reference photos
+  14-16, 31-32; plan section 4.6), with Harold's name and wording.
+
+  Photographed rows appear in photographed order. Rows bound to base engine
+  preferences keep their base keys (no key is renamed or repurposed — the
+  batch rule); rows with no base engine preference are stored Harold
+  preferences (pref_harold_verbosity_*) at their photographed defaults, and
+  the study record for each is in BATCH-K-NOTES.md. NOT-COVERED photographed
+  rows are omitted per section 4.6: QuickNav Announcements, Flashlight
+  Notifications, Predictive Text Feedback, Web Rotor Summary, Emoji Suffix,
+  Media Descriptions.
+
+  The verbosity preset selector is retained but invisible: the engine
+  resolves every verbosity preference through the persisted preset value
+  (VerbosityPreferences), and opening this page is what persists the
+  "custom" default the detail rows write under. Removing the row would
+  silently disconnect the page from the engine. The detail rows live in
+  the category below because VerbosityPrefFragment collects them from it;
+  the fragment skips the stored Harold rows when applying preset key
+  remapping (see BATCH-K-NOTES.md).
+
+  Base rows with no photographed counterpart are retained after the
+  photographed rows (in the category's tail and at the page end, in their
+  base relative order) so no live engine control loses its surface: Pitch
+  Change (also on the Speech page — one preference, two surfaces),
+  the scroll-announcement switch (Batch H's gate), window titles,
+  screen-off notifications, phonetic spelling, both keyboard echoes,
+  formatting, frequent content change, and element IDs.
+-->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     android:key="@string/pref_category_manage_gestures_key">
 
-  <!-- Select preset -->
+  <!-- Verbosity preset selector: retained, invisible (see header comment).
+       Its persisted default ("custom") is what the engine's verbosity
+       resolution and the detail rows below both key off. -->
   <ListPreference
       android:key="@string/pref_verbosity_preset_key"
       android:title="@string/pref_verbosity_preset_title"
       android:summary="%s"
+      android:visibility="invisible"
       android:defaultValue="@string/pref_verbosity_preset_value_default"
       android:entries="@array/pref_verbosity_preset_entries"
       android:entryValues="@array/pref_verbosity_preset_values" />
 
-  <!-- Preset settings -->
-  <PreferenceCategory
-      android:key="@string/pref_verbosity_category_preset_settings_key"
-      android:title="@string/pref_verbosity_category_preset_settings_title">
+  <!-- Punctuation (photographed row 1): the base punctuation verbosity list,
+       retitled to the photographed row, with the photographed caption as
+       its summary. The invisible companion switch is the base's legacy
+       pairing for this list and is retained exactly as in the base page. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="@bool/pref_punctuation_default"
+      android:key="@string/pref_punctuation_key"
+      android:visibility="invisible"
+      android:title="@string/title_pref_punctuation" />
+  <com.google.android.accessibility.talkback.preference.base.PunctuationListPreference
+      android:defaultValue="@string/pref_punctuation_verbosity_default"
+      android:entries="@array/pref_punctuation_entries"
+      android:entryValues="@array/pref_punctuation_values"
+      android:key="@string/pref_punctuation_verbosity"
+      android:summary="@string/summary_harold_verbosity_punctuation_caption"
+      android:title="@string/title_harold_verbosity_punctuation" />
+  <!-- Count repeated symbols: retained base companion of the punctuation rows. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="@bool/pref_count_repeated_symbols_default"
+      android:key="@string/pref_count_repeated_symbols_key"
+      android:summary="@string/summary_pref_count_repeated_symbols"
+      android:title="@string/title_pref_count_repeated_symbols" />
 
-    <!-- Hints -->
+  <!-- Custom Labels (photographed row 2): the base label manager, in the
+       base Advanced page's own row form. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_manage_labels_key"
+      android:title="@string/title_harold_verbosity_custom_labels" >
+    <intent
+        android:targetPackage="@string/app_id"
+        android:targetClass="com.google.android.accessibility.talkback.labeling.LabelManagerSummaryActivity" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+
+  <!-- Preset settings: the photographed card, then the retained base rows.
+       VerbosityPrefFragment collects this category's base-key rows for
+       verbosity-preset remapping; the stored Harold rows interleaved here
+       are skipped by that remapping and keep their own keys. The category
+       carries no title: the photographed page's cards have none. -->
+  <PreferenceCategory
+      android:key="@string/pref_verbosity_category_preset_settings_key">
+
+    <!-- Hints (photographed): the base usage-hints switch. The photographed
+         value "11" matches no scale in the base (plan Q9); the row carries
+         Harold's hint control and the value is not faked. -->
     <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
         android:defaultValue="@bool/pref_a11y_hints_default"
         android:key="@string/pref_a11y_hints_key"
         android:summary="@string/summary_pref_a11y_hints"
-        android:title="@string/title_pref_a11y_hints" />
+        android:title="@string/title_harold_verbosity_hints" />
 
-    <!-- Container positions -->
+    <!-- Controls (photographed "Always"): the base element-type (roles)
+         switch — Harold's control-announcement verbosity control. -->
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="@bool/pref_speak_roles_default"
+        android:key="@string/pref_speak_roles_key"
+        android:summary="@string/pref_speak_roles_summary"
+        android:title="@string/title_harold_verbosity_controls" />
+
+    <!-- System Notifications (photographed "Speak After"): stored. The base
+         announces notifications through its own surfaces; no base verbosity
+         preference carries this value. -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_system_notifications_default"
+        android:entries="@array/pref_harold_verbosity_system_notifications_entries"
+        android:entryValues="@array/pref_harold_verbosity_system_notifications_values"
+        android:key="@string/pref_harold_verbosity_system_notifications_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_system_notifications" />
+
+    <!-- Capital Letters (photographed "Speak Cap"): the base capital-letter
+         list; the base default is already the photographed value
+         (1 = "Say capital"). -->
+    <ListPreference
+        android:defaultValue="@string/pref_capital_letters_default"
+        android:entries="@array/pref_capital_letters_entries"
+        android:entryValues="@array/pref_capital_letters_values"
+        android:key="@string/pref_capital_letters_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_capital_letters" />
+
+    <!-- Deleting Text (photographed "Change Pitch"): stored. The base has
+         no deletion-feedback preference; its deletion pitch cue is part of
+         the pitch-change preference below. -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_deleting_text_default"
+        android:entries="@array/pref_harold_verbosity_deleting_text_entries"
+        android:entryValues="@array/pref_harold_verbosity_deleting_text_values"
+        android:key="@string/pref_harold_verbosity_deleting_text_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_deleting_text" />
+
+    <!-- Links (photographed "Speak and Braille"): stored, on the collapsed
+         output-channel ladder (plan section 4.6). -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_channel_default"
+        android:entries="@array/pref_harold_verbosity_channel_entries"
+        android:entryValues="@array/pref_harold_verbosity_channel_values"
+        android:key="@string/pref_harold_verbosity_links_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_links" />
+
+    <!-- Actions (photographed "Speak and Braille"): stored, channel ladder. -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_channel_default"
+        android:entries="@array/pref_harold_verbosity_channel_entries"
+        android:entryValues="@array/pref_harold_verbosity_channel_values"
+        android:key="@string/pref_harold_verbosity_actions_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_actions" />
+
+    <!-- More Content (photographed "Do Nothing"): stored. -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_more_content_default"
+        android:entries="@array/pref_harold_verbosity_more_content_entries"
+        android:entryValues="@array/pref_harold_verbosity_more_content_values"
+        android:key="@string/pref_harold_verbosity_more_content_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_more_content" />
+
+    <!-- Container Descriptions (photographed "Speak, Play Sound, Change
+         Pitch, and Braille"): stored. The base's container switch is bound
+         to List Position below, per plan section 4.6 #139. -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_container_descriptions_default"
+        android:entries="@array/pref_harold_verbosity_container_descriptions_entries"
+        android:entryValues="@array/pref_harold_verbosity_container_descriptions_values"
+        android:key="@string/pref_harold_verbosity_container_descriptions_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_container_descriptions" />
+
+    <!-- Numbers (photographed "Words"): stored. Number reading is
+         TTS-dependent in the base; no base preference carries this value. -->
+    <ListPreference
+        android:defaultValue="@string/pref_harold_verbosity_numbers_default"
+        android:entries="@array/pref_harold_verbosity_numbers_entries"
+        android:entryValues="@array/pref_harold_verbosity_numbers_values"
+        android:key="@string/pref_harold_verbosity_numbers_key"
+        android:summary="%s"
+        android:title="@string/title_harold_verbosity_numbers" />
+
+    <!-- List Position (photographed "Do Nothing"): the base collection-info
+         switch, retitled. Its default is flipped to OFF in
+         donottranslate.xml (plan section 4.6 #139: the photographed default
+         wins and suppresses routine list-position speech; Where Am I still
+         answers position on demand). -->
     <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
         android:defaultValue="@bool/pref_speak_container_element_positions_default"
         android:key="@string/pref_speak_container_element_positions_key"
         android:summary="@string/summary_speak_container_element_positions"
-        android:title="@string/pref_speak_container_element_positions_title" />
+        android:title="@string/title_harold_verbosity_list_position" />
 
-    <!-- Table row and column numbers -->
-    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-        android:defaultValue="@bool/pref_table_speak_row_column_numbers_default"
-        android:key="@string/pref_table_speak_row_column_numbers_key"
-        android:summary="@string/pref_table_speak_row_column_numbers_summary"
-        android:title="@string/pref_table_speak_row_column_numbers_title" />
+    <!-- Retained base rows (no photographed counterpart), in base order. -->
 
-    <!-- Scroll announcement verbosity -->
+    <!-- Scroll announcement verbosity: Batch H's gate; its default was
+         flipped ON by Batch H. -->
     <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
         android:defaultValue="@bool/pref_verbose_scroll_announcement_default"
         android:key="@string/pref_verbose_scroll_announcement_key"
         android:summary="@string/summary_pref_verbose_scroll_announcement"
         android:title="@string/title_pref_verbose_scroll_announcement" />
-
-    <!-- Role -->
-    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-        android:defaultValue="@bool/pref_speak_roles_default"
-        android:key="@string/pref_speak_roles_key"
-        android:summary="@string/pref_speak_roles_summary"
-        android:title="@string/pref_speak_roles_title" />
 
     <!-- Window title -->
     <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
@@ -64,7 +219,8 @@
         android:key="@string/pref_screenoff_key"
         android:title="@string/title_pref_speak_screenoff" />
 
-    <!-- Pitch changes -->
+    <!-- Pitch changes: the same preference the Speech page's Pitch Change
+         switch writes (one storage, two surfaces). -->
     <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
         android:defaultValue="@bool/pref_intonation_default"
         android:key="@string/pref_intonation_key"
@@ -72,14 +228,11 @@
         android:title="@string/title_pref_intonation" />
 
     <!-- Phonetic spelling -->
-    <ListPreference
-        android:defaultValue="@string/pref_phonetic_letters_mode_default"
-        android:dialogTitle="@string/title_pref_phonetic_letters_mode"
-        android:entries="@array/pref_phonetic_letters_mode_entries"
-        android:entryValues="@array/pref_phonetic_letters_mode_values"
-        android:key="@string/pref_phonetic_letters_mode_key"
-        android:summary="%s"
-        android:title="@string/title_pref_phonetic_letters_mode" />
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="@bool/pref_phonetic_letters_default"
+        android:key="@string/pref_phonetic_letters_key"
+        android:summary="@string/summary_pref_phonetic_letters"
+        android:title="@string/title_pref_phonetic_letters" />
 
     <!-- On-screen Keyboard echo -->
     <ListPreference
@@ -100,44 +253,52 @@
         android:key="@string/pref_keyboard_echo_physical_key"
         android:summary="%s"
         android:title="@string/title_pref_keyboard_echo_physical" />
-
-    <!-- Capital letter -->
-    <ListPreference
-        android:defaultValue="@string/pref_capital_letters_default"
-        android:entries="@array/pref_capital_letters_entries"
-        android:entryValues="@array/pref_capital_letters_values"
-        android:key="@string/pref_capital_letters_key"
-        android:summary="%s"
-        android:title="@string/title_pref_capital_letters" />
   </PreferenceCategory>
 
-  <!-- Order of item details -->
-  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
-      android:fragment="com.google.android.accessibility.talkback.preference.base.ItemDetailsOrderFragment"
-      android:key="@string/pref_node_desc_order_key"
-      android:persistent="false"
-      android:title="@string/pref_node_desc_order_title" />
-  <com.google.android.accessibility.material.preference.AccessibilitySuiteListPreference
-      android:defaultValue="@string/pref_time_feedback_format_default"
-      android:dialogTitle="@string/pref_time_feedback_format_title"
-      android:entries="@array/pref_time_feedback_format_entries"
-      android:entryValues="@array/pref_time_feedback_format_values"
-      android:key="@string/pref_time_feedback_format_key"
-      android:summary="%s"
-      android:title="@string/pref_time_feedback_format_title"/>
+  <!-- Table Output (photographed section): stored switches at the
+       photographed defaults (ON). No base table-verbosity preference
+       exists; the study record is in BATCH-K-NOTES.md. -->
+  <PreferenceCategory
+      android:key="@string/pref_harold_verbosity_table_output_category_key"
+      android:title="@string/title_harold_verbosity_table_output">
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_harold_verbosity_table_headers_key"
+        android:title="@string/title_harold_verbosity_table_headers" />
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_harold_verbosity_table_row_column_key"
+        android:title="@string/title_harold_verbosity_table_row_column" />
+    <com.google.android.accessibility.talkback.preference.base.AccessibilityFooterPreference
+        android:key="@string/pref_harold_verbosity_table_caption_key"
+        android:title="@string/summary_harold_verbosity_table_caption"
+        android:selectable="false" />
+  </PreferenceCategory>
 
-  <!-- Physical keyboard interrupts -->
+  <!-- Rotor Actions (photographed section): Speak Confirmation stored at
+       the photographed default (ON). Web Rotor Summary is omitted per
+       plan section 4.6 #143. -->
+  <PreferenceCategory
+      android:key="@string/pref_harold_verbosity_rotor_actions_category_key"
+      android:title="@string/title_harold_verbosity_rotor_actions">
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_harold_verbosity_speak_confirmation_key"
+        android:title="@string/title_harold_verbosity_speak_confirmation" />
+  </PreferenceCategory>
+
+  <!-- Emoji (photographed "Speak and Braille"): stored, channel ladder. -->
   <ListPreference
-      android:defaultValue="@string/pref_interrupt_typing_default"
-      android:entries="@array/pref_interrupt_typing_entries"
-      android:entryValues="@array/pref_interrupt_typing_values"
-      android:key="@string/pref_interrupt_typing_key"
+      android:defaultValue="@string/pref_harold_verbosity_channel_default"
+      android:entries="@array/pref_harold_verbosity_channel_entries"
+      android:entryValues="@array/pref_harold_verbosity_channel_values"
+      android:key="@string/pref_harold_verbosity_emoji_key"
       android:summary="%s"
-      android:title="@string/title_pref_interrupt_typing" />
-  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-      android:defaultValue="@bool/pref_interrupt_enter_default"
-      android:key="@string/pref_interrupt_enter_key"
-      android:title="@string/title_pref_interrupt_enter" />
+      android:title="@string/title_harold_verbosity_emoji" />
+
+  <!-- Retained base rows (no photographed counterpart), in base order:
+       formatting, frequent content change, element IDs. As in the base
+       page, these sit outside the preset category. -->
 
   <!-- Formatting -->
   <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
@@ -151,82 +312,17 @@
             android:title="@string/title_text_formatting_verbosity_options"
             android:fragment="com.google.android.accessibility.talkback.preference.base.TextFormattingDetailFragment" />
 
-  <!-- What is said when the screen turns off or on and when the phone is unlocked -->
-  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
-      android:key="pref_screen_announcements"
-      android:summary="@string/summary_pref_screen_announcements"
-      android:title="@string/title_pref_screen_announcements"
-      android:fragment="com.google.android.accessibility.talkback.preference.base.ScreenAnnouncementsFragment" />
-
-  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-      android:defaultValue="@bool/pref_speak_notifications_default"
-      android:key="@string/pref_speak_notifications_key"
-      android:summary="@string/summary_pref_speak_notifications"
-      android:title="@string/title_pref_speak_notifications" />
-
-  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-      android:defaultValue="@bool/pref_speak_volume_changes_default"
-      android:key="@string/pref_speak_volume_changes_key"
-      android:summary="@string/summary_pref_speak_volume_changes"
-      android:title="@string/title_pref_speak_volume_changes" />
-
   <!-- Limit frequent content change -->
   <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
       android:defaultValue="@bool/pref_allow_frequent_content_change_announcement_default"
       android:key="@string/pref_allow_frequent_content_change_announcement_key"
       android:title="@string/pref_allow_frequent_content_change_announcement_title"
       android:summary="@string/summary_pref_allow_frequent_content_change_announcement" />
-  <!-- Speak element IDs - Non-preset detailed settings -->
+  <!-- Speak element IDs -->
   <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
       android:defaultValue="@bool/pref_speak_element_ids_default"
       android:key="@string/pref_speak_element_ids_key"
       android:summary="@string/summary_pref_speak_element_ids"
       android:title="@string/title_pref_speak_element_ids" />
-  <!-- Punctuation - Non-preset detailed settings -->
-  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-      android:defaultValue="@bool/pref_punctuation_default"
-      android:key="@string/pref_punctuation_key"
-      android:visibility="invisible"
-      android:title="@string/title_pref_punctuation" />
-  <com.google.android.accessibility.talkback.preference.base.PunctuationListPreference
-      android:defaultValue="@string/pref_punctuation_verbosity_default"
-      android:entries="@array/pref_punctuation_entries"
-      android:entryValues="@array/pref_punctuation_values"
-      android:key="@string/pref_punctuation_verbosity"
-      android:summary="%s"
-      android:title="@string/title_pref_punctuation" />
-  <ListPreference
-      android:defaultValue="@string/pref_emoji_speech_default"
-      android:entries="@array/pref_emoji_speech_entries"
-      android:entryValues="@array/pref_emoji_speech_values"
-      android:key="@string/pref_emoji_speech_key"
-      android:summary="%s"
-      android:title="@string/title_pref_emoji_speech" />
-  <ListPreference
-      android:defaultValue="@string/pref_emoji_repeat_count_default"
-      android:entries="@array/pref_emoji_repeat_count_entries"
-      android:entryValues="@array/pref_emoji_repeat_count_values"
-      android:key="@string/pref_emoji_repeat_count_key"
-      android:summary="%s"
-      android:title="@string/title_pref_emoji_repeat_count" />
-  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
-      android:defaultValue="@bool/pref_count_repeated_symbols_default"
-      android:key="@string/pref_count_repeated_symbols_key"
-      android:summary="@string/summary_pref_count_repeated_symbols"
-      android:title="@string/title_pref_count_repeated_symbols" />
-
-  <!-- Table settings -->
-  <PreferenceCategory
-      android:key="@string/pref_table_headers_category_key"
-      android:title="@string/pref_table_headers_category_title">
-
-    <ListPreference
-        android:defaultValue="@string/pref_table_column_headers_default"
-        android:entries="@array/pref_table_column_headers_entries"
-        android:entryValues="@array/pref_table_column_headers_values"
-        android:key="@string/pref_table_column_headers_key"
-        android:summary="%s"
-        android:title="@string/pref_table_column_headers_title" />
-  </PreferenceCategory>
 
 </PreferenceScreen>

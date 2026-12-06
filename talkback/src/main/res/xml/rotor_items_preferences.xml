@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH D: the Rotor Items settings screen (plan section 4.3).
+
+  The category below is populated at runtime by RotorItemsFragment from the
+  user's stored rotor configuration (RotorItem): one checkbox row per item, in
+  the user's order, each row carrying its own Move up / Move down actions.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="@string/pref_harold_rotor_items_category_key" />
+</PreferenceScreen>

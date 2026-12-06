@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH D: the recognition rotor settings screen (plan
+  sections 4.2a and 4.2b), shared by the Live Recognition Rotor and the Image
+  Recognition Rotor.
+
+  The category below is populated at runtime by RecognitionRotorFragment with
+  the item set of whichever rotor the fragment instance was opened for (the
+  harold_recognition_rotor_kind argument): one checkbox row per item.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="@string/pref_harold_recognition_rotor_category_key" />
+</PreferenceScreen>

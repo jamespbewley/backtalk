@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH I: the Harold Recognition host page (plan section 4.1 #10) —
+  the main settings page's Recognition row lands here, and the two rows open the
+  Live / Image Recognition Rotor pages Batch D built. The rows reuse Batch D's link
+  keys, titles, and <extra> kind selectors, identical to the Rotor page's rows.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_live_recognition_rotor_link_key"
+      android:title="@string/title_harold_live_recognition_rotor"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.RecognitionRotorFragment" >
+    <extra
+        android:name="harold_recognition_rotor_kind"
+        android:value="live" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_image_recognition_rotor_link_key"
+      android:title="@string/title_harold_image_recognition_rotor"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.RecognitionRotorFragment" >
+    <extra
+        android:name="harold_recognition_rotor_kind"
+        android:value="image" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+</PreferenceScreen>

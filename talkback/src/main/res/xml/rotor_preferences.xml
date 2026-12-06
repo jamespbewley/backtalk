@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH D: the Rotor settings page (plan section 4.2, reference
+  photos 1 and 38). The three sub-page rows come first, then the two switches,
+  which the preference framework persists to the keys Batch E's rotor engine
+  reads. The two recognition rows share RecognitionRotorFragment; each row's
+  <extra> is forwarded to the started fragment as its arguments and selects
+  which rotor it shows. The photographed Edit Apps on Home Screen row is
+  omitted (plan section 4.2, NOT-COVERED, Q14). The photographed Direct Touch
+  Apps row is also omitted in this stage: it belongs to Batch O / Stage G,
+  which restores it together with the Direct Touch rows after the switches.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_rotor_items_link_key"
+      android:title="@string/title_harold_rotor_items"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.RotorItemsFragment" >
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_live_recognition_rotor_link_key"
+      android:title="@string/title_harold_live_recognition_rotor"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.RecognitionRotorFragment" >
+    <extra
+        android:name="harold_recognition_rotor_kind"
+        android:value="live" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_image_recognition_rotor_link_key"
+      android:title="@string/title_harold_image_recognition_rotor"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.RecognitionRotorFragment" >
+    <extra
+        android:name="harold_recognition_rotor_kind"
+        android:value="image" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="true"
+      android:key="@string/pref_harold_change_rotor_with_item_key"
+      android:title="@string/title_pref_harold_change_rotor_with_item"
+      android:summary="@string/summary_pref_harold_change_rotor_with_item" />
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="false"
+      android:key="@string/pref_harold_use_edit_rotor_key"
+      android:title="@string/title_pref_harold_use_edit_rotor"
+      android:summary="@string/summary_pref_harold_use_edit_rotor" />
+</PreferenceScreen>

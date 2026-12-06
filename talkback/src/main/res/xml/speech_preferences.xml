@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH J: Harold's Speech settings page, built to decision 14 —
+  the photographed VoiceOver Speech page (reference photos 10-11; plan section
+  4.4), with Harold's name and wording. Top to bottom: the Primary Voice section
+  (the current-voice row; SpeechSettingsFragment fills in the voice name and its
+  language and points the row at the system text-to-speech settings), the
+  Additional Voices section ("Add Rotor Voice..." plus its caption), the Pitch
+  Change and Detect Languages switches with the language-switching caption, and
+  the Pronunciations row into the layer-3 pronunciation dictionary (its home per
+  decision 14; the Advanced settings entry from layer 3 stays as a second door).
+
+  Pitch Change binds the base pitch-change preference (pref_intonation_key) —
+  the same key the Verbosity page's "Use pitch changes" row writes: one storage,
+  two surfaces, no duplicate. Detect Languages is a stored Harold preference in
+  1.0 (default ON, as photographed); the base has no text-language detection
+  engine for it to gate (study recorded in BATCH-J-NOTES.md).
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+  <!-- Primary Voice section. The row's title/summary are set at runtime by
+       SpeechSettingsFragment (voice name / language); the XML title is the
+       fallback shown when the current voice cannot be read. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="@string/pref_harold_section_primary_voice_key"
+      android:title="@string/title_harold_primary_voice">
+    <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_harold_primary_voice_key"
+        android:title="@string/value_harold_primary_voice_default" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory>
+
+  <!-- Additional Voices section: the row, then its photographed caption. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory
+      android:key="@string/pref_harold_section_additional_voices_key"
+      android:title="@string/title_harold_additional_voices">
+    <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_harold_add_rotor_voice_key"
+        android:title="@string/title_harold_add_rotor_voice" />
+  </com.google.android.accessibility.material.preference.AccessibilitySuitePreferenceCategory>
+  <com.google.android.accessibility.talkback.preference.base.AccessibilityFooterPreference
+      android:key="@string/pref_harold_additional_voices_caption_key"
+      android:title="@string/summary_harold_additional_voices_caption"
+      android:selectable="false" />
+
+  <!-- Pitch Change: the base pitch-change preference at its photographed
+       default (ON). Detect Languages: stored Harold preference, default ON. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="@bool/pref_intonation_default"
+      android:key="@string/pref_intonation_key"
+      android:title="@string/title_harold_pitch_change" />
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="true"
+      android:key="@string/pref_harold_detect_languages_key"
+      android:title="@string/title_harold_detect_languages" />
+  <com.google.android.accessibility.talkback.preference.base.AccessibilityFooterPreference
+      android:key="@string/pref_harold_detect_languages_caption_key"
+      android:title="@string/summary_harold_detect_languages_caption"
+      android:selectable="false" />
+
+  <!-- Pronunciations: the layer-3 dictionary's home (decision 14). The row
+       reuses the dictionary's layer-3 key; its title is the photographed one. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_harold_pronunciation_dictionary_key"
+      android:title="@string/title_harold_pronunciations"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.PronunciationDictionaryFragment" />
+</PreferenceScreen>
