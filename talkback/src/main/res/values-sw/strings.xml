@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Badilisha kiashirio cha uangaziaji</string>
   <string name="title_pref_category_manage_gestures">Ishara</string>
   <string name="title_pref_manage_labels">Lebo maalum</string>
-  <string name="title_pref_manage_customize_menus">Badilisha menyu</string>
   <string name="title_pref_category_context_menu">Badili menyu ya Talkback upendavyo</string>
   <string name="title_pref_category_selector_menu">Badilisha vidhibiti vya kusoma</string>
   <string name="title_pref_category_navigation_menu">Badilisha chaguo za kusogeza</string>
@@ -365,27 +364,12 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="title_pref_talkback_gesture_detection">Shughulikia ishara katika TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Zima kisha uwashe tena TalkBack ili kuweka mipangilio.</string>
   <string name="title_pref_auto_image_captioning">Maelezo ya kiotomatiki</string>
-  <string name="title_pref_gemini_settings">Mipangilio ya Gemini</string>
-  <string name="title_pref_gemini_enabled">Amri ya Sauti ya Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Pata maelezo ya kina ya picha ya AI unapochagua \“Fafanua picha\” kwenye menyu ya TalkBack.\n\nUnaweza pia kupata maelezo ya kiotomatiki ukiangazia picha au aikoni. Kipengele cha maelezo ya kiotomatiki hufanya kazi bila muunganisho wa intaneti.</string>
   <string name="title_pref_icon_detection">Maelezo ya aikoni yanayowekwa kiotomatiki</string>
   <string name="title_pref_image_description">Maelezo ya picha yanayowekwa kiotomatiki</string>
   <string name="title_pref_text_recognition">Maelezo ya maandishi katika picha yanayowekwa kiotomatiki</string>
-  <string name="dialog_title_turn_on_image_description">Washa maelezo ya picha katika Mipangilio</string>
-  <string name="dialog_message_turn_on_image_description">Unaweza kujaribu tena baada ya kuwasha maelezo ya kina au yanayowekwa kiotomatiki ya picha</string>
-  <string name="title_pref_detailed_image_description">Maelezo ya kina ya picha</string>
   <string name="summary_pref_ai_description">Sikiliza maelezo marefu unapochagua \"%1$s\" kwenye menyu ya TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Utasikia maelezo mafupi ukiangazia picha kwenye programu zinazotumika.\n\nPicha huchakatwa katika kifaa chako na hazitumwi kamwe kwa Google. \n\nAI zalishi inafanyiwa majaribio, kwa hivyo itafanya makosa. Kwa kuendelea, unakubali <a href="https://policies.google.com/terms/generative-ai">Sheria na Masharti ya Google</a>.</string>
-  <string name="enable_gemini">Washa</string>
-  <string name="powered_by_gemini">Inaendeshwa na mfumo wa AI zalishi</string>
-  <string name="detailed_image_description_ongoing_hint">Inaleta ufafanuzi</string>
-  <string name="detailed_image_description_result_prefix">Imetambua: Picha. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Unahitaji kupakua sehemu ya maelezo ya picha yanayowekwa kiotomatiki</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Picha huchakatwa katika kifaa chako na hazitumwi kamwe kwa Google.\n\nAI zalishi inafanyiwa majaribio, kwa hivyo itafanya makosa. Kwa kuendelea, unakubali %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Sheria na Masharti ya Google</string>
-  <string name="message_aifeature_downloading">Inapakua mfumo wa AI. Mchakato huu unaweza kuchukua muda. Utaarifiwa utakapokamilika.</string>
-  <string name="message_aifeature_downloading_with_progress">Bado inaendelea kupakua. Imepakua %1$d kati ya MB %2$d.</string>
-  <string name="message_aifeature_download_complete">Imepakua mfumo wa AI. TalkBack sasa inaweza kutoa maelezo ya picha.</string>
   <string name="summary_pref_auto_image_captioning">Kwa aikoni, picha na maandishi yaliyo kwenye picha</string>
   <string name="summary_pref_auto_image_captioning_text_only">Kwa maandishi kwenye picha</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Kwa picha na maandishi kwenye picha</string>
@@ -398,18 +382,11 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Kwa aikoni zisizo na lebo pekee</string>
   <string name="summary_pref_auto_icon_detection_disabled">Kimezimwa</string>
   <string name="title_pref_enable_auto_image_caption">Picha zote</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Picha zote\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Huongeza matumizi ya betri kwa kiwango kikubwa</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Picha zisizo na lebo pekee</string>
   <string name="title_pref_disable_auto_image_caption">Usifafanue picha</string>
   <string name="title_pref_enable_auto_icon_detection">Aikoni zote</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Aikoni zisizo na lebo pekee</string>
   <string name="title_pref_disable_auto_icon_detection">Usifafanue aikoni</string>
-  <string name="dialog_message_on_device_ai_model_download">Utasikia maelezo mafupi ukiangazia picha kwenye programu zinazotumika.\n\nPicha huchakatwa katika kifaa chako na hazitumwi kamwe kwa Google.\n\nAI zalishi inafanyiwa majaribio, kwa hivyo itafanya makosa. Kwa kuendelea, unakubali %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Washa</string>
-  <string name="title_pref_disable_gemini_support">Zima</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini imewashwa</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini imezimwa</string>
   <string name="screen_dimmed">Skrini imefichwa</string>
   <string name="screen_brightness_restored">Inaonyesha skrini</string>
   <string name="screen_dimming_exit_instruction_line1">Huduma ya zana za ufikivu ya TalkBack imeficha skrini</string>
@@ -620,7 +597,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="summary_support_change_a11y_volume">Ongeza au upunguze kiwango cha ufikivu</string>
   <string name="summary_support_change_touch_explore_latency">Ongeza au upunguze muda wa kusubiri kabla ya kutekeleza</string>
   <string name="summary_support_change_touch_focus_latency">Ongeza au upunguze muda wa kusubiri kabla ya kutekeleza</string>
-  <string name="summary_screen_overview">Andaa muhtasari wa skrini ukitumia vitufe vya kutenda</string>
   <string name="summary_screen_overview_no_actions">Sikia muhtasari wa maudhui yaliyo kwenye skrini</string>
   <string name="summary_image_caption">Tamka maandishi na aikoni zilizo ndani ya picha iliyochaguliwa</string>
   <string name="summary_summarize_view">Tamka muhtasari wa mwonekano</string>
@@ -961,8 +937,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="update_welcome_text_content_with_link">Pata maelezo kuhusu jinsi ya kutumia skrini yako ya nukta nundu ukitumia TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Sasisho hili la TalkBack linakuwezesha utumie kipengele cha Kufafanua maudhui yaliyo kwenye skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya TalkBack iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya TalkBack &gt; Vipengele vipya kwenye TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Sasisho hili la TalkBack linakuwezesha utumie kipengele cha Kufafanua maudhui yaliyo kwenye skrini katika lugha zaidi pamoja na maboresho mengine yanayofanya TalkBack iwe rahisi kuitumia.\n\nUtapata maelezo zaidi kuhusu mabadiliko haya katika skrini chache zinazofuata.\n\nUnaweza kusoma maelezo haya baadaye katika mipangilio ya TalkBack kisha Vipengele vipya kwenye TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Lugha mpya kwenye kipengele cha Ask Gemini na cha Kufafanua maudhui yaliyo kwenye skrini</string>
-  <string name="describe_screen_and_qna_content">Kipengele cha Ask Gemini na cha Kufafanua maudhui yaliyo kwenye skrini sasa vinapatikana katika lugha zaidi. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Pata maelezo zaidi katika kituo cha usaidizi&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Njia ya mkato ya kuandika kwa kutamka</string>
   <string name="shortcut_for_dictation_content">Sasa unaweza kugusa mara mbili ukitumia vidole viwili ili uanze au uache kuandika kwa kutamka unapotumia Gboard.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="watch_remote_intent_success_confirmation_text">Imefunguliwa kwenye simu yako</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kagua muunganisho</string>
   <string name="watch_remote_intent_error_confirmation_text">Tafadhali angalia iwapo simu imeunganishwa.</string>
-  <string name="image_qna_voice_input_empty">Hakuna matamshi yaliyotambuliwa.</string>
-  <string name="image_qna_answer_unavailable">Hakuna jibu lililopatikana.</string>
   <string name="title_pref_thick_border">Mipaka minene</string>
   <string name="title_pref_category_border_color">Rangi</string>
   <string name="title_pref_default_color">Chaguomsingi</string>
@@ -1242,76 +1214,17 @@ Muda wa kusubiri wa chini ya sekunde 0.3 utabadilisha kitendo cha kugusa mara mb
   <string name="title_decrease_touch_focus_latency">Punguza muda wa kusubiri kabla ya kutekeleza</string>
   <string name="detected_result">Imetambuliwa: %1$s</string>
   <string name="title_image_caption">Toa maelezo kuhusu picha</string>
-  <string name="image_caption_with_gemini_prefix">Elezea picha hii. Usitumie lebo yoyote katika jibu.</string>
-  <string name="image_qna_with_history">Haya ni mazungumzo kati ya mtumiaji na kiratibu kinachotumia AI kuhusu picha. Tafadhali endeleza mazungumzo kulingana na historia iliyotolewa hapa chini, kwa kujibu ujumbe wa mwisho wa MTUMIAJI. Fuata maagizo haya:
-**Maagizo:**
-* Anza kujibu swali ukitumia jibu la sentensi moja
-* Baada ya hapo, unaweza kufafanua kwa maelezo zaidi panapofaa
-* Toa maoni iwapo tu lengo la mtumiaji ni kupata maoni. La sivyo, toa tu maelezo ya ukweli
-* Iwapo mtumiaji atauliza kuhusu mahali kilipo kitu kwenye skrini, elezea sehemu kilipo kulingana na skrini nzima (k.m. \"kwenye upau wa vichupo karibu na sehemu ya juu upande wa kulia\") si kulingana na vitu vingine vinavyoonekana kwenye skrini. Tafakari kwa makini ili uepuke kuchanganya upande wa kushoto na kulia
-* Ikiwa mtumiaji atakuomba utumie skrini (k.m. kugusa, kusogeza, au kutafuta), ni lazima umjibu \"Samahani, kwa sasa ninaweza tu kujibu maswali kuhusu skrini\"
-* Ikiwa mtumiaji atauliza swali kuhusu maelezo ambayo hayaonekani katika picha ya skrini, mweleze kuwa maelezo hayajaonyeshwa kwenye skrini kisha ujibu swali kulingana na maarifa yako ya jumla
-* Usitumie alama zozote maalum za muundo katika jibu lako.
-**Historia ya Mazungumzo:**</string>
-  <string name="screen_qna_with_history">Haya ni mazungumzo kati ya mtumiaji na kiratibu kinachotumia AI kuhusu skrini. Tafadhali endeleza mazungumzo kulingana na historia iliyotolewa hapa chini, kwa kujibu ujumbe wa mwisho wa MTUMIAJI. Fuata maagizo haya:
-**Maagizo:**
-* Anza kujibu swali ukitumia jibu la sentensi moja
-* Baada ya hapo, unaweza kufafanua kwa maelezo zaidi panapofaa
-* Toa maoni iwapo tu lengo la mtumiaji ni kupata maoni. La sivyo, toa tu maelezo ya ukweli
-* Iwapo mtumiaji atauliza kuhusu mahali kilipo kitu kwenye skrini, elezea sehemu kilipo kulingana na skrini nzima (k.m. \"kwenye upau wa vichupo karibu na sehemu ya juu upande wa kulia\") si kulingana na vitu vingine vinavyoonekana kwenye skrini. Tafakari kwa makini ili uepuke kuchanganya upande wa kushoto na kulia
-* Ikiwa mtumiaji atakuomba utumie skrini (k.m. kugusa, kusogeza, au kutafuta), ni lazima umjibu \"Samahani, kwa sasa ninaweza tu kujibu maswali kuhusu skrini\"
-* Ikiwa mtumiaji atauliza swali kuhusu maelezo ambayo hayaonekani katika picha ya skrini, mweleze kuwa maelezo hayajaonyeshwa kwenye skrini kisha ujibu swali kulingana na maarifa yako ya jumla
-* Usitumie alama zozote maalum za muundo katika jibu lako.
-**Historia ya Mazungumzo:**</string>
-  <string name="image_qna_question_prefix">MTUMIAJI: %1$s</string>
-  <string name="image_qna_answer_prefix">MFUMO: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Endeleza mazungumzo ya MTUMIAJI na MFUMO kwa zamu] ...</string>
-  <string name="screen_overview_with_screenshot">Kazi yako ni kumsaidia mtu ambaye hawezi kuona simu yake kuelewa maudhui yaliyo kwenye skrini ya simu yake. Fafanua picha hii ya skrini kwa sentensi chache.
-
-Maagizo
-Anza kujibu kwa kusema \"Skrini inaonyesha\"
-Sehemu ya mwanzo wa jibu inapaswa ifafanue maudhui muhimu zaidi yaliyo kwenye skrini. Hii ni mifano kadhaa ya maudhui muhimu zaidi yanayoweza kufafanuliwa
-* Kwenye programu ya gumzo: mtumaji wa ujumbe wa hivi majuzi na maandishi yaliyomo
-* Kwenye programu ya mtandao wa kijamii: chapisho la kwanza, ikiwa ni pamoja na aliyelichapisha, maandishi, maelezo ya picha
-* Kwenye programu ya habari: jina la makala na maelezo ya picha ya msingi
-* Kwenye programu ya ununuzi: maelezo ya bidhaa inayoonyeshwa pamoja na bei
-* Kwenye programu ya kalenda: tukio linalofuata na idadi ya matukio mengine yanayoonyeshwa baadaye
-* Kwenye orodha ya ujumbe: jina na muhtasari wa ujumbe wa kwanza kisha majina machache tu ya ujumbe unaofuata kwenye orodha na idadi ya ujumbe ambao hujasoma
-
-Baada ya hapo, jibu linaweza kufafanua mahali vilipo na madhumuni ya vitufe na sehemu za viungo muhimu.
-Usitaje maudhui ya sehemu ya arifa katika sehemu ya juu (k.m. saa, hali ya mtandao na betri).
-Usitumie alama zozote maalum za muundo katika jibu lako.</string>
-  <string name="title_gemini_opt_in_dialog">Ungependa kupata maelezo ya kina ya picha?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Ungependa kupata maelezo ya picha?</string>
-  <string name="title_gemini_result_dialog">Imetambua: picha</string>
-  <string name="title_gemini_result_bottom_sheet">Maelezo ya picha</string>
-  <string name="title_gemini_screen_overview_result_dialog">Maelezo kuhusu skrini</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Muhtasari</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Vitendo</string>
-  <string name="positive_button_gemini_opt_in_dialog">Washa</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ninakubali</string>
-  <string name="negative_button_gemini_opt_in_dialog">Hapana</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Nenda kwenye Mipangilio</string>
-  <string name="positive_button_gemini_download_dialog">Pakua na uwashe</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Maandishi, \"%1$s\".</string>
   <string name="detected_icon_label">Aikoni, \"%1$s\".</string>
   <string name="detected_image_description">Picha, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Usahihi wa maelezo: wastani.</string>
   <string name="low_confidence_image_description">%1$s Usahihi wa maelezo: chini.</string>
   <string name="action_activate">Washa</string>
-  <string name="action_jump_focus">Elekeza ulengaji kwenye kipengele</string>
-  <string name="screen_overview_top_images_header">Picha muhimu:</string>
-  <string name="screen_overview_heres_the_elements">Vifuatavyo ni vipengele nilivyopata katika programu:</string>
-  <string name="screen_overview_no_result">Imeshindwa kuandaa muhtasari wa yaliyo kwenye skrini</string>
   <string name="image_caption_no_result">Imeshindwa kufafanua picha</string>
   <string name="image_caption_with_hide_screen">Maelezo yaliyo kwenye picha hayapatikani wakati umeficha skrini. Onyesha skrini yako kisha ujaribu tena.</string>
   <string name="feedback_button_state_set">imechaguliwa</string>
   <string name="feedback_button_state_unset">haijachaguliwa</string>
-  <string name="action_text_like_button">Tia alama kuwa ni jibu zuri</string>
-  <string name="action_text_dislike_button">Tia alama kuwa ni jibu baya</string>
-  <string name="action_text_clear_like_button">Futa jibu zuri</string>
-  <string name="action_text_clear_dislike_button">Futa jibu baya</string>
   <string name="action_not_supported">Kitendo hakitumiki.</string>
   <string name="hint_select_action">Tafadhali chagua kitendo kinachotumika.</string>
   <string name="no_action_available">Hamna vitendo.</string>
@@ -1360,36 +1273,6 @@ Usitumie alama zozote maalum za muundo katika jibu lako.</string>
   <string name="delete_icon_description_hint">Imefuta maelezo ya kiotomatiki kuhusu aikoni</string>
   <string name="delete_image_description_hint">Imefuta maelezo ya kiotomatiki kuhusu picha</string>
   <string name="delete_all_image_captioning_hint">Imefuta maelezo ya kiotomatiki kuhusu picha na aikoni</string>
-  <string name="gemini_enable_dialog_title">Tumia Gemini kwenye TalkBack</string>
-  <string name="gemini_disable_dialog_message">Kuelewa yaliyo kwenye skrini ukitumia Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Washa kipengele cha kuelewa yaliyo kwenye skrini ukitumia Gemini</string>
-  <string name="ai_services_update_dialog_title">Sasisha programu ya %1$s ili iwekee picha maelezo</string>
-  <string name="ai_services_update_dialog_message">Pakua toleo jipya kabisa la %1$s kutoka kwenye Google Play ili usikilize maelezo ya picha.\n\nUkimaliza kupakua, rudi kwenye mipangilio ya TalkBack kisha uwashe tena kipengele cha kuweka maelezo ya picha kiotomatiki.</string>
-  <string name="ai_services_update_dialog_button_text">Nenda kwenye Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Hitilafu fulani imetokea. Jaribu tena.</string>
-  <string name="gemini_block_message">Imeshindwa kuchakata picha hii</string>
-  <string name="gemini_network_error">Hakuna muunganisho wa intaneti. Angalia Wi-Fi au mtandao wako wa simu kisha ujaribu tena.</string>
-  <string name="gemini_screenshot_unavailable">Kipengele cha kurekodi skrini hakipatikani</string>
-  <string name="gemini_error_parsing_result">Hitilafu ya uchanganuzi wa jibu la Gemini</string>
-  <string name="detailed_image_description_icon_result">Aikoni: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Maandishi kwenye picha: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Imeshindwa kupata maelezo ya kina zaidi ya picha.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Unganisha kwenye intaneti ili upate maelezo ya kina zaidi ya picha.</string>
-  <string name="image_qna_button_text">Uliza Gemini</string>
-  <string name="image_qna_voice_input_listening">Inasikiliza</string>
-  <string name="image_qna_voice_input_description">Uliza kuhusu picha</string>
-  <string name="image_qna_typing_button_text">Andika swali kwenye Gemini</string>
-  <string name="image_qna_send_button_text">Uliza</string>
-  <string name="image_qna_speak_question_description">Tamka swali</string>
-  <string name="overviews_summary_intro">Muhtasari wa skrini ya programu hii: %1$s</string>
-  <string name="overviews_node_not_found">Samahani, sipati tena sehemu hiyo ya skrini.</string>
-  <string name="overviews_images_in_app">Picha Muhimu zilizopatikana</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Vitendo katika programu</string>
-  <string name="overviews_actions_in_app_description">Vifuatavyo ni vitendo vikuu ambavyo unaweza kufanya kwenye skrini hii ya programu:</string>
-  <string name="overviews_parent_type">Vitendo katika programu</string>
   <string name="text_replaced_feedback">Maandishi yamebadilishwa</string>
   <string name="switch_gesture_set">Badilisha Kikundi cha Ishara</string>
   <string name="switch_gesture_set_to">Badilisha utumia kikundi %1$d cha ishara</string>

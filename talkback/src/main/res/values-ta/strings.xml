@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ஃபோகஸ் இண்டிகேட்டரை மாற்றுதல்</string>
   <string name="title_pref_category_manage_gestures">சைகைகள்</string>
   <string name="title_pref_manage_labels">பிரத்தியேக லேபிள்கள்</string>
-  <string name="title_pref_manage_customize_menus">மெனுக்களைத் திருத்து</string>
   <string name="title_pref_category_context_menu">TalkBack மெனுவைப் பிரத்தியேகமாக்குதல்</string>
   <string name="title_pref_category_selector_menu">வாசிப்புக் கட்டுப்பாடுகளைப் பிரத்தியேகமாக்கு</string>
   <string name="title_pref_category_navigation_menu">வழிசெலுத்தல் விருப்பங்களை மாற்றுக</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBackகில் உள்ள சைகைகளைக் கையாளுதல்</string>
   <string name="toast_pref_talkback_gesture_detection">அமைப்பை இயக்க, TalkBackகை ஆஃப் செய்துவிட்டு மீண்டும் ஆன் செய்யுங்கள்.</string>
   <string name="title_pref_auto_image_captioning">தானியங்கு விளக்கங்கள்</string>
-  <string name="title_pref_gemini_settings">Gemini அமைப்புகள்</string>
-  <string name="title_pref_gemini_enabled">Gemini குரல் கட்டளை</string>
   <string name="title_pref_category_automatic_description_summary">TalkBack மெனுவிலிருந்து \“படத்தை விளக்கு\” என்பதைத் தேர்ந்தெடுப்பதன் மூலம் விரிவான AI பட விளக்கங்களைப் பெறலாம்.\n\nபடத்தின் மீதோ ஐகானின் மீதோ மையப்படுத்துவதன் மூலம் தானியங்கு விளக்கங்களையும் பெறலாம். தானியங்கு விளக்கங்கள் இணைய இணைப்பு இல்லாமலே வேலை செய்யும்.</string>
   <string name="title_pref_icon_detection">ஐகானுக்கான தானியங்கு விளக்கங்கள்</string>
   <string name="title_pref_image_description">படத்திற்கான தானியங்கு விளக்கங்கள்</string>
   <string name="title_pref_text_recognition">படத்திலுள்ள வார்த்தைகளுக்கான தானியங்கு விளக்கங்கள்</string>
-  <string name="dialog_title_turn_on_image_description">அமைப்புகளில் படத்திற்கான விளக்கங்களை இயக்குங்கள்</string>
-  <string name="dialog_message_turn_on_image_description">படத்திற்கான தானியங்கு விளக்கங்களையோ விரிவான விளக்கங்களையோ இயக்கிவிட்டு மீண்டும் முயலலாம்</string>
-  <string name="title_pref_detailed_image_description">விரிவான பட விளக்கங்கள்</string>
   <string name="summary_pref_ai_description">TalkBack மெனுவிலிருந்து \"%1$s\" என்பதைத் தேர்ந்தெடுக்கும்போது விரிவான விளக்கங்களைக் கேளுங்கள்</string>
-  <string name="dialog_message_on_device_ai_description">ஆதரிக்கப்படும் ஆப்ஸில் ஒரு படத்தை நீங்கள் மையப்படுத்தும்போது அதுகுறித்த சிறிய விளக்கத்தைக் கேட்பீர்கள்.\n\nபடங்கள் உங்கள் சாதனத்திலேயே செயலாக்கப்படும், அவை Googleளுக்கு அனுப்பப்படாது.\n\nஜெனரேட்டிவ் AI பரிசோதனையில் உள்ளதால் அதன் முடிவுகளில் பிழைகள் இருக்கலாம். தொடர்வதன் மூலம், <a href="https://policies.google.com/terms/generative-ai">Googleளின் சேவை விதிமுறைகளை</a> ஏற்கிறீர்கள்.</string>
-  <string name="enable_gemini">ஆன் செய்</string>
-  <string name="powered_by_gemini">ஜெனரேட்டிவ் AI வழங்குகிறது</string>
-  <string name="detailed_image_description_ongoing_hint">விளக்கத்தைப் பெறுகிறது</string>
-  <string name="detailed_image_description_result_prefix">கண்டறியப்பட்டது: படம். %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">படத்திற்கான தானியங்கு விளக்கங்களுக்குப் பதிவிறக்கம் தேவை</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">படங்கள் உங்கள் சாதனத்தில் செயல்படுத்தப்படும் மற்றும் ஒருபோதும் அவை Googleளுக்கு அனுப்பப்படாது.\n\nஜெனரேட்டிவ் AI பரிசோதனை நிலையில் உள்ளதால் அதன் முடிவுகளில் பிழைகள் இருக்கலாம். தொடர்வதன் மூலம் %1$s ஐ ஏற்கிறீர்கள்.</string>
-  <string name="dialog_message_gen_ai_tos_link">Googleளின் சேவை விதிமுறைகள்</string>
-  <string name="message_aifeature_downloading">AI மாடலைப் பதிவிறக்குகிறது. இதற்குச் சிறிது நேரம் ஆகலாம். நிறைவடைந்ததும் அறிவிப்பைப் பெறுவீர்கள்.</string>
-  <string name="message_aifeature_downloading_with_progress">பதிவிறக்கப்படுகிறது. %1$d/%2$dமெ.பை. பதிவிறக்கப்பட்டது.</string>
-  <string name="message_aifeature_download_complete">AI மாடல் பதிவிறக்கப்பட்டது. TalkBack இப்போது பட விளக்கங்களை உருவாக்க முடியும்.</string>
   <string name="summary_pref_auto_image_captioning">படங்களில் உள்ள ஐகான்கள், படங்கள் மற்றும் வார்த்தைகளுக்கு</string>
   <string name="summary_pref_auto_image_captioning_text_only">படங்களில் உள்ள வார்த்தைகளுக்கு</string>
   <string name="summary_pref_auto_image_captioning_no_icon">படங்களுக்கும் படங்களில் உள்ள வார்த்தைகளுக்கும்</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">லேபிளிடப்படாத ஐகான்களுக்கு மட்டும் இயக்கப்பட்டுள்ளது</string>
   <string name="summary_pref_auto_icon_detection_disabled">முடக்கப்பட்டுள்ளது</string>
   <string name="title_pref_enable_auto_image_caption">அனைத்துப் படங்களுக்கும்</string>
-  <string name="title_pref_enable_auto_image_caption_arg">அனைத்துப் படங்களும்\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">பேட்டரி உபயோகத்தைக் கணிசமாக அதிகரிக்கிறது</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">லேபிளிடப்படாத படங்களுக்கு மட்டும்</string>
   <string name="title_pref_disable_auto_image_caption">படங்கள் குறித்து விளக்க வேண்டாம்</string>
   <string name="title_pref_enable_auto_icon_detection">அனைத்து ஐகான்களுக்கும்</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">லேபிளிடப்படாத ஐகான்களுக்கு மட்டும்</string>
   <string name="title_pref_disable_auto_icon_detection">ஐகான்களை விவரிக்க வேண்டாம்</string>
-  <string name="dialog_message_on_device_ai_model_download">ஆதரிக்கப்படும் ஆப்ஸில் ஒரு படத்தை நீங்கள் மையப்படுத்தும்போது அதுகுறித்த சிறிய விளக்கத்தைக் கேட்பீர்கள்.\n\nபடங்கள் உங்கள் சாதனத்திலேயே செயலாக்கப்படும், அவை Googleளுக்கு அனுப்பப்படாது.\n\nஜெனரேட்டிவ் AI பரிசோதனையில் உள்ளதால் அதன் முடிவுகளில் பிழைகள் இருக்கலாம். தொடர்வதன் மூலம், %1$s ஐ ஏற்கிறீர்கள்.</string>
-  <string name="title_pref_enable_gemini_support">இயக்கப்பட்டுள்ளது</string>
-  <string name="title_pref_disable_gemini_support">முடக்கப்பட்டுள்ளது</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini இயக்கப்பட்டுள்ளது</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini முடக்கப்பட்டுள்ளது</string>
   <string name="screen_dimmed">திரையை மங்கலாக்கு</string>
   <string name="screen_brightness_restored">திரையைப் பிரகாசமாக்கு</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack அணுகல்தன்மை சேவை, திரையை மங்கலாக்கிவிட்டது</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">மாற்றுத்திறன் வசதிக்கான ஒலியளவை அதிகரிக்கலாம் அல்லது குறைக்கலாம்</string>
   <string name="summary_support_change_touch_explore_latency">டைப்பிங் ஃபோகஸுக்கான தாமத நேரத்தை அதிகரிக்கலாம் அல்லது குறைக்கலாம்</string>
   <string name="summary_support_change_touch_focus_latency">ஃபோகஸ் தாமத நேரத்தை அதிகரிக்கலாம் குறைக்கலாம்</string>
-  <string name="summary_screen_overview">செயல் பட்டன்கள் மூலம் திரையின் சுருக்க விவரத்தை வழங்குதல்</string>
   <string name="summary_screen_overview_no_actions">திரையில் உள்ள உள்ளடக்கத்தின் சுருக்க விவரத்தைக் கேட்கலாம்</string>
   <string name="summary_image_caption">தேர்வுசெய்யப்பட்ட படத்திலுள்ள வார்த்தைகளையும் ஐகான்களையும் வாசிக்கும்</string>
   <string name="summary_summarize_view">காட்சியின் சுருக்க விவரத்தைச் சொல்லுதல்</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack உடன் உங்கள் பிரெய்ல் காட்சியை எப்படிப் பயன்படுத்துவது என்பதைத் தெரிந்துகொள்ளுங்கள்.</string>
   <string name="update_welcome_talkback_16.1">இந்த TalkBack புதுப்பிப்பு, கூடுதல் மொழிகளில் திரையில் உள்ளவற்றை விளக்குவதற்கான ஆதரவையும் TalkBack பயன்படுத்துவதை எளிதாக்கும் பிற தர மேம்பாடுகளையும் வழங்குகிறது.\n\nஇந்த மாற்றங்களைப் பற்றி அடுத்த சில திரைகளில் மேலும் தெரிந்துகொள்வீர்கள்.\n\nஇந்தத் தகவல்களை \'TalkBack அமைப்புகள் &gt; TalkBackகில் உள்ள புதிய அம்சங்கள்\' என்பதில் பின்னர் மீண்டும் பார்க்கலாம்.</string>
   <string name="update_welcome_talkback_16.1_tts">இந்த TalkBack புதுப்பிப்பு, கூடுதல் மொழிகளில் திரையில் உள்ளவற்றை விளக்குவதற்கான ஆதரவையும் TalkBack பயன்படுத்துவதை எளிதாக்கும் பிற தர மேம்பாடுகளையும் வழங்குகிறது.\n\nஇந்த மாற்றங்களைப் பற்றி அடுத்த சில திரைகளில் மேலும் தெரிந்துகொள்வீர்கள்.\n\nஇந்தத் தகவல்களை TalkBack அமைப்புகளுக்குச் சென்று \'TalkBackகில் உள்ள புதிய அம்சங்கள்\' என்பதில் பின்னர் மீண்டும் பார்க்கலாம்.</string>
-  <string name="describe_screen_and_qna_title">திரையில் உள்ளவற்றை விளக்குதல், Geminiயைக் கேளுங்கள் ஆகியவற்றுக்கான புதிய மொழிகள்</string>
-  <string name="describe_screen_and_qna_content">திரையில் உள்ளவற்றை விளக்குதல், Geminiயைக் கேளுங்கள் ஆகியவை கூடுதல் மொழிகளில் இப்போது கிடைக்கின்றன. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;உதவி மையத்தில் மேலும் அறிக&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">வாய்ஸ் டைப்பிங்கிற்கான ஷார்ட்கட்</string>
   <string name="shortcut_for_dictation_content">Gboard பயன்படுத்தும்போது இரண்டு விரல்களால் இருமுறை தட்டி வாய்ஸ் டைப்பிங்கைத் தொடங்கலாம் நிறுத்தலாம்.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">உங்கள் மொபைலில் திறக்கப்பட்டது</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">இணைப்பைச் சரிபார்க்கவும்</string>
   <string name="watch_remote_intent_error_confirmation_text">மொபைல் இணைக்கப்பட்டுள்ளதா எனச் சரிபார்க்கவும்.</string>
-  <string name="image_qna_voice_input_empty">பேச்சை அறிய முடியவில்லை.</string>
-  <string name="image_qna_answer_unavailable">பதில் இல்லை.</string>
   <string name="title_pref_thick_border">தடித்த பார்டர்கள்</string>
   <string name="title_pref_category_border_color">நிறம்</string>
   <string name="title_pref_default_color">இயல்பு</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ஃபோகஸ் தாமத நேரத்தைக் குறை</string>
   <string name="detected_result">கண்டறியப்பட்டது: %1$s</string>
   <string name="title_image_caption">படத்தை விளக்கு</string>
-  <string name="image_caption_with_gemini_prefix">படத்தை விவரி. பதிலில் மார்க்-அப் எதையும் பயன்படுத்தாதே.</string>
-  <string name="image_qna_with_history">இது ஒரு படம் குறித்து பயனருக்கும் AI அசிஸ்டண்ட்டிற்கும் இடையே நடக்கும் உரையாடலாகும். கீழே வழங்கப்பட்டுள்ள பதிவுகளின் அடிப்படையில் பயனரின் இறுதி மெசேஜுக்குப் பதிலளித்து உரையாடலைத் தொடரவும். இந்த வழிமுறைகளைப் பின்பற்றவும்:
-**வழிமுறைகள்:**
-* கேள்விக்கு ஒரு வாக்கியத்தில் பதிலளித்துத் தொடங்குங்கள்
-* அதன்பிறகு, பதில் உதவிகரமாக இருக்கும்பட்சத்தில் நீங்கள் கூடுதல் தகவல்களுடன் விவரிக்கலாம்
-* பயனர் கருத்தைப் பெற விரும்பினால் கருத்துகளை மட்டுமே வழங்குங்கள். இல்லையென்றால் உண்மைகளின் அடிப்படையில் பதிலளியுங்கள்
-* திரையில் உள்ள ஏதாவது ஒன்றின் இடம் குறித்துப் பயனர் கேட்டால், திரையில் தெரியும் பிற கூறுகளுடன் தொடர்புப்படுத்தாமல், முழுத் திரையுடனும் தொடர்புப்படுத்தி (எ.கா. \"வலது பக்கத்தில் மேல் பகுதிக்கு அருகே உள்ள பிரிவுப் பட்டியில்\") அதன் நிலையை விவரியுங்கள். இடது, வலது குழப்பத்தைத் தவிர்க்க கவனமாகச் சிந்தித்துச் செயல்படுங்கள்
-* பயனர் உங்களிடம் திரையில் ஏதேனும் செயலைச் செய்யச் சொன்னால் (எ.கா. தட்டுதல், நகர்த்துதல், தேடுதல்), நீங்கள் \"இந்த நேரத்தில் திரை குறித்த கேள்விகளுக்கு மட்டுமே நான் பதிலளிக்க முடியும்\" என்று பதிலளிக்க வேண்டும்
-* ஸ்கிரீன்ஷாட்டில் இல்லாத தகவல்கள் குறித்துக் கேட்டால் அந்தத் தகவல்கள் திரையில் காட்டப்படவில்லை என்பதை விளக்கி, பிறகு உங்கள் பொது அறிவின் அடிப்படையில் கேள்விக்குப் பதிலளியுங்கள்
-* உங்கள் பதிலில் எந்த மார்க்டவுனையும் பயன்படுத்த வேண்டாம்.
-**உரையாடல் பதிவுகள்:**</string>
-  <string name="screen_qna_with_history">இது ஒரு திரை குறித்து பயனருக்கும் AI அசிஸ்டண்ட்டிற்கும் இடையே நடக்கும் உரையாடலாகும். கீழே வழங்கப்பட்டுள்ள பதிவுகளின் அடிப்படையில் பயனரின் இறுதி மெசேஜுக்குப் பதிலளித்து உரையாடலைத் தொடரவும். இந்த வழிமுறைகளைப் பின்பற்றவும்:
-**வழிமுறைகள்:**
-* கேள்விக்கு ஒரு வாக்கியத்தில் பதிலளித்துத் தொடங்குங்கள்
-* அதன்பிறகு, பதில் உதவிகரமாக இருக்கும்பட்சத்தில் நீங்கள் கூடுதல் தகவல்களுடன் விவரிக்கலாம்
-* பயனர் கருத்தைப் பெற விரும்பினால் கருத்துகளை மட்டுமே வழங்குங்கள். இல்லையென்றால் உண்மைகளின் அடிப்படையில் பதிலளியுங்கள்
-* திரையில் உள்ள ஏதாவது ஒன்றின் இடம் குறித்துப் பயனர் கேட்டால், திரையில் தெரியும் பிற கூறுகளுடன் தொடர்புப்படுத்தாமல், முழுத் திரையுடனும் தொடர்புப்படுத்தி (எ.கா. \"வலது பக்கத்தில் மேல் பகுதிக்கு அருகே உள்ள பிரிவுப் பட்டியில்\") அதன் நிலையை விவரியுங்கள். இடது, வலது குழப்பத்தைத் தவிர்க்க கவனமாகச் சிந்தித்துச் செயல்படுங்கள்
-* பயனர் உங்களிடம் திரையில் ஏதேனும் செயலைச் செய்யச் சொன்னால் (எ.கா. தட்டுதல், நகர்த்துதல், தேடுதல்), நீங்கள் \"இந்த நேரத்தில் திரை குறித்த கேள்விகளுக்கு மட்டுமே நான் பதிலளிக்க முடியும்\" என்று பதிலளிக்க வேண்டும்
-* ஸ்கிரீன்ஷாட்டில் இல்லாத தகவல்கள் குறித்துக் கேட்டால் அந்தத் தகவல்கள் திரையில் காட்டப்படவில்லை என்பதை விளக்கி, பிறகு உங்கள் பொது அறிவின் அடிப்படையில் கேள்விக்குப் பதிலளியுங்கள்
-* உங்கள் பதிலில் எந்த மார்க்டவுனையும் பயன்படுத்த வேண்டாம்.
-**உரையாடல் பதிவுகள்:**</string>
-  <string name="image_qna_question_prefix">பயனர்: %1$s</string>
-  <string name="image_qna_answer_prefix">மாடல்: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [பயனர் மற்றும் மாடல் என ஒவ்வொரு முறையும் மாற்றுவதைத் தொடர்க] ...</string>
-  <string name="screen_overview_with_screenshot">தனது மொபைலைப் பார்க்க முடியாத ஒருவருக்கு அவரது மொபைல் திரையில் காட்டப்படும் தகவல்களைப் புரிந்துகொள்ள உதவுவதே உங்கள் வேலை ஆகும். இந்த ஸ்கிரீன்ஷாட்டை சில வார்த்தைகளில் விவரியுங்கள்.
-
-வழிமுறைகள்
-உங்கள் பதிலை \"திரையில் காட்டப்படுவது\" எனத் தொடங்குங்கள்
-திரையில் உள்ள மிக முக்கியமான, முதன்மை விஷயங்களை விவரித்து பதிலைத் தொடங்க வேண்டும். விவரிக்கப்பட வேண்டிய மிக முக்கியமான, முதன்மை விஷயங்கள் என்னென்ன என்பதற்கான உதாரணங்கள் இங்கே கொடுக்கப்பட்டுள்ளன
-* அரட்டை ஆப்ஸில்: மிகச் சமீபத்திய மெசேஜின் அனுப்புநர் மற்றும் மெசேஜ்
-* சமூக வலைதள ஆப்ஸில்: முதல் பதிவு, அதைப் பதிவிட்டவர், வார்த்தைகள், படத்தின் விளக்கம் ஆகியவை
-* செய்தி ஆப்ஸில்: செய்திக் கட்டுரையின் தலைப்பு மற்றும் முதன்மைப் படத்தின் விளக்கம்
-* ஷாப்பிங் ஆப்ஸில்: காட்டப்படும் தயாரிப்பின் விளக்கம் மற்றும் விலை
-* கேலெண்டர் ஆப்ஸில்: அடுத்த நிகழ்வு மற்றும் அதன் பிறகு காட்டப்படும் பிற நிகழ்வுகளின் எண்ணிக்கை
-* மெசேஜ்களின் பட்டியலில்: முதல் மெசேஜின் பெயரும் முன்னோட்டமும், பிறகு பட்டியலில் உள்ள அடுத்த சில மெசேஜ்களின் பெயர்கள் மட்டும், எத்தனை மெசேஜ்கள் படிக்கப்படவில்லை ஆகியவை
-
-அதன் பிறகு, வழிசெலுத்தல் பட்டிகள், முதன்மை பட்டன்கள் ஆகியவை இருக்கும் இடத்தையும் அவற்றின் நோக்கத்தையும் பதிலில் விவரிக்கலாம்.
-மேலே உள்ள நிலைப் பட்டி தொடர்பான விஷயங்களைக் குறிப்பிட வேண்டாம் (உதாரணம்: நேரம், நெட்வொர்க், நிலை, பேட்டரி).
-உங்கள் பதிலில் மார்க்டவுன் எதையும் பயன்படுத்த வேண்டாம்.</string>
-  <string name="title_gemini_opt_in_dialog">படத்திற்கான விரிவான விளக்கங்களைப் பெற வேண்டுமா?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">படத்திற்கான விளக்கங்களைப் பெற வேண்டுமா?</string>
-  <string name="title_gemini_result_dialog">கண்டறியப்பட்டது: படம்</string>
-  <string name="title_gemini_result_bottom_sheet">பட விளக்கம்</string>
-  <string name="title_gemini_screen_overview_result_dialog">திரையில் உள்ளவற்றின் விளக்கம்</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">சுருக்கம்</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">செயல்கள்</string>
-  <string name="positive_button_gemini_opt_in_dialog">ஆன் செய்</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">ஏற்கிறேன்</string>
-  <string name="negative_button_gemini_opt_in_dialog">வேண்டாம்</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">அமைப்புகளுக்குச் செல்</string>
-  <string name="positive_button_gemini_download_dialog">பதிவிறக்கிவிட்டு இயக்கு</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">வார்த்தை, \"%1$s\".</string>
   <string name="detected_icon_label">ஐகான், \"%1$s\".</string>
   <string name="detected_image_description">படம், \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s விளக்கத்தின் துல்லியத்தன்மை: நடுத்தரம்.</string>
   <string name="low_confidence_image_description">%1$s விளக்கத்தின் துல்லியத்தன்மை: குறைவு.</string>
   <string name="action_activate">செயல்படுத்தும்</string>
-  <string name="action_jump_focus">உறுப்பை ஃபோகஸ் செய்யும்</string>
-  <string name="screen_overview_top_images_header">முக்கியப் படங்கள்:</string>
-  <string name="screen_overview_heres_the_elements">ஆப்ஸில் நான் கண்டறிந்த கூறுகள் இதோ:</string>
-  <string name="screen_overview_no_result">திரையின் சுருக்க விவரத்தை வழங்க முடியவில்லை</string>
   <string name="image_caption_no_result">படத்தை விவரிக்க முடியவில்லை</string>
   <string name="image_caption_with_hide_screen">திரை மறைக்கப்பட்டிருக்கும்போது பட விளக்கங்கள் காட்டப்படாது. திரையைக் காட்டி மீண்டும் முயலவும்.</string>
   <string name="feedback_button_state_set">தேர்வுசெய்யப்பட்டது</string>
   <string name="feedback_button_state_unset">தேர்வுசெய்யவில்லை</string>
-  <string name="action_text_like_button">நல்ல பதில் என்று குறி</string>
-  <string name="action_text_dislike_button">மோசமான பதில் என்று குறி</string>
-  <string name="action_text_clear_like_button">நல்ல பதிலை அழி</string>
-  <string name="action_text_clear_dislike_button">மோசமான பதிலை அழி</string>
   <string name="action_not_supported">செயல் ஆதரிக்கப்படவில்லை.</string>
   <string name="hint_select_action">ஆதரிக்கப்படும் செயல் ஒன்றைத் தேர்ந்தெடுக்கவும்.</string>
   <string name="no_action_available">செயல்கள் எதுவுமில்லை.</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">தானியங்கு ஐகான் விளக்கங்கள் நீக்கப்பட்டன</string>
   <string name="delete_image_description_hint">தானியங்கு பட விளக்கங்கள் நீக்கப்பட்டன</string>
   <string name="delete_all_image_captioning_hint">தானியங்கு படம் &amp; ஐகான் விளக்கங்கள் நீக்கப்பட்டன</string>
-  <string name="gemini_enable_dialog_title">TalkBackகில் Geminiயைப் பயன்படுத்துதல்</string>
-  <string name="gemini_disable_dialog_message">Gemini மூலம் திரையைப் புரிந்துகொள்ளுதல்</string>
-  <string name="disable_gemini_dialog_subtext">Gemini மூலம் திரையைப் புரிந்துகொள்ளுதல் அம்சத்தை இயக்க ஆன் செய்யவும்</string>
-  <string name="ai_services_update_dialog_title">படங்களை விவரிக்க %1$s ஆப்ஸைப் புதுப்பியுங்கள்</string>
-  <string name="ai_services_update_dialog_message">பட விளக்கங்களைக் கேட்க, Google Playயில் இருந்து %1$s ஆப்ஸின் சமீபத்திய பதிப்பைப் பெறுங்கள்.\n\nபதிவிறக்கம் நிறைவடைந்ததும், TalkBack அமைப்புகளுக்குத் திரும்பச் சென்று, தானியங்குப் பட விளக்கங்களை மீண்டும் இயக்குங்கள்.</string>
-  <string name="ai_services_update_dialog_button_text">Google Playக்குச் செல்</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">ஏதோ தவறாகிவிட்டது. மீண்டும் முயலவும்.</string>
-  <string name="gemini_block_message">இந்தப் படத்தைச் செயலாக்க முடியவில்லை</string>
-  <string name="gemini_network_error">இணைய இணைப்பு இல்லை. உங்கள் வைஃபை அல்லது மொபைல் நெட்வொர்க்கைச் சரிபார்த்து, மீண்டும் முயலவும்.</string>
-  <string name="gemini_screenshot_unavailable">திரையைப் படமெடுக்க முடியவில்லை</string>
-  <string name="gemini_error_parsing_result">Gemini பதிலில் பார்ஸிங் பிழை</string>
-  <string name="detailed_image_description_icon_result">ஐகான்: %1$s</string>
-  <string name="detailed_image_description_ocr_result">படத்தில் உள்ள வார்த்தை: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. விரிவான பட விளக்கத்தைப் பெற முடியவில்லை.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. விரிவான பட விளக்கத்தைப் பெற, இணையத்துடன் இணைக்கவும்.</string>
-  <string name="image_qna_button_text">Geminiயைக் கேளுங்கள்</string>
-  <string name="image_qna_voice_input_listening">கவனிக்கிறது</string>
-  <string name="image_qna_voice_input_description">படம் குறித்துக் கேளுங்கள்</string>
-  <string name="image_qna_typing_button_text">Geminiக்கான கேள்வியை டைப் செய்யுங்கள்</string>
-  <string name="image_qna_send_button_text">கேளுங்கள்</string>
-  <string name="image_qna_speak_question_description">கேள்வி கேட்கலாம்</string>
-  <string name="overviews_summary_intro">இந்த ஆப்ஸ் திரையின் சுருக்க விவரம்: %1$s</string>
-  <string name="overviews_node_not_found">இப்போது என்னால் திரையின் அந்தப் பகுதியைக் கண்டறிய முடியவில்லை.</string>
-  <string name="overviews_images_in_app">கண்டறியப்பட்ட முக்கியப் படங்கள்</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">ஆப்ஸில் உள்ள செயல்கள்</string>
-  <string name="overviews_actions_in_app_description">இந்த ஆப்ஸ் திரையில் நீங்கள் செய்யக்கூடிய முக்கியச் செயல்கள் இதோ:</string>
-  <string name="overviews_parent_type">ஆப்ஸில் உள்ள செயல்கள்</string>
   <string name="text_replaced_feedback">வார்த்தை மாற்றப்பட்டது</string>
   <string name="switch_gesture_set">சைகைத் தொகுப்பை சுவிட்ச் செய்</string>
   <string name="switch_gesture_set_to">சைகைத் தொகுப்பு %1$dக்கு சுவிட்ச் செய்யும்</string>
