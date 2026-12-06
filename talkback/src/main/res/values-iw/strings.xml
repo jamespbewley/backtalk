@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">שינוי אינדיקטור המיקוד</string>
   <string name="title_pref_category_manage_gestures">תנועות לביצוע פעולות</string>
   <string name="title_pref_manage_labels">תוויות מותאמות אישית</string>
-  <string name="title_pref_manage_customize_menus">עריכת תפריטים</string>
+  
   <string name="title_pref_category_context_menu">‏התאמה של תפריט TalkBack</string>
   <string name="title_pref_category_selector_menu">התאמה של כפתורי ההקראה</string>
   <string name="title_pref_category_navigation_menu">עריכת אפשרויות הניווט</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">‏ניהול התנועות ב-TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">‏יש להשבית ולהפעיל מחדש את TalkBack כדי להפעיל את ההגדרה.</string>
   <string name="title_pref_auto_image_captioning">תיאורים אוטומטיים</string>
-  <string name="title_pref_gemini_settings">‏הגדרות Gemini</string>
-  <string name="title_pref_gemini_enabled">‏פקודה קולית של Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">‏בוחרים באפשרות \'תיאור התמונה\' בתפריט TalkBack ומקבלים תיאורים מפורטים של תוכן ויזואלי באמצעות AI.‏\n\nאפשר גם לקבל תיאורים אוטומטיים כשמתמקדים בתמונה או בסמל. התיאורים האוטומטיים פועלים גם בלי חיבור לאינטרנט.</string>
   <string name="title_pref_icon_detection">תיאורים אוטומטיים של סמלים</string>
   <string name="title_pref_image_description">תיאורי תמונות אוטומטיים</string>
   <string name="title_pref_text_recognition">תיאורים אוטומטיים של טקסט בתמונות</string>
-  <string name="dialog_title_turn_on_image_description">רוצה להפעיל את תיאורי התמונות בהגדרות?</string>
-  <string name="dialog_message_turn_on_image_description">אפשר לנסות שוב לאחר ההפעלה של תיאורי התמונות האוטומטיים או התיאורים המפורטים של התמונות</string>
-  <string name="title_pref_detailed_image_description">תיאורי תמונות מפורטים</string>
+  
+  
+  
   <string name="summary_pref_ai_description">‏אפשר לשמוע תיאורים ארוכים יותר כשבוחרים באפשרות ׳%1$s׳ מתפריט TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">‏כשמתמקדים בתוכן ויזואלי באפליקציות נתמכות, מושמע תיאור קצר.\n\nהתוכן הויזואלי מעובד במכשיר ולעולם לא נשלח אל Google. ‫\n\n‏AI גנרטיבי הוא טכנולוגיה ניסיונית כך שעלולות להיות טעויות. המשך הפעולה מבטא את הסכמתך <a href="https://policies.google.com/terms/generative-ai">לתנאים ולהגבלות של Google</a>.</string>
-  <string name="enable_gemini">הפעלה</string>
-  <string name="powered_by_gemini">‏המידע מבוסס על AI גנרטיבי</string>
-  <string name="detailed_image_description_ongoing_hint">התיאור עוד מעט מוכן</string>
-  <string name="detailed_image_description_result_prefix">זוהתה: תמונה. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">כדי לקבל תיאורי תמונות באופן אוטומטי, צריך להוריד את המודול</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">‏התמונות מעובדות במכשיר שלך ולעולם לא נשלחות אל Google‏.\n\n‏AI גנרטיבי הוא טכנולוגיה ניסיונית כך שעלולות להיות טעויות. המשך התהליך מבטא את הסכמתך ל%1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">‏התנאים וההגבלות של Google</string>
-  <string name="message_aifeature_downloading">‏מתבצעת הורדה של מודל ה-AI. הפעולה תימשך זמן מה. נודיע לך כשההורדה תסתיים.</string>
-  <string name="message_aifeature_downloading_with_progress">‏ההורדה עדיין מתבצעת. ‫%1$d מתוך ‎%2$dMB‎ הורדו.</string>
-  <string name="message_aifeature_download_complete">‏מודל ה-AI הורד. עכשיו, TalkBack יכול ליצור תיאורי תמונות.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">לסמלים, לתמונות ולטקסטים בתמונות</string>
   <string name="summary_pref_auto_image_captioning_text_only">לטקסט בתמונות</string>
   <string name="summary_pref_auto_image_captioning_no_icon">לתמונות ולטקסט בתמונות</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">רק סמלים בלי תווית יתוארו</string>
   <string name="summary_pref_auto_icon_detection_disabled">אף סמל לא יתואר</string>
   <string name="title_pref_enable_auto_image_caption">כל התמונות</string>
-  <string name="title_pref_enable_auto_image_caption_arg">‏כל התמונות\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">התכונה מגבירה את השימוש בסוללה באופן משמעותי</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">רק תמונות בלי תווית</string>
   <string name="title_pref_disable_auto_image_caption">לא לתאר תמונות</string>
   <string name="title_pref_enable_auto_icon_detection">כל הסמלים</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">רק סמלים בלי תווית</string>
   <string name="title_pref_disable_auto_icon_detection">לא לתאר סמלים</string>
-  <string name="dialog_message_on_device_ai_model_download">‏כשמתמקדים בתוכן ויזואלי באפליקציות נתמכות, מושמע תיאור קצר.\n\nהתוכן הויזואלי מעובד במכשיר ולעולם לא נשלח אל Google.‏\n\n‏AI הגנרטיבי הוא טכנולוגיה ניסיונית כך שעלולות להיות טעויות. המשך התהליך מבטא את הסכמתך ל%1$s.</string>
-  <string name="title_pref_enable_gemini_support">מצב פעיל</string>
-  <string name="title_pref_disable_gemini_support">מצב מושבת</string>
-  <string name="summary_pref_gemini_support_enabled">‏‫Gemini מופעל</string>
-  <string name="summary_pref_gemini_support_disabled">‏‫Gemini מושבת</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">המסך מוסתר</string>
   <string name="screen_brightness_restored">המסך מוצג</string>
   <string name="screen_dimming_exit_instruction_line1">‏שירות הנגישות TalkBack עמעם את המסך</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">הגברה או הפחתה של עוצמת הקול לנגישות</string>
   <string name="summary_support_change_touch_explore_latency">הארכה או קיצור של השהיית המיקוד בהקלדה</string>
   <string name="summary_support_change_touch_focus_latency">הגדלה או הקטנה של השהיית המיקוד</string>
-  <string name="summary_screen_overview">סיכום התוכן במסך באמצעות כפתורי פעולה</string>
+  
   <string name="summary_screen_overview_no_actions">השמעת סיכום של התוכן שמוצג במסך</string>
   <string name="summary_image_caption">הקראה של הטקסט והסמלים בתוך תמונה שנבחרה</string>
   <string name="summary_summarize_view">הקראת סיכום של התצוגה</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">‏אפשר לקרוא הוראות לשימוש בצג הברייל עם TalkBack.</string>
   <string name="update_welcome_talkback_16.1">‏בעדכון הזה של TalkBack הוספנו תמיכה בתכונה \"תיאור המסך\" בעוד שפות וביצענו שיפורים נוספים באיכות שהופכים את השימוש בתכונה לקל יותר.\n\nבמסכים הבאים יש מידע נוסף על השינויים האלו.\n\nרוצה לקרוא את זה אחר כך? אפשר לקרוא את המידע ב-\"הגדרות TalkBack\" &gt; \"תכונות חדשות ב-TalkBack\".</string>
   <string name="update_welcome_talkback_16.1_tts">‏בעדכון הזה של TalkBack הוספנו תמיכה בתכונה \"תיאור המסך\" בעוד שפות וביצענו שיפורים נוספים באיכות שהופכים את השימוש בתכונה לקל יותר.\n\nבמסכים הבאים יש מידע נוסף על השינויים האלו.\n\nרוצה לקרוא את זה אחר כך? אפשר לקרוא את המידע ב-\"הגדרות TalkBack\" ולאחר מכן \"תכונות חדשות ב-TalkBack\".</string>
-  <string name="describe_screen_and_qna_title">‏שפות חדשות לתכונות \"תיאור המסך\" ו\"יש לך שאלה ל-Gemini?\"</string>
-  <string name="describe_screen_and_qna_content">‏התכונות \"תיאור המסך\" ו\"יש לך שאלה ל-Gemini?\" זמינות עכשיו בשפות נוספות. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;אפשר למצוא מידע נוסף במרכז העזרה&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">קיצור דרך להכתבה</string>
   <string name="shortcut_for_dictation_content">‏בשימוש ב-Gboard, אפשר ללחוץ לחיצה כפולה בשתי אצבעות כדי להתחיל או להפסיק הכתבה.
 ‫&lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">נפתח בטלפון שלך</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">צריך לבדוק את החיבור</string>
   <string name="watch_remote_intent_error_confirmation_text">צריך לוודא שהטלפון מחובר.</string>
-  <string name="image_qna_voice_input_empty">לא זוהה דיבור.</string>
-  <string name="image_qna_answer_unavailable">אין תשובה זמינה.</string>
+  
+  
   <string name="title_pref_thick_border">גבולות עבים</string>
   <string name="title_pref_category_border_color">צבע</string>
   <string name="title_pref_default_color">ברירת מחדל</string>
@@ -1242,75 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">הקטנת משך ההשהיה של המיקוד</string>
   <string name="detected_result">בוצע זיהוי: %1$s</string>
   <string name="title_image_caption">תיאור תמונה</string>
-  <string name="image_caption_with_gemini_prefix">מה מופיע בתמונה? חשוב לא להוסיף תגי עיצוב לתשובה.</string>
-  <string name="image_qna_with_history">‏זו שיחה על התמונה בין משתמש לבין עוזר אישי מבוסס-AI. צריך להמשיך את השיחה בהתאם להיסטוריה שמוצגת למטה, ולענות להודעה האחרונה של המשתמש. פעל לפי ההוראות הבאות:
-**הוראות:**
-* התחל כל התשובה במשפט אחד שעונה על השאלה
-* לאחר מכן, הוסף פרטים אם זה יכול לעזור
-* תביע דעה רק אם המשתמש ביקש לשמוע דעה. בכל מקרה אחר, הקפד על עובדות
-* אם המשתמש שואל על המיקום של משהו במסך, תאר את המיקום שלו ביחס למסך כולו (למשל, \"בסרגל הכרטיסיות ליד החלק העליון בצד ימין\"), ולא ביחס לרכיבים גלויים אחרים במסך. שים לב והמנע מלבלבל בין שמאל לימין
-* אם המשתמש מבקש ממך לבצע פעולה במסך (למשל ללחוץ, לגלול, לחפש), עליך להשיב \"לצערי, כרגע אוכל רק לענות על שאלות לגבי מה שמוצג במסך\"
-* אם המשתמש שואל על מידע שלא מוצג בצילום המסך, עליך להבהיר שהמידע לא מוצג במסך ואז לענות על השאלה על סמך הידע הכללי שלך
-* אל תשתמש בתגי Markdown בתשובה.
-**היסטוריית השיחה.**</string>
-  <string name="screen_qna_with_history">‏זו שיחה בנושא התוכן במסך בין משתמש לבין עוזר אישי מבוסס-AI. צריך להמשיך את השיחה בהתאם להיסטוריה שמוצגת למטה, ולענות להודעה האחרונה של המשתמש. פעל לפי ההוראות הבאות:
-**הוראות:**
-* התחל כל התשובה במשפט אחד שעונה על השאלה
-* לאחר מכן, הוסף פרטים אם זה יכול לעזור
-* תביע דעה רק אם המשתמש ביקש לשמוע דעה. בכל מקרה אחר, הקפד על עובדות
-* אם המשתמש שואל על המיקום של משהו במסך, תאר את המיקום שלו ביחס למסך כולו (למשל, \"בסרגל הכרטיסיות ליד החלק העליון בצד ימין\"), ולא ביחס לרכיבים גלויים אחרים במסך. שים לב והמנע מלבלבל בין שמאל לימין
-* אם המשתמש מבקש ממך לבצע פעולה במסך (למשל ללחוץ, לגלול, לחפש), עליך להשיב \"לצערי, כרגע אוכל רק לענות על שאלות לגבי מה שמוצג במסך\"
-* אם המשתמש שואל על מידע שלא מוצג בצילום המסך, עליך להבהיר שהמידע לא מוצג במסך ואז לענות על השאלה על סמך הידע הכללי שלך
-* אל תשתמש בתגי Markdown בתשובה.
-**היסטוריית השיחה.**</string>
-  <string name="image_qna_question_prefix">משתמש: %1$s</string>
-  <string name="image_qna_answer_prefix">מודל: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [מעבר שוב ושוב בין המשתמש למודל] …</string>
-  <string name="screen_overview_with_screenshot">‏המטרה היא לעזור לאדם שלא יכול לראות את הטלפון שלו להבין מה מוצג במסך הטלפון. צריך לתאר את צילום המסך הזה בכמה משפטים.
-
-הוראות
-התשובה צריכה להתחיל כך: \"במסך רואים\"
-התשובה צריכה להתחיל בתיאור התוכן הכי חשוב ובולט שמופיע במסך. הנה כמה דוגמאות לתוכן שיכול להיות הכי חשוב ובולט:
-* באפליקציית צ\'אט: השולח של ההודעה האחרונה והטקסט שלה
-* באפליקציית מדיה חברתית: הפוסט הראשון, כולל האדם שפרסם אותו, הטקסט ותיאור של התמונה
-* באפליקציית חדשות: כותרת הכתבה ותיאור של התמונה הראשית
-* באפליקציית קניות: תיאור של המוצר המוצג והמחיר שלו
-* באפליקציית יומן: האירוע הבא ומספר האירועים הנוספים שמוצגים אחריו
-* ברשימת הודעות: השם והתצוגה המקדימה של ההודעה הראשונה, ואז רק השמות של ההודעות הבאות ברשימה, וכמה הודעות לא נקראו
-* אחר כך, התגובה יכולה לכלול תיאור של המיקום במרחב והתפקיד של סרגלי הניווט ושל הכפתורים העיקריים.
-לא לציין את התוכן של שורת הסטטוס שבחלק העליון (למשל, שעה, מצב הרשת, סוללה).
-לא להוסיף סימון Markdown לתשובה.</string>
-  <string name="title_gemini_opt_in_dialog">רוצה לקבל תיאורים מפורטים של תמונות?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">רוצה לקבל תיאורים של תמונות?</string>
-  <string name="title_gemini_result_dialog">זוהתה: תמונה</string>
-  <string name="title_gemini_result_bottom_sheet">תיאור התמונה</string>
-  <string name="title_gemini_screen_overview_result_dialog">תיאור המסך</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">סיכום</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">פעולות</string>
-  <string name="positive_button_gemini_opt_in_dialog">הפעלה</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">אני מסכים/ה</string>
-  <string name="negative_button_gemini_opt_in_dialog">לא, תודה</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">מעבר להגדרות</string>
-  <string name="positive_button_gemini_download_dialog">הורדה והפעלה</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">טקסט, \"%1$s\".</string>
   <string name="detected_icon_label">סמל, \"%1$s\".</string>
   <string name="detected_image_description">תמונה, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s דיוק התיאור: בינוני.</string>
   <string name="low_confidence_image_description">%1$s דיוק התיאור: נמוך.</string>
   <string name="action_activate">הפעלה</string>
-  <string name="action_jump_focus">העברת המיקוד לרכיב מסוים</string>
-  <string name="screen_overview_top_images_header">תמונות בולטות:</string>
-  <string name="screen_overview_heres_the_elements">אלה הרכיבים שמצאתי באפליקציה:</string>
-  <string name="screen_overview_no_result">לא ניתן לסכם את התוכן במסך</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">לא ניתן לתאר את התמונה</string>
   <string name="image_caption_with_hide_screen">תיאורי התמונות לא זמינים כשהמסך מוסתר. כדאי להציג את המסך ולנסות שוב.</string>
   <string name="feedback_button_state_set">נבחר</string>
   <string name="feedback_button_state_unset">לא נבחר</string>
-  <string name="action_text_like_button">סימון כתשובה טובה</string>
-  <string name="action_text_dislike_button">סימון כתשובה לא טובה</string>
-  <string name="action_text_clear_like_button">מחיקת התשובה הטובה</string>
-  <string name="action_text_clear_dislike_button">מחיקת התשובה הלא טובה</string>
+  
+  
+  
+  
   <string name="action_not_supported">הפעולה אינה נתמכת.</string>
   <string name="hint_select_action">צריך לבחור פעולה נתמכת.</string>
   <string name="no_action_available">אין פעולות.</string>
@@ -1359,36 +1328,36 @@
   <string name="delete_icon_description_hint">תיאורי הסמלים האוטומטיים נמחקו</string>
   <string name="delete_image_description_hint">תיאורי התמונות האוטומטיים נמחקו</string>
   <string name="delete_all_image_captioning_hint">תיאורי התמונות והסמלים להשמעה אוטומטית נמחקו</string>
-  <string name="gemini_enable_dialog_title">‏שימוש ב-Gemini ב-TalkBack</string>
-  <string name="gemini_disable_dialog_message">‏הבנת המסך עם Gemini</string>
-  <string name="disable_gemini_dialog_subtext">‏הפעלה של הבנת המסך עם Gemini</string>
-  <string name="ai_services_update_dialog_title">צריך לעדכן את האפליקציה %1$s כדי לקבל תיאורי תמונות</string>
-  <string name="ai_services_update_dialog_message">‏כדי לשמוע תיאורי תמונות, צריך להוריד את הגרסה העדכנית של %1$s מ-Google Play‏.\n\nלאחר ההורדה, אפשר לחזור להגדרות TalkBack ולהפעיל שוב את תיאורי התמונות האוטומטיים.</string>
-  <string name="ai_services_update_dialog_button_text">‏מעבר אל Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">משהו השתבש. רוצה לנסות שוב?</string>
-  <string name="gemini_block_message">אי אפשר לעבד את התמונה הזו</string>
-  <string name="gemini_network_error">‏אין חיבור לאינטרנט. צריך לבדוק את חיבור ה-Wi-Fi או את החיבור לרשת הסלולרית ולנסות שוב.</string>
-  <string name="gemini_screenshot_unavailable">צילום המסך לא זמין</string>
-  <string name="gemini_error_parsing_result">‏שגיאה בניתוח התשובה של Gemini</string>
-  <string name="detailed_image_description_icon_result">הסמל: %1$s</string>
-  <string name="detailed_image_description_ocr_result">הטקסט בתמונה: %1$s</string>
-  <string name="detailed_image_description_fallback_result">‫%1$s. לא ניתן לקבל תיאור מפורט יותר של התמונה.</string>
-  <string name="detailed_image_description_fallback_result_network_error">‫%1$s. כדי לקבל תיאור מפורט יותר של התמונה, צריך להתחבר לאינטרנט.</string>
-  <string name="image_qna_button_text">‏יש לך שאלה ל-Gemini?</string>
-  <string name="image_qna_voice_input_listening">בהאזנה</string>
-  <string name="image_qna_voice_input_description">רוצה לשאול משהו לגבי התמונה?</string>
-  <string name="image_qna_typing_button_text">‏הקלדת שאלה ל-Gemini</string>
-  <string name="image_qna_send_button_text">לשאלה בצ\'אט</string>
-  <string name="image_qna_speak_question_description">הקראת השאלה</string>
-  <string name="overviews_summary_intro">סיכום של מסך האפליקציה: %1$s</string>
-  <string name="overviews_node_not_found">סליחה, לא הצלחתי למצוא את החלק הזה במסך.</string>
-  <string name="overviews_images_in_app">נמצאו תמונות בולטות</string>
-  <string name="overviews_list_item">‫%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">פעולות באפליקציה</string>
-  <string name="overviews_actions_in_app_description">אלה הפעולות העיקריות שאפשר לבצע במסך הזה באפליקציה:</string>
-  <string name="overviews_parent_type">פעולות באפליקציה</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">הטקסט הוחלף</string>
   <string name="switch_gesture_set">החלפת קבוצת תנועות</string>
   <string name="switch_gesture_set_to">החלפה לקבוצת התנועות %1$d</string>
