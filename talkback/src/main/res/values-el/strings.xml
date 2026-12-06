@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Αλλαγή ένδειξης εστίασης</string>
   <string name="title_pref_category_manage_gestures">Κινήσεις</string>
   <string name="title_pref_manage_labels">Προσαρμοσμένες ετικέτες</string>
-  <string name="title_pref_manage_customize_menus">Επεξεργασία μενού</string>
   <string name="title_pref_category_context_menu">Προσαρμογή μενού TalkBack</string>
   <string name="title_pref_category_selector_menu">Προσαρμογή στοιχείων ελέγχου ανάγνωσης</string>
   <string name="title_pref_category_navigation_menu">Επεξεργασία επιλογών πλοήγησης</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">Διαχείριση κινήσεων στο TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Απενεργοποιήστε και ενεργοποιήστε ξανά το TalkBack για ενεργοποίηση ρύθμισης.</string>
   <string name="title_pref_auto_image_captioning">Αυτόματες περιγραφές</string>
-  <string name="title_pref_gemini_settings">Ρυθμίσεις Gemini</string>
-  <string name="title_pref_gemini_enabled">Φωνητική εντολή Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Δείτε λεπτομερείς περιγραφές εικόνων AI επιλέγοντας \Περιγραφή εικόνας\ από το μενού του TalkBack.\n\nΜπορείτε επίσης να λάβετε αυτόματες περιγραφές όταν εστιάζετε σε μια εικόνα ή σε ένα εικονίδιο. Οι αυτόματες περιγραφές λειτουργούν χωρίς σύνδεση στο διαδίκτυο.</string>
   <string name="title_pref_icon_detection">Αυτόματες περιγραφές εικονιδίων</string>
   <string name="title_pref_image_description">Αυτόματες περιγραφές εικόνων</string>
   <string name="title_pref_text_recognition">Αυτόματες περιγραφές κειμένου σε εικόνες</string>
-  <string name="dialog_title_turn_on_image_description">Ενεργοποιήστε τις περιγραφές εικόνων στις Ρυθμίσεις</string>
-  <string name="dialog_message_turn_on_image_description">Μπορείτε να δοκιμάσετε ξανά αφού ενεργοποιήσετε είτε τις αυτόματες είτε τις λεπτομερείς περιγραφές εικόνων</string>
-  <string name="title_pref_detailed_image_description">Λεπτομερείς περιγραφές εικόνων</string>
   <string name="summary_pref_ai_description">Ακούστε πιο εκτενείς περιγραφές όταν επιλέγετε %1$s από το μενού του TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Θα ακούτε μια σύντομη περιγραφή όταν εστιάζετε σε μια εικόνα σε υποστηριζόμενες εφαρμογές.\n\nΗ επεξεργασία των εικόνων πραγματοποιείται στη συσκευή σας και οι εικόνες δεν αποστέλλονται ποτέ στην Google. \n\nΤο παραγωγικό AI είναι σε πειραματικό στάδιο, οπότε θα κάνει λάθη. Εάν συνεχίσετε, συμφωνείτε με τους <a href="https://policies.google.com/terms/generative-ai">Όρους Παροχής Υπηρεσιών της Google</a>.</string>
-  <string name="enable_gemini">Ενεργοποίηση</string>
-  <string name="powered_by_gemini">Με την υποστήριξη του παραγωγικού AI</string>
-  <string name="detailed_image_description_ongoing_hint">Λήψη περιγραφής</string>
-  <string name="detailed_image_description_result_prefix">Ανιχνεύτηκε: Εικόνα. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Απαιτείται λήψη για τις αυτόματες περιγραφές εικόνων</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Η επεξεργασία των εικόνων πραγματοποιείται στη συσκευή σας και οι εικόνες δεν αποστέλλονται ποτέ στην Google.\n\nΤο παραγωγικό AI είναι σε πειραματικό στάδιο, οπότε θα κάνει λάθη. Αν συνεχίσετε, συμφωνείτε με τους %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Όρους Παροχής Υπηρεσιών της Google</string>
-  <string name="message_aifeature_downloading">Λήψη μοντέλου AI σε εξέλιξη. Μπορεί να χρειαστεί λίγη ώρα. Θα ειδοποιηθείτε όταν ολοκληρωθεί.</string>
-  <string name="message_aifeature_downloading_with_progress">Η λήψη βρίσκεται ακόμα σε εξέλιξη. Έγινε λήψη %1$d από %2$d MB.</string>
-  <string name="message_aifeature_download_complete">Έγινε λήψη του μοντέλου AI. Το TalkBack μπορεί πλέον να δημιουργεί περιγραφές εικόνων.</string>
   <string name="summary_pref_auto_image_captioning">Για εικονίδια, εικόνες και κείμενο σε εικόνες</string>
   <string name="summary_pref_auto_image_captioning_text_only">Για κείμενο σε εικόνες</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Για εικόνες και κείμενο σε εικόνες</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Ενεργό μόνο για εικονίδια χωρίς ετικέτα</string>
   <string name="summary_pref_auto_icon_detection_disabled">Ανενεργό</string>
   <string name="title_pref_enable_auto_image_caption">Όλες οι εικόνες</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Όλες οι εικόνες\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Αυξάνει σημαντικά τη χρήση μπαταρίας</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Μόνο εικόνες χωρίς ετικέτα</string>
   <string name="title_pref_disable_auto_image_caption">Να μην γίνεται περιγραφή των εικόνων</string>
   <string name="title_pref_enable_auto_icon_detection">Όλα τα εικονίδια</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Μόνο εικονίδια χωρίς ετικέτα</string>
   <string name="title_pref_disable_auto_icon_detection">Να μην γίνεται περιγραφή των εικονιδίων</string>
-  <string name="dialog_message_on_device_ai_model_download">Όταν εστιάζετε σε μια εικόνα σε υποστηριζόμενες εφαρμογές, θα ακούτε μια σύντομη περιγραφή.\n\nΗ επεξεργασία των εικόνων πραγματοποιείται στη συσκευή σας και οι εικόνες δεν αποστέλλονται ποτέ στην Google.\n\nΤο παραγωγικό AI είναι σε πειραματικό στάδιο, οπότε θα κάνει λάθη. Αν συνεχίσετε, συμφωνείτε με τους %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Ενεργό</string>
-  <string name="title_pref_disable_gemini_support">Ανενεργό</string>
-  <string name="summary_pref_gemini_support_enabled">Το Gemini είναι ενεργό</string>
-  <string name="summary_pref_gemini_support_disabled">Το Gemini είναι ανενεργό</string>
   <string name="screen_dimmed">Έχει γίνει απόκρυψη της οθόνης.</string>
   <string name="screen_brightness_restored">Η οθόνη εμφανίζεται.</string>
   <string name="screen_dimming_exit_instruction_line1">Η υπηρεσία προσβασιμότητας TalkBack έχει κρύψει την οθόνη.</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Αύξηση ή μείωση της έντασης ήχου προσβασιμότητας</string>
   <string name="summary_support_change_touch_explore_latency">Αύξηση ή μείωση της καθυστέρησης εστίασης πληκτρολόγησης</string>
   <string name="summary_support_change_touch_focus_latency">Αύξηση ή μείωση της καθυστέρησης εστίασης</string>
-  <string name="summary_screen_overview">Σύνοψη της οθόνης με κουμπιά ενεργειών</string>
   <string name="summary_screen_overview_no_actions">Ακούστε μια σύνοψη του περιεχομένου στην οθόνη</string>
   <string name="summary_image_caption">Εκφώνηση κειμένου και εικονιδίων εντός επιλεγμένης εικόνας</string>
   <string name="summary_summarize_view">Εκφώνηση σύνοψης προβολής</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Μάθετε πώς μπορείτε να χρησιμοποιήσετε τη συσκευή μπράιγ με το TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Αυτή η ενημέρωση του TalkBack εισάγει υποστήριξη για τη λειτουργία Περιγραφή οθόνης σε περισσότερες γλώσσες και άλλες βελτιώσεις ποιότητας που κάνουν το TalkBack πιο εύχρηστο.\n\nΣτις επόμενες οθόνες, θα μάθετε περισσότερα για αυτές τις αλλαγές.\n\nΜπορείτε να ελέγξετε αυτές τις πληροφορίες αργότερα, επιλέγοντας Ρυθμίσεις TalkBack &gt; Νέες λειτουργίες στο TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Αυτή η ενημέρωση του TalkBack εισάγει υποστήριξη για την Περιγραφή οθόνης σε περισσότερες γλώσσες και άλλες βελτιώσεις ποιότητας που κάνουν το TalkBack πιο εύχρηστο.\n\nΣτις επόμενες οθόνες, θα μάθετε περισσότερα σχετικά με αυτές τις αλλαγές.\n\nΜπορείτε να ελέγξετε αυτές τις πληροφορίες αργότερα, επιλέγοντας Ρυθμίσεις TalkBack και έπειτα Νέες λειτουργίες στο TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Νέες γλώσσες για τις λειτουργίες Περιγραφή οθόνης και Ρωτήστε το Gemini</string>
-  <string name="describe_screen_and_qna_content">Οι λειτουργίες Περιγραφή οθόνης και Ρωτήστε το Gemini είναι πλέον διαθέσιμες σε επιπλέον γλώσσες. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Μάθετε περισσότερα στο κέντρο βοήθειας&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Συντόμευση για τη φωνητική πληκτρολόγηση</string>
   <string name="shortcut_for_dictation_content">Όταν χρησιμοποιείτε το Gboard, μπορείτε πλέον να πατήσετε δύο φορές με δύο δάχτυλα για να ξεκινήσετε ή να διακόψετε τη φωνητική πληκτρολόγηση.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Άνοιξε στο τηλέφωνό σας</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Έλεγχος σύνδεσης</string>
   <string name="watch_remote_intent_error_confirmation_text">Ελέγξτε εάν το τηλέφωνο είναι συνδεδεμένο.</string>
-  <string name="image_qna_voice_input_empty">Δεν αναγνωρίστηκε ομιλία.</string>
-  <string name="image_qna_answer_unavailable">Δεν υπάρχει διαθέσιμη απάντηση.</string>
   <string name="title_pref_thick_border">Παχιά περιθώρια</string>
   <string name="title_pref_category_border_color">Χρώμα</string>
   <string name="title_pref_default_color">Προεπιλογή</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Μείωση καθυστέρησης εστίασης</string>
   <string name="detected_result">Εντοπίστηκε: %1$s</string>
   <string name="title_image_caption">Περιγραφή εικόνας</string>
-  <string name="image_caption_with_gemini_prefix">Περίγραψε την εικόνα. Απάντησε χωρίς τη χρήση σήμανσης.</string>
-  <string name="image_qna_with_history">Αυτή είναι μια συνομιλία μεταξύ ενός χρήστη και ενός βοηθού AI σχετικά με την εικόνα. Συνέχισε τη συνομιλία με βάση το ιστορικό που παρέχεται παρακάτω, απαντώντας στο τελευταίο μήνυμα του ΧΡΗΣΤΗ. Ακολουθήστε αυτές τις οδηγίες:
-**Οδηγίες:**
-* Ξεκινήστε την απάντησή σας με μια απλή πρόταση που απαντά στην ερώτηση
-* Στη συνέχεια, μπορείτε να επεξεργαστείτε την απάντηση προσθέτοντας λεπτομέρειες, αν χρειάζεται
-* Εκφράστε τη γνώμη σας μόνο αν η επιθυμία του χρήστη είναι να λάβει μια γνώμη. Διαφορετικά, εστιάστε στα γεγονότα
-* Αν ο χρήστης ρωτά για την τοποθεσία ενός στοιχείου στην οθόνη, περιγράψτε τη θέση του σε σχέση με ολόκληρη την οθόνη (π.χ. στη γραμμή καρτελών κοντά στο επάνω μέρος στη δεξιά πλευρά) και όχι σε σχέση με άλλα ορατά στοιχεία στην οθόνη. Σκεφτείτε προσεκτικά για να αποφύγετε τη σύγχυση μεταξύ αριστερού και δεξιού
-* Αν ο χρήστης σας ζητήσει να αλληλεπιδράσετε με την οθόνη (π.χ. πάτημα, κύλιση, αναζήτηση), πρέπει να απαντήσετε με το μήνυμα \"Δυστυχώς, προς το παρόν μπορώ να απαντήσω μόνο σε ερωτήσεις σχετικά με την οθόνη\"
-* Αν ο χρήστης ζητήσει πληροφορίες που δεν είναι ορατές στο στιγμιότυπο οθόνης, διευκρινίστε ότι οι πληροφορίες δεν εμφανίζονται στην οθόνη και, στη συνέχεια, απαντήστε στην ερώτηση με βάση τις γενικές γνώσεις σας
-* Μην χρησιμοποιείτε σημάνσεις στην απάντησή σας.
-**Ιστορικό συνομιλιών:**</string>
-  <string name="screen_qna_with_history">Αυτή είναι μια συνομιλία μεταξύ ενός χρήστη και ενός βοηθού AI σχετικά με την οθόνη. Συνέχισε τη συνομιλία με βάση το ιστορικό που παρέχεται παρακάτω, απαντώντας στο τελευταίο μήνυμα του ΧΡΗΣΤΗ. Ακολουθήστε αυτές τις οδηγίες:
-**Οδηγίες:**
-* Ξεκινήστε την απάντησή σας με μια απλή πρόταση που απαντά στην ερώτηση
-* Στη συνέχεια, μπορείτε να επεξεργαστείτε την απάντηση προσθέτοντας λεπτομέρειες, αν χρειάζεται
-* Εκφράστε τη γνώμη σας μόνο αν η επιθυμία του χρήστη είναι να λάβει μια γνώμη. Διαφορετικά, εστιάστε στα γεγονότα
-* Αν ο χρήστης ρωτά για την τοποθεσία ενός στοιχείου στην οθόνη, περιγράψτε τη θέση του σε σχέση με ολόκληρη την οθόνη (π.χ. στη γραμμή καρτελών κοντά στο επάνω μέρος στη δεξιά πλευρά) και όχι σε σχέση με άλλα ορατά στοιχεία στην οθόνη. Σκεφτείτε προσεκτικά για να αποφύγετε τη σύγχυση μεταξύ αριστερού και δεξιού
-* Αν ο χρήστης σας ζητήσει να αλληλεπιδράσετε με την οθόνη (π.χ. πάτημα, κύλιση, αναζήτηση), πρέπει να απαντήσετε με το μήνυμα \"Δυστυχώς, προς το παρόν μπορώ να απαντήσω μόνο σε ερωτήσεις σχετικά με την οθόνη\"
-* Αν ο χρήστης ζητήσει πληροφορίες που δεν είναι ορατές στο στιγμιότυπο οθόνης, διευκρινίστε ότι οι πληροφορίες δεν εμφανίζονται στην οθόνη και, στη συνέχεια, απαντήστε στην ερώτηση με βάση τις γενικές γνώσεις σας
-* Μην χρησιμοποιείτε σημάνσεις στην απάντησή σας.
-**Ιστορικό συνομιλιών:**</string>
-  <string name="image_qna_question_prefix">ΧΡΗΣΤΗΣ: %1$s</string>
-  <string name="image_qna_answer_prefix">ΜΟΝΤΕΛΟ: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Συνεχίστε να εναλλάσσετε τη σειρά μεταξύ ΧΡΗΣΤΗ και ΜΟΝΤΕΛΟΥ] …</string>
-  <string name="screen_overview_with_screenshot">Ο ρόλος σας είναι να βοηθήσετε κάποιον που δεν μπορεί να δει το τηλέφωνό του να καταλάβει τι υπάρχει στην οθόνη του τηλεφώνου. Περιγράψτε αυτό το στιγμιότυπο οθόνης με μερικές προτάσεις.
-
-Οδηγίες
-Ξεκινήστε την απάντησή σας με τη φράση \"Η οθόνη δείχνει\"
-Η αρχή της απάντησης θα πρέπει να περιγράφει το πιο αξιοσημείωτο περιεχόμενο στην οθόνη. Ακολουθούν ορισμένα παραδείγματα για το πιο αξιοσημείωτο περιεχόμενο που πρέπει να περιγραφεί
-* Σε μια εφαρμογή συζήτησης: ο αποστολέας και το κείμενο του πιο πρόσφατου μηνύματος
-* Σε μια εφαρμογή μέσων κοινωνικής δικτύωσης: η πρώτη ανάρτηση, συμπεριλαμβανομένου του χρήστη που την ανάρτησε, του κειμένου και μιας περιγραφής της εικόνας
-* Σε μια εφαρμογή ειδήσεων: ο τίτλος του άρθρου και μια περιγραφή της κύριας εικόνας
-* Σε μια εφαρμογή αγορών: μια περιγραφή του προϊόντος που εμφανίζεται και της τιμής
-* Σε μια εφαρμογή ημερολογίου: το επόμενο συμβάν και ο αριθμός των άλλων συμβάντων που εμφανίζονται στη συνέχεια
-* Σε μια λίστα μηνυμάτων: το όνομα και η προεπισκόπηση για το πρώτο μήνυμα και, στη συνέχεια, μόνο τα ονόματα για τα επόμενα μηνύματα στη λίστα, καθώς και ο αριθμός των μη αναγνωσμένων μηνυμάτων
-
-Στη συνέχεια, η απάντηση μπορεί να περιγράψει τη χωρική τοποθεσία και τον σκοπό των γραμμών πλοήγησης και των εμφανών κουμπιών.
-Μην αναφέρετε το περιεχόμενο της γραμμής κατάστασης στο επάνω μέρος (π.χ. ώρα, κατάσταση δικτύου, μπαταρία).
-Μην χρησιμοποιήσετε σημάνσεις στην απάντησή σας.</string>
-  <string name="title_gemini_opt_in_dialog">Λήψη λεπτομερών περιγραφών εικόνων;</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Λήψη περιγραφών εικόνων;</string>
-  <string name="title_gemini_result_dialog">Ανιχνεύτηκε: εικόνα</string>
-  <string name="title_gemini_result_bottom_sheet">Περιγραφή εικόνας</string>
-  <string name="title_gemini_screen_overview_result_dialog">Περιγραφή οθόνης</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Σύνοψη</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Ενέργειες</string>
-  <string name="positive_button_gemini_opt_in_dialog">Ενεργοποίηση</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Συμφωνώ</string>
-  <string name="negative_button_gemini_opt_in_dialog">Όχι, ευχαριστώ</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Μετάβαση στις Ρυθμίσεις</string>
-  <string name="positive_button_gemini_download_dialog">Λήψη και ενεργοποίηση</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Κείμενο, \"%1$s\".</string>
   <string name="detected_icon_label">Εικονίδιο, \"%1$s\".</string>
   <string name="detected_image_description">Εικόνα, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Ακρίβεια περιγραφής: μεσαία.</string>
   <string name="low_confidence_image_description">%1$s Ακρίβεια περιγραφής: χαμηλή.</string>
   <string name="action_activate">Ενεργοποίηση</string>
-  <string name="action_jump_focus">Μετάβαση εστίασης στο στοιχείο</string>
-  <string name="screen_overview_top_images_header">Κύριες εικόνες:</string>
-  <string name="screen_overview_heres_the_elements">Ακολουθούν τα στοιχεία που βρήκα στην εφαρμογή:</string>
-  <string name="screen_overview_no_result">Δεν είναι δυνατή η σύνοψη οθόνης</string>
   <string name="image_caption_no_result">Δεν είναι δυνατή η περιγραφή της εικόνας</string>
   <string name="image_caption_with_hide_screen">Οι περιγραφές εικόνων δεν είναι διαθέσιμες όταν έχει γίνει απόκρυψη της οθόνης. Εμφανίστε την οθόνη και δοκιμάστε ξανά.</string>
   <string name="feedback_button_state_set">επιλέχθηκε</string>
   <string name="feedback_button_state_unset">δεν επιλέχθηκε</string>
-  <string name="action_text_like_button">Επισήμανση ως επιτυχημένη απάντηση</string>
-  <string name="action_text_dislike_button">Επισήμανση ως αποτυχημένη απάντηση</string>
-  <string name="action_text_clear_like_button">Διαγραφή επιτυχημένης απάντησης</string>
-  <string name="action_text_clear_dislike_button">Διαγραφή αποτυχημένης απάντησης</string>
   <string name="action_not_supported">Η ενέργεια δεν υποστηρίζεται.</string>
   <string name="hint_select_action">Επιλέξτε μια υποστηριζόμενη ενέργεια.</string>
   <string name="no_action_available">Καμία ενέργεια.</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">Οι αυτόματες περιγραφές εικονιδίων διαγράφηκαν</string>
   <string name="delete_image_description_hint">Οι αυτόματες περιγραφές εικόνων διαγράφηκαν</string>
   <string name="delete_all_image_captioning_hint">Οι αυτόματες περιγραφές εικόνων και εικονιδίων διαγράφηκαν</string>
-  <string name="gemini_enable_dialog_title">Χρήση του Gemini στο TalkBack</string>
-  <string name="gemini_disable_dialog_message">Κατανόηση περιεχομένου οθόνης με το Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Ενεργοποιήστε την επιλογή για να είναι διαθέσιμη η λειτουργία Κατανόηση περιεχομένου οθόνης με το Gemini</string>
-  <string name="ai_services_update_dialog_title">Ενημέρωση της εφαρμογής %1$s για περιγραφή εικόνων</string>
-  <string name="ai_services_update_dialog_message">Για να ακούσετε περιγραφές εικόνων, αποκτήστε τη νεότερη έκδοση της εφαρμογής %1$s από το Google Play.\n\nΜόλις ολοκληρωθεί η λήψη, επιστρέψτε στις ρυθμίσεις του TalkBack και ενεργοποιήστε ξανά τις αυτόματες περιγραφές εικόνων.</string>
-  <string name="ai_services_update_dialog_button_text">Μετάβαση στο Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Προέκυψε πρόβλημα. Δοκιμάστε ξανά.</string>
-  <string name="gemini_block_message">Δεν είναι δυνατή η επεξεργασία αυτής της εικόνας</string>
-  <string name="gemini_network_error">Δεν υπάρχει σύνδεση στο διαδίκτυο. Ελέγξτε το Wi-Fi ή το δίκτυο κινητής τηλεφωνίας και δοκιμάστε ξανά.</string>
-  <string name="gemini_screenshot_unavailable">Η καταγραφή οθόνης δεν είναι διαθέσιμη</string>
-  <string name="gemini_error_parsing_result">Σφάλμα ανάλυσης απάντησης Gemini</string>
-  <string name="detailed_image_description_icon_result">Εικονίδιο: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Κείμενο στην εικόνα: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Δεν είναι δυνατή η λήψη πιο λεπτομερούς περιγραφής εικόνας.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Συνδεθείτε στο διαδίκτυο για πιο λεπτομερή περιγραφή της εικόνας.</string>
-  <string name="image_qna_button_text">Ρωτήστε το Gemini</string>
-  <string name="image_qna_voice_input_listening">Ακρόαση</string>
-  <string name="image_qna_voice_input_description">Ρωτήστε για την εικόνα</string>
-  <string name="image_qna_typing_button_text">Πληκτρολόγηση ερώτησης για το Gemini</string>
-  <string name="image_qna_send_button_text">Ερώτηση</string>
-  <string name="image_qna_speak_question_description">Εκφώνηση ερώτησης</string>
-  <string name="overviews_summary_intro">Σύνοψη αυτής της οθόνης εφαρμογής: %1$s</string>
-  <string name="overviews_node_not_found">Δυστυχώς, δεν μπορώ πλέον να βρω αυτό το μέρος της οθόνης.</string>
-  <string name="overviews_images_in_app">Βρέθηκαν κύριες εικόνες</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Ενέργειες εντός εφαρμογής</string>
-  <string name="overviews_actions_in_app_description">Ακολουθούν οι κύριες ενέργειες που μπορείτε να πραγματοποιήσετε από αυτή την οθόνη εφαρμογής:</string>
-  <string name="overviews_parent_type">Ενέργειες εντός εφαρμογής</string>
   <string name="text_replaced_feedback">Το κείμενο αντικαταστάθηκε</string>
   <string name="switch_gesture_set">Εναλλαγή συνόλου κινήσεων</string>
   <string name="switch_gesture_set_to">Εναλλαγή στο σύνολο κινήσεων %1$d</string>

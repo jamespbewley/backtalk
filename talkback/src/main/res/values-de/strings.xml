@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Fokusanzeige ändern</string>
   <string name="title_pref_category_manage_gestures">Touch-Gesten</string>
   <string name="title_pref_manage_labels">Benutzerdefinierte Labels</string>
-  <string name="title_pref_manage_customize_menus">Menüs bearbeiten</string>
   <string name="title_pref_category_context_menu">Backtalk-Menü anpassen</string>
   <string name="title_pref_category_selector_menu">Vorleseoptionen anpassen</string>
   <string name="title_pref_category_navigation_menu">Navigationsoptionen bearbeiten</string>
@@ -365,27 +364,12 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="title_pref_talkback_gesture_detection">Touch-Gesten in Backtalk verarbeiten</string>
   <string name="toast_pref_talkback_gesture_detection">Schalte Backtalk aus und wieder ein, um die Einstellung zu aktivieren.</string>
   <string name="title_pref_auto_image_captioning">Automatische Beschreibungen</string>
-  <string name="title_pref_gemini_settings">Gemini-Einstellungen</string>
-  <string name="title_pref_gemini_enabled">Gemini-Sprachbefehl</string>
   <string name="title_pref_category_automatic_description_summary">Wenn du im Backtalk-Menü „Bild beschreiben“ auswählst, erhältst du detaillierte KI‑gestützte Bildbeschreibungen.\n\nWenn der Fokus auf ein Bild oder Symbol gerichtet ist, kannst du auch automatische Beschreibungen erhalten. Automatische Beschreibungen funktionieren auch ohne Internetverbindung.</string>
   <string name="title_pref_icon_detection">Automatische Symbolbeschreibungen</string>
   <string name="title_pref_image_description">Automatische Bildbeschreibungen</string>
   <string name="title_pref_text_recognition">Automatische Beschreibungen für Text in Bildern</string>
-  <string name="dialog_title_turn_on_image_description">Bildbeschreibungen in den Einstellungen aktivieren</string>
-  <string name="dialog_message_turn_on_image_description">Probiere es noch einmal, nachdem du entweder automatische oder detaillierte Bildbeschreibungen aktiviert hast</string>
-  <string name="title_pref_detailed_image_description">Detaillierte Bildbeschreibungen</string>
   <string name="summary_pref_ai_description">Längere Beschreibungen hören, wenn „%1$s“ im Backtalk-Menü ausgewählt ist</string>
-  <string name="dialog_message_on_device_ai_description">Wenn du in unterstützten Apps den Fokus auf ein Bild verschiebst, hörst du eine kurze Beschreibung dazu.\n\nDie Bilder werden auf deinem Gerät verarbeitet und nicht an Google gesendet. \n\nGenerative KI ist experimentell und wird daher Fehler machen. Wenn du fortfährst, stimmst du den <a href="https://policies.google.com/terms/generative-ai">Google-Nutzungsbedingungen</a> zu.</string>
-  <string name="enable_gemini">Aktivieren</string>
-  <string name="powered_by_gemini">Basierend auf generativer KI</string>
-  <string name="detailed_image_description_ongoing_hint">Beschreibung wird abgerufen</string>
-  <string name="detailed_image_description_result_prefix">Erkannt: Bild. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Für automatische Bildbeschreibungen ist ein Download erforderlich</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Die Bilder werden auf deinem Gerät erstellt und zu keiner Zeit an Google gesendet.\n\nGenerative KI ist experimentell und wird daher Fehler machen. Wenn du fortfährst, stimmst du den %1$s zu.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-Nutzungsbedingungen</string>
-  <string name="message_aifeature_downloading">KI‑Modell wird heruntergeladen. Das kann einige Zeit dauern. Du wirst benachrichtigt, wenn der Download beendet ist.</string>
-  <string name="message_aifeature_downloading_with_progress">Download noch nicht abgeschlossen. %1$d von %2$d MB heruntergeladen.</string>
-  <string name="message_aifeature_download_complete">KI‑Modell heruntergeladen. Backtalk kann jetzt Bildbeschreibungen erstellen.</string>
   <string name="summary_pref_auto_image_captioning">Für Symbole, Bilder und Text in Bildern</string>
   <string name="summary_pref_auto_image_captioning_text_only">Für Text in Bildern</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Für Bilder und Text in Bildern</string>
@@ -398,18 +382,11 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Nur für unbeschriftete Symbole aktiviert</string>
   <string name="summary_pref_auto_icon_detection_disabled">Aus</string>
   <string name="title_pref_enable_auto_image_caption">Alle Bilder</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Alle Bilder\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Erhöht deutlich die Akkunutzung</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Nur unbeschriftete Bilder</string>
   <string name="title_pref_disable_auto_image_caption">Bilder nicht beschreiben</string>
   <string name="title_pref_enable_auto_icon_detection">Alle Symbole</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Nur unbeschriftete Symbole</string>
   <string name="title_pref_disable_auto_icon_detection">Symbole nicht beschreiben</string>
-  <string name="dialog_message_on_device_ai_model_download">Wenn du in unterstützten Apps den Fokus auf ein Bild verschiebst, hörst du eine kurze Beschreibung dazu.\n\nDie Bilder werden auf deinem Gerät verarbeitet und nicht an Google gesendet.\n\nGenerative KI ist experimentell und wird daher Fehler machen. Wenn du fortfährst, stimmst du den %1$s zu.</string>
-  <string name="title_pref_enable_gemini_support">An</string>
-  <string name="title_pref_disable_gemini_support">Aus</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini ist aktiviert</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini ist deaktiviert</string>
   <string name="screen_dimmed">Display ausgeblendet</string>
   <string name="screen_brightness_restored">Display wird angezeigt</string>
   <string name="screen_dimming_exit_instruction_line1">Die Backtalk-Bedienungshilfe hat das Display ausgeblendet</string>
@@ -620,7 +597,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="summary_support_change_a11y_volume">Lautstärke der Bedienungshilfen erhöhen oder verringern</string>
   <string name="summary_support_change_touch_explore_latency">Fokusverzögerung beim Tippen erhöhen oder verringern</string>
   <string name="summary_support_change_touch_focus_latency">Fokusverzögerung erhöhen oder verringern</string>
-  <string name="summary_screen_overview">Bildschirminhalt mit Aktionsschaltflächen zusammenfassen lassen</string>
   <string name="summary_screen_overview_no_actions">Zusammenfassung der Inhalte auf dem Display anhören</string>
   <string name="summary_image_caption">In einem ausgewählten Bild Text vorlesen und Symbole beschreiben</string>
   <string name="summary_summarize_view">Zusammenfassung der Ansicht vorlesen lassen</string>
@@ -961,8 +937,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="update_welcome_text_content_with_link">Hier erfährst du, wie du deine Braillezeile mit Backtalk verwendest.</string>
   <string name="update_welcome_talkback_16.1">Mit diesem Backtalk-Update wird die Funktion „Bildschirminhalt beschreiben“ in weiteren Sprachen unterstützt und es gibt weitere Verbesserungen, die die Bedienung von Backtalk erleichtern.\n\nAuf den nächsten Bildschirmen erfährst du mehr zu diesen Änderungen.\n\nDu kannst dir diese Informationen auch später in den Backtalk-Einstellungen &gt; „Neue Funktionen in Backtalk“ ansehen.</string>
   <string name="update_welcome_talkback_16.1_tts">Mit diesem Backtalk-Update wird die Funktion „Bildschirminhalt beschreiben“ in weiteren Sprachen unterstützt und es gibt weitere Verbesserungen, die die Bedienung von Backtalk erleichtern.\n\nAuf den nächsten Bildschirmen erfährst du mehr zu diesen Änderungen.\n\nDu kannst dir diese Informationen auch später in den Backtalk-Einstellungen unter „Neue Funktionen in Backtalk“ ansehen.</string>
-  <string name="describe_screen_and_qna_title">Neue Sprachen für „Bildschirminhalt beschreiben“ und „Gemini fragen“</string>
-  <string name="describe_screen_and_qna_content">Die Funktionen „Bildschirminhalt beschreiben“ und „Gemini fragen“ sind jetzt in weiteren Sprachen verfügbar. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Weitere Informationen findest du in der Hilfe.&lt;/a&gt;</string>
   <string name="shortcut_for_dictation_title">Geste für Spracheingabe</string>
   <string name="shortcut_for_dictation_content">Wenn du Gboard verwendest, kannst du jetzt mit zwei Fingern doppeltippen, um die Spracheingabe zu starten oder zu beenden.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="watch_remote_intent_success_confirmation_text">Wurde auf dem Smartphone geöffnet</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verbindung prüfen</string>
   <string name="watch_remote_intent_error_confirmation_text">Bitte prüfe, ob das Smartphone verbunden ist.</string>
-  <string name="image_qna_voice_input_empty">Keine Spracheingabe erkannt.</string>
-  <string name="image_qna_answer_unavailable">Keine Antwort verfügbar.</string>
   <string name="title_pref_thick_border">Breiter Rand</string>
   <string name="title_pref_category_border_color">Farbe</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,76 +1214,17 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="title_decrease_touch_focus_latency">Fokusverzögerung verringern</string>
   <string name="detected_result">Erkannt: %1$s</string>
   <string name="title_image_caption">Bild beschreiben</string>
-  <string name="image_caption_with_gemini_prefix">Beschreibe dieses Bild. Verwende dabei kein Markup.</string>
-  <string name="image_qna_with_history">Dies ist eine Unterhaltung zwischen einem Nutzer und einem KI‑Assistenten über das Bild. Setze die Unterhaltung anhand des Verlaufs unten fort und antworte auf die letzte NUTZER-Nachricht. Folge dieser Anleitung:
-**Anleitung**:
-* Beginne deine Antwort mit einem Satz, der die Frage beantwortet
-* Danach kannst du weitere Details nennen, wenn dies hilfreich erscheint
-* Sag nur dann deine Meinung, wenn der Nutzer dies wünscht Halte dich an Fakten
-* Wenn der Nutzer nach der Position eines Elements auf dem Bildschirm fragt, beschreibe die Position relativ zum gesamten Bildschirm (z. B. „auf der Tableiste rechts oben“) und nicht relativ zu anderen sichtbaren Elementen auf dem Bildschirm. Denke sorgfältig nach, um links und rechts nicht zu verwechseln
-* Wenn der Nutzer dich auffordert, mit dem Bildschirm zu interagieren (zum Beispiel tippen, scrollen, suchen), musst du antworten: „Ich kann derzeit nur Fragen zum Bildschirm beantworten“
-* Wenn der Nutzer nach Informationen fragt, die nicht auf dem Screenshot zu sehen sind, stelle klar, dass die Informationen nicht auf dem Bildschirm angezeigt werden, und beantworte die Frage dann auf Grundlage deines Allgemeinwissens
-* Verwende in deiner Antwort keine Markdown-Syntax.
-**Unterhaltungsverlauf:**</string>
-  <string name="screen_qna_with_history">Dies ist eine Unterhaltung zwischen einem Nutzer und einem KI‑Assistenten über den Bildschirm. Setze die Unterhaltung anhand des Verlaufs unten fort und antworte auf die letzte NUTZER-Nachricht. Folge dieser Anleitung:
-**Anleitung**:
-* Beginne deine Antwort mit einem Satz, der die Frage beantwortet
-* Danach kannst du weitere Details nennen, wenn dies hilfreich erscheint
-* Sag nur dann deine Meinung, wenn der Nutzer dies wünscht Halte dich an Fakten
-* Wenn der Nutzer nach der Position eines Elements auf dem Bildschirm fragt, beschreibe die Position relativ zum gesamten Bildschirm (z. B. „auf der Tableiste rechts oben“) und nicht relativ zu anderen sichtbaren Elementen auf dem Bildschirm. Denke sorgfältig nach, um links und rechts nicht zu verwechseln
-* Wenn der Nutzer dich auffordert, mit dem Bildschirm zu interagieren (zum Beispiel tippen, scrollen, suchen), musst du antworten: „Ich kann derzeit nur Fragen zum Bildschirm beantworten“
-* Wenn der Nutzer nach Informationen fragt, die nicht auf dem Screenshot zu sehen sind, stelle klar, dass die Informationen nicht auf dem Bildschirm angezeigt werden, und beantworte die Frage dann auf Grundlage deines Allgemeinwissens
-* Verwende in deiner Antwort keine Markdown-Syntax.
-**Unterhaltungsverlauf:**</string>
-  <string name="image_qna_question_prefix">NUTZER: %1$s</string>
-  <string name="image_qna_answer_prefix">MODELL: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Weiter zwischen NUTZER und MODELL abwechseln] …</string>
-  <string name="screen_overview_with_screenshot">Beschreibe einer Person, die ihr Smartphone nicht sehen kann, was auf dem Display angezeigt wird. Beschreibe diesen Screenshot in wenigen Sätzen.
-
-Anleitung
-Beginne deine Antwort mit „Auf dem Display sieht man“
-Am Anfang der Antwort sollten die wichtigsten, auffälligsten Bildschirminhalte beschrieben werden. Hier sind einige Beispiele für solche Inhalte
-* in einer Chat-App: der Absender und der Text der letzten Nachricht
-* in einer Social-Media-App: der erste Beitrag, einschließlich des Nutzers, der ihn gepostet hat, des Textes und einer Beschreibung des Bildes
-* in einer Nachrichten-App: der Titel des Artikels und eine Beschreibung des Hauptbildes
-* in einer Shopping-App: eine Beschreibung des gezeigten Produkts und der Preis
-* in einer Kalender-App: der nächste Termin und die Anzahl der Termine, die danach angezeigt werden
-* in einer Liste von Nachrichten: der Name und die Vorschau der ersten Nachricht und dann nur die Namen der nächsten paar Nachrichten in der Liste sowie die Anzahl der ungelesenen Nachrichten
-
-Danach kann die Antwort die Platzierung und die Funktion von Navigationsleisten und wichtigen Schaltflächen beschreiben.
-Erwähne nicht den Inhalt der Statusleiste oben (wie zum Beispiel Uhrzeit, Netzwerkstatus, Akku).
-Verwende in deiner Antwort kein Markdown.</string>
-  <string name="title_gemini_opt_in_dialog">Detaillierte Bildbeschreibungen abrufen?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Bildbeschreibungen abrufen?</string>
-  <string name="title_gemini_result_dialog">Erkannt: Bild</string>
-  <string name="title_gemini_result_bottom_sheet">Bildbeschreibung</string>
-  <string name="title_gemini_screen_overview_result_dialog">Bildschirmbeschreibung</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Zusammenfassung</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Aktionen</string>
-  <string name="positive_button_gemini_opt_in_dialog">Aktivieren</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ich stimme zu</string>
-  <string name="negative_button_gemini_opt_in_dialog">Nein, danke</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Zu den Einstellungen</string>
-  <string name="positive_button_gemini_download_dialog">Herunterladen &amp; aktivieren</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Text, „%1$s“.</string>
   <string name="detected_icon_label">Symbol, „%1$s“.</string>
   <string name="detected_image_description">Bild, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Genauigkeit der Beschreibung: mittel.</string>
   <string name="low_confidence_image_description">%1$s Genauigkeit der Beschreibung: gering.</string>
   <string name="action_activate">Aktivieren</string>
-  <string name="action_jump_focus">Fokus auf Element verschieben</string>
-  <string name="screen_overview_top_images_header">Wichtige Bilder:</string>
-  <string name="screen_overview_heres_the_elements">Folgende Elemente habe ich in der App gefunden:</string>
-  <string name="screen_overview_no_result">Bildschirminhalt kann nicht zusammengefasst werden</string>
   <string name="image_caption_no_result">Bild kann nicht beschrieben werden</string>
   <string name="image_caption_with_hide_screen">Bildbeschreibungen sind nicht verfügbar, wenn der Bildschirm ausgeblendet ist. Blende den Bildschirm ein und versuche es noch einmal.</string>
   <string name="feedback_button_state_set">ausgewählt</string>
   <string name="feedback_button_state_unset">nicht ausgewählt</string>
-  <string name="action_text_like_button">Als gute Antwort markieren</string>
-  <string name="action_text_dislike_button">Als schlechte Antwort markieren</string>
-  <string name="action_text_clear_like_button">Gute Antwort löschen</string>
-  <string name="action_text_clear_dislike_button">Schlechte Antwort löschen</string>
   <string name="action_not_supported">Aktion wird nicht unterstützt.</string>
   <string name="hint_select_action">Bitte wähle eine unterstützte Aktion aus.</string>
   <string name="no_action_available">Keine Aktionen.</string>
@@ -1360,36 +1273,6 @@ Verwende in deiner Antwort kein Markdown.</string>
   <string name="delete_icon_description_hint">Automatische Symbolbeschreibungen gelöscht</string>
   <string name="delete_image_description_hint">Automatische Bildbeschreibungen gelöscht</string>
   <string name="delete_all_image_captioning_hint">Automatische Bild- und Symbolbeschreibungen gelöscht</string>
-  <string name="gemini_enable_dialog_title">Gemini in Backtalk verwenden</string>
-  <string name="gemini_disable_dialog_message">Bildschirmverständnis mit Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Aktivieren, um Bildschirmverständnis mit Gemini zu aktivieren</string>
-  <string name="ai_services_update_dialog_title">%1$s aktualisieren, um Bildbeschreibungen zu hören</string>
-  <string name="ai_services_update_dialog_message">Wenn du dir Bildbeschreibungen vorlesen lassen möchtest, musst du die aktuelle Version von %1$s bei Google Play herunterladen.\n\nSobald der Download abgeschlossen ist, kannst du die automatischen Bildbeschreibungen in den Backtalk-Einstellungen aktivieren.</string>
-  <string name="ai_services_update_dialog_button_text">Zu Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Ein Fehler ist aufgetreten. Bitte versuche es noch einmal.</string>
-  <string name="gemini_block_message">Dieses Bild kann nicht verarbeitet werden</string>
-  <string name="gemini_network_error">Keine Internetverbindung. Überprüfe deine WLAN- oder Mobilfunkverbindung und versuche es noch einmal.</string>
-  <string name="gemini_screenshot_unavailable">Bildschirmaufnahme nicht verfügbar</string>
-  <string name="gemini_error_parsing_result">Fehler beim Parsen der Gemini-Antwort</string>
-  <string name="detailed_image_description_icon_result">Symbol: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text im Bild: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Es kann keine detailliertere Bildbeschreibung abgerufen werden.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Stelle eine Internetverbindung her, um eine detailliertere Bildbeschreibung zu erhalten.</string>
-  <string name="image_qna_button_text">Gemini fragen</string>
-  <string name="image_qna_voice_input_listening">Jetzt sprechen</string>
-  <string name="image_qna_voice_input_description">Frage zum Bild stellen</string>
-  <string name="image_qna_typing_button_text">Frage für Gemini eingeben</string>
-  <string name="image_qna_send_button_text">Fragen</string>
-  <string name="image_qna_speak_question_description">Frage mündlich stellen</string>
-  <string name="overviews_summary_intro">Zusammenfassung dieses App-Bildschirms: %1$s</string>
-  <string name="overviews_node_not_found">Ich kann diesen Teil des Bildschirms leider nicht mehr finden.</string>
-  <string name="overviews_images_in_app">Wichtige Bilder gefunden</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Aktionen in der App</string>
-  <string name="overviews_actions_in_app_description">Auf diesem App-Bildschirm kannst du folgende wichtige Aktionen ausführen:</string>
-  <string name="overviews_parent_type">Aktionen in der App</string>
   <string name="text_replaced_feedback">Text wurde ersetzt</string>
   <string name="switch_gesture_set">Gesten-Set umschalten</string>
   <string name="switch_gesture_set_to">Auf Gesten-Set %1$d umschalten</string>

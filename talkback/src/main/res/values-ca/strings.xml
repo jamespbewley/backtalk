@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Canvia l\'indicador de focus</string>
   <string name="title_pref_category_manage_gestures">Gestos</string>
   <string name="title_pref_manage_labels">Etiquetes personalitzades</string>
-  <string name="title_pref_manage_customize_menus">Edita els menús</string>
   <string name="title_pref_category_context_menu">Personalitza el menú de TalkBack</string>
   <string name="title_pref_category_selector_menu">Personalitza els controls de lectura</string>
   <string name="title_pref_category_navigation_menu">Edita les opcions de navegació</string>
@@ -365,27 +364,12 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="title_pref_talkback_gesture_detection">Gestiona els gestos a TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Desactiva i torna a activar TalkBack per activar aquesta opció de configuració.</string>
   <string name="title_pref_auto_image_captioning">Descripcions automàtiques</string>
-  <string name="title_pref_gemini_settings">Configuració de Gemini</string>
-  <string name="title_pref_gemini_enabled">Ordre de veu de Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Obtén descripcions detallades d\'imatges amb IA quan seleccionis \“Descriu la imatge\” al menú de TalkBack.\n\nTambé pots obtenir descripcions automàtiques quan posis el focus en una imatge o en una icona. Les descripcions automàtiques funcionen sense connexió a Internet.</string>
   <string name="title_pref_icon_detection">Descripcions automàtiques d\'icones</string>
   <string name="title_pref_image_description">Descripcions automàtiques d\'imatges</string>
   <string name="title_pref_text_recognition">Descripcions automàtiques de text en imatges</string>
-  <string name="dialog_title_turn_on_image_description">Activa les descripcions d\'imatges a Configuració</string>
-  <string name="dialog_message_turn_on_image_description">Pots tornar-ho a provar després d\'activar les descripcions automàtiques o detallades de les imatges</string>
-  <string name="title_pref_detailed_image_description">Descripcions detallades d\'imatges</string>
   <string name="summary_pref_ai_description">Escolta descripcions més llargues quan seleccionis %1$s al menú de TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Sentiràs una descripció breu quan posis el focus en una imatge a les aplicacions compatibles.\n\nLes imatges es processen al dispositiu i no s\'envien mai a Google. \n\nLa IA generativa és experimental, de manera que cometrà errors. En continuar, acceptes les <a href="https://policies.google.com/terms/generative-ai">condicions del servei</a> de Google.</string>
-  <string name="enable_gemini">Activa</string>
-  <string name="powered_by_gemini">Amb la tecnologia de la IA generativa</string>
-  <string name="detailed_image_description_ongoing_hint">S\'està obtenint la descripció</string>
-  <string name="detailed_image_description_result_prefix">Detectat: imatge. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Cal baixar el model per obtenir les descripcions automàtiques de les imatges</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Les imatges es processen al teu dispositiu i no s\'envien mai a Google.\n\nLa IA generativa és experimental, de manera que cometrà errors. En continuar, acceptes les %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Condicions del servei de Google</string>
-  <string name="message_aifeature_downloading">S\'està baixant el model d\'IA. Aquest procés pot tardar una estona. T\'avisarem quan s\'hagi completat.</string>
-  <string name="message_aifeature_downloading_with_progress">La baixada encara està en curs. S\'han baixat %1$d de %2$d MB.</string>
-  <string name="message_aifeature_download_complete">S\'ha baixat el model d\'IA. TalkBack ara pot generar descripcions d\'imatges.</string>
   <string name="summary_pref_auto_image_captioning">Per a les icones, les imatges i el text en imatges</string>
   <string name="summary_pref_auto_image_captioning_text_only">Per al text en imatges</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Per a les imatges i el text en imatges</string>
@@ -398,18 +382,11 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activat només per a les icones sense etiquetar</string>
   <string name="summary_pref_auto_icon_detection_disabled">Desactivat</string>
   <string name="title_pref_enable_auto_image_caption">Totes les imatges</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Totes les imatges\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">L\'ús de la bateria augmenta significativament</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Només les imatges sense etiquetar</string>
   <string name="title_pref_disable_auto_image_caption">No descriguis les imatges</string>
   <string name="title_pref_enable_auto_icon_detection">Totes les icones</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Només les icones sense etiquetar</string>
   <string name="title_pref_disable_auto_icon_detection">No descriguis les icones</string>
-  <string name="dialog_message_on_device_ai_model_download">Sentiràs una descripció breu quan posis el focus en una imatge a les aplicacions compatibles.\n\nLes imatges es processen al dispositiu i no s\'envien mai a Google.\n\nLa IA generativa és experimental, de manera que cometrà errors. En continuar, acceptes les %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Activat</string>
-  <string name="title_pref_disable_gemini_support">Desactivat</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini està activat</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini està desactivat</string>
   <string name="screen_dimmed">S\'ha amagat la pantalla</string>
   <string name="screen_brightness_restored">Es mostra la pantalla</string>
   <string name="screen_dimming_exit_instruction_line1">El servei d\'accessibilitat TalkBack ha amagat la pantalla</string>
@@ -620,7 +597,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="summary_support_change_a11y_volume">Apuja o abaixa el volum d\'accessibilitat</string>
   <string name="summary_support_change_touch_explore_latency">Augmenta o disminueix el retard del focus d\'escriptura</string>
   <string name="summary_support_change_touch_focus_latency">Augmenta o disminueix el retard del focus</string>
-  <string name="summary_screen_overview">Resumeix la pantalla amb botons d\'acció</string>
   <string name="summary_screen_overview_no_actions">Escolta un resum del contingut que hi ha a la pantalla</string>
   <string name="summary_image_caption">Enuncia el text i les icones d\'una imatge seleccionada</string>
   <string name="summary_summarize_view">Enuncia el resum de la visualització</string>
@@ -961,8 +937,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="update_welcome_text_content_with_link">Obtén informació sobre com pots utilitzar la pantalla braille amb TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Aquesta actualització de TalkBack introdueix la compatibilitat amb Descriu la pantalla en més idiomes i altres millores de qualitat que fan que sigui més fàcil d\'utilitzar.\n\nA les pantalles següents, obtindràs més informació sobre aquests canvis.\n\nPots revisar aquesta informació més tard a Configuració de TalkBack &gt; Funcions noves a TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Aquesta actualització de TalkBack introdueix la compatibilitat amb Descriu la pantalla en més idiomes i altres millores de qualitat que fan que sigui més fàcil d\'utilitzar.\n\nA les pantalles següents, obtindràs més informació sobre aquests canvis.\n\nPots revisar aquesta informació més tard a Configuració de TalkBack i, a continuació, Funcions noves a TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Nous idiomes per a Descriu la pantalla i Demana a Gemini</string>
-  <string name="describe_screen_and_qna_content">Descriu la pantalla i Demana a Gemini ara estan disponibles en idiomes addicionals. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Obtén més informació al centre d\'ajuda&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Drecera per a l\'escriptura per veu</string>
   <string name="shortcut_for_dictation_content">Mentre utilitzes Gboard, ara pots fer doble toc amb dos dits per iniciar o aturar l\'escriptura per veu.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="watch_remote_intent_success_confirmation_text">S\'ha obert al telèfon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Comprova la connexió</string>
   <string name="watch_remote_intent_error_confirmation_text">Comprova que el telèfon estigui connectat.</string>
-  <string name="image_qna_voice_input_empty">No s\'ha reconegut cap parla.</string>
-  <string name="image_qna_answer_unavailable">No hi ha cap resposta disponible.</string>
   <string name="title_pref_thick_border">Vores gruixudes</string>
   <string name="title_pref_category_border_color">Color</string>
   <string name="title_pref_default_color">Predeterminat</string>
@@ -1242,76 +1214,17 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="title_decrease_touch_focus_latency">Redueix el retard del focus</string>
   <string name="detected_result">S\'ha detectat %1$s</string>
   <string name="title_image_caption">Descriu la imatge</string>
-  <string name="image_caption_with_gemini_prefix">Descriu la imatge. No utilitzis cap etiqueta a la resposta.</string>
-  <string name="image_qna_with_history">Aquesta és una conversa entre un usuari i un assistent d\'IA sobre la imatge. Continua la conversa basant-te en l\'historial que es proporciona a continuació i respon al missatge final de l\'USUARI. Segueix aquestes instruccions:
-**Instruccions:**
-* Comença la resposta amb una frase que respongui a la pregunta.
-* Després, pots donar més detalls si ho trobes útil.
-* Dona opinions només si la intenció de l\'usuari és obtenir una opinió. En cas contrari, limita\'t als fets.
-* Si l\'usuari pregunta per la ubicació d\'alguna cosa a la pantalla, descriu-ne la posició en relació amb tota la pantalla (p. ex., \"a la barra de pestanyes a prop de la part superior del costat dret\"), no en relació amb altres elements visibles de la pantalla. Para atenció per no confondre l\'esquerra i la dreta.
-* Si l\'usuari et demana que interaccionis amb la pantalla (p. ex., que toquis, et desplacis o facis cerques), has de respondre: \"De moment només puc respondre a preguntes sobre la pantalla\".
-* Si l\'usuari demana informació que no és visible a la captura de pantalla, aclareix-li que la informació no es mostra a la pantalla i, a continuació, respon a la pregunta segons els teus coneixements generals.
-* No utilitzis cap etiqueta de format a la resposta.
-**Historial de converses:**</string>
-  <string name="screen_qna_with_history">Aquesta és una conversa entre un usuari i un assistent d\'IA sobre la pantalla. Continua la conversa basant-te en l\'historial que es proporciona a continuació i respon al missatge final de l\'USUARI. Segueix aquestes instruccions:
-**Instruccions:**
-* Comença la resposta amb una frase que respongui a la pregunta.
-* Després, pots donar més detalls si ho trobes útil.
-* Dona opinions només si la intenció de l\'usuari és obtenir una opinió. En cas contrari, limita\'t als fets.
-* Si l\'usuari pregunta per la ubicació d\'alguna cosa a la pantalla, descriu-ne la posició en relació amb tota la pantalla (p. ex., \"a la barra de pestanyes a prop de la part superior del costat dret\"), no en relació amb altres elements visibles de la pantalla. Para atenció per no confondre l\'esquerra i la dreta.
-* Si l\'usuari et demana que interaccionis amb la pantalla (p. ex., que toquis, et desplacis o facis cerques), has de respondre: \"De moment només puc respondre a preguntes sobre la pantalla\".
-* Si l\'usuari demana informació que no és visible a la captura de pantalla, aclareix-li que la informació no es mostra a la pantalla i, a continuació, respon a la pregunta segons els teus coneixements generals.
-* No utilitzis cap etiqueta de format a la resposta.
-**Historial de converses:**</string>
-  <string name="image_qna_question_prefix">USUARI: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Continua alternant els torns d\'USUARI i MODEL] ...</string>
-  <string name="screen_overview_with_screenshot">La teva feina és ajudar algú que no pot veure el seu telèfon a entendre què hi ha a la pantalla. Descriu aquesta captura de pantalla en unes quantes frases.
-
-Instruccions
-Comença la resposta dient \"La pantalla mostra\".
-L\'inici de la resposta ha de descriure el contingut més important i destacat de la pantalla. Aquí tens alguns exemples del contingut més important i destacat que es pot descriure:
-* En una aplicació de xat: el remitent i el text del missatge més recent.
-* En una aplicació de mitjans socials: la primera publicació, incloent-hi qui l\'ha publicat, el text i una descripció de la imatge.
-* En una aplicació de notícies: el títol de l\'article i una descripció de la imatge principal.
-* En una aplicació de compres: una descripció del producte que es mostra i el preu.
-* En una aplicació de calendari: el proper esdeveniment i el nombre d\'altres esdeveniments que es mostren després.
-* En una llista de missatges: el nom i la previsualització del primer missatge i, a continuació, només els noms dels missatges següents de la llista i quants missatges no s\'han llegit.
-
-Després, la resposta pot descriure la ubicació espacial i la finalitat de les barres de navegació i dels botons destacats.
-No mencionis el contingut de la barra d\'estat de la part superior (p. ex., l\'hora, l\'estat de la xarxa o la bateria).
-No utilitzis Markdown a la resposta.</string>
-  <string name="title_gemini_opt_in_dialog">Vols obtenir descripcions detallades de les imatges?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Vols obtenir descripcions de les imatges?</string>
-  <string name="title_gemini_result_dialog">S\'ha detectat: imatge</string>
-  <string name="title_gemini_result_bottom_sheet">Descripció de la imatge</string>
-  <string name="title_gemini_screen_overview_result_dialog">Descripció de la pantalla</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Resum</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Accions</string>
-  <string name="positive_button_gemini_opt_in_dialog">Activa</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Accepto</string>
-  <string name="negative_button_gemini_opt_in_dialog">No, gràcies</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Ves a Configuració</string>
-  <string name="positive_button_gemini_download_dialog">Baixa i activa</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Text, %1$s.</string>
   <string name="detected_icon_label">Icona, %1$s.</string>
   <string name="detected_image_description">Imatge, %1$s.</string>
   <string name="medium_confidence_image_description">%1$s Precisió de la descripció: mitja.</string>
   <string name="low_confidence_image_description">%1$s Precisió de la descripció: baixa.</string>
   <string name="action_activate">Activa</string>
-  <string name="action_jump_focus">Mou el focus a l\'element</string>
-  <string name="screen_overview_top_images_header">Imatges principals:</string>
-  <string name="screen_overview_heres_the_elements">Aquests són els elements que he trobat a l\'aplicació:</string>
-  <string name="screen_overview_no_result">No es pot resumir la pantalla</string>
   <string name="image_caption_no_result">No es pot descriure la imatge</string>
   <string name="image_caption_with_hide_screen">Les descripcions d\'imatges no estan disponibles quan la pantalla està amagada. Mostra la pantalla i torna-ho a provar.</string>
   <string name="feedback_button_state_set">seleccionat</string>
   <string name="feedback_button_state_unset">no seleccionat</string>
-  <string name="action_text_like_button">Marca com a bona resposta</string>
-  <string name="action_text_dislike_button">Marca com a mala resposta</string>
-  <string name="action_text_clear_like_button">Esborra la bona resposta</string>
-  <string name="action_text_clear_dislike_button">Esborra la mala resposta</string>
   <string name="action_not_supported">L\'acció no s\'admet.</string>
   <string name="hint_select_action">Selecciona una acció admesa.</string>
   <string name="no_action_available">Cap acció.</string>
@@ -1360,36 +1273,6 @@ No utilitzis Markdown a la resposta.</string>
   <string name="delete_icon_description_hint">S\'han suprimit les descripcions automàtiques d\'icones</string>
   <string name="delete_image_description_hint">S\'han suprimit les descripcions automàtiques d\'imatges</string>
   <string name="delete_all_image_captioning_hint">S\'han suprimit les descripcions automàtiques d\'imatges i d\'icones</string>
-  <string name="gemini_enable_dialog_title">Utilitza Gemini a TalkBack</string>
-  <string name="gemini_disable_dialog_message">Identifica contingut de la pantalla amb Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Activa la identificació de contingut de la pantalla amb Gemini</string>
-  <string name="ai_services_update_dialog_title">Actualitza l\'aplicació %1$s per descriure imatges</string>
-  <string name="ai_services_update_dialog_message">Per escoltar descripcions d\'imatges, baixa la darrera versió d\'%1$s des de Google Play.\n\nUn cop s\'hagi completat la baixada, ves a la configuració de TalkBack de nou i torna a activar les descripcions automàtiques d\'imatges.</string>
-  <string name="ai_services_update_dialog_button_text">Ves a Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">S\'ha produït un error. Torna-ho a provar.</string>
-  <string name="gemini_block_message">No es pot processar aquesta imatge</string>
-  <string name="gemini_network_error">No hi ha connexió a Internet. Comprova la teva Wi‑Fi o xarxa mòbil i torna-ho a provar.</string>
-  <string name="gemini_screenshot_unavailable">Captura de pantalla no disponible</string>
-  <string name="gemini_error_parsing_result">Hi ha hagut un error en analitzar la resposta de Gemini</string>
-  <string name="detailed_image_description_icon_result">Icona: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text a la imatge: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. No es pot obtenir una descripció més detallada de la imatge.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Connecta\'t a Internet per obtenir una descripció més detallada de la imatge.</string>
-  <string name="image_qna_button_text">Demana a Gemini</string>
-  <string name="image_qna_voice_input_listening">S\'està escoltant</string>
-  <string name="image_qna_voice_input_description">Pregunta sobre la imatge</string>
-  <string name="image_qna_typing_button_text">Escriu una pregunta per a Gemini</string>
-  <string name="image_qna_send_button_text">Pregunta</string>
-  <string name="image_qna_speak_question_description">Enuncia la pregunta</string>
-  <string name="overviews_summary_intro">Resum d\'aquesta pantalla de l\'aplicació: %1$s</string>
-  <string name="overviews_node_not_found">Ja no trobo aquesta part de la pantalla.</string>
-  <string name="overviews_images_in_app">S\'han trobat imatges principals</string>
-  <string name="overviews_list_item">%1$d. %2$s.</string>
-  <string name="overviews_actions_in_app">Accions a l\'aplicació</string>
-  <string name="overviews_actions_in_app_description">Aquestes són les accions principals que pots dur a terme des de la pantalla d\'aquesta aplicació:</string>
-  <string name="overviews_parent_type">Accions a l\'aplicació</string>
   <string name="text_replaced_feedback">S\'ha substituït el text</string>
   <string name="switch_gesture_set">Canvia de conjunt de gestos</string>
   <string name="switch_gesture_set_to">Canvia al conjunt de gestos %1$d</string>
