@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Өтүү индикаторун өзгөртүү</string>
   <string name="title_pref_category_manage_gestures">Жаңсоолор</string>
   <string name="title_pref_manage_labels">Жеке энбелгилер</string>
-  <string name="title_pref_manage_customize_menus">Менюларды өзгөртүү</string>
   <string name="title_pref_category_context_menu">TalkBack менюсун ыңгайлаштыруу</string>
   <string name="title_pref_category_selector_menu">Окууну башкаруу элементтерин ыңгайлаштыруу</string>
   <string name="title_pref_category_navigation_menu">Чабыттоо параметрлерин түзөтүү</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack\'теги жаңсоолорду тууралоо</string>
   <string name="toast_pref_talkback_gesture_detection">Параметрди иштетүү үчүн TalkBack\'ти өчүрүп, кайра күйгүзүңүз.</string>
   <string name="title_pref_auto_image_captioning">Автоматтык учкай маалыматтар</string>
-  <string name="title_pref_gemini_settings">Gemini параметрлери</string>
-  <string name="title_pref_gemini_enabled">Gemini үн буйругу</string>
   <string name="title_pref_category_automatic_description_summary">TalkBack менюсунан \\"Сүрөт тууралуу учкай маалымат\\" баскычын басып, жасалма интеллекттин жардамы менен сүрөттөр тууралуу толук маалыматты уга аласыз.\n\nОшондой эле сүрөткө же сүрөтчөгө өткөндө учкай маалыматты автоматтык түрдө ала аласыз. Автоматтык сүрөттөмөлөр Интернет байланышы жок иштейт.</string>
   <string name="title_pref_icon_detection">Сүрөтчөлөр тууралуу автоматтык учкай маалыматтар</string>
   <string name="title_pref_image_description">Сүрөттөр тууралуу автоматтык учкай маалыматтар</string>
   <string name="title_pref_text_recognition">Сүрөттөрдөгү текст тууралуу автоматтык учкай маалыматтар</string>
-  <string name="dialog_title_turn_on_image_description">Параметрлерден сүрөттөр тууралуу учкай маалыматтарды күйгүзүңүз</string>
-  <string name="dialog_message_turn_on_image_description">Сүрөттөр тууралуу автоматтык же толук учкай маалыматтарды күйгүзүп, кайталап көрүңүз.</string>
-  <string name="title_pref_detailed_image_description">Сүрөттөр тууралуу толук маалымат</string>
   <string name="summary_pref_ai_description">TalkBack менюсунан \"%1$s\" параметрин тандасаңыз, узунураак сүрөттөмөлөрдү угасыз</string>
-  <string name="dialog_message_on_device_ai_description">Курсорду колдоого алынган колдонмодогу сүрөткө алып барганыңызда, анын кыскача сүрөттөмөсүн угасыз.\n\nСүрөттөр түзмөгүңүздө гана иштетилип, Google\'га жөнөтүлбөйт. \n\nГенеративдүү жасалма интеллект сынамык болгондуктан, каталарды кетирет. Улантуу менен <a href="https://policies.google.com/terms/generative-ai">Google\'дун Тейлөө шарттарына</a> макулдугуңузду билдиресиз.</string>
-  <string name="enable_gemini">Күйгүзүү</string>
-  <string name="powered_by_gemini">Жаратуучу ЖИ негизинде</string>
-  <string name="detailed_image_description_ongoing_hint">Учкай маалымат алынууда</string>
-  <string name="detailed_image_description_result_prefix">Аныкталды: Сүрөт. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Сүрөттөр тууралуу автоматтык учкай маалыматтарды жүктөп алуу керек</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Сүрөттөр түзмөгүңүздө иштелип, эч качан Google\'га жөнөтүлбөйт.\n\nЖаратуучу жасалма интеллект сынамык болгондуктан, каталарды кетирет. Улантуу менен, %1$s шарттарына макулдугуңузду билдиресиз.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google’дун Тейлөө шарттары</string>
-  <string name="message_aifeature_downloading">ЖИ үлгүсү жүктөлүп алынууда. Бул бир аз убакыт талап кылышы мүмкүн. Бүткөндөн кийин билдирме аласыз.</string>
-  <string name="message_aifeature_downloading_with_progress">Дагы эле жүктөлүп алынууда. %2$d ичинен %1$d Мб жүктөлүп алынды.</string>
-  <string name="message_aifeature_download_complete">ЖИ үлгүсү жүктөлүп алынды. TalkBack эми сүрөттөрдүн учкай маалыматын түзө алат.</string>
   <string name="summary_pref_auto_image_captioning">Сүрөтчөлөр, сүрөттөр жана сүрөттөрдөгү тексттер үчүн</string>
   <string name="summary_pref_auto_image_captioning_text_only">Сүрөттөрдөгү текст үчүн</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Сүрөттөрдөгү текст жана сүрөттөр үчүн</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Белгиленбеген сүрөтчөлөр үчүн күйүк</string>
   <string name="summary_pref_auto_icon_detection_disabled">Өчүк</string>
   <string name="title_pref_enable_auto_image_caption">Бардык сүрөттөр</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Бардык сүрөттөр\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Батареянын колдонулушун олуттуу түрдө жогорулатат</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Белгиленбеген сүрөттөр гана</string>
   <string name="title_pref_disable_auto_image_caption">Сүрөттөр тууралуу учкай маалымат берилбесин</string>
   <string name="title_pref_enable_auto_icon_detection">Бардык сүрөтчөлөр</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Белгиленбеген сүрөтчөлөр гана</string>
   <string name="title_pref_disable_auto_icon_detection">Сүрөтчөлөр тууралуу учкай маалымат берилбесин</string>
-  <string name="dialog_message_on_device_ai_model_download">Курсорду колдоого алынган колдонмодогу сүрөткө алып барганыңызда, анын кыскача сүрөттөмөсүн угасыз.\n\nСүрөттөр түзмөгүңүздө гана иштетилип, Google\'га жөнөтүлбөйт.\n\nГенеративдүү жасалма интеллект сынамык режимде иштеп жаткандыктан, ката кетириши мүмкүн. Улантуу менен, %1$s шарттарына макулдугуңузду билдиресиз.</string>
-  <string name="title_pref_enable_gemini_support">Күйүк</string>
-  <string name="title_pref_disable_gemini_support">Өчүк</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini иштетилди</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini өчүрүлдү</string>
   <string name="screen_dimmed">Экран жашырылды</string>
   <string name="screen_brightness_restored">Экран көрсөтүлүүдө</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack атайын мүмкүнчүлүктөр кызматы экранды жашырды</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Атайын мүмкүнчүлүктөрдүн үнүнүн катуулугун жогорулатуу же төмөндөтүү</string>
   <string name="summary_support_change_touch_explore_latency">Терүүдө фокустун кечигүүсүн көбөйтүү же азайтуу</string>
   <string name="summary_support_change_touch_focus_latency">Фокус кечигүүсүн көбөйтүү же азайтуу</string>
-  <string name="summary_screen_overview">Экранды аракет баскычтары менен Кыскача маалымат билдириңиз</string>
   <string name="summary_screen_overview_no_actions">Экрандагы контенттин корутундусун угуу</string>
   <string name="summary_image_caption">Тандалган сүрөттөгү текстти жана сүрөтчөлөрдү айтуу</string>
   <string name="summary_summarize_view">Кыскача маалыматты айтыңыз</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Брайль дисплейиңизди TalkBack менен кантип колдонууну билип алыңыз.</string>
   <string name="update_welcome_talkback_16.1">TalkBack\'тин бул жаңыртуусунда \"Экранды сүрөттөп берүү\" функциясы көбүрөөк тилде иштейт жана кызматты ыңгайлуу колдонуу үчүн анын сапаты жакшырды.\n\nБул өзгөртүүлөр тууралуу кийинки бир нече экранда көбүрөөк маалымат аласыз.\n\nБул маалыматты кийинчерээк TalkBack параметрлери &gt; TalkBack\'теги жаңы функциялардан көрсөңүз болот.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack\'тин бул жаңыртуусунда \"Экранды сүрөттөп берүү\" функциясы көбүрөөк тилде иштейт жана кызматты ыңгайлуу колдонуу үчүн анын сапаты жакшырды.\n\nБул өзгөртүүлөр тууралуу кийинки бир нече экранда көбүрөөк маалымат аласыз.\n\nБул маалыматты кийинчерээк TalkBack параметрлерине, андан соң TalkBack\'теги жаңы функцияларга өтүп, көрсөңүз болот.</string>
-  <string name="describe_screen_and_qna_title">\"Экранды сүрөттөп берүү\" жана \"Gemini\'дан суроо\" функциялары дагы башка тилдерде жеткиликтүү</string>
-  <string name="describe_screen_and_qna_content">\"Экранды сүрөттөп берүү\" жана \"Gemini\'дан суроо\" функциялары кошумча тилдерде жеткиликтүү. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Жардам борборунан кеңири маалымат алыңыз&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Айтып терүү үчүн ыкчам баскыч</string>
   <string name="shortcut_for_dictation_content">Gboard\'ду колдонуп жатканда айтып терүүнү баштоо же токтотуу үчүн эки манжа менен эки жолу таптап койсоңуз болот.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Саатыңызда ачылды</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Туташууну текшерүү</string>
   <string name="watch_remote_intent_error_confirmation_text">Телефон туташып турганын текшериңиз.</string>
-  <string name="image_qna_voice_input_empty">Кеп таанылган жок.</string>
-  <string name="image_qna_answer_unavailable">Жооп жок.</string>
   <string name="title_pref_thick_border">Калың чектер</string>
   <string name="title_pref_category_border_color">Түс</string>
   <string name="title_pref_default_color">Демейки</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Фокус кечигүүсүн төмөндөтүү</string>
   <string name="detected_result">Аныкталды: %1$s</string>
   <string name="title_image_caption">Сүрөт тууралуу учкай маалымат</string>
-  <string name="image_caption_with_gemini_prefix">Бул сүрөт тууралуу учкай маалымат бер. Жоопто эч кандай белгилер болбосун.</string>
-  <string name="image_qna_with_history">Бул колдонуучу менен ЖИ жардамчысынын сүрөт тууралуу сүйлөшүүсү. КОЛДОНУУЧУНУН cоңку билдирүүсүнө жооп берип, төмөндөгү таржымалдын негизинде сүйлөшүүнү улантыңыз. Бул нускамаларды аткарыңыз:
-**Нускамалар:**
-* Алгач суроого бир сүйлөм менен жооп бериңиз.
-* Андан кийин, зарыл болсо, кошумча маалыматтарды берсеңиз болот.
-* Колдонуучу сураганда гана пикириңизди билдириңиз. Болбосо фактыларга гана таяныңыз
-* Эгер колдонуучу экрандагы бир нерсенин жайгашкан жерин сураса, көрүнүп турган башка элементтерди айтпастан, анын экрандагы ордун сүрөттөп бериңиз (мисалы, жогорку оң жактагы өтмөктөр тилкесинде). Сол жана оң жактарды чаташтырып албаңыз
-* Эгер колдонуучу экрандагы бир нерсени таптап, сыдырып, издеп же башка аракетти аткарууну суранса, \"Кечиресиз, учурда мен экрандагы контентке байланыштуу суроолорго гана жооп бере алам\" деп гана жооп берсеңиз болот
-* Эгер колдонуучу скриншотто көрүнбөгөн маалыматты сураса, ал маалымат экранда көрсөтүлбөй турганын айтып, жалпы билимиңизге таянып жооп бериңиз
-* Жоопто белгилөөнү колдонбоңуз.
-**Сүйлөшүү таржымалы:**</string>
-  <string name="screen_qna_with_history">Бул колдонуучу менен ЖИ жардамчысынын экран тууралуу маеги. КОЛДОНУУЧУНУН cоңку билдирүүсүнө жооп берип, төмөндөгү таржымалдын негизинде сүйлөшүүнү улантыңыз. Бул нускамаларды аткарыңыз:
-**Нускамалар:**
-* Алгач суроого бир сүйлөм менен жооп бериңиз.
-* Андан кийин, зарыл болсо, кошумча маалыматтарды берсеңиз болот.
-* Колдонуучу сураганда гана пикириңизди билдириңиз. Болбосо фактыларга гана таяныңыз
-* Эгер колдонуучу экрандагы бир нерсенин жайгашкан жерин сураса, көрүнүп турган башка элементтерди айтпастан, анын экрандагы ордун сүрөттөп бериңиз (мисалы, жогорку оң жактагы өтмөктөр тилкесинде). Сол жана оң жактарды чаташтырып албаңыз
-* Эгер колдонуучу экрандагы бир нерсени таптап, сыдырып, издеп же башка аракетти аткарууну суранса, \"Кечиресиз, учурда мен экрандагы контентке байланыштуу суроолорго гана жооп бере алам\" деп гана жооп берсеңиз болот
-* Эгер колдонуучу скриншотто көрүнбөгөн маалыматты сураса, ал маалымат экранда көрсөтүлбөй турганын айтып, жалпы билимиңизге таянып жооп бериңиз
-* Жоопто белгилөөнү колдонбоңуз.
-**Сүйлөшүү таржымалы:**</string>
-  <string name="image_qna_question_prefix">КОЛДОНУУЧУ: %1$s</string>
-  <string name="image_qna_answer_prefix">ҮЛГҮ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [КОЛДОНУУЧУ менен ҮЛГҮНҮН жоопторун айкалыштыруу] ...</string>
-  <string name="screen_overview_with_screenshot">Милдетиң – көрүү мүмкүнчүлүгү чектелген адамга телефондун экранында эмне бар экенин түшүнүүгө жардам берүү. Бул скриншотту бир нече сүйлөм менен сүрөттөп бер.
-
-Нускамалар
-Жообуңду “Экранда төмөндөгүлөр көрсөтүлүүдө…” деп башта
-Адегенде экрандагы эң маанилүү жана көрүнүктүү нерселерди сүрөттөп бер. Төмөндө сүрөттөлө турган эң маанилүү жана көрүнүктүү нерселердин айрым мисалдары келтирилген:
-* Жазышуу колдонмосу: эң акыркы билдирүүнүн жөнөтүүчүсү жана тексти
-* Коомдук тармакта: биринчи пост, аны ким жарыялаган, текст жана сүрөт тууралуу учкай маалымат
-* Жаңылыктар колдонмосунда: макаланын аталышы жана негизги сүрөт тууралуу учкай маалымат
-* Соода кылуу колдонмосунда: көрсөтүлгөн товар тууралуу учкай маалымат жана баасы
-* Жылнаама колдонмосунда: кийинки иш-чара жана андан кийин көрсөтүлгөн башка иш-чаралардын саны
-* Билдирүүлөрдүн тизмесинде: биринчи билдирүүнүн жөнөтүүчүсү жана анын алдын ала көрүнүшү, андан кийин тизмедеги кийинки бир нече билдирүүнүн жөнөтүүчүлөрү жана окула элек билдирүүлөрдүн саны
-
-Андан кийин, чабыттоо тилкелерин, негизги баскычтарды, алардын кайда жайгашканын жана эмне үчүн колдонуларын сүрөттөп берүүгө болот.
-Экрандын жогору жагында жайгашкан абал тилкесиндеги нерселерди айтпа (мисалы, убакыт, тармак абалы, батарея).
-Жообуңда эч кандай белгини колдонбо.</string>
-  <string name="title_gemini_opt_in_dialog">Сүрөттөр тууралуу толук учкай маалыматтарды аласызбы?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Сүрөттөр тууралуу учкай маалыматтарды аласызбы?</string>
-  <string name="title_gemini_result_dialog">Аныкталды: сүрөт</string>
-  <string name="title_gemini_result_bottom_sheet">Сүрөт жөнүндө учкай маалымат</string>
-  <string name="title_gemini_screen_overview_result_dialog">Экран тууралуу учкай маалымат</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Кыскача маалымат</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Аракеттер</string>
-  <string name="positive_button_gemini_opt_in_dialog">Күйгүзүү</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Макул</string>
-  <string name="negative_button_gemini_opt_in_dialog">Жок, рахмат</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Параметрлерге өтүү</string>
-  <string name="positive_button_gemini_download_dialog">Жүктөп алып, күйгүзүү</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Текст, \"%1$s\".</string>
   <string name="detected_icon_label">Сүрөтчө, \"%1$s\".</string>
   <string name="detected_image_description">Сүрөт, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Учкай маалыматтын тактыгы: орто.</string>
   <string name="low_confidence_image_description">%1$s Учкай маалыматтын тактыгы: төмөн.</string>
   <string name="action_activate">Иштетүү</string>
-  <string name="action_jump_focus">Фокусту элементке коюу</string>
-  <string name="screen_overview_top_images_header">Ири сүрөттөр:</string>
-  <string name="screen_overview_heres_the_elements">Колдонмодон мындай элементтерди таптым:</string>
-  <string name="screen_overview_no_result">Экранды жыйынтыктоо мүмкүн эмес</string>
   <string name="image_caption_no_result">Сүрөт тууралуу учкай маалымат бере албайт</string>
   <string name="image_caption_with_hide_screen">Экран жашырылганда сүрөттүн учкай маалыматы көрүнбөйт. Экраныңызды көрсөтүп, кайталап көрүңүз.</string>
   <string name="feedback_button_state_set">тандалган</string>
   <string name="feedback_button_state_unset">тандалган жок</string>
-  <string name="action_text_like_button">Жакшы жооп деп белгилөө</string>
-  <string name="action_text_dislike_button">Начар жооп деп белгилөө</string>
-  <string name="action_text_clear_like_button">Жакшы жоопту өчүрүү</string>
-  <string name="action_text_clear_dislike_button">Начар жоопту өчүрүү</string>
   <string name="action_not_supported">Бул аракет колдоого алынбайт.</string>
   <string name="hint_select_action">Колдоого алынган аракетти тандаңыз.</string>
   <string name="no_action_available">Эч нерсе жок.</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">Сүрөтчөлөрдүн автоматтык түшүндүрмөлөрү өчүрүлдү</string>
   <string name="delete_image_description_hint">Сүрөттөрдүн автоматтык түшүндүрмөлөрү өчүрүлдү</string>
   <string name="delete_all_image_captioning_hint">Сүрөттөр менен сүрөтчөлөрдүн автоматтык түшүндүрмөлөрү өчүрүлдү</string>
-  <string name="gemini_enable_dialog_title">Gemini\'ды TalkBack\'те колдонуу</string>
-  <string name="gemini_disable_dialog_message">Экрандагыны Gemini менен түшүнүү</string>
-  <string name="disable_gemini_dialog_subtext">Экрандагыны Gemini менен түшүнүү үчүн күйгүзүңүз</string>
-  <string name="ai_services_update_dialog_title">Сүрөттөр жөнүндө учкай маалыматты алуу үчүн %1$s колдонмосун жаңыртыңыз</string>
-  <string name="ai_services_update_dialog_message">Сүрөттөрдүн учкай маалыматын угуу үчүн Google Play\'ден %1$s колдонмосунун эң акыркы версиясын жүктөп алыңыз.\n\nЖүктөп алгандан кийин TalkBack параметрлерине кайтып, сүрөттөрдүн автоматтык учкай маалыматын кайрадан күйгүзүңүз.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play\'ге өтүү</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Бир жерден ката кетти. Кайталап көрүңүз.</string>
-  <string name="gemini_block_message">Бул сүрөт иштетилбей жатат</string>
-  <string name="gemini_network_error">Интернет байланышы жок. Wi-Fi же мобилдик тармакты текшерип, кайталап көрүңүз.</string>
-  <string name="gemini_screenshot_unavailable">Экрандагыны сүрөткө тартып алууга болбойт</string>
-  <string name="gemini_error_parsing_result">Gemini жообун талдоо катасы</string>
-  <string name="detailed_image_description_icon_result">Сүрөтчө: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Сүрөттөгү текст: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Сүрөттүн толук түшүндүрмөсү алынбай жатат.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Сүрөттүн толук түшүндүрмөсүн алуу үчүн Интернетке туташыңыз.</string>
-  <string name="image_qna_button_text">Gemini\'дан суроо</string>
-  <string name="image_qna_voice_input_listening">Угуп жатат</string>
-  <string name="image_qna_voice_input_description">Сүрөт тууралуу суроо бериңиз</string>
-  <string name="image_qna_typing_button_text">Gemini үчүн суроо жазуу</string>
-  <string name="image_qna_send_button_text">Суроо</string>
-  <string name="image_qna_speak_question_description">Суроону айтуу</string>
-  <string name="overviews_summary_intro">Бул колдонмо экраны тууралуу кыскача маалымат: %1$s</string>
-  <string name="overviews_node_not_found">Кечиресиз, экрандын бул бөлүгүн таба албай жатам.</string>
-  <string name="overviews_images_in_app">Табылган ири сүрөттөр</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Колдонмодогу аракеттер</string>
-  <string name="overviews_actions_in_app_description">Колдонмонун ушул бетинен мындай ири аракеттерди жасасаңыз болот:</string>
-  <string name="overviews_parent_type">Колдонмодогу аракеттер</string>
   <string name="text_replaced_feedback">Текст алмаштырылды</string>
   <string name="switch_gesture_set">Жаңсоолордун топтомун которуштуруу</string>
   <string name="switch_gesture_set_to">\"%1$d\" жаңсоолор топтомуна которулуу</string>

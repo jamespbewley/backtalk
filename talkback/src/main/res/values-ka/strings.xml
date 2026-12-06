@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ფოკუსის ინდიკატორის შეცვლა</string>
   <string name="title_pref_category_manage_gestures">ჟესტები</string>
   <string name="title_pref_manage_labels">მორგებული ლეიბლები</string>
-  <string name="title_pref_manage_customize_menus">მენიუების რედაქტირება</string>
   <string name="title_pref_category_context_menu">Talkback მენიუს მორგება</string>
   <string name="title_pref_category_selector_menu">წაკითხვის მართვის საშუალებების პარამეტრების დაყენება</string>
   <string name="title_pref_category_navigation_menu">ნავიგაციის ვარიანტების რედაქტირება</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">ჟესტების გაშიფვრა TalkBack-ში</string>
   <string name="toast_pref_talkback_gesture_detection">გამორთეთ და შემდეგ ისევ ჩართეთ TalkBack პარამეტრის გასააქტიურებლად.</string>
   <string name="title_pref_auto_image_captioning">ავტომატური აღწერილობები</string>
-  <string name="title_pref_gemini_settings">Gemini-ს პარამეტრები</string>
-  <string name="title_pref_gemini_enabled">Gemini ხმოვანი ბრძანება</string>
   <string name="title_pref_category_automatic_description_summary">მიიღეთ გენერაციული სურათის დეტალური აღწერები \“Describe image\”-ის არჩევისას TalkBack მენიუდან.\n\nავტომატური აღწერების მიღება სურათის ან ხატულას ფოკუსში მოქცევის დროსაც შეგიძლიათ. ავტომატური აღწერები ინტერნეტ-კავშირის გარეშეც მუშაობს.</string>
   <string name="title_pref_icon_detection">ხატულას ავტომატური აღწერები</string>
   <string name="title_pref_image_description">სურათის ავტომატური აღწერები</string>
   <string name="title_pref_text_recognition">სურათში არსებული ტექსტების ავტომატური აღწერები</string>
-  <string name="dialog_title_turn_on_image_description">ჩართეთ სურათის აღწერები პარამეტრებში</string>
-  <string name="dialog_message_turn_on_image_description">შეგიძლიათ კვლავ ცადოთ, მას შემდეგ, რაც ჩართავთ სურათის ავტომატურ ან დეტალურ აღწერებს</string>
-  <string name="title_pref_detailed_image_description">დეტალური სურათის აღწერები</string>
   <string name="summary_pref_ai_description">TalkBack-ის მენიუში „%1$s“ ერთეულის არჩევისას მოისმენთ უფრო დეტალურ აღწერებს.</string>
-  <string name="dialog_message_on_device_ai_description">მოისმენთ მოკლე აღწერას, როდესაც ფოკუსში მოაქცევთ სურათს მხარდაჭერილ აპებში.\n\nსურათები მუშავდება თქვენს მოწყობილობაში და არასდროს ეგზავნება Google-ს. \n\nგენერაციული ხელოვნური ინტელექტი ექსპერიმენტულია, შესაბამისად, დაუშვებს შეცდომებს. გაგრძელებით თქვენ ეთანხმებით <a href="https://policies.google.com/terms/generative-ai">Google-ის მომსახურების პირობებს</a>.</string>
-  <string name="enable_gemini">ჩართვა</string>
-  <string name="powered_by_gemini">გენერაციული ხელოვნური ინტელექტის გამოყენებით</string>
-  <string name="detailed_image_description_ongoing_hint">მიმდინარეობს აღწერილობის მიღება…</string>
-  <string name="detailed_image_description_result_prefix">აღმოჩენილია: სურათი. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">სურათის ავტომატური აღწერებისთვის საჭიროა ჩამოტვირთვა</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">სურათები მუშავდება თქვენს მოწყობილობაში და არასდროს ეგზავნება Google-ს.\n\nგენერაციული ხელოვნური ინტელექტი ექსპერიმენტულია, შესაბამისად, დაუშვებს შეცდომებს. გაგრძელებით თქვენ ეთანხმებით %1$s-ს.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-ის მომსახურების პირობები</string>
-  <string name="message_aifeature_downloading">მიმდინარეობს AI მოდელის ჩამოტვირთვა. ამას შეიძლება გარკვეული დრო დასჭირდეს. შეგატყობინებთ, როცა დასრულდება.</string>
-  <string name="message_aifeature_downloading_with_progress">კვლავ მიმდინარეობს ჩამოტვირთვა. ჩამოტვირთულია %1$d / %2$d მეგაბაიტიდან.</string>
-  <string name="message_aifeature_download_complete">AI მოდელი ჩამოტვირთულია. TalkBack-ს უკვე შეუძლია სურათის აღწერის გენერაცია.</string>
   <string name="summary_pref_auto_image_captioning">ხატულების, სურათებისა და სურათებში ტექსტისთვის</string>
   <string name="summary_pref_auto_image_captioning_text_only">სურათების ტექსტისთვის</string>
   <string name="summary_pref_auto_image_captioning_no_icon">სურათებისთვის და სურათების ტექსტისთვის</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ჩართული მხოლოდ ულეიბლო ხატულებისთვის</string>
   <string name="summary_pref_auto_icon_detection_disabled">გამორთული</string>
   <string name="title_pref_enable_auto_image_caption">ყველა სურათი</string>
-  <string name="title_pref_enable_auto_image_caption_arg">ყველა სურათი\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">მნიშვნელოვნად ზრდის ბატარეის მოხმარებას</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">მხოლოდ ულეიბლო სურათები</string>
   <string name="title_pref_disable_auto_image_caption">არ აღიწეროს სურათები</string>
   <string name="title_pref_enable_auto_icon_detection">ყველა ხატულა</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">მხოლოდ ულეიბლო ხატულები</string>
   <string name="title_pref_disable_auto_icon_detection">არ აღიწეროს ხატულები</string>
-  <string name="dialog_message_on_device_ai_model_download">მოისმენთ მოკლე აღწერას, როდესაც ფოკუსში მოაქცევთ სურათს მხარდაჭერილ აპებში.\n\nსურათები მუშავდება თქვენს მოწყობილობაში და არასდროს ეგზავნება Google-ს.\n\nგენერაციული ხელოვნური ინტელექტი ექსპერიმენტულია, შესაბამისად, დაუშვებს შეცდომებს. გაგრძელებით თქვენ ეთანხმებით %1$s-ს.</string>
-  <string name="title_pref_enable_gemini_support">ჩართული</string>
-  <string name="title_pref_disable_gemini_support">გამორთული</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini ჩართულია</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini გათიშულია</string>
   <string name="screen_dimmed">ეკრანი დამალულია</string>
   <string name="screen_brightness_restored">ეკრანი ნაჩვენებია</string>
   <string name="screen_dimming_exit_instruction_line1">გამარტივებული წვდომის მომსახურებამ TalkBack ეკრანი დამალა</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">მისაწვდომობის ხმის სიმძლავრის გაზრდა ან შემცირება</string>
   <string name="summary_support_change_touch_explore_latency">აკრეფის ფოკუსის დაყოვნების გაზრდა ან შემცირება</string>
   <string name="summary_support_change_touch_focus_latency">ფოკუსის დაყოვნების გაზრდა ან შემცირება</string>
-  <string name="summary_screen_overview">ეკრანის შეჯამება მოქმედების ღილაკებით</string>
   <string name="summary_screen_overview_no_actions">ეკრანზე ნაჩვენები კონტენტის შეჯამების მოსმენა</string>
   <string name="summary_image_caption">ტექსტის წარმოთქმა და ხატულების ახსნა მონიშნულ სურათში</string>
   <string name="summary_summarize_view">ხედის შეჯამების წარმოთქმა</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">შეიტყვეთ, როგორ გამოიყენოთ თქვენი ბრაილის ეკრანი TalkBack-ის საშუალებით.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-ის ამ განახლებაში წარმოგიდგენთ ეკრანის აღწერის მხარდაჭერას კიდევ უფრო მეტ ენაზე და ხარისხის სხვა გაუმჯობესებებს, რომლებიც მის გამოყენებას ამარტივებს.\n\nამ ცვლილებების შესახებ მეტს შეიტყობთ შემდეგ ეკრანებზე.\n\nმ ინფორმაციის მოგვიანებით მიმოხილვისთვის გადადით TalkBack-ის პარამეტრებში &gt; TalkBack-ის ახალ ფუნქციებში.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-ის ამ განახლებაში წარმოგიდგენთ ეკრანის აღწერის მხარდაჭერას კიდევ უფრო მეტ ენაზე და ხარისხის სხვა გაუმჯობესებებს, რომლებიც TalkBack-ის გამოყენებას ამარტივებს.\n\nამ ცვლილებების შესახებ მეტს შეიტყობთ შემდეგ ეკრანებზე.\n\nამ ინფორმაციის მოგვიანებით მიმოხილვისთვის გადადით TalkBack-ის პარამეტრებში და შემდეგ TalkBack-ის ახალ ფუნქციებში.</string>
-  <string name="describe_screen_and_qna_title">ახალი ენები შემდეგი ფუნქციებისთვის: ეკრანის აღწერა და ჰკითხეთ Gemini-ს</string>
-  <string name="describe_screen_and_qna_content">ეკრანის აღწერა და ჰკითხეთ Gemini-ს უკვე ხელმისაწვდომია დამატებით ენებზე. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;შეიტყვეთ მეტი დახმარების ცენტრში&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">ხმოვანი აკრეფის მალსახმობი</string>
   <string name="shortcut_for_dictation_content">Gboard-ით სარგებლობისას ხმოვანი აკრეფის დასაწყებად ან გასაჩერებლად შეგიძლიათ ორმაგად შეეხოთ ეკრანს ორი თითით.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">გახსნილია თქვენს ტელეფონში</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">შეამოწმეთ კავშირი</string>
   <string name="watch_remote_intent_error_confirmation_text">გთხოვთ, შეამოწმოთ დაკავშირებულია თუ არა ტელეფონი.</string>
-  <string name="image_qna_voice_input_empty">მეტყველების ამოცნობა ვერ მოხერხდა.</string>
-  <string name="image_qna_answer_unavailable">პასუხი ხელმისაწვდომი არ არის.</string>
   <string name="title_pref_thick_border">სქელი საზღვრები</string>
   <string name="title_pref_category_border_color">ფერი</string>
   <string name="title_pref_default_color">ნაგულისხმევი</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ფოკუსის დაყოვნების შემცირება</string>
   <string name="detected_result">აღმოჩენილია: %1$s</string>
   <string name="title_image_caption">აღწერე სურათი</string>
-  <string name="image_caption_with_gemini_prefix">აღწერე ეს სურათი. პასუხისას არ გამოიყენო მარკირება.</string>
-  <string name="image_qna_with_history">ეს არის საუბარი სურათის შესახებ მომხმარებელსა და AI ასისტენტს შორის. გააგრძელე საუბარი ქვემოთ მოცემული ისტორიის მიხედვით, მომხმარებლის საბოლოო შეტყობინებაზე პასუხით. მიჰყევი ამ ინსტრუქციებს:
-**ინსტრუქციები:**
-* პასუხი დაიწყე ერთწინადადებიანი პასუხით კითხვაზე
-* ამის შემდეგ შეგიძლია, უფრო დეტალურად განმარტო, თუ ამას სასარგებლოდ ჩათვლი
-* მოსაზრებები მხოლოდ იმ შემთხვევაში წარმოადგინე, თუ მომხმარებლის მიზანია მოსაზრების მიღება. წინააღმდეგ შემთხვევაში მხოლოდ ფაქტები დაასახელე
-* თუ მომხმარებელი იკითხავს ეკრანზე რაიმე ობიექტის მდებარეობას, აღწერე პოზიცია მთლიანი ეკრანის გათვალისწინებით (მაგ. „ჩანართის ზოლზე, ზედა ნაწილში, მარჯვენა მხარეს“) და არა სხვა ხილვადი ელემენტების გათვალისწინებით ეკრანზე. გამოიჩინე სიფრთხილე, რომ არ აგერიოს მარცხენა და მარჯვენა
-* თუ მომხმარებელი ეკრანთან ინტერაქციას გთხოვს (მაგ. შეხებას, გადაადგილებას, შეხებას, ძიებას), შემდეგნაირად უნდა უპასუხო: „ბოდიში, ამჟამად მხოლოდ ეკრანის შესახებ კითხვებზე პასუხი შემიძლია“
-* თუ მომხმარებელი გეკითხება ინფორმაციას, რომელიც არ ჩანს ეკრანის ანაბეჭდზე, განმარტე, რომ ინფორმაცია არ არის ნაჩვენები ეკრანზე და შემდეგ უპასუხე ზოგად ცოდნაზე დაყრდნობით
-* ნუ გამოიყენებ Markdown-ს პასუხში.
-**მიმოწერის ისტორია:**</string>
-  <string name="screen_qna_with_history">ეს არის საუბარი ეკრანის შესახებ მომხმარებელსა და AI ასისტენტს შორის. გააგრძელე საუბარი ქვემოთ მოცემული ისტორიის მიხედვით, მომხმარებლის საბოლოო შეტყობინებაზე პასუხით. მიჰყევი ამ ინსტრუქციებს:
-**ინსტრუქციები:**
-* პასუხი დაიწყე ერთწინადადებიანი პასუხით კითხვაზე
-* ამის შემდეგ შეგიძლია, უფრო დეტალურად განმარტო, თუ ამას სასარგებლოდ ჩათვლი
-* მოსაზრებები მხოლოდ იმ შემთხვევაში წარმოადგინე, თუ მომხმარებლის მიზანია მოსაზრების მიღება. წინააღმდეგ შემთხვევაში მხოლოდ ფაქტები დაასახელე
-* თუ მომხმარებელი იკითხავს ეკრანზე რაიმე ობიექტის მდებარეობას, აღწერე პოზიცია მთლიანი ეკრანის გათვალისწინებით (მაგ. „ჩანართის ზოლზე, ზედა ნაწილში, მარჯვენა მხარეს“) და არა სხვა ხილვადი ელემენტების გათვალისწინებით ეკრანზე. გამოიჩინე სიფრთხილე, რომ არ აგერიოს მარცხენა და მარჯვენა
-* თუ მომხმარებელი ეკრანთან ინტერაქციას გთხოვს (მაგ. შეხებას, გადაადგილებას, შეხებას, ძიებას), შემდეგნაირად უნდა უპასუხო: „ბოდიში, ამჟამად მხოლოდ ეკრანის შესახებ კითხვებზე პასუხი შემიძლია“
-* თუ მომხმარებელი გეკითხება ინფორმაციას, რომელიც არ ჩანს ეკრანის ანაბეჭდზე, განმარტე, რომ ინფორმაცია არ არის ნაჩვენები ეკრანზე და შემდეგ უპასუხე ზოგად ცოდნაზე დაყრდნობით
-* ნუ გამოიყენებ Markdown-ს პასუხში.
-**მიმოწერის ისტორია:**</string>
-  <string name="image_qna_question_prefix">მომხმარებელი: %1$s</string>
-  <string name="image_qna_answer_prefix">მოდელი: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [მომხმარებლის და მოდელის რიგებს შორის ცვალებადობის გაგრძელება] ...</string>
-  <string name="screen_overview_with_screenshot">შენი ამოცანაა, დაეხმარო ადამიანს, რომელსაც ტელეფონის დანახვა არ შეუძლია, გაიგოს, თუ რა წერია მის ეკრანზე. აღწერე ეკრანის ანაბეჭდი რამდენიმე წინადადებით.
-
-მითითებები
-დაიწყე შენი პასუხი ფრაზით: „ეკრანზე ჩანს“
-პასუხის დასაწყისი უნდა აღწერდეს ეკრანზე ყველაზე მნიშვნელოვან და თვალსაჩინო კონტენტს. აქ მოცემულია რამდენიმე მაგალითი იმისა, თუ რა შეიძლება, იყოს ყველაზე მნიშვნელოვანი, თვალსაჩინო კონტენტი აღსაწერად
-* ჩეთის აპში: ბოლო შეტყობინების გამგზავნი და ტექსტი
-* სოციალური ქსელების აპი: პირველი პოსტი, მათ შორის, ვინ გამოაქვეყნა, ტექსტი და სურათის აღწერა
-* სიახლეების აპში: სტატიის სათაური და მთავარი სურათის აღწერა
-* შოპინგის აპში: წარმოდგენილი პროდუქტის აღწერა და ფასი
-* კალენდარის აპში: შემდეგი ღონისძიება და სხვა ღონისძიებების რაოდენობა, რომლებიც შემდეგ გამოჩნდება
-* შეტყობინებების სიაში: სახელი და გადახედვა პირველი შეტყობინებისთვის, შემდეგ კი სიაში მომდევნო რამდენიმე შეტყობინების მხოლოდ სახელი და წაუკითხავი შეტყობინებების რაოდენობა
-
-ამის შემდეგ, პასუხში შეიძლება, აღწერილი იყოს მდებარეობა, ნავიგაციის ზოლების დანიშნულება და გამოჩენილი ღილაკები.
-არ ახსენო ზედა ნაწილში მოცემული სტატუსის ზოლის კონტენტი (მაგალითად: დრო, ქსელის სტატუსი, ბატარეა).
-არ გამოიყენო რაიმე Markdown შენს პასუხში.</string>
-  <string name="title_gemini_opt_in_dialog">გსურთ სურათის დეტალური აღწერების მიღება?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">გსურთ სურათის აღწერების მიღება?</string>
-  <string name="title_gemini_result_dialog">აღმოჩენილია: სურათი</string>
-  <string name="title_gemini_result_bottom_sheet">სურათის აღწერა</string>
-  <string name="title_gemini_screen_overview_result_dialog">ეკრანის აღწერილობა</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">შეჯამება</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">მოქმედებები</string>
-  <string name="positive_button_gemini_opt_in_dialog">ჩართვა</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">ვეთანხმები</string>
-  <string name="negative_button_gemini_opt_in_dialog">არა, გმადლობთ</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">პარამეტრებზე გადასვლა</string>
-  <string name="positive_button_gemini_download_dialog">ჩამოტვირთვა და ჩართვა</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">ტექსტი, „%1$s“.</string>
   <string name="detected_icon_label">ხატულა, „%1$s“.</string>
   <string name="detected_image_description">სურათი, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s აღწერილობის სიზუსტე: საშუალო.</string>
   <string name="low_confidence_image_description">%1$s აღწერილობის სიზუსტე: დაბალი.</string>
   <string name="action_activate">გააქტიურება</string>
-  <string name="action_jump_focus">ფოკუსის გადანაცვლება ელემენტზე</string>
-  <string name="screen_overview_top_images_header">მთავარი სურათები:</string>
-  <string name="screen_overview_heres_the_elements">აქ არის ელემენტები, რომლებიც ვიპოვე აპში:</string>
-  <string name="screen_overview_no_result">ეკრანის შეჯამება ვერ ხერხდება</string>
   <string name="image_caption_no_result">სურათის ახსნა ვერ ხერხდება</string>
   <string name="image_caption_with_hide_screen">როცა ეკრანი დამალულია, სურათის აღწერები მიუწვდომელია. აჩვენეთ ეკრანი და ხელახლა ცადეთ.</string>
   <string name="feedback_button_state_set">არჩეული</string>
   <string name="feedback_button_state_unset">არ არის არჩეული</string>
-  <string name="action_text_like_button">მონიშვნა, როგორც კარგი პასუხი</string>
-  <string name="action_text_dislike_button">მონიშვნა, როგორც ცუდი პასუხი</string>
-  <string name="action_text_clear_like_button">კარგი პასუხის გასუფთავება</string>
-  <string name="action_text_clear_dislike_button">ცუდი პასუხის გასუფთავება</string>
   <string name="action_not_supported">მოქმედება მხარდაუჭერელია.</string>
   <string name="hint_select_action">აირჩიეთ მხარდაჭერილი მოქმედება.</string>
   <string name="no_action_available">მოქმედებები არ არის.</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">ხატულას ავტომატური აღწერა წაიშალა</string>
   <string name="delete_image_description_hint">სურათის ავტომატური აღწერა წაიშალა</string>
   <string name="delete_all_image_captioning_hint">სურათის და ხატულას ავტომატური აღწერა წაიშალა</string>
-  <string name="gemini_enable_dialog_title">Gemini-ს გამოყენება TalkBack-ში</string>
-  <string name="gemini_disable_dialog_message">ეკრანის აღქმა Gemini-ს მეშვეობით</string>
-  <string name="disable_gemini_dialog_subtext">ჩართეთ Gemini-ს მეშვეობით ეკრანის აღქმის ჩასართავად</string>
-  <string name="ai_services_update_dialog_title">სურათების აღწერისთვის განაახლეთ %1$s აპი</string>
-  <string name="ai_services_update_dialog_message">თუ გსურთ მოისმინოთ სურათის აღწერები, Google Play-დან ჩამოტვირთეთ %1$s-ის უახლესი ვერსია.\n\nჩამოტვირთვის დასრულების შემდეგ დაბრუნდით TalkBack-ის პარამეტრებში და ხელახლა ჩართეთ სურათის ავტომატური აღწერები.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play-ზე გადასვლა</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">წარმოიქმნა შეფერხება. ცადეთ ხელახლა.</string>
-  <string name="gemini_block_message">ამ სურათის დამუშავება ვერ ხერხდება</string>
-  <string name="gemini_network_error">ინტერნეტ-კავშირი არ არის. შეამოწმეთ თქვენი Wi-Fi ან მობილური ქსელი და ცადეთ ხელახლა.</string>
-  <string name="gemini_screenshot_unavailable">ეკრანის აღბეჭდვა მიუწვდომელია</string>
-  <string name="gemini_error_parsing_result">Gemini-ს პასუხის გარჩევის შეცდომა</string>
-  <string name="detailed_image_description_icon_result">ხატულა: %1$s</string>
-  <string name="detailed_image_description_ocr_result">ტექსტი სურათში: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. სურათის უფრო დეტალური აღწერის მიღება ვერ ხერხდება.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. სურათის უფრო დეტალური აღწერისთვის დაუკავშირდით ინტერნეტს.</string>
-  <string name="image_qna_button_text">ჰკითხეთ Gemini-ს</string>
-  <string name="image_qna_voice_input_listening">მიმდინარეობს მოსმენა</string>
-  <string name="image_qna_voice_input_description">იკითხეთ სურათის შესახებ</string>
-  <string name="image_qna_typing_button_text">შეკითხვის აკრეფა Gemini-სთვის</string>
-  <string name="image_qna_send_button_text">შეკითხვა</string>
-  <string name="image_qna_speak_question_description">შეკითხვის წარმოთქმა</string>
-  <string name="overviews_summary_intro">ამ აპის ეკრანის შეჯამება: %1$s</string>
-  <string name="overviews_node_not_found">სამწუხაროდ, ეკრანის ამ ნაწილს ვეღარ ვპოულობ.</string>
-  <string name="overviews_images_in_app">ნაპოვნი მთავარი სურათები</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">მოქმედებები აპში</string>
-  <string name="overviews_actions_in_app_description">აქ არის მთავარი მოქმედებები, რომლებიც შეგიძლიათ განახორციელოთ აპის ამ ეკრანიდან:</string>
-  <string name="overviews_parent_type">მოქმედებები აპში</string>
   <string name="text_replaced_feedback">ტექსტი ჩანაცვლებულია</string>
   <string name="switch_gesture_set">ჟესტების ნაკრების გადართვა</string>
   <string name="switch_gesture_set_to">ჟესტების ნაკრებზე გადართვა %1$d</string>

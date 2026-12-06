@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ផ្លាស់ប្ដូរសូចនាករផ្ដោត</string>
   <string name="title_pref_category_manage_gestures">ចលនា</string>
   <string name="title_pref_manage_labels">ស្លាក​ផ្ទាល់ខ្លួន</string>
-  <string name="title_pref_manage_customize_menus">កែម៉ឺនុយ</string>
   <string name="title_pref_category_context_menu">ប្ដូរម៉ឺនុយ TalkBack តាមបំណង</string>
   <string name="title_pref_category_selector_menu">ប្ដូរការគ្រប់គ្រង​ការអានតាមបំណង</string>
   <string name="title_pref_category_navigation_menu">កែ​ជម្រើស​រុករក</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">គ្រប់គ្រងចលនានៅក្នុងមុខងារ TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">បិទមុខងារ TalkBack បន្ទាប់មកបើកឡើងវិញ ដើម្បីបើកដំណើរការការកំណត់។</string>
   <string name="title_pref_auto_image_captioning">ការពណ៌នាដោយស្វ័យប្រវត្តិ</string>
-  <string name="title_pref_gemini_settings">ការកំណត់ Gemini</string>
-  <string name="title_pref_gemini_enabled">ឃ្លាបញ្ជា Gemini ដោយសំឡេង</string>
   <string name="title_pref_category_automatic_description_summary">ទទួលបានការពណ៌នារូបភាព AI លម្អិត នៅពេលអ្នកជ្រើសរើស \“ពណ៌នារូបភាព\” ពីម៉ឺនុយ TalkBack។\n\nអ្នកក៏អាចទទួលបានការពណ៌នាដោយស្វ័យប្រវត្តិផងដែរ នៅពេលអ្នកផ្ដោតលើរូបភាព ឬរូបតំណាង។ ការពណ៌នាដោយស្វ័យប្រវត្តិដំណើរការដោយមិនមានការតភ្ជាប់អ៊ីនធឺណិត។</string>
   <string name="title_pref_icon_detection">ការពណ៌នារូបតំណាងដោយស្វ័យប្រវត្តិ</string>
   <string name="title_pref_image_description">ការពណ៌នារូបភាពដោយស្វ័យប្រវត្តិ</string>
   <string name="title_pref_text_recognition">ការពណ៌នាដោយស្វ័យប្រវត្តិសម្រាប់អក្សរនៅក្នុងរូបភាព</string>
-  <string name="dialog_title_turn_on_image_description">បើកការពណ៌នារូបភាពនៅក្នុង \"ការកំណត់\"</string>
-  <string name="dialog_message_turn_on_image_description">អ្នកអាចព្យាយាមម្ដងទៀត បន្ទាប់ពីបើកការពណ៌នារូបភាពលម្អិត ឬដោយស្វ័យប្រវត្តិ</string>
-  <string name="title_pref_detailed_image_description">ការពណ៌នារូបភាពលម្អិត</string>
   <string name="summary_pref_ai_description">ស្ដាប់ឮការពណ៌នាកាន់តែវែង ពេលអ្នកជ្រើសរើស \"%1$s\" ពីម៉ឺនុយ TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">អ្នកនឹងឮការពណ៌នាសង្ខេប នៅពេលអ្នកផ្ដោតលើរូបភាពក្នុងកម្មវិធីដែលអាចប្រើបាន។\n\nរូបភាពត្រូវបានដំណើរការនៅលើឧបករណ៍របស់អ្នក និងមិនត្រូវបានផ្ញើទៅ Google ទេ។ \n\nAI ដែលមានសមត្ថភាពបង្កើតគឺស្ថិតក្នុងដំណាក់កាលពិសោធន៍ ដូច្នេះវានឹងបង្កើតកំហុស។ តាមរយៈការបន្ត ​អ្នកយល់​ព្រម​តាម<a href="https://policies.google.com/terms/generative-ai">លក្ខខណ្ឌ​ប្រើប្រាស់របស់ Google</a>។</string>
-  <string name="enable_gemini">បើក</string>
-  <string name="powered_by_gemini">ដំណើរការដោយ AI ដែលមានសមត្ថភាពបង្កើត</string>
-  <string name="detailed_image_description_ongoing_hint">កំពុងយកការពណ៌នា</string>
-  <string name="detailed_image_description_result_prefix">បានរកឃើញ៖ រូបភាព។ %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">ចាំបាច់ត្រូវការទាញយកសម្រាប់ការពណ៌នារូបភាពដោយស្វ័យប្រវត្តិ</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">រូបភាពត្រូវបានដំណើរការនៅលើឧបករណ៍របស់អ្នក និងមិនត្រូវបានបញ្ជូនទៅ Google ទេ។\n\nAI ដែលមានសមត្ថភាពបង្កើតស្ថិតក្នុងដំណាក់កាលពិសោធន៍ ដូច្នេះវានឹងមានកំហុស។ តាមរយៈការបន្ត អ្នក​យល់ព្រម​តាម %1$s។</string>
-  <string name="dialog_message_gen_ai_tos_link">លក្ខខណ្ឌ​ប្រើប្រាស់របស់ Google</string>
-  <string name="message_aifeature_downloading">កំពុងទាញយកគំរូ AI។ ដំណើរការនេះអាច​ចំណាយ​ពេល​បន្តិច។ អ្នកនឹងទទួលបានការជូនដំណឹងពេលរួចរាល់។</string>
-  <string name="message_aifeature_downloading_with_progress">ការទាញយកនៅតែកំពុងដំណើរការ។ បានទាញយក %1$d នៃ %2$dMB។</string>
-  <string name="message_aifeature_download_complete">បានទាញយកគំរូ AI។ ឥឡូវនេះ TalkBack អាចបង្កើតការពណ៌នារូបភាពបានហើយ។</string>
   <string name="summary_pref_auto_image_captioning">សម្រាប់រូបតំណាង រូបភាព និងអក្សរនៅក្នុងរូបភាព</string>
   <string name="summary_pref_auto_image_captioning_text_only">សម្រាប់អក្សរនៅក្នុងរូបភាព</string>
   <string name="summary_pref_auto_image_captioning_no_icon">សម្រាប់រូបភាព និងអក្សរនៅក្នុងរូបភាព</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">បើកសម្រាប់តែរូបតំណាងគ្មានស្លាកប៉ុណ្ណោះ</string>
   <string name="summary_pref_auto_icon_detection_disabled">បិទ</string>
   <string name="title_pref_enable_auto_image_caption">រូបភាព​ទាំង​អស់</string>
-  <string name="title_pref_enable_auto_image_caption_arg">រូបភាពទាំងអស់\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">បង្កើនការប្រើប្រាស់ថ្មយ៉ាងខ្លាំង</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">តែរូបភាពដែលគ្មានស្លាកប៉ុណ្ណោះ</string>
   <string name="title_pref_disable_auto_image_caption">កុំពណ៌នារូបភាព</string>
   <string name="title_pref_enable_auto_icon_detection">រូបតំណាងទាំងអស់</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">តែរូបតំណាងគ្មានស្លាកប៉ុណ្ណោះ</string>
   <string name="title_pref_disable_auto_icon_detection">កុំពណ៌នារូបតំណាង</string>
-  <string name="dialog_message_on_device_ai_model_download">អ្នកនឹងស្ដាប់ឮការពណ៌នាសង្ខេប នៅពេលអ្នកផ្ដោតលើរូបភាពនៅក្នុងកម្មវិធីដែលអាចប្រើបាន។\n\nរូបភាពត្រូវបានដំណើរការនៅលើឧបករណ៍របស់អ្នក និងមិនត្រូវបានផ្ញើទៅ Google ទេ។\n\nAI ដែលមានសមត្ថភាពបង្កើតគឺស្ថិតក្នុងដំណាក់កាលពិសោធន៍ ដូច្នេះវានឹងបង្កើតកំហុស។ តាមរយៈការបន្ត អ្នក​យល់ព្រម​តាម %1$s។</string>
-  <string name="title_pref_enable_gemini_support">បើក</string>
-  <string name="title_pref_disable_gemini_support">បិទ</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini ត្រូវបានបើក</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini ត្រូវបានបិទ</string>
   <string name="screen_dimmed">បានលាក់អេក្រង់</string>
   <string name="screen_brightness_restored">កំពុងបង្ហាញ​អេក្រង់</string>
   <string name="screen_dimming_exit_instruction_line1">សេវាកម្ម​ភាពងាយស្រួលរបស់​មុខងារតបវិញ​បានលាក់​អេក្រង់</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">បង្កើន ឬបន្ថយកម្រិតសំឡេងភាពងាយស្រួល</string>
   <string name="summary_support_change_touch_explore_latency">បង្កើន ឬបន្ថយការពន្យារពេលការផ្ដោតលើការវាយបញ្ចូល</string>
   <string name="summary_support_change_touch_focus_latency">បង្កើន ឬបន្ថយការពន្យារពេលការផ្ដោត</string>
-  <string name="summary_screen_overview">សង្ខេបអេក្រង់ដែលមានប៊ូតុងសកម្មភាព</string>
   <string name="summary_screen_overview_no_actions">ស្ដាប់ឮការសង្ខេបខ្លឹមសារនៅលើអេក្រង់</string>
   <string name="summary_image_caption">អានអក្សរ និងរូបតំណាងនៅក្នុងរូបភាពដែលបានជ្រើសរើសឱ្យឮ</string>
   <string name="summary_summarize_view">អានសេចក្ដីសង្ខេបអំពីទិដ្ឋភាព</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">ស្វែងយល់អំពីរបៀបប្រើប្រាស់ឧបករណ៍បង្ហាញអក្សរស្ទាបរបស់អ្នកជាមួយ TalkBack។</string>
   <string name="update_welcome_talkback_16.1">កំណែ TalkBack ថ្មីនេះដាក់ចេញលទ្ធភាពប្រើប្រាស់ \"ពណ៌នាអេក្រង់\" ជាភាសាកាន់តែច្រើន និងការកែលម្អគុណភាពផ្សេងទៀតដែលធ្វើឱ្យ TalkBack កាន់តែងាយស្រួលប្រើ។\n\nអ្នកនឹងស្វែងយល់បន្ថែមអំពីការផ្លាស់ប្ដូរទាំងនេះនៅក្នុងអេក្រង់ពីរបីបន្ទាប់ទៀត។\n\nអ្នកអាច​ពិនិត្យមើល​ព័ត៌មាននេះ​នៅពេលក្រោយ​នៅក្នុង ការកំណត់ TalkBack &gt; មុខងារ​ថ្មីៗនៅក្នុង TalkBack។</string>
   <string name="update_welcome_talkback_16.1_tts">កំណែ TalkBack ថ្មីនេះដាក់ចេញលទ្ធភាពប្រើប្រាស់ \"ពណ៌នាអេក្រង់\" ជាភាសាកាន់តែច្រើន និងការកែលម្អគុណភាពផ្សេងទៀតដែលធ្វើឱ្យ TalkBack កាន់តែងាយស្រួលប្រើ។\n\nអ្នកនឹងស្វែងយល់បន្ថែមអំពីការផ្លាស់ប្ដូរទាំងនេះនៅក្នុងអេក្រង់ពីរបីបន្ទាប់ទៀត។\n\nអ្នកអាច​ពិនិត្យមើល​ព័ត៌មាននេះ​នៅពេលក្រោយ​នៅក្នុង \"ការកំណត់ TalkBack\" បន្ទាប់មក \"មុខងារ​ថ្មីៗនៅក្នុង TalkBack\"។</string>
-  <string name="describe_screen_and_qna_title">ភាសាថ្មីៗសម្រាប់មុខងារ \"ពណ៌នាអំពីអេក្រង់\" និង \"សួរ Gemini\"</string>
-  <string name="describe_screen_and_qna_content">ឥឡូវនេះ មុខងារ \"ពណ៌នាអំពីអេក្រង់\" និង \"សួរ Gemini\" មានផ្ដល់ជូនជាភាសាបន្ថែម។ &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;ស្វែងយល់បន្ថែមក្នុងមជ្ឈមណ្ឌល​ជំនួយ&lt;/a&gt;។</string>
   <string name="shortcut_for_dictation_title">ផ្លូវ​កាត់សម្រាប់ការវាយបញ្ចូលដោយប្រើសំឡេង</string>
   <string name="shortcut_for_dictation_content">ឥឡូវនេះ នៅពេលកំពុងប្រើ Gboard អ្នកអាចប្រើ​ការចុចពីរដងដោយប្រើម្រាមដៃពីរ ដើម្បីចាប់ផ្ដើម ឬបញ្ឈប់ការវាយបញ្ចូលដោយប្រើសំឡេង។
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">បានបើក​នៅលើ​ទូរសព្ទ​របស់អ្នក</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ពិនិត្យមើល​ការតភ្ជាប់</string>
   <string name="watch_remote_intent_error_confirmation_text">សូមពិនិត្យមើលថាតើទូរសព្ទត្រូវបានភ្ជាប់ឬអត់។</string>
-  <string name="image_qna_voice_input_empty">មិនសម្គាល់ឃើញការនិយាយទេ។</string>
-  <string name="image_qna_answer_unavailable">មិនមានចម្លើយទេ។</string>
   <string name="title_pref_thick_border">ស៊ុម​ក្រាស់</string>
   <string name="title_pref_category_border_color">ពណ៌</string>
   <string name="title_pref_default_color">លំនាំដើម</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">បន្ថយការពន្យារពេលការផ្ដោត</string>
   <string name="detected_result">បានរកឃើញ៖ %1$s</string>
   <string name="title_image_caption">ពណ៌នា​រូបភាព</string>
-  <string name="image_caption_with_gemini_prefix">ពណ៌នារូបភាពនេះ។ កុំប្រើសញ្ញាសម្គាល់ណាមួយនៅក្នុងការឆ្លើយបត។</string>
-  <string name="image_qna_with_history">នេះជាការសន្ទនារវាងអ្នកប្រើប្រាស់ និងជំនួយការ AI អំពីរូបភាព។ សូមបន្តការសន្ទនាដោយផ្អែកលើប្រវត្តិដែលបានផ្ដល់នៅខាងក្រោម ដែលឆ្លើយតបទៅនឹងសារចុងក្រោយរបស់អ្នកប្រើប្រាស់។ សូមអនុវត្តតាមការណែនាំទាំងនេះ៖
-**ការណែនាំ៖**
-* ចាប់ផ្ដើមការឆ្លើយតបរបស់អ្នកដោយប្រើចម្លើយមួយប្រយោគចំពោះសំណួរ
-* បន្ទាប់ពីនោះ អ្នកអាចបរិយាយដោយប្រើព័ត៌មានលម្អិតបន្ថែម ប្រសិនបើវាហាក់ដូចជាមានប្រយោជន៍
-* ផ្ដល់ជាគំនិតយោបល់តែប៉ុណ្ណោះ ប្រសិនបើអ្នកប្រើប្រាស់មានបំណងចង់ទទួលបានគំនិតយោបល់។ បើមិន​ដូច្នោះ​ទេ សូមផ្ដោតលើការពិត
-* ប្រសិនបើអ្នកប្រើប្រាស់សួរអំពីទីតាំងនៃអ្វីមួយនៅលើអេក្រង់ សូមពណ៌នាអំពីទីតាំងរបស់វាធៀបនឹងអេក្រង់ទាំងមូល (ឧ. \"នៅក្នុងរបារផ្ទាំងនៅជិតចំហៀងខាងស្ដាំផ្នែកខាងលើ\") មិនមែនធៀបនឹងធាតុមើលឃើញផ្សេងទៀតនៅលើអេក្រង់ទេ។ សូមគិតដោយប្រុងប្រយ័ត្ន ដើម្បីចៀសវាងការភាន់ច្រឡំខាងឆ្វេងនិងស្ដាំ
-* ប្រសិនបើអ្នកប្រើប្រាស់ប្រាប់អ្នកឱ្យធ្វើអន្តរកម្មជាមួយអេក្រង់ (ឧ. ចុច រំកិល ចុច ស្វែងរក) អ្នកត្រូវតែឆ្លើយតបថា \"សូមអភ័យទោស ខ្ញុំអាចឆ្លើយសំណួរដែលពាក់ព័ន្ធនឹងអេក្រង់នៅពេលនេះតែប៉ុណ្ណោះ\"
-* ប្រសិនបើអ្នកប្រើប្រាស់សួរអំពីព័ត៌មានដែលមិនឃើញមាននៅក្នុងរូបថត​អេក្រង់ សូមបញ្ជាក់ថា ព័ត៌មាននោះមិនត្រូវបានបង្ហាញនៅលើអេក្រង់ទេ ហើយបន្ទាប់មកឆ្លើយសំណួរដោយផ្អែកលើចំណេះដឹងទូទៅរបស់អ្នក
-* កុំប្រើគំនូសទម្រង់ក្នុងការឆ្លើយតបរបស់អ្នក។
-**ប្រវត្តិសន្ទនា៖**</string>
-  <string name="screen_qna_with_history">នេះជាការសន្ទនារវាងអ្នកប្រើប្រាស់ និងជំនួយការ AI អំពីអេក្រង់។ សូមបន្តការសន្ទនាដោយផ្អែកលើប្រវត្តិដែលបានផ្ដល់នៅខាងក្រោម ដែលឆ្លើយតបទៅនឹងសារចុងក្រោយរបស់អ្នកប្រើប្រាស់។ សូមអនុវត្តតាមការណែនាំទាំងនេះ៖
-**ការណែនាំ៖**
-* ចាប់ផ្ដើមការឆ្លើយតបរបស់អ្នកដោយប្រើចម្លើយមួយប្រយោគចំពោះសំណួរ
-* បន្ទាប់ពីនោះ អ្នកអាចបរិយាយដោយប្រើព័ត៌មានលម្អិតបន្ថែម ប្រសិនបើវាហាក់ដូចជាមានប្រយោជន៍
-* ផ្ដល់ជាគំនិតយោបល់តែប៉ុណ្ណោះ ប្រសិនបើអ្នកប្រើប្រាស់មានបំណងចង់ទទួលបានគំនិតយោបល់។ បើមិន​ដូច្នោះ​ទេ សូមផ្ដោតលើការពិត
-* ប្រសិនបើអ្នកប្រើប្រាស់សួរអំពីទីតាំងនៃអ្វីមួយនៅលើអេក្រង់ សូមពណ៌នាអំពីទីតាំងរបស់វាធៀបនឹងអេក្រង់ទាំងមូល (ឧ. \"នៅក្នុងរបារផ្ទាំងនៅជិតចំហៀងខាងស្ដាំផ្នែកខាងលើ\") មិនមែនធៀបនឹងធាតុមើលឃើញផ្សេងទៀតនៅលើអេក្រង់ទេ។ សូមគិតដោយប្រុងប្រយ័ត្ន ដើម្បីចៀសវាងការភាន់ច្រឡំខាងឆ្វេងនិងស្ដាំ
-* ប្រសិនបើអ្នកប្រើប្រាស់ប្រាប់អ្នកឱ្យធ្វើអន្តរកម្មជាមួយអេក្រង់ (ឧ. ចុច រំកិល ចុច ស្វែងរក) អ្នកត្រូវតែឆ្លើយតបថា \"សូមអភ័យទោស ខ្ញុំអាចឆ្លើយសំណួរដែលពាក់ព័ន្ធនឹងអេក្រង់នៅពេលនេះតែប៉ុណ្ណោះ\"
-* ប្រសិនបើអ្នកប្រើប្រាស់សួរអំពីព័ត៌មានដែលមិនឃើញមាននៅក្នុងរូបថត​អេក្រង់ សូមបញ្ជាក់ថា ព័ត៌មាននោះមិនត្រូវបានបង្ហាញនៅលើអេក្រង់ទេ ហើយបន្ទាប់មកឆ្លើយសំណួរដោយផ្អែកលើចំណេះដឹងទូទៅរបស់អ្នក
-* កុំប្រើគំនូសទម្រង់ក្នុងការឆ្លើយតបរបស់អ្នក។
-**ប្រវត្តិសន្ទនា៖**</string>
-  <string name="image_qna_question_prefix">អ្នកប្រើប្រាស់៖ %1$s</string>
-  <string name="image_qna_answer_prefix">គំរូ៖ %1$s</string>
-  <string name="image_qna_with_history_postfix">... [បន្តវេនរបស់អ្នកប្រើប្រាស់ និងគំរូជំនួស] ...</string>
-  <string name="screen_overview_with_screenshot">ការងាររបស់អ្នកគឺត្រូវជួយអ្នកដែលមិនអាចមើលឃើញទូរសព្ទរបស់គាត់ឱ្យយល់អំពីអ្វីដែលមាននៅលើអេក្រង់ទូរសព្ទរបស់គាត់។ ពណ៌នារូបថត​អេក្រង់នេះដោយប្រើពីរបីប្រយោគ។
-
-ការណែនាំ
-ចាប់ផ្ដើមការឆ្លើយតបរបស់អ្នកដោយ \"អេក្រង់បង្ហាញ\"
-សេចក្ដីផ្ដើមនៃការឆ្លើយតបគួររៀបរាប់ខ្លឹមសារដែលលេចធ្លោ និងសំខាន់បំផុតនៅលើអេក្រង់។ ទាំងនេះជាឧទាហរណ៍មួយចំនួននៃអ្វីដែលអាចជាខ្លឹមសារលេចធ្លោ និងសំខាន់បំផុតដែលត្រូវពណ៌នា
-* នៅក្នុងកម្មវិធីជជែក៖ អ្នកផ្ញើ និងអក្សរក្នុងសារថ្មីបំផុត
-* ក្នុងកម្មវិធីបណ្ដាញសង្គម៖ សារបង្ហោះដំបូង រួមទាំងអ្នកបង្ហោះ អក្សរ និងការពណ៌នាអំពីរូបភាព
-* នៅក្នុងកម្មវិធីព័ត៌មាន៖ ចំណងជើងអត្ថបទ និងការពណ៌នាអំពីរូបភាពចម្បង
-* នៅក្នុងកម្មវិធីទិញទំនិញ៖ កាពណ៌នាអំពីផលិតផលដែលបង្ហាញ និងតម្លៃ
-* នៅក្នុងកម្មវិធីប្រតិទិន៖ ព្រឹត្តិការណ៍បន្ទាប់ និងចំនួនព្រឹត្តិការណ៍ផ្សេងទៀតដែលបង្ហាញនៅបន្ទាប់នោះ
-* នៅក្នុងបញ្ជីសារ៖ ឈ្មោះ និងការមើលសាកល្បងសម្រាប់សារដំបូង បន្ទាប់មកតែឈ្មោះសម្រាប់សារពីរបីបន្ទាប់នៅក្នុងបញ្ជី និងចំនួនសារដែលមិនទាន់អាន
-
-បន្ទាប់ពីនោះ ការឆ្លើយតបអាចពណ៌នាទីតាំងក្នុងលំហ និងគោលបំណងនៃរបាររុករក និងប៊ូតុងដែលលេចធ្លោ។
-កុំលើកឡើងអំពីខ្លឹមសារក្នុងរបារ​ស្ថានភាពនៅផ្នែកខាងលើ (ឧ. ពេលវេលា ស្ថានភាពបណ្ដាញ ថ្ម)។
-កុំប្រើគំនូសទម្រង់ក្នុងការឆ្លើយតបរបស់អ្នក។</string>
-  <string name="title_gemini_opt_in_dialog">ទទួលការពណ៌នារូបភាពលម្អិតឬ?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">ទទួលការពណ៌នា​រូបភាពឬ?</string>
-  <string name="title_gemini_result_dialog">បានរកឃើញ៖ រូបភាព</string>
-  <string name="title_gemini_result_bottom_sheet">ការពណ៌នារូបភាព</string>
-  <string name="title_gemini_screen_overview_result_dialog">ការពណ៌នាអំពីអេក្រង់</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">សេចក្តីសង្ខេប</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">សកម្មភាព</string>
-  <string name="positive_button_gemini_opt_in_dialog">បើក</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">ខ្ញុំយល់ព្រម</string>
-  <string name="negative_button_gemini_opt_in_dialog">ទេ អរគុណ</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">ចូលទៅ \"ការកំណត់\"</string>
-  <string name="positive_button_gemini_download_dialog">ទាញយក ហើយបើក</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">អក្សរ, \"%1$s\"។</string>
   <string name="detected_icon_label">រូបតំណាង, \"%1$s\"។</string>
   <string name="detected_image_description">រូបភាព, \"%1$s\"។</string>
   <string name="medium_confidence_image_description">ភាពត្រឹមត្រូវនៃការពណ៌នាអំពី%1$s៖ មធ្យម។</string>
   <string name="low_confidence_image_description">ភាពត្រឹមត្រូវនៃការពណ៌នាអំពី%1$s៖ ទាប។</string>
   <string name="action_activate">បើកដំណើរការ</string>
-  <string name="action_jump_focus">រំលងការផ្ដោតទៅធាតុ</string>
-  <string name="screen_overview_top_images_header">រូបភាពសំខាន់ៗ៖</string>
-  <string name="screen_overview_heres_the_elements">ទាំងនេះជាធាតុដែលខ្ញុំបានរកឃើញនៅក្នុងកម្មវិធី៖</string>
-  <string name="screen_overview_no_result">មិនអាចសង្ខេបអេក្រង់បានទេ</string>
   <string name="image_caption_no_result">មិនអាចពណ៌នារូបភាពបានទេ</string>
   <string name="image_caption_with_hide_screen">ការពណ៌នារូបភាពមិនមានទេ នៅពេលដែលអេក្រង់ត្រូវបានលាក់។ បង្ហាញអេក្រង់របស់អ្នក ហើយព្យាយាមម្ដងទៀត។</string>
   <string name="feedback_button_state_set">បាន​ជ្រើសរើស</string>
   <string name="feedback_button_state_unset">មិនបានជ្រើសរើសទេ</string>
-  <string name="action_text_like_button">សម្គាល់ថាជាការឆ្លើយតបល្អ</string>
-  <string name="action_text_dislike_button">សម្គាល់ថាជាការឆ្លើយតបមិនល្អ</string>
-  <string name="action_text_clear_like_button">សម្អាតការឆ្លើយតបល្អ</string>
-  <string name="action_text_clear_dislike_button">សម្អាតការឆ្លើយតបមិនល្អ</string>
   <string name="action_not_supported">មិនស្គាល់​សកម្មភាពនេះទេ។</string>
   <string name="hint_select_action">សូមជ្រើសរើស​សកម្មភាព​ដែលស្គាល់។</string>
   <string name="no_action_available">មិនមានសកម្មភាពទេ។</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">បានលុបការពណ៌នារូបតំណាងដោយស្វ័យប្រវត្តិ</string>
   <string name="delete_image_description_hint">បានលុបការពណ៌នារូបភាពដោយស្វ័យប្រវត្តិ</string>
   <string name="delete_all_image_captioning_hint">បានលុបការពណ៌នារូបភាព និងរូបតំណាងដោយស្វ័យប្រវត្តិ</string>
-  <string name="gemini_enable_dialog_title">ប្រើ Gemini នៅក្នុង TalkBack</string>
-  <string name="gemini_disable_dialog_message">ការយល់ខ្លឹមសារលើអេក្រង់តាមរយៈ Gemini</string>
-  <string name="disable_gemini_dialog_subtext">បើកការយល់ខ្លឹមសារលើអេក្រង់តាមរយៈ Gemini</string>
-  <string name="ai_services_update_dialog_title">ដំឡើងកំណែកម្មវិធី %1$s ដើម្បីពណ៌នារូបភាព</string>
-  <string name="ai_services_update_dialog_message">ដើម្បីស្ដាប់ឮការពណ៌នារូបភាព សូមទាញយកកំណែចុងក្រោយបំផុតរបស់ %1$s ពី Google Play។\n\nបន្ទាប់ពីទាញយករួចរាល់ សូមត្រឡប់មកការកំណត់ TalkBack វិញ រួចបើកការពណ៌នារូបភាពដោយស្វ័យប្រវត្តិម្ដងទៀត។</string>
-  <string name="ai_services_update_dialog_button_text">ចូល​ទៅកាន់ Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">មានអ្វីមួយខុសប្រក្រតី។ សូមព្យាយាមម្ដងទៀត។</string>
-  <string name="gemini_block_message">មិនអាចដំណើរការរូបភាពនេះបានទេ</string>
-  <string name="gemini_network_error">គ្មានការតភ្ជាប់អ៊ីនធឺណិត។ ពិនិត្យមើល Wi-Fi ឬបណ្ដាញ​ទូរសព្ទ​ចល័តរបស់អ្នក រួចព្យាយាមម្ដងទៀត។</string>
-  <string name="gemini_screenshot_unavailable">មិនអាចថតអេក្រង់បានទេ</string>
-  <string name="gemini_error_parsing_result">បញ្ហាញែកការឆ្លើយតបរបស់ Gemini</string>
-  <string name="detailed_image_description_icon_result">រូប​តំណាង៖ %1$s</string>
-  <string name="detailed_image_description_ocr_result">អក្សរក្នុងរូបភាព៖ %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s។ មិនអាចទទួលបានការពណ៌នារូបភាពកាន់តែលម្អិតទេ។</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s។ ភ្ជាប់ទៅអ៊ីនធឺណិត ដើម្បីទទួលបានការពណ៌នារូបភាពកាន់តែលម្អិត។</string>
-  <string name="image_qna_button_text">សួរ Gemini</string>
-  <string name="image_qna_voice_input_listening">កំពុងស្តាប់</string>
-  <string name="image_qna_voice_input_description">សួរអំពីរូបភាព</string>
-  <string name="image_qna_typing_button_text">វាយបញ្ចូលសំណួរសម្រាប់ Gemini</string>
-  <string name="image_qna_send_button_text">សួរ</string>
-  <string name="image_qna_speak_question_description">សួរសំណួរ</string>
-  <string name="overviews_summary_intro">សេចក្ដីសង្ខេបនៃអេក្រង់កម្មវិធីនេះ៖ %1$s</string>
-  <string name="overviews_node_not_found">សូមអភ័យទោស ខ្ញុំរកមិនឃើញផ្នែកនៃអេក្រង់នេះទៀតទេ។</string>
-  <string name="overviews_images_in_app">បានរកឃើញរូបភាពសំខាន់ៗ</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">សកម្មភាពនៅក្នុងកម្មវិធី</string>
-  <string name="overviews_actions_in_app_description">ទាំងនេះជាសកម្មភាពសំខាន់ៗដែលអ្នកអាចធ្វើពីអេក្រង់កម្មវិធីនេះ៖</string>
-  <string name="overviews_parent_type">សកម្មភាពនៅក្នុងកម្មវិធី</string>
   <string name="text_replaced_feedback">បានជំនួសអក្សរ</string>
   <string name="switch_gesture_set">ប្ដូរសំណុំចលនា</string>
   <string name="switch_gesture_set_to">ប្ដូរទៅសំណុំចលនា %1$d</string>

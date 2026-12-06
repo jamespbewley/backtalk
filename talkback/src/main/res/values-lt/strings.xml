@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Keisti fokusavimo indikatorių</string>
   <string name="title_pref_category_manage_gestures">Gestai</string>
   <string name="title_pref_manage_labels">Tinkintos etiketės</string>
-  <string name="title_pref_manage_customize_menus">Redaguoti meniu</string>
   <string name="title_pref_category_context_menu">Tinkinti „TalkBack“ meniu</string>
   <string name="title_pref_category_selector_menu">Tinkinti skaitymo valdiklius</string>
   <string name="title_pref_category_navigation_menu">Redaguoti naršymo parinktis</string>
@@ -365,27 +364,12 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="title_pref_talkback_gesture_detection">Gestų apdorojimas naudojant „TalkBack“</string>
   <string name="toast_pref_talkback_gesture_detection">Išjunkite, tada vėl įjunkite „TalkBack“, kad suaktyvintumėte nustatymą.</string>
   <string name="title_pref_auto_image_captioning">Automatiniai aprašai</string>
-  <string name="title_pref_gemini_settings">„Gemini“ nustatymai</string>
-  <string name="title_pref_gemini_enabled">„Gemini“ komanda balsu</string>
   <string name="title_pref_category_automatic_description_summary">Gaukite išsamius DI vaizdų apibūdinimus „TalkBack“ meniu pasirinkę „Apibūdinti vaizdą“.\n\nTaip pat galite gauti automatinius apibūdinimus paryškinę vaizdą ar piktogramą. Automatiniai apibūdinimai veikia be interneto ryšio.</string>
   <string name="title_pref_icon_detection">Automatiniai piktogramų aprašymai</string>
   <string name="title_pref_image_description">Automatiniai vaizdų aprašymai</string>
   <string name="title_pref_text_recognition">Automatiniai teksto vaizduose aprašymai</string>
-  <string name="dialog_title_turn_on_image_description">Skiltyje „Nustatymai“ įjunkite vaizdų aprašymus</string>
-  <string name="dialog_message_turn_on_image_description">Galite pabandyti dar kartą, kai įjungsite automatinius arba išsamius vaizdų aprašymus</string>
-  <string name="title_pref_detailed_image_description">Išsamūs vaizdų aprašai</string>
   <string name="summary_pref_ai_description">Klausykitės ilgesnių aprašų, „TalkBack“ meniu pasirinkę „%1$s“</string>
-  <string name="dialog_message_on_device_ai_description">Paryškinę vaizdą palaikomose programose išgirsite trumpą apibūdinimą.\n\nVaizdai apdorojami jūsų įrenginyje ir niekada nesiunčiami „Google“. \n\nGeneratyvinis DI yra eksperimentinis, todėl gali daryti klaidų. Tęsdami sutinkate su <a href="https://policies.google.com/terms/generative-ai">„Google“ paslaugų teikimo sąlygomis</a></string>
-  <string name="enable_gemini">Įjungti</string>
-  <string name="powered_by_gemini">Teikia generatyvinis DI</string>
-  <string name="detailed_image_description_ongoing_hint">Gaunamas aprašas</string>
-  <string name="detailed_image_description_result_prefix">Aptikta: vaizdas. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Norint gauti automatinius vaizdų aprašymus, reikia atsisiųsti</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Vaizdai apdorojami jūsų įrenginyje ir niekada nesiunčiami „Google“.\n\nGeneratyvinis DI yra eksperimentinis, todėl gali daryti klaidų. Tęsdami sutinkate su %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">„Google“ paslaugų teikimo sąlygos</string>
-  <string name="message_aifeature_downloading">Atsisiunčiamas DI modelis. Tai gali šiek tiek užtrukti. Baigus gausite pranešimą.</string>
-  <string name="message_aifeature_downloading_with_progress">Vis dar vyksta atsisiuntimas. Atsisiųsta %1$d MB iš %2$d MB.</string>
-  <string name="message_aifeature_download_complete">DI modelis atsisiųstas. Dabar „TalkBack“ gali generuoti vaizdų aprašymus.</string>
   <string name="summary_pref_auto_image_captioning">Piktogramoms, vaizdams ir tekstui vaizduose</string>
   <string name="summary_pref_auto_image_captioning_text_only">Skirta tekstui vaizduose</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Skirta vaizdams ir tekstui vaizduose</string>
@@ -398,18 +382,11 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Įjungta tik nepažymėtoms piktogramoms</string>
   <string name="summary_pref_auto_icon_detection_disabled">Išjungta</string>
   <string name="title_pref_enable_auto_image_caption">Visi vaizdai</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Visi vaizdai\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Gerokai padidinamas akumuliatoriaus energijos vartojimas</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Tik nepažymėti vaizdai</string>
   <string name="title_pref_disable_auto_image_caption">Neapibūdinti vaizdų</string>
   <string name="title_pref_enable_auto_icon_detection">Visos piktogramos</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Tik nepažymėtos piktogramos</string>
   <string name="title_pref_disable_auto_icon_detection">Neapibūdinti piktogramų</string>
-  <string name="dialog_message_on_device_ai_model_download">Paryškinę vaizdą palaikomose programose išgirsite trumpą apibūdinimą.\n\nVaizdai apdorojami jūsų įrenginyje ir niekada nesiunčiami „Google“.\n\nGeneratyvinis DI yra eksperimentinis, todėl gali daryti klaidų. Tęsdami sutinkate su %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Įjungti</string>
-  <string name="title_pref_disable_gemini_support">Išjungti</string>
-  <string name="summary_pref_gemini_support_enabled">„Gemini“ įgalinta</string>
-  <string name="summary_pref_gemini_support_disabled">„Gemini“ išjungta</string>
   <string name="screen_dimmed">Ekranas slepiamas</string>
   <string name="screen_brightness_restored">Ekranas rodomas</string>
   <string name="screen_dimming_exit_instruction_line1">Ekranas paslėptas naudojant „TalkBack“ pritaikymo neįgaliesiems paslaugą</string>
@@ -620,7 +597,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="summary_support_change_a11y_volume">Padidinti arba sumažinti pritaikomumo garsumą</string>
   <string name="summary_support_change_touch_explore_latency">Padidinti arba sumažinti teksto vedimo fokusavimo delsą</string>
   <string name="summary_support_change_touch_focus_latency">Padidinti arba sumažinti fokusavimo delsą</string>
-  <string name="summary_screen_overview">Apibendrinkite ekrano turinį naudodami veiksmų mygtukus</string>
   <string name="summary_screen_overview_no_actions">Klausyti ekrane rodomos informacijos santraukos</string>
   <string name="summary_image_caption">Ištarti pasirinkto vaizdo tekstą ir piktogramas</string>
   <string name="summary_summarize_view">Pateikite rodinio suvestinę balsu</string>
@@ -961,8 +937,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="update_welcome_text_content_with_link">Sužinokite, kaip naudoti Brailio rašmenų ekraną su „TalkBack“.</string>
   <string name="update_welcome_talkback_16.1">Šiame „TalkBack“ atnaujinime pristatomas ekrano aprašymo palaikymas daugiau kalbų ir kiti kokybės patobulinimai, palengvinantys „TalkBack“ naudojimą.\n\nDaugiau apie šiuos pakeitimus sužinosite keliuose kituose ekranuose.\n\nVėliau šią informaciją galėsite peržiūrėti skiltyje „TalkBack“ nustatymai“ &gt; „Naujos „TalkBack“ funkcijos“.</string>
   <string name="update_welcome_talkback_16.1_tts">Šiame „TalkBack“ atnaujinime pristatomas ekrano aprašymo palaikymas daugiau kalbų ir kiti kokybės patobulinimai, palengvinantys „TalkBack“ naudojimą.\n\nDaugiau apie šiuos pakeitimus sužinosite keliuose kituose ekranuose.\n\nVėliau šią informaciją galėsite peržiūrėti skiltyje „TalkBack“ nustatymai“, tada – „Naujos „TalkBack“ funkcijos“.</string>
-  <string name="describe_screen_and_qna_title">Naujos ekrano aprašymo ir funkcijos „Paklausti „Gemini“ kalbos</string>
-  <string name="describe_screen_and_qna_content">Ekrano aprašymo funkcija ir „Paklausti „Gemini“ dabar pasiekiamos papildomomis kalbomis. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Sužinokite daugiau pagalbos centre&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Spartusis rašymo balsu klavišas</string>
   <string name="shortcut_for_dictation_content">Naudodami „Gboard“ dabar galite dukart palietę ekraną dviem pirštais pradėti arba sustabdyti rašymą balsu.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="watch_remote_intent_success_confirmation_text">Atidaryta jūsų telefone</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Patikrinkite ryšį</string>
   <string name="watch_remote_intent_error_confirmation_text">Patikrinkite, ar telefonas prijungtas.</string>
-  <string name="image_qna_voice_input_empty">Kalba neatpažinta.</string>
-  <string name="image_qna_answer_unavailable">Nėra atsakymo.</string>
   <string name="title_pref_thick_border">Storos kraštinės</string>
   <string name="title_pref_category_border_color">Spalva</string>
   <string name="title_pref_default_color">Numatytoji</string>
@@ -1242,76 +1214,17 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="title_decrease_touch_focus_latency">Sumažinti fokusavimo delsą</string>
   <string name="detected_result">Aptikta: %1$s</string>
   <string name="title_image_caption">Vaizdo apibūdinimas</string>
-  <string name="image_caption_with_gemini_prefix">Apibūdink šį vaizdą. Atsakyme nenaudok žymėjimo.</string>
-  <string name="image_qna_with_history">Tai yra pokalbis apie vaizdą tarp naudotojo ir DI padėjėjo. Tęsk pokalbį pagal toliau pateiktą istoriją, atsakydamas į paskutinį NAUDOTOJO pranešimą. Vadovaukis toliau pateiktomis instrukcijomis.
-**Instrukcijos**
-* Pradėk atsakymą vienu sakiniu atsakydamas į klausimą.
-* Tada gali pateikti daugiau informacijos, jei tai atrodo naudinga.
-* Pateik nuomonę tik tada, jei naudotojo tikslas yra gauti nuomonę. Kitu atveju pateik faktų.
-* Jei naudotojas klausia apie kažkieno vietą ekrane, apibūdink poziciją, atsižvelgdamas į visą ekraną (pvz., „skirtukų juostos viršuje, dešinėje pusėje“), o ne į kitus matomus elementus ekrane. Atsakydamas gerai pagalvok, kad nesupainiotum kairės ir dešinės.
-* Jei naudotojas prašo sąveikauti su ekranu (pvz., paliesti, slinkti, paliesti, ieškoti), turi atsakyti: „Atsiprašau, šiuo metu galiu tik atsakyti į klausimus apie ekraną.“
-* Jei naudotojas klausia apie informaciją, kuri nematoma ekrano kopijoje, paaiškink, kad informacija nerodoma ekrane, ir atsakyk į klausimą pagal savo bendrąsias žinias.
-* Atsakydamas nenaudokite jokių žymėjimo kalbos elementų.
-**Pokalbių istorija**</string>
-  <string name="screen_qna_with_history">Tai yra pokalbis apie ekraną tarp naudotojo ir DI padėjėjo. Tęsk pokalbį pagal toliau pateiktą istoriją, atsakydamas į paskutinį NAUDOTOJO pranešimą. Vadovaukis toliau pateiktomis instrukcijomis.
-**Instrukcijos**
-* Pradėk atsakymą vienu sakiniu atsakydamas į klausimą.
-* Tada gali pateikti daugiau informacijos, jei tai atrodo naudinga.
-* Pateik nuomonę tik tada, jei naudotojo tikslas yra gauti nuomonę. Kitu atveju pateik faktų.
-* Jei naudotojas klausia apie kažkieno vietą ekrane, apibūdink poziciją, atsižvelgdamas į visą ekraną (pvz., „skirtukų juostos viršuje, dešinėje pusėje“), o ne į kitus matomus elementus ekrane. Atsakydamas gerai pagalvok, kad nesupainiotum kairės ir dešinės.
-* Jei naudotojas prašo sąveikauti su ekranu (pvz., paliesti, slinkti, paliesti, ieškoti), turi atsakyti: „Atsiprašau, šiuo metu galiu tik atsakyti į klausimus apie ekraną.“
-* Jei naudotojas klausia apie informaciją, kuri nematoma ekrano kopijoje, paaiškink, kad informacija nerodoma ekrane, ir atsakyk į klausimą pagal savo bendrąsias žinias.
-* Atsakydamas nenaudokite jokių žymėjimo kalbos elementų.
-**Pokalbių istorija**</string>
-  <string name="image_qna_question_prefix">NAUDOTOJAS: %1$s</string>
-  <string name="image_qna_answer_prefix">MODELIS: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Tęsti NAUDOTOJO ir MODELIO eilės keitimą] ...</string>
-  <string name="screen_overview_with_screenshot">Jūsų užduotis – padėti asmeniui, kuris nemato savo telefono, suprasti, kas yra jo telefono ekrane. Keliais sakiniais apibūdinkite šią ekrano kopiją.
-
-Instrukcijos
-Pradėkite atsakymą fraze „Ekrane rodoma“
-Atsakymo pradžioje turėtų būti apibūdintas svarbiausias, ryškiausias ekrane pateiktas turinys. Toliau pateikiami keli pavyzdžiai, koks gali būti svarbiausias, ryškiausias turinys, kurį reikia apibūdinti.
-* Pokalbių programoje: naujausio pranešimo siuntėjas ir tekstas.
-* Socialinės medijos programoje: pirmasis įrašas, įskaitant tai, kas jį paskelbė, tekstą ir vaizdo aprašą.
-* Naujienų programoje: straipsnio pavadinimas ir pagrindinio vaizdo aprašas.
-* Apsipirkimo programoje: rodomo produkto aprašas ir kaina.
-* Kalendoriaus programoje: kitas įvykis ir kiek kitų įvykių rodoma vėliau.
-* Pranešimų sąraše: pirmojo pranešimo pavadinimas ir peržiūra, o tada tik kelių kitų sąraše esančių pranešimų pavadinimai ir kiek yra neperskaitytų pranešimų.
-
-Po to atsakyme galima apibūdinti naršymo juostų ir svarbių mygtukų erdvinę vietą bei paskirtį.
-Neįtraukite viršuje esančios būsenos juostos turinio (pvz., laiko, tinklo būsenos, akumuliatoriaus).
-Atsakyme nenaudok jokių žymėjimų.</string>
-  <string name="title_gemini_opt_in_dialog">Gauti išsamius vaizdų aprašymus?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Gauti vaizdų aprašus?</string>
-  <string name="title_gemini_result_dialog">Aptikta: vaizdas</string>
-  <string name="title_gemini_result_bottom_sheet">Vaizdo aprašas</string>
-  <string name="title_gemini_screen_overview_result_dialog">Ekrano aprašas</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Suvestinė</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Veiksmai</string>
-  <string name="positive_button_gemini_opt_in_dialog">Įjungti</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Sutinku</string>
-  <string name="negative_button_gemini_opt_in_dialog">Ne, ačiū</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Eiti į nustatymus</string>
-  <string name="positive_button_gemini_download_dialog">Atsisiųsti ir įjungti</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Tekstas, „%1$s“.</string>
   <string name="detected_icon_label">Piktograma, „%1$s“.</string>
   <string name="detected_image_description">Vaizdas, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Aprašo tikslumas: vidutinis.</string>
   <string name="low_confidence_image_description">%1$s Aprašo tikslumas: mažas.</string>
   <string name="action_activate">Suaktyvinti</string>
-  <string name="action_jump_focus">Paryškinti elementą</string>
-  <string name="screen_overview_top_images_header">Pagrindiniai vaizdai</string>
-  <string name="screen_overview_heres_the_elements">Toliau pateikiami programoje rasti elementai.</string>
-  <string name="screen_overview_no_result">Nepavyko apibendrinti ekrano turinio</string>
   <string name="image_caption_no_result">Vaizdo apibūdinti nepavyko</string>
   <string name="image_caption_with_hide_screen">Vaizdų aprašai nepasiekiami, kai ekranas paslėptas. Rodykite ekraną ir bandykite dar kartą.</string>
   <string name="feedback_button_state_set">pasirinkta</string>
   <string name="feedback_button_state_unset">nepasirinkta</string>
-  <string name="action_text_like_button">Pažymėti kaip gerą atsakymą</string>
-  <string name="action_text_dislike_button">Pažymėti kaip blogą atsakymą</string>
-  <string name="action_text_clear_like_button">Išvalyti gerą atsakymą</string>
-  <string name="action_text_clear_dislike_button">Išvalyti blogą atsakymą</string>
   <string name="action_not_supported">Veiksmas nepalaikomas.</string>
   <string name="hint_select_action">Pasirinkite palaikomą veiksmą.</string>
   <string name="no_action_available">Nėra jokių veiksmų.</string>
@@ -1360,36 +1273,6 @@ Atsakyme nenaudok jokių žymėjimų.</string>
   <string name="delete_icon_description_hint">Automatiniai piktogramų apibūdinimai ištrinti</string>
   <string name="delete_image_description_hint">Automatiniai vaizdų apibūdinimai ištrinti</string>
   <string name="delete_all_image_captioning_hint">Automatiniai vaizdų ir piktogramų apibūdinimai ištrinti</string>
-  <string name="gemini_enable_dialog_title">„Gemini“ naudojimas sistemoje „TalkBack“</string>
-  <string name="gemini_disable_dialog_message">Ekrano elementų paaiškinimas naudojant „Gemini“</string>
-  <string name="disable_gemini_dialog_subtext">Įjunkite, kad įgalintumėte ekrano elementų paaiškinimą naudojant „Gemini“</string>
-  <string name="ai_services_update_dialog_title">Atnaujinkite programą „%1$s“, kad galėtumėte aprašyti vaizdus</string>
-  <string name="ai_services_update_dialog_message">Jei norite girdėti vaizdų aprašus, gaukite naujausios versijos „%1$s“ iš „Google Play“.\n\nKai atsisiuntimas bus baigtas, sugrįžkite į „TalkBack“ nustatymus ir vėl įjunkite automatinius vaizdų aprašus.</string>
-  <string name="ai_services_update_dialog_button_text">Eiti į „Google Play“</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Kažkas nepavyko. Bandykite dar kartą.</string>
-  <string name="gemini_block_message">Nepavyksta apdoroti šio vaizdo</string>
-  <string name="gemini_network_error">Nėra interneto ryšio. Patikrinkite „Wi-Fi“ arba mobiliojo ryšio tinklą ir bandykite dar kartą.</string>
-  <string name="gemini_screenshot_unavailable">Ekrano fiksavimas negalimas</string>
-  <string name="gemini_error_parsing_result">„Gemini“ atsakymų analizės klaida</string>
-  <string name="detailed_image_description_icon_result">Piktograma: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Tekstas vaizde: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Nepavyko gauti išsamesnio vaizdo aprašo.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Prisijunkite prie interneto, jei reikia išsamesnio vaizdo aprašo.</string>
-  <string name="image_qna_button_text">Klausti „Gemini“</string>
-  <string name="image_qna_voice_input_listening">Klausoma</string>
-  <string name="image_qna_voice_input_description">Klauskite apie vaizdą</string>
-  <string name="image_qna_typing_button_text">Įvesti klausimą „Gemini“</string>
-  <string name="image_qna_send_button_text">Klausti</string>
-  <string name="image_qna_speak_question_description">Pasakykite klausimą</string>
-  <string name="overviews_summary_intro">Šios programos ekrano suvestinė: %1$s</string>
-  <string name="overviews_node_not_found">Deja, nebegaliu rasti šios ekrano dalies.</string>
-  <string name="overviews_images_in_app">Rasti pagrindiniai vaizdai</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Veiksmai programoje</string>
-  <string name="overviews_actions_in_app_description">Toliau pateikiami pagrindiniai veiksmai, kuriuos galite atlikti šiame programos ekrane.</string>
-  <string name="overviews_parent_type">Veiksmai programoje</string>
   <string name="text_replaced_feedback">Tekstas pakeistas</string>
   <string name="switch_gesture_set">Perjungti gestų rinkinį</string>
   <string name="switch_gesture_set_to">Perjungti į gestų rinkinį %1$d</string>
