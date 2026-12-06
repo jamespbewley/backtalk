@@ -50,6 +50,7 @@ import android.accessibilityservice.AccessibilityService;
 import android.content.Context;
 import android.graphics.Point;
 import android.graphics.Rect;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -754,6 +755,11 @@ public class FocusProcessorForLogicalNavigation {
       NavigationAction navigationAction,
       @Nullable AccessibilityNodeInfoCompat rootNode,
       EventId eventId) {
+    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) {
+      // The framework ACTION_PAGE_* actions do not exist before API 29, so no node can
+      // advertise one; the fallback is a no-op there, exactly the base behavior.
+      return false;
+    }
     final int[] pageActions =
         (navigationAction.actionType == NavigationAction.SCROLL_FORWARD)
             ? new int[] {ACTION_PAGE_RIGHT.getId(), ACTION_PAGE_DOWN.getId()}
