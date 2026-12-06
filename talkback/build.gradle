@@ -17,27 +17,16 @@ dependencies {
     wearImplementation project(':materialpreferencecompose')
     wearImplementation project(':materialtheme')
     phoneImplementation project(':quickjs')
-    implementation libs.litertlm
     testImplementation libs.junit
     testImplementation libs.json
     testImplementation libs.robolectric
 }
 
-// Gemini settings come from local.properties, which is not committed, so each builder uses their own key.
-def localProperties = new Properties()
-def localPropertiesFile = rootProject.file('local.properties')
-if (localPropertiesFile.exists()) {
-    localPropertiesFile.withInputStream { localProperties.load(it) }
-}
-def geminiApiKey = localProperties.getProperty('gemini.api.key', '')
-def geminiModel = localProperties.getProperty('gemini.model', 'gemini-3.5-flash')
 
 android {
     namespace = "com.google.android.accessibility.talkback"
     defaultConfig {
         buildConfigField("String", "APPLICATION_ID", '"' + talkbackApplicationId + '"')
-        buildConfigField("String", "GEMINI_API_KEY", '"' + geminiApiKey + '"')
-        buildConfigField("String", "GEMINI_MODEL", '"' + geminiModel + '"')
         // Used by the updater to compare this build with the latest development build.
         buildConfigField("String", "COMMIT_HASH", '"' + rootProject.gitCommitHash + '"')
         buildConfigField("int", "COMMIT_COUNT", String.valueOf(rootProject.gitCommitCount))
