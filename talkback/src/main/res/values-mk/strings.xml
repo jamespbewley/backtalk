@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Промена на индикаторот за фокусирање</string>
   <string name="title_pref_category_manage_gestures">Движења</string>
   <string name="title_pref_manage_labels">Приспособени етикети</string>
-  <string name="title_pref_manage_customize_menus">Изменете ги менијата</string>
+  
   <string name="title_pref_category_context_menu">Приспособете го менито на TalkBack</string>
   <string name="title_pref_category_selector_menu">Приспособете ги контролите за читање</string>
   <string name="title_pref_category_navigation_menu">Изменете ги опциите за навигација</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">Управувајте со движењата во TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Исклучете го, па вклучете го TalkBack повторно за да ја активирате поставката.</string>
   <string name="title_pref_auto_image_captioning">Автоматски описи</string>
-  <string name="title_pref_gemini_settings">Поставки за Gemini</string>
-  <string name="title_pref_gemini_enabled">Гласовна наредба за Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Добивајте детални описи на слики со AI кога ќе изберете „Опиши слика“ од менито TalkBack.\n\nМоже да добивате и автоматски описи кога ќе се фокусирате на слика или икона. Автоматските описи функционираат без интернет-врска.</string>
   <string name="title_pref_icon_detection">Автоматски описи на иконите</string>
   <string name="title_pref_image_description">Автоматски описи на сликите</string>
   <string name="title_pref_text_recognition">Автоматски описи на текстот на сликите</string>
-  <string name="dialog_title_turn_on_image_description">Вклучете описи на сликите во „Поставки“</string>
-  <string name="dialog_message_turn_on_image_description">Може да се обидете повторно откако ќе вклучите или автоматски или детални описи на сликите</string>
-  <string name="title_pref_detailed_image_description">Детални описи на сликите</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Слушајте подолги описи кога ќе изберете „%1$s“ од менито на TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Ќе слушнете краток опис кога ќе се фокусирате на слика во поддржаните апликации.\n\nСликите се обработуваат на вашиот уред и никогаш не се испраќаат до Google. \n\nГенеративната AI е експериментална, па ќе прави грешки. Ако продолжите, се согласувате со <a href="https://policies.google.com/terms/generative-ai">Условите за користење на Google</a>.</string>
-  <string name="enable_gemini">Вклучи</string>
-  <string name="powered_by_gemini">Овозможено од генеративната AI</string>
-  <string name="detailed_image_description_ongoing_hint">Се вчитува описот</string>
-  <string name="detailed_image_description_result_prefix">Откриено: слика. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Потребно е преземање за автоматски описи на сликите</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Сликите се обработуваат на вашиот уред и никогаш не се испраќаат до Google.\n\nГенеративната AI е експериментална, па ќе прави грешки. Ако продолжите, се согласувате со %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Условите за користење на Google</string>
-  <string name="message_aifeature_downloading">Се презема AI-модел. Ова може да потрае. Ќе добиете известување кога ќе заврши.</string>
-  <string name="message_aifeature_downloading_with_progress">Сѐ уште се презема. Преземено: %1$d од %2$d MB.</string>
-  <string name="message_aifeature_download_complete">AI-моделот е преземен. Отсега TalkBack може да генерира описи на сликите.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">За икони, слики и текст во сликите</string>
   <string name="summary_pref_auto_image_captioning_text_only">За текст во сликите</string>
   <string name="summary_pref_auto_image_captioning_no_icon">За слики и текст во сликите</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Вклучено само за неетикетираните икони</string>
   <string name="summary_pref_auto_icon_detection_disabled">Исклучено</string>
   <string name="title_pref_enable_auto_image_caption">Сите слики</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Сите слики\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Значително го зголемува користењето на батеријата</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Само неетикетираните слики</string>
   <string name="title_pref_disable_auto_image_caption">Не опишувај ги сликите</string>
   <string name="title_pref_enable_auto_icon_detection">Сите икони</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Само неетикетираните икони</string>
   <string name="title_pref_disable_auto_icon_detection">Не опишувај ги иконите</string>
-  <string name="dialog_message_on_device_ai_model_download">Ќе слушнете краток опис кога ќе се фокусирате на слика во поддржаните апликации.\n\nСликите се обработуваат на вашиот уред и никогаш не се испраќаат до Google.\n\nГенеративната AI е експериментална, па ќе прави грешки. Ако продолжите, се согласувате со %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Вклучено</string>
-  <string name="title_pref_disable_gemini_support">Исклучено</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini е овозможен</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini е оневозможен</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Екранот е скриен</string>
   <string name="screen_brightness_restored">Екранот се покажува</string>
   <string name="screen_dimming_exit_instruction_line1">Услугата за пристапност TalkBack го сокри екранот</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">Зголемете ја или намалете ја јачината на звук на пристапноста</string>
   <string name="summary_support_change_touch_explore_latency">Зголемување или намалување на доцнењето на фокусот при пишување</string>
   <string name="summary_support_change_touch_focus_latency">Зголемете или намалете го доцнењето на фокусот</string>
-  <string name="summary_screen_overview">Резимирај го екранот со копчињата за дејство</string>
+  
   <string name="summary_screen_overview_no_actions">Слушнете резиме на содржините на екранот</string>
   <string name="summary_image_caption">Изговарај текст и икони во рамките на избрана слика</string>
   <string name="summary_summarize_view">Изговарај го резимето на прегледот</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">Дознајте како да го користите вашиот уред за приказ на брајово писмо со TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Ова ажурирање на TalkBack воведува поддршка за „Опиши го екранот“ на повеќе јазици и други подобрувања на квалитетот што го олеснуваат користењето.\n\nЌе дознаете повеќе за промениве на следните неколку екрани.\n\nМоже да ги прегледате информацииве подоцна во „Поставки за TalkBack &gt; Нови функции во TalkBack“.</string>
   <string name="update_welcome_talkback_16.1_tts">Ова ажурирање на TalkBack воведува поддршка за „Опиши го екранот“ на повеќе јазици и други подобрувања на квалитетот што го олеснуваат користењето.\n\nЌе дознаете повеќе за промениве на следните неколку екрани.\n\nМоже да ги прегледате информацииве подоцна во „Поставки за TalkBack“, па „Нови функции во TalkBack“.</string>
-  <string name="describe_screen_and_qna_title">Нови јазици за „Опиши го екранот“ и „Побарајте помош од Gemini“</string>
-  <string name="describe_screen_and_qna_content">„Опиши го екранот“ и „Побарајте помош од Gemini“ отсега се достапни на дополнителни јазици. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Дознајте повеќе во „Центарот за помош“&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Кратенка за гласовно пишување</string>
   <string name="shortcut_for_dictation_content">При користење на Gboard, отсега може да користите двоен допир со два прста за да го стартувате или да го сопрете гласовното пишување.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">Отворено на телефонот</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Проверете ја врската</string>
   <string name="watch_remote_intent_error_confirmation_text">Проверете дали телефонот е поврзан.</string>
-  <string name="image_qna_voice_input_empty">Не е препознаен говор.</string>
-  <string name="image_qna_answer_unavailable">Не се достапни одговори.</string>
+  
+  
   <string name="title_pref_thick_border">Дебели граници</string>
   <string name="title_pref_category_border_color">Боја</string>
   <string name="title_pref_default_color">Стандардна</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">Намалете го доцнењето на фокусот</string>
   <string name="detected_result">Откриено: %1$s</string>
   <string name="title_image_caption">Опиши ја сликата</string>
-  <string name="image_caption_with_gemini_prefix">Опиши ја сликава. Не користи никакви ознаки во одговорот.</string>
-  <string name="image_qna_with_history">Ова е разговор меѓу корисник и AI-помошник за сликата. Продолжи со разговорот според историјата наведена подолу, одговарајќи на последната КОРИСНИЧКА порака. Следи ги овие инструкции:
-**Инструкции:**
-* Започни го одговорот на прашањето со една реченица
-* Потоа може да елаборираш со повеќе детали ако ти се чини корисно
-* Давај мислења само ако намерата на корисникот е да добие мислење. Во спротивно, држи се до фактите
-* Ако корисникот праша за локацијата на нешто на екранот, опиши ја неговата позиција во однос на целиот екран (на пр. „во лентата со картички близу до врвот од десната страна“), а не во однос на другите видливи елементи на екранот. Размислувај внимателно за да не помешаш лево со десно
-* Ако корисникот побара да имаш интеракција со екранот (на пр. допри, лизгај, допри, пребарај), мора да одговориш „За жал, во моментов можам да одговорам само на прашања за екранот“
-* Ако корисникот праша за информации што не се видливи на сликата од екранот, појасни дека информациите не се прикажани на екранот, а потоа одговори на прашањето според твоето општо знаење
-* Не користи Markdown во одговорот.
-**Историја на разговори:**</string>
-  <string name="screen_qna_with_history">Ова е разговор меѓу корисник и AI-помошник за екранот. Продолжи со разговорот според историјата наведена подолу, одговарајќи на последната КОРИСНИЧКА порака. Следи ги овие инструкции:
-**Инструкции:**
-* Започни го одговорот на прашањето со една реченица
-* Потоа може да елаборираш со повеќе детали ако ти се чини корисно
-* Давај мислења само ако намерата на корисникот е да добие мислење. Во спротивно, држи се до фактите
-* Ако корисникот праша за локацијата на нешто на екранот, опиши ја неговата позиција во однос на целиот екран (на пр. „во лентата со картички близу до врвот од десната страна“), а не во однос на другите видливи елементи на екранот. Размислувај внимателно за да не помешаш лево со десно
-* Ако корисникот побара да имаш интеракција со екранот (на пр. допри, лизгај, допри, пребарај), мора да одговориш „За жал, во моментов можам да одговорам само на прашања за екранот“
-* Ако корисникот праша за информации што не се видливи на сликата од екранот, појасни дека информациите не се прикажани на екранот, а потоа одговори на прашањето според твоето општо знаење
-* Не користи Markdown во одговорот.
-**Историја на разговори:**</string>
-  <string name="image_qna_question_prefix">КОРИСНИК: %1$s</string>
-  <string name="image_qna_answer_prefix">МОДЕЛ: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Продолжи со наизменични префрлања меѓу КОРИСНИКОТ и МОДЕЛОТ] …</string>
-  <string name="screen_overview_with_screenshot">Вашата задача е да му помогнете на некој што не може да го види телефонот да разбере што има на екранот на телефонот. Опишете ја сликава од екранот во неколку реченици.
-
-Инструкции
-Започнете го вашиот одговор со „На екранот се прикажува“
-Почетокот на одговорот треба да ги опише најважните, најзначајни содржини на екранот. Еве неколку примери за тоа што би можеле да бидат најважните, најзначајни содржини што треба да се опишат
-* Во апликација за разговор: испраќачот и текстот на најновата порака
-* Во апликација за друштвени мрежи: првата објава, вклучувајќи го и тоа кој ја објавил, текстот и описот на сликата
-* Во апликација за вести: насловот на статијата и описот на примарната слика
-* Во апликација за купување: опис на прикажаниот производ и цената
-* Во апликација за календар: следниот настан и бројот на други настани што се прикажуваат потоа
-* Во список со пораки: името и прегледот за првата порака, а потоа само имињата за следните неколку во списокот и колку пораки се непрочитани
-
-Потоа одговорот може да ја опише просторната локација и намената на лентите за навигација и истакнатите копчиња.
-Не споменувајте ги содржините на статусната лента најгоре (на пр. време, статус на мрежата, батерија).
-Не користете Markdown во вашиот одговор.</string>
-  <string name="title_gemini_opt_in_dialog">Сакате да добивате детални описи на сликите?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Сакате да добивате описи на сликите?</string>
-  <string name="title_gemini_result_dialog">Откриено: слика</string>
-  <string name="title_gemini_result_bottom_sheet">Опис на слика</string>
-  <string name="title_gemini_screen_overview_result_dialog">Опис на екранот</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Резиме</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Дејства</string>
-  <string name="positive_button_gemini_opt_in_dialog">Вклучи</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Се согласувам</string>
-  <string name="negative_button_gemini_opt_in_dialog">Не, фала</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Одете во „Поставки“</string>
-  <string name="positive_button_gemini_download_dialog">Преземи и вклучи</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Текст, „%1$s“.</string>
   <string name="detected_icon_label">Икона, „%1$s“.</string>
   <string name="detected_image_description">Слика, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Точност на описот: средна.</string>
   <string name="low_confidence_image_description">%1$s Точност на описот: ниска.</string>
   <string name="action_activate">Активирај</string>
-  <string name="action_jump_focus">Префрлај се од фокус на елемент</string>
-  <string name="screen_overview_top_images_header">Големи слики:</string>
-  <string name="screen_overview_heres_the_elements">Еве ги елементите што ги најдов во апликацијата:</string>
-  <string name="screen_overview_no_result">Не може да се резимира екранот</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Сликата не може да се опише</string>
   <string name="image_caption_with_hide_screen">Описите на сликите не се достапни кога екранот е скриен. Прикажете го екранот и обидете се повторно.</string>
   <string name="feedback_button_state_set">избрано</string>
   <string name="feedback_button_state_unset">не е избрано</string>
-  <string name="action_text_like_button">Означи како добар одговор</string>
-  <string name="action_text_dislike_button">Означи како лош одговор</string>
-  <string name="action_text_clear_like_button">Избриши го добриот одговор</string>
-  <string name="action_text_clear_dislike_button">Избриши го лошиот одговор</string>
+  
+  
+  
+  
   <string name="action_not_supported">Дејството не е поддржано.</string>
   <string name="hint_select_action">Изберете поддржано дејство.</string>
   <string name="no_action_available">Нема дејства.</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">Автоматските описи на иконите се избришани</string>
   <string name="delete_image_description_hint">Автоматските описи на сликите се избришани</string>
   <string name="delete_all_image_captioning_hint">Автоматските описи на сликите и иконите се избришани</string>
-  <string name="gemini_enable_dialog_title">Користете Gemini во TalkBack</string>
-  <string name="gemini_disable_dialog_message">Разбирање на екранот со Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Вклучете за да овозможите разбирање на екранот со Gemini</string>
-  <string name="ai_services_update_dialog_title">Ажурирајте ја апликацијата %1$s за опишување слики</string>
-  <string name="ai_services_update_dialog_message">За да ги слушате описите на сликите, преземете ја најновата верзија на %1$s од Google Play.\n\nОткако ќе заврши преземањето, вратете се во поставките за TalkBack и вклучете ги автоматските описи на слики повторно.</string>
-  <string name="ai_services_update_dialog_button_text">Одете во Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Нешто тргна наопаку. Обидете се пак.</string>
-  <string name="gemini_block_message">Не може да се обработи сликата</string>
-  <string name="gemini_network_error">Нема интернет-врска. Проверете ја вашата Wi-Fi или мобилна мрежа и обидете се повторно.</string>
-  <string name="gemini_screenshot_unavailable">Снимањето на екранот е недостапно</string>
-  <string name="gemini_error_parsing_result">Грешка при анализирањето на одговорот на Gemini</string>
-  <string name="detailed_image_description_icon_result">Икона: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Текст на слика: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Не може да се добие подетален опис на сликата.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Поврзете се на интернет за подетален опис на сликата.</string>
-  <string name="image_qna_button_text">Побарајте помош од Gemini</string>
-  <string name="image_qna_voice_input_listening">Слушам</string>
-  <string name="image_qna_voice_input_description">Прашајте за сликата</string>
-  <string name="image_qna_typing_button_text">Напишете прашање за Gemini</string>
-  <string name="image_qna_send_button_text">Прашајте</string>
-  <string name="image_qna_speak_question_description">Изговори прашање</string>
-  <string name="overviews_summary_intro">Резиме на екранот на апликацијава: %1$s</string>
-  <string name="overviews_node_not_found">За жал, не можам веќе да го најдам тој дел од екранот.</string>
-  <string name="overviews_images_in_app">Најдени се големи слики</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Дејства во апликацијата</string>
-  <string name="overviews_actions_in_app_description">Еве ги главните активности што може да ги преземете од екранот на апликацијава:</string>
-  <string name="overviews_parent_type">Дејства во апликацијата</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Текстот е заменет</string>
   <string name="switch_gesture_set">Смени сет со движења</string>
   <string name="switch_gesture_set_to">Префрли на сет со движења %1$d</string>
