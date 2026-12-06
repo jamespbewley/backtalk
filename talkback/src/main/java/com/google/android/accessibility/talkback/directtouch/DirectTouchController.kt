@@ -455,6 +455,13 @@ class DirectTouchController(
       if (!assignmentOn) {
         announcedPackage = null
         announce(false)
+      } else {
+        // A reader-needed surface (the shade, a dialog, a text field, another
+        // app's window) suspended passthrough while the assignment stayed on:
+        // silent, like the screen going off — but the suspension ends the
+        // announced engagement, so the restore announces "Direct Touch on"
+        // again, exactly as the screen-on path does (onScreenStateChanged).
+        announcedPackage = null
       }
     }
   }
