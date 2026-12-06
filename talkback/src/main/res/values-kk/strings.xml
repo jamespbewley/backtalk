@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Ерекшелеу индикаторын өзгерту</string>
   <string name="title_pref_category_manage_gestures">Қимылдар</string>
   <string name="title_pref_manage_labels">Арнаулы белгілер</string>
-  <string name="title_pref_manage_customize_menus">Мәзірлерді өзгерту</string>
+  
   <string name="title_pref_category_context_menu">Talkback мәзірін реттеу</string>
   <string name="title_pref_category_selector_menu">Оқуды басқару элементтерін реттеу</string>
   <string name="title_pref_category_navigation_menu">Навигация опцияларын өзгерту</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack функциясында қимылды анықтау параметрін іске қосу</string>
   <string name="toast_pref_talkback_gesture_detection">Параметрді іске қосу үшін TalkBack функциясын өшіріп қосыңыз.</string>
   <string name="title_pref_auto_image_captioning">Автоматты сипаттамалар</string>
-  <string name="title_pref_gemini_settings">Gemini тапсырмалары</string>
-  <string name="title_pref_gemini_enabled">Gemini дауыстық пәрмені</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">TalkBack мәзірінен \\"Суретті сипаттау\\" параметрін таңдаған кезде, AI суретінің толық сипаттамасын алыңыз.\n\nСуретке не белгішеге өткен кезде, автоматты сипаттамалар шығады. Автоматты сипаттамалар интернетсіз істей береді.</string>
   <string name="title_pref_icon_detection">Автоматты белгіше сипаттамалары</string>
   <string name="title_pref_image_description">Автоматты сурет сипаттамалары</string>
   <string name="title_pref_text_recognition">Суреттердегі мәтінге берілетін автоматты сипаттамалар</string>
-  <string name="dialog_title_turn_on_image_description">Сурет сипаттамаларын параметрлерден қосыңыз</string>
-  <string name="dialog_message_turn_on_image_description">Автоматты немесе толық сурет сипаттамаларын қосқаннан кейін қайталап көре аласыз.</string>
-  <string name="title_pref_detailed_image_description">Суреттердің толық сипаттамасы</string>
+  
+  
+  
   <string name="summary_pref_ai_description">TalkBack мәзірінде \"%1$s\" опциясын таңдасаңыз, ұзын сипаттама беріледі</string>
-  <string name="dialog_message_on_device_ai_description">Қолдау көрсетілетін қолданбаларда суретке өткен кезде, оның қысқаша сипаттамасын естисіз.\n\nСуреттер құрылғыңызда өңделеді және ешқашан Google-ға жіберілмейді. \n\nЖасампаз жасанды интеллект – эксперименттік технология, сондықтан ол қателер жібереді. Жалғастыру арқылы <a href="https://policies.google.com/terms/generative-ai">Google-дың Қызмет көрсету шарттарына</a> келісесіз.</string>
-  <string name="enable_gemini">Қосу</string>
-  <string name="powered_by_gemini">Жасампаз AI арқылы жұмыс істейді</string>
-  <string name="detailed_image_description_ongoing_hint">Сипаттамасы алынып жатыр</string>
-  <string name="detailed_image_description_result_prefix">Анықталды: сурет. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Автоматты сурет сипаттамаларын үшін жүктеп алу қажет</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Суреттер құрылғыңызда өңделеді және ешқашан Google-ға жіберілмейді.\n\nЖасампаз AI – эксперименттік технология, сондықтан қателер жіберуі мүмкін. Жалғастыру арқылы %1$s құжатына келісесіз.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-дың Қызмет көрсету шарттары</string>
-  <string name="message_aifeature_downloading">Жасанды интеллект моделі жүктеп алынып жатыр. Бұл біраз уақыт алуы мүмкін. Дайын болғанда хабарлаймыз.</string>
-  <string name="message_aifeature_downloading_with_progress">Әлі жүктеп алынып жатыр. %1$d/%2$d МБ жүктеп алынды.</string>
-  <string name="message_aifeature_download_complete">Жасанды интеллект моделі жүктеп алынды. TalkBack енді сурет сипаттамаларын жасай алады.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Белгішелерге, суреттерге және суреттердегі мәтінге арналған.</string>
   <string name="summary_pref_auto_image_captioning_text_only">Суреттегі мәтін үшін</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Суреттер мен суреттегі мәтін үшін</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Тек белгісі жоқ белгішелер үшін қосулы.</string>
   <string name="summary_pref_auto_icon_detection_disabled">Өшірулі</string>
   <string name="title_pref_enable_auto_image_caption">Барлық сурет</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Барлық сурет\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Батарея шығынын біраз арттырады.</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Жазуы жоқ суреттер ғана</string>
   <string name="title_pref_disable_auto_image_caption">Суреттерді сипаттамау</string>
   <string name="title_pref_enable_auto_icon_detection">Барлық белгіше</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Жазуы жоқ белгішелер ғана</string>
   <string name="title_pref_disable_auto_icon_detection">Белгішелерді сипаттамау</string>
-  <string name="dialog_message_on_device_ai_model_download">Қолдау көрсетілетін қолданбаларда суретке өткен кезде, оның қысқаша сипаттамасын естисіз.\n\nСуреттер құрылғыңызда өңделеді және ешқашан Google-ға жіберілмейді.\n\nЖасампаз жасанды интеллект – эксперименттік технология, сондықтан ол қателер жібереді. Жалғастыру арқылы %1$s талаптарына келісесіз.</string>
-  <string name="title_pref_enable_gemini_support">Қосулы</string>
-  <string name="title_pref_disable_gemini_support">Өшірулі</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini қосулы</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini өшірулі</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Экран күңгірттелді.</string>
   <string name="screen_brightness_restored">Экран жарықтығы арттырылды.</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack арнайы мүмкіндіктері экранды күңгірттеді.</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">Арнайы мүмкіндіктер дыбысын көбейту немесе азайту</string>
   <string name="summary_support_change_touch_explore_latency">Теруді ерекшелеу кідірісін арттыру немесе азайту</string>
   <string name="summary_support_change_touch_focus_latency">Ерекшелеу кідірісін арттыру немесе азайту</string>
-  <string name="summary_screen_overview">Экранды қысқаша сипаттауға арналған басқару түймелері</string>
+  
   <string name="summary_screen_overview_no_actions">Экрандағы контенттің қысқаша сипаттамасын тыңдау</string>
   <string name="summary_image_caption">Таңдалған суреттегі мәтін мен белгішелерді дауыстап айту</string>
   <string name="summary_summarize_view">Сипаттаманы дауыстап оқу</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">Брайль дисплейін TalkBack функциясымен пайдалану туралы толық ақпарат алыңыз.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-тың бұл жаңа нұсқасында экранды сипаттауға арналған көбірек тіл және TalkBack-ты пайдалануды жеңілдететін, сапаға қатысты басқа да жаңа мүмкіндіктер енгізілді.\n\nБұл өзгерістер туралы ақпарат келесі бірнеше экранда берілген.\n\nБұл ақпаратты кейінірек TalkBack-тағы \"TalkBack параметрлері &gt; Жаңа функциялар\" бөліміне өтіп, көруге болады.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-тың бұл жаңа нұсқасында экранды сипаттауға арналған көбірек тіл және TalkBack-ты пайдалануды жеңілдететін, сапаға қатысты басқа да жаңа мүмкіндіктер енгізілді.\n\nБұл өзгерістер туралы ақпарат келесі бірнеше экранда берілген.\n\nБұл ақпаратты кейінірек TalkBack-тағы \"TalkBack параметрлері &gt; Жаңа функциялар\" бөліміне өтіп, көруге болады.</string>
-  <string name="describe_screen_and_qna_title">Экранды сипаттау және Gemini-дан сұрау функцияларына қосылған жаңа тілдер</string>
-  <string name="describe_screen_and_qna_content">Экранды сипаттау және Gemini-дан сұрау енді басқа да тілдерде қолжетімді. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Толық ақпаратты Анықтамалық орталықтан қараңыз&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Дауыспен теруге арналған жылдам пәрмен</string>
   <string name="shortcut_for_dictation_content">Gboard пайдаланған кезде, дауыспен теруді бастау немесе тоқтату үшін екі саусақпен екі рет түртуге болады.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">Телефонда ашылды.</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Байланысты тексеру</string>
   <string name="watch_remote_intent_error_confirmation_text">Телефон қосулы екенін тексеріңіз.</string>
-  <string name="image_qna_voice_input_empty">Ешқандай сөз танылмады.</string>
-  <string name="image_qna_answer_unavailable">Жауап қолжетімді емес.</string>
+  
+  
   <string name="title_pref_thick_border">Жуан жақтаулар</string>
   <string name="title_pref_category_border_color">Түсі</string>
   <string name="title_pref_default_color">Әдепкі</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">Ерекшелеу кідірісін азайту</string>
   <string name="detected_result">Анықталды: %1$s</string>
   <string name="title_image_caption">Суретті сипаттау</string>
-  <string name="image_caption_with_gemini_prefix">Осы суретті сипатта. Жауапта ешқандай белгі пайдаланба.</string>
-  <string name="image_qna_with_history">Бұл — пайдаланушы мен AI көмекшісінің арасында сурет туралы болған әңгіме. Төменде берілген тарихқа сүйене отырып, сұхбатты жалғастырыңыз және ПАЙДАЛАНУШЫНЫҢ соңғы хабарына жауап беріңіз. Осы нұсқауларды орындаңыз:
-**Нұсқаулар:**
-* Сұраққа бір сөйлеммен жауап беруден бастаңыз.
-* Содан кейін пайдалы мәлімет қосуға болады.
-* Пайдаланушы пікіріңізді сұраса ғана айтыңыз. Басқа жағдайда тек фактілерге сүйеніңіз.
-* Пайдаланушы экрандағы бірдеңенің орнын сұраса, оның орнын экраннан көрінетін басқа элементтерге қатысты емес, тұтас экранға қатысты сипаттаңыз (мысалы, \"жоғарғы оң жаққа жақын қойындылар жолағында\"). Сол және оң жақты шатастырып алмаңыз.
-* Пайдаланушы экранға қатысты әрекет етуіңізді (мысалы, түрту, айналдыру, іздеу) сұраса, \"Кешіріңіз, әзірше тек экран туралы сұрақтарға жауап бере аламын\" деп жауап беруіңіз керек.
-* Пайдаланушы скриншоттан көрінбейтін ақпарат туралы сұраса, ақпараттың экранда көрсетілмегенін түсіндіріңіз, содан кейін сұраққа жалпы біліміңізге сүйене отырып жауап беріңіз.
-* Жауапта форматтау қолдануға болмайды.
-**Әңгімелер тарихы:**</string>
-  <string name="screen_qna_with_history">Бұл — пайдаланушы мен AI көмекшісінің арасында экран туралы болған әңгіме. Төменде берілген тарихқа сүйене отырып, сұхбатты жалғастырыңыз және ПАЙДАЛАНУШЫНЫҢ соңғы хабарына жауап беріңіз. Осы нұсқауларды орындаңыз:
-**Нұсқаулар:**
-* Сұраққа бір сөйлеммен жауап беруден бастаңыз.
-* Содан кейін пайдалы мәлімет қосуға болады.
-* Пайдаланушы пікіріңізді сұраса ғана айтыңыз. Басқа жағдайда тек фактілерге сүйеніңіз.
-* Пайдаланушы экрандағы бірдеңенің орнын сұраса, оның орнын экраннан көрінетін басқа элементтерге қатысты емес, тұтас экранға қатысты сипаттаңыз (мысалы, \"жоғарғы оң жаққа жақын қойындылар жолағында\"). Сол және оң жақты шатастырып алмаңыз.
-* Пайдаланушы экранға қатысты әрекет етуіңізді (мысалы, түрту, айналдыру, іздеу) сұраса, \"Кешіріңіз, әзірше тек экран туралы сұрақтарға жауап бере аламын\" деп жауап беруіңіз керек.
-* Пайдаланушы скриншоттан көрінбейтін ақпарат туралы сұраса, ақпараттың экранда көрсетілмегенін түсіндіріңіз, содан кейін сұраққа жалпы біліміңізге сүйене отырып жауап беріңіз.
-* Жауапта форматтау қолдануға болмайды.
-**Әңгімелер тарихы:**</string>
-  <string name="image_qna_question_prefix">ПАЙДАЛАНУШЫ: %1$s</string>
-  <string name="image_qna_answer_prefix">МОДЕЛЬ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [ПАЙДАЛАНУШЫ мен МОДЕЛЬ іс-әрекеттерін әрі қарай кезек-кезек қолдана беріңіз] ...</string>
-  <string name="screen_overview_with_screenshot">Сіздің тапсырмаңыз – телефон экранындағы нәрсені көрмейтін адамдарға көмектесу. Бұл скриншотты бір-екі сөйлеммен сипаттаңыз.
-
-Нұсқаулар
-Жауабыңызды \"Экранда… көрсетілген\" деп бастаңыз.
-Жауаптың басында экрандағы ең маңызды, бірінші көзге түсетін контент сипатталуы керек. Ең маңызды, көзге түсетін контент мысалдары:
-* чат қолданбасында: ең соңғы хабардың жіберушісі және мәтіні;
-* әлеуметтік желі қолданбасында: бірінші пост, соның ішінде оны кім жариялағаны, мәтіні, сурет сипаттамасы;
-* жаңалықтар қолданбасында: мақала атауы және негізгі суреттің сипаттамасы;
-* сатып алу қолданбасында: көрсетілген өнімнің сипаттамасы және бағасы;
-* күнтізбе қолданбасында: келесі іс-шара және одан кейін көрсетілген іс-шаралар саны;
-* хабарлар тізімінде: бірінші хабардың атауы мен алғы көрінісі және тізімдегі келесі бірнеше хабардың тек атаулары және оқылмаған хабарлар саны.
-
-Содан кейін жауапта навигация жолақтары мен байқалатын түймелердің орналасқан жері мен мақсатының сипаттамасы болады.
-Жоғарғы жақтағы күй жолағында не бар екенін (мысалы, уақыт, желі күйі, батарея) айтып кету қажет емес.
-Жауапта форматтау қолдануға болмайды.</string>
-  <string name="title_gemini_opt_in_dialog">Толық сурет сипаттамаларын алу керек пе?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Сурет сипаттамаларын алу керек пе?</string>
-  <string name="title_gemini_result_dialog">Анықталды: сурет</string>
-  <string name="title_gemini_result_bottom_sheet">Сурет сипаттамасы</string>
-  <string name="title_gemini_screen_overview_result_dialog">Экран сипаттамасы</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Сипаттама</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Әрекеттер</string>
-  <string name="positive_button_gemini_opt_in_dialog">Қосу</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Келісемін</string>
-  <string name="negative_button_gemini_opt_in_dialog">Жоқ, рақмет</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Параметрлерге өту</string>
-  <string name="positive_button_gemini_download_dialog">Жүктеп алу және қосу</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Мәтін: \"%1$s\".</string>
   <string name="detected_icon_label">Мәтін: \"%1$s\".</string>
   <string name="detected_image_description">Сурет: \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Сипаттама дәлдігі: орташа.</string>
   <string name="low_confidence_image_description">%1$s Сипаттама дәлдігі: төмен.</string>
   <string name="action_activate">Іске қосу</string>
-  <string name="action_jump_focus">Элементке зейін қою</string>
-  <string name="screen_overview_top_images_header">Негізгі суреттер:</string>
-  <string name="screen_overview_heres_the_elements">Қолданбадан мына элементтерді таптым:</string>
-  <string name="screen_overview_no_result">Экранды сипаттау мүмкін емес.</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Суретті сипаттау мүмкін емес.</string>
   <string name="image_caption_with_hide_screen">Экран жасырылған кезде, сурет сипаттамалары көрсетілмейді. Экранды көрсетіп, әрекетті қайталаңыз.</string>
   <string name="feedback_button_state_set">таңдалды</string>
   <string name="feedback_button_state_unset">таңдалмады</string>
-  <string name="action_text_like_button">Дұрыс жауап деп белгілеу</string>
-  <string name="action_text_dislike_button">Қате жауап деп белгілеу</string>
-  <string name="action_text_clear_like_button">Дұрыс жауапты тазалау</string>
-  <string name="action_text_clear_dislike_button">Қате жауапты тазалау</string>
+  
+  
+  
+  
   <string name="action_not_supported">Әрекет қарастырылмаған.</string>
   <string name="hint_select_action">Қарастырылған әрекетті таңдаңыз.</string>
   <string name="no_action_available">Ешбір әрекет жоқ.</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">Белгішенің автоматты сипаттамалары жойылды.</string>
   <string name="delete_image_description_hint">Суреттің автоматты сипаттамалары жойылды.</string>
   <string name="delete_all_image_captioning_hint">Сурет пен белгішенің автоматты сипаттамалары жойылды.</string>
-  <string name="gemini_enable_dialog_title">Gemini функциясын TalkBack-те пайдалану</string>
-  <string name="gemini_disable_dialog_message">Gemini көмегімен экран бетіндегіні түсіну</string>
-  <string name="disable_gemini_dialog_subtext">Gemini көмегімен экран бетіндегіні түсіну функциясын іске қосу үшін қосу</string>
-  <string name="ai_services_update_dialog_title">Суреттерді сипаттау үшін %1$s қолданбасын жаңартыңыз</string>
-  <string name="ai_services_update_dialog_message">Сурет сипаттамаларын тыңдау үшін Google Play-ден %1$s қолданбасының соңғы нұсқасын жүктеп алыңыз.\n\nЖүктеп алған соң, TalkBack параметрлеріне оралып, автоматты сурет сипаттамаларын қайта қосыңыз.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play-ге өту</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Бірдеңе дұрыс болмады. Қайталап көріңіз.</string>
-  <string name="gemini_block_message">Бұл суретті өңдеу мүмкін емес</string>
-  <string name="gemini_network_error">Интернет байланысы жоқ. Wi-Fi желісін немесе мобильдік желіні тексеріңіз де, қайталап көріңіз.</string>
-  <string name="gemini_screenshot_unavailable">Экранды түсіру қолжетімді емес.</string>
-  <string name="gemini_error_parsing_result">Gemini жауабын талдау қатесі.</string>
-  <string name="detailed_image_description_icon_result">Белгіше: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Суреттегі мәтін: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Суреттің егжей-тегжейлі сипаттамасын алу мүмкін емес.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Суреттің егжей-тегжейлі сипаттамасын алу үшін интернетке қосылыңыз.</string>
-  <string name="image_qna_button_text">Gemini-дан сұрау</string>
-  <string name="image_qna_voice_input_listening">Айта беріңіз</string>
-  <string name="image_qna_voice_input_description">Сурет туралы сұраңыз.</string>
-  <string name="image_qna_typing_button_text">Gemini-ға қойылатын сұрақты теру</string>
-  <string name="image_qna_send_button_text">Сұрау</string>
-  <string name="image_qna_speak_question_description">Сұрақ қою</string>
-  <string name="overviews_summary_intro">Осы қолданба экранының қысқаша сипаттамасы: %1$s</string>
-  <string name="overviews_node_not_found">Кешіріңіз, экранның сіз сұраған бөлігін таба алмай қалдым.</string>
-  <string name="overviews_images_in_app">Табылған негізгі суреттер</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Қолданбадағы әрекеттер</string>
-  <string name="overviews_actions_in_app_description">Осы қолданбаның экранында орындауға болатын негізгі әрекеттер:</string>
-  <string name="overviews_parent_type">Қолданбадағы әрекеттер</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Мәтін ауыстырылды.</string>
   <string name="switch_gesture_set">Қимылдар жинағын ауыстыру</string>
   <string name="switch_gesture_set_to">%1$d қимылдар жинағына ауысу</string>
