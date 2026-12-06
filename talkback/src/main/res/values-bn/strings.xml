@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">ফোকাস ইন্ডিকেটর পরিবর্তন করুন</string>
   <string name="title_pref_category_manage_gestures">জেসচার</string>
   <string name="title_pref_manage_labels">কাস্টম লেবেল</string>
-  <string name="title_pref_manage_customize_menus">মেনু এডিট করুন</string>
+  
   <string name="title_pref_category_context_menu">\'টকব্যাক\' মেনু কাস্টমাইজ করুন</string>
   <string name="title_pref_category_selector_menu">রিডিং কন্ট্রোল কাস্টমাইজ করুন</string>
   <string name="title_pref_category_navigation_menu">নেভিগেশন বিকল্প এডিট করুন</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">টকব্যাকে জেসচার ম্যানেজ করুন</string>
   <string name="toast_pref_talkback_gesture_detection">সেটিং অ্যাক্টিভেট করতে টকব্যাক বন্ধ করে আবার চালু করুন।</string>
   <string name="title_pref_auto_image_captioning">অটোমেটিক বিবরণ</string>
-  <string name="title_pref_gemini_settings">Gemini সেটিংস</string>
-  <string name="title_pref_gemini_enabled">Gemini ভয়েস কমান্ড</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">টকব্যাক মেনু থেকে \\"ছবির বিবরণ দিন\\" বেছে নিয়ে AI ছবির বিস্তারিত বিবরণ পান।\n\nএছাড়াও, কোনও ছবি বা আইকনের উপর ফোকাস করলে আপনি অটোমেটিক বিবরণ পেতে পারেন। ইন্টারনেট কানেকশন না থাকলেও অটোমেটিক বিবরণ কাজ করে।</string>
   <string name="title_pref_icon_detection">আইকনের অটোমেটিক বিবরণ</string>
   <string name="title_pref_image_description">ছবির অটোমেটিক বিবরণ</string>
   <string name="title_pref_text_recognition">ছবিতে দেখানো টেক্সটের অটোমেটিক বিবরণ</string>
-  <string name="dialog_title_turn_on_image_description">সেটিংস থেকে ছবির বিবরণ চালু করুন</string>
-  <string name="dialog_message_turn_on_image_description">আপনি ছবির অটোমেটিক বা বিস্তারিত বিবরণ চালু করার পরে আবার চেষ্টা করতে পারেন।</string>
-  <string name="title_pref_detailed_image_description">ছবির বিস্তারিত বিবরণ</string>
+  
+  
+  
   <string name="summary_pref_ai_description">টকব্যাক মেনু থেকে \"%1$s\" বেছে নিয়ে আরও দীর্ঘ বিবরণ শুনুন</string>
-  <string name="dialog_message_on_device_ai_description">যে অ্যাপের ক্ষেত্রে ফিচার কাজ করে সেই অ্যাপের কোনও ছবিতে ফোকাস করলে আপনি সংক্ষিপ্ত বিবরণ শুনতে পাবেন।\n\nআপনার ডিভাইসেই ছবি প্রসেস করা হয় এবং সেটি কখনই Google-এ পাঠানো হয় না। \n\nজেনারেটিভ AI পরীক্ষামূলক লেভেলে রয়েছে, তাই এটি ভুল করতে পারে। চালিয়ে যাওয়ার অর্থ, আপনি <a href="https://policies.google.com/terms/generative-ai">Google-এর পরিষেবার শর্তাবলীতে</a> সম্মত হচ্ছেন।</string>
-  <string name="enable_gemini">চালু করুন</string>
-  <string name="powered_by_gemini">জেনারেটিভ AI দ্বারা পরিচালিত</string>
-  <string name="detailed_image_description_ongoing_hint">ছবির বিবরণ খোঁজা হচ্ছে</string>
-  <string name="detailed_image_description_result_prefix">শনাক্ত করা হয়েছে: ছবি। %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">ছবির অটোমেটিক বিবরণ পাওয়ার জন্য ডাউনলোড করতে হবে</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">আপনার ডিভাইসেই ছবি প্রসেস করা হয় এবং সেগুলি কখনই Google-এর কাছে পাঠানো হয় না।\n\nজেনারেটিভ AI এখনও পরীক্ষামূলক লেভেলে আছে, তাই এটি ভুল তথ্য দেখাতে পারে। চালিয়ে যাওয়ার অর্থ হল, আপনি %1$s মেনে চলার ব্যাপারে সম্মতি জানাচ্ছেন।</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-এর পরিষেবার শর্তাবলী</string>
-  <string name="message_aifeature_downloading">AI মডেল ডাউনলোড করা হচ্ছে। এতে কিছুক্ষণ সময় লাগতে পারে। এটি কাজ করার জন্য তৈরি হয়ে গেলে আপনাকে জানানো হবে।</string>
-  <string name="message_aifeature_downloading_with_progress">এখনও ডাউনলোড করা হচ্ছে। %2$d এমবির মধ্যে %1$d এমবি ডাউনলোড করা হয়েছে।</string>
-  <string name="message_aifeature_download_complete">AI মডেল ডাউনলোড করা হয়েছে। \'টকব্যাক\' ফিচার এখন ছবির বিবরণ জেনারেট করতে পারে।</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">ছবির ভিতরে থাকা আইকন, ছবি ও টেক্সটের জন্য</string>
   <string name="summary_pref_auto_image_captioning_text_only">ছবিতে থাকা টেক্সটের জন্য</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ছবি ও ছবিতে থাকা টেক্সটের জন্য</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">শুধুমাত্র লেবেল না করা আইকনের জন্য চালু আছে</string>
   <string name="summary_pref_auto_icon_detection_disabled">বন্ধ আছে</string>
   <string name="title_pref_enable_auto_image_caption">সব ছবি</string>
-  <string name="title_pref_enable_auto_image_caption_arg">সব ছবি\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">ব্যাটারির ব্যবহার উল্লেখযোগ্যভাবে বাড়িয়ে দেয়</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">শুধুমাত্র লেবেল না করা ছবি</string>
   <string name="title_pref_disable_auto_image_caption">ছবির বিবরণ দিতে হবে না</string>
   <string name="title_pref_enable_auto_icon_detection">সব আইকন</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">শুধুমাত্র লেবেল না করা আইকন</string>
   <string name="title_pref_disable_auto_icon_detection">আইকনের বিবরণ দেবেন না</string>
-  <string name="dialog_message_on_device_ai_model_download">যে অ্যাপের ক্ষেত্রে ফিচার কাজ করে সেই অ্যাপের কোনও ছবিতে ফোকাস করলে আপনি সংক্ষিপ্ত বিবরণ শুনতে পাবেন।\n\nআপনার ডিভাইসেই ছবি প্রসেস করা হয় এবং সেটি কখনই Google-এ পাঠানো হয় না।\n\nজেনারেটিভ AI পরীক্ষামূলক লেভেলে রয়েছে, তাই এটি ভুল করতে পারে। চালিয়ে যাওয়ার অর্থ হল, আপনি %1$s মেনে চলার ব্যাপারে সম্মতি জানাচ্ছেন।</string>
-  <string name="title_pref_enable_gemini_support">চালু করুন</string>
-  <string name="title_pref_disable_gemini_support">বন্ধ করুন</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini চালু করা আছে</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini বন্ধ করা আছে</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">স্ক্রিন লুকানো হয়েছে</string>
   <string name="screen_brightness_restored">স্ক্রিন দেখানো হচ্ছে</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack অ্যাক্সেসযোগ্যতা পরিষেবা চালু আছে বলে স্ক্রিন লুকানো হয়েছে</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">অ্যাক্সেসিবিলিটি ভলিউম বাড়ায় অথবা কমায়</string>
   <string name="summary_support_change_touch_explore_latency">টাইপিং ফোকাস ডিলে বাড়ান বা কমান</string>
   <string name="summary_support_change_touch_focus_latency">\'ফোকাস ডিলে\' কমান বা বাড়ান</string>
-  <string name="summary_screen_overview">অ্যাকশন বোতাম ব্যবহার করে স্ক্রিনের সামারি করুন</string>
+  
   <string name="summary_screen_overview_no_actions">স্ক্রিনে থাকা কন্টেন্টের সারসংক্ষেপ শুনুন</string>
   <string name="summary_image_caption">বাছাই করা ইমেজে থাকা টেক্সট ও আইকনগুলি পড়ে শোনাও</string>
   <string name="summary_summarize_view">ভিউয়ের সামারি বলুন</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">টকব্যাকের মাধ্যমে আপনার ব্রেইল ডিসপ্লে কীভাবে ব্যবহার করতে হয় তা জানুন।</string>
   <string name="update_welcome_talkback_16.1">এই টকব্যাক আপডেটের ফলে আরও অনেক ভাষায় \'স্ক্রিনের বিবরণ দিন\' ফিচার এবং অন্যান্য কোয়ালিটি সংক্রান্ত উন্নতি নিয়ে এসেছে, যা টকব্যাক ব্যবহার করা আরও সহজ করে তোলে।\n\nপরবর্তী কয়েকটি স্ক্রিনে আপনি এইসব পরিবর্তন সম্পর্কে আরও জানতে পারবেন।\n\nআপনি পরে টকব্যাক সেটিংস &gt; টকব্যাক-এ \'নতুন ফিচার\' বিকল্পে গিয়ে এই তথ্য পর্যালোচনা করতে পারবেন।</string>
   <string name="update_welcome_talkback_16.1_tts">এই টকব্যাক আপডেটের ফলে আরও অনেক ভাষায় \'স্ক্রিনের বিবরণ দিন\' ফিচার এবং অন্যান্য কোয়ালিটি সংক্রান্ত উন্নতি নিয়ে এসেছে, যা টকব্যাক ব্যবহার করা আরও সহজ করে তোলে।\n\nপরবর্তী কয়েকটি স্ক্রিনে আপনি এইসব পরিবর্তন সম্পর্কে আরও জানতে পারবেন।\n\nআপনি পরে টকব্যাক সেটিংস তারপরে টকব্যাক-এ \'নতুন ফিচার\' বিকল্পে গিয়ে এই তথ্য পর্যালোচনা করতে পারবেন।</string>
-  <string name="describe_screen_and_qna_title">\'স্ক্রিনের বিবরণ দিন\' ও \'Gemini-কে জিজ্ঞাসা করুন\' ফিচার এখন নতুন ভাষায় উপলভ্য</string>
-  <string name="describe_screen_and_qna_content">\'স্ক্রিনের বিবরণ দিন\' ও \'Gemini-কে জিজ্ঞাসা করুন\' ফিচার এখন আরও বেশি ভাষায় উপলভ্য। &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;সহায়তা কেন্দ্র থেকে আরও জানুন&lt;/a&gt;।</string>
+  
+  
   <string name="shortcut_for_dictation_title">ভয়েস টাইপিংয়ের শর্টকাট</string>
   <string name="shortcut_for_dictation_content">Gboard ব্যবহার করার সময়, আপনি এখন ভয়েস টাইপিং শুরু বা বন্ধ করতে দুটি আঙুল দিয়ে ডবল ট্যাপ করতে পারবেন।
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">আপনার ফোনে খোলা হয়েছে</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">কানেকশন চেক করুন</string>
   <string name="watch_remote_intent_error_confirmation_text">ফোন কানেক্ট করা আছে কিনা তা চেক করুন।</string>
-  <string name="image_qna_voice_input_empty">কোনও স্পিচ শনাক্ত করা যায়নি।</string>
-  <string name="image_qna_answer_unavailable">কোনও উত্তর উপলভ্য নেই।</string>
+  
+  
   <string name="title_pref_thick_border">পুরু বর্ডার</string>
   <string name="title_pref_category_border_color">রঙ</string>
   <string name="title_pref_default_color">ডিফল্ট</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">\'ফোকাস ডিলে\' কমান</string>
   <string name="detected_result">শনাক্ত করা হয়েছে: %1$s</string>
   <string name="title_image_caption">ছবির বিবরণ দিন</string>
-  <string name="image_caption_with_gemini_prefix">এই ছবিটির বিবরণ দিন। উত্তরে কোনও মার্কআপ ব্যবহার করবেন না।</string>
-  <string name="image_qna_with_history">এটি হল ছবি সম্পর্কে ব্যবহারকারী ও AI অ্যাসিস্ট্যান্টের মধ্যে কথোপকথন। নিচে দেওয়া ইতিহাসের ভিত্তিতে কথোপকথন চালিয়ে যাও এবং ব্যবহারকারীর শেষ মেসেজের উত্তর দাও। এই নির্দেশাবলী মেনে চলো:
-**নির্দেশাবলী:**
-* একটি বাক্যে প্রশ্নের উত্তর দিয়ে শুরু করো
-* এরপরে, সহায়ক হতে পারে বলে মনে করলে আরও বিবরণ দিতে পারো
-* ব্যবহারকারী মতামত জানতে চাইলে তবেই মতামত দাও। অন্যথায় ফ্যাকচুয়াল উত্তর দাও
-* ব্যবহারকারী স্ক্রিনে থাকা কোনও কিছুর লোকেশন সম্পর্কে জিজ্ঞাসা করলে স্ক্রিনে দেখানো অন্যান্য এলিমেন্টের পরিবর্তে সম্পূর্ণ স্ক্রিনের (যেমন, \"ডান দিকের উপরের দিকে ট্যাব বারে\") নিরিখে সেই জায়গার ব্যাপারে বলো। ডান ও বাঁদিকের মধ্যে গুলিয়ে না ফেলে সাবধানে উত্তর দাও
-* ব্যবহারকারী স্ক্রিনে ইন্টার‍্যাক্ট করতে বললে (যেমন, ট্যাপ করো, স্ক্রল করো, ট্যাপ করো, সার্চ করো), উত্তর দেবে, \"দুঃখিত, এই মুহূর্তে আমি শুধুমাত্র স্ক্রিনে থাকা বিষয় সম্পর্কিত প্রশ্নের উত্তর দিতে পারি\"
-* ব্যবহারকারী যদি এমন তথ্য সম্পর্কে জিজ্ঞাসা করেন যা স্ক্রিনশটে দেখা যাচ্ছে না, তাহলে স্পষ্ট করে বলো যে তথ্যটি স্ক্রিনে দেখা যাচ্ছে না এবং তারপর সাধারণ জ্ঞানের উপর ভিত্তি করে প্রশ্নের উত্তর দাও
-* উত্তরে কোনও মার্কডাউন ব্যবহার করবে না।
-**কথোপকথনের ইতিহাস:**</string>
-  <string name="screen_qna_with_history">এটি হল স্ক্রিনে দেওয়া বিষয় সম্পর্কে ব্যবহারকারী ও AI অ্যাসিস্ট্যান্টের মধ্যে কথোপকথন। নিচে দেওয়া ইতিহাসের ভিত্তিতে কথোপকথন চালিয়ে যাও এবং ব্যবহারকারীর শেষ মেসেজের উত্তর দাও। এই নির্দেশাবলী মেনে চলো:
-**নির্দেশাবলী:**
-* একটি বাক্যে প্রশ্নের উত্তর দিয়ে শুরু করো
-* এরপরে, সহায়ক হতে পারে বলে মনে করলে আরও বিবরণ দিতে পারো
-* ব্যবহারকারী মতামত জানতে চাইলে তবেই মতামত দাও। অন্যথায় ফ্যাকচুয়াল উত্তর দাও
-* ব্যবহারকারী স্ক্রিনে থাকা কোনও কিছুর লোকেশন সম্পর্কে জিজ্ঞাসা করলে স্ক্রিনে দেখানো অন্যান্য এলিমেন্টের পরিবর্তে সম্পূর্ণ স্ক্রিনের (যেমন, \"ডান দিকের উপরের দিকে ট্যাব বারে\") নিরিখে সেই জায়গার ব্যাপারে বলো। ডান ও বাঁদিকের মধ্যে গুলিয়ে না ফেলে সাবধানে উত্তর দাও
-* ব্যবহারকারী স্ক্রিনে ইন্টার‍্যাক্ট করতে বললে (যেমন, ট্যাপ করো, স্ক্রল করো, ট্যাপ করো, সার্চ করো), উত্তর দেবে, \"দুঃখিত, এই মুহূর্তে আমি শুধুমাত্র স্ক্রিনে থাকা বিষয় সম্পর্কিত প্রশ্নের উত্তর দিতে পারি\"
-* ব্যবহারকারী যদি এমন তথ্য সম্পর্কে জিজ্ঞাসা করেন যা স্ক্রিনশটে দেখা যাচ্ছে না, তাহলে স্পষ্ট করে বলো যে তথ্যটি স্ক্রিনে দেখা যাচ্ছে না এবং তারপর সাধারণ জ্ঞানের উপর ভিত্তি করে প্রশ্নের উত্তর দাও
-* উত্তরে কোনও মার্কডাউন ব্যবহার করবে না।
-**কথোপকথনের ইতিহাস:**</string>
-  <string name="image_qna_question_prefix">ব্যবহারকারী: %1$s</string>
-  <string name="image_qna_answer_prefix">মডেল: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [ব্যবহারকারী এবং মডেলের মধ্যে পর্যায়ক্রমে উত্তর দেওয়ার প্রক্রিয়া চালিয়ে যান] ...</string>
-  <string name="screen_overview_with_screenshot">তোমার কাজ হল এমন কাউকে সাহায্য করা যিনি তার ফোনের স্ক্রিনে কী আছে তা বোঝার জন্য ফোন দেখতে পাচ্ছেন না। এই স্ক্রিনশটটি কয়েকটি বাক্যে বর্ণনা করো।
-
-নির্দেশাবলী
-আপনার উত্তর \"স্ক্রিনে দেখা যাচ্ছে\" দিয়ে শুরু করো
-উত্তরের শুরুতে স্ক্রিনে থাকা সবচেয়ে গুরুত্বপূর্ণ, উল্লেখযোগ্য কন্টেন্টের বর্ণনা থাকতে হবে। সবচেয়ে গুরুত্বপূর্ণ, বর্ণনা করা যেতে পারে এমন কন্টেন্টের কিছু উদাহরণ এখানে দেওয়া হল
-* চ্যাট অ্যাপে: সাম্প্রতিক মেসেজের প্রেরক এবং টেক্সট
-* সোশ্যাল মিডিয়া অ্যাপে: প্রথম পোস্ট, যার মধ্যে রয়েছে কে পোস্ট করেছেন, টেক্সট এবং ছবির বিবরণ
-* নিউজ অ্যাপে: নিবন্ধের শীর্ষক এবং প্রাথমিক ছবির বিবরণ
-* শপিং অ্যাপে: দেখানো প্রোডাক্টের বিবরণ এবং দাম
-* ক্যালেন্ডার অ্যাপে: পরবর্তী ইভেন্ট এবং এর পরে দেখানো অন্যান্য ইভেন্টের সংখ্যা
-* মেসেজের তালিকায়: প্রথম মেসেজের ক্ষেত্রে নাম ও প্রিভিউ এবং তারপরে তালিকার পরবর্তী কয়েকটি মেসেজের ক্ষেত্রে শুধু নাম এবং কতগুলি মেসেজ পড়া হয়নি তার সংখ্যা
-
-এর পরে, উত্তরটি নেভিগেশন বার ও গুরুত্বপূর্ণ বোতামগুলির বিশেষ লোকেশন ও উদ্দেশ্য বর্ণনা করতে পারে।
-উপরে স্ট্যাটাস বারের কন্টেন্ট উল্লেখ করবেন না (যেমন, সময়, নেটওয়ার্ক স্ট্যাটাস, ব্যাটারি)।
-আপনার উত্তরে কোনও মার্কডাউন ব্যবহার করবেন না।</string>
-  <string name="title_gemini_opt_in_dialog">ছবির বিস্তারিত বিবরণ পেতে চান?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">ছবির বিবরণ পেতে চান?</string>
-  <string name="title_gemini_result_dialog">শনাক্ত করা হয়েছে: ছবি</string>
-  <string name="title_gemini_result_bottom_sheet">ছবির বিবরণ</string>
-  <string name="title_gemini_screen_overview_result_dialog">স্ক্রিনের বিবরণ</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">সামারি</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">অ্যাকশন</string>
-  <string name="positive_button_gemini_opt_in_dialog">চালু করুন</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">আমি সম্মতি জানাচ্ছি</string>
-  <string name="negative_button_gemini_opt_in_dialog">না থাক</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">সেটিংসে যান</string>
-  <string name="positive_button_gemini_download_dialog">ডাউনলোড করুন ও চালু করুন</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">টেক্সট, \"%1$s\"।</string>
   <string name="detected_icon_label">আইকন, \"%1$s\"।</string>
   <string name="detected_image_description">ইমেজ, \"%1$s\"।</string>
   <string name="medium_confidence_image_description">%1$s সংক্রান্ত বিবরণের অ্যাকুরেসি: মাঝারি।</string>
   <string name="low_confidence_image_description">%1$s সংক্রান্ত বিবরণের অ্যাকুরেসি: কম।</string>
   <string name="action_activate">চালু করুন</string>
-  <string name="action_jump_focus">ফোকাস সরাসরি এই এলিমেন্টে নিয়ে যান</string>
-  <string name="screen_overview_top_images_header">প্রধান ছবি:</string>
-  <string name="screen_overview_heres_the_elements">অ্যাপে আমি এই এলিমেন্ট পেয়েছি:</string>
-  <string name="screen_overview_no_result">স্ক্রিনের সামারি করা যাচ্ছে না</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">ইমেজের বর্ণনা দেওয়া যাচ্ছে না</string>
   <string name="image_caption_with_hide_screen">স্ক্রিন লুকানো থাকলে ছবির বিবরণ দেখা যায় না। আপনার স্ক্রিন দেখুন ও আবার চেষ্টা করুন।</string>
   <string name="feedback_button_state_set">বেছে নেওয়া হয়েছে</string>
   <string name="feedback_button_state_unset">বেছে নেওয়া হয়নি</string>
-  <string name="action_text_like_button">ভালো উত্তর হিসেবে চিহ্নিত করুন</string>
-  <string name="action_text_dislike_button">খারাপ উত্তর হিসেবে চিহ্নিত করুন</string>
-  <string name="action_text_clear_like_button">ভালো উত্তর মুছুন</string>
-  <string name="action_text_clear_dislike_button">খারাপ উত্তর মুছুন</string>
+  
+  
+  
+  
   <string name="action_not_supported">অ্যাকশন কাজ করে না।</string>
   <string name="hint_select_action">কাজ করবে এমন একটি অ্যাকশন বেছে নিন।</string>
   <string name="no_action_available">কোনও অ্যাকশন নেই।</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">আইকনের অটোমেটিক বিবরণ মুছে ফেলা হয়েছে</string>
   <string name="delete_image_description_hint">ছবির অটোমেটিক বিবরণ মুছে ফেলা হয়েছে</string>
   <string name="delete_all_image_captioning_hint">ছবি ও আইকনের অটোমেটিক বিবরণ মুছে ফেলা হয়েছে</string>
-  <string name="gemini_enable_dialog_title">TalkBack-এ Gemini ব্যবহার করুন</string>
-  <string name="gemini_disable_dialog_message">Gemini-এর মাধ্যমে স্ক্রিনে থাকা কন্টেন্ট বোঝা</string>
-  <string name="disable_gemini_dialog_subtext">Gemini-এর মাধ্যমে স্ক্রিনে থাকা কন্টেন্ট বোঝার সুবিধা পেতে চালু করুন</string>
-  <string name="ai_services_update_dialog_title">ছবি সম্পর্কে বিবরণ দিতে %1$s অ্যাপ আপডেট করুন</string>
-  <string name="ai_services_update_dialog_message">ছবি সম্পর্কে বিবরণ জানতে, Google Play থেকে %1$s-এর  লেটেস্ট ভার্সন ডাউনলোড করুন।\n\nডাউনলোড সম্পূর্ণ হলে, \'টকব্যাক\' সেটিংসে ফিরে আসুন এবং অটোমেটিক ছবি সম্পর্কে বিবরণ পাওয়ার সুবিধা আবার চালু করুন।</string>
-  <string name="ai_services_update_dialog_button_text">Google Play অ্যাপে যান</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">কোনও সমস্যা হয়েছে। আবার চেষ্টা করুন।</string>
-  <string name="gemini_block_message">এই ছবি প্রসেস করা যায়নি</string>
-  <string name="gemini_network_error">ইন্টারনেট কানেকশন নেই। ওয়াই-ফাই বা মোবাইল নেটওয়ার্ক চেক করে আবার চেষ্টা করুন।</string>
-  <string name="gemini_screenshot_unavailable">স্ক্রিন ক্যাপচার প্রসেস উপলভ্য নেই</string>
-  <string name="gemini_error_parsing_result">Gemini-এর উত্তর পার্স করার সময় সমস্যা হয়েছে</string>
-  <string name="detailed_image_description_icon_result">আইকন: %1$s</string>
-  <string name="detailed_image_description_ocr_result">ছবিতে থাকা টেক্সট: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s। এর থেকে বেশি ছবির বর্ণনা পাওয়া যাচ্ছে না।</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s। ছবির জন্য এর থেকে বেশি বর্ণনা পেতে হলে, ইন্টারনেটের সাথে কানেক্ট করুন।</string>
-  <string name="image_qna_button_text">Gemini-কে জিজ্ঞাসা করুন</string>
-  <string name="image_qna_voice_input_listening">শোনা হচ্ছে</string>
-  <string name="image_qna_voice_input_description">ছবিটির ব্যাপারে জিজ্ঞাসা করুন</string>
-  <string name="image_qna_typing_button_text">Gemini-র জন্য প্রশ্ন টাইপ করুন</string>
-  <string name="image_qna_send_button_text">জিজ্ঞাসা করুন</string>
-  <string name="image_qna_speak_question_description">প্রশ্নটি মুখে বলুন</string>
-  <string name="overviews_summary_intro">এই অ্যাপ স্ক্রিনের সারাংশ: %1$s</string>
-  <string name="overviews_node_not_found">ওহো, স্ক্রিনের ওই অংশটা আমি খুঁজে পাচ্ছি না।</string>
-  <string name="overviews_images_in_app">প্রধান ছবি পাওয়া গেছে</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">অ্যাপে অ্যাকশন</string>
-  <string name="overviews_actions_in_app_description">এই অ্যাপ স্ক্রিন থেকে আপনি এই প্রধান অ্যাকশনগুলি নিতে পারবেন:</string>
-  <string name="overviews_parent_type">অ্যাপে অ্যাকশন</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">টেক্সট পরিবর্তন করা হয়েছে</string>
   <string name="switch_gesture_set">\'জেসচার সেট\' পাল্টান</string>
   <string name="switch_gesture_set_to">\'জেসচার সেট\' %1$d-এ পাল্টান</string>
