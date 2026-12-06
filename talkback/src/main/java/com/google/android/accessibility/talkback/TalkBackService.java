@@ -233,7 +233,6 @@ import com.google.android.accessibility.talkback.monitor.VolumeMonitor;
 import com.google.android.accessibility.talkback.notificationlist.NotificationListService;
 import com.google.android.accessibility.talkback.pause.PauseController;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
-import com.google.android.accessibility.talkback.pronunciation.PronunciationDictionary;
 import com.google.android.accessibility.talkback.scripting.ScriptHost;
 import com.google.android.accessibility.talkback.scripting.ScriptHostFactory;
 import com.google.android.accessibility.talkback.scripting.Scripts;
@@ -696,13 +695,6 @@ public class TalkBackService extends AccessibilityServiceCompat
   // HAROLD: announces "Screen locked" / "Screen unlocked" on real keyguard transitions
   // (layer 2, Batch C — D-14 rebuilt form).
   private KeyguardLockMonitor keyguardLockMonitor;
-
-  // HAROLD: pronunciation dictionary, installed on the speech controller as the first
-  // stage of its composite text transformer so every utterance is respelled the user's
-  // way (layer 3). Held in a field for the life of the service: the dictionary's
-  // preference-change listener must stay strongly reachable or it is garbage collected
-  // and settings edits stop applying live.
-  private PronunciationDictionary pronunciationDictionary;
 
   /** {@link BroadcastReceiver} for tracking volume changes. */
   private VolumeMonitor volumeMonitor;
@@ -2337,23 +2329,13 @@ public class TalkBackService extends AccessibilityServiceCompat
             "TALKBACK",
             FeatureFlagReader.hasLocalCacheCapability(this));
 
-    // HAROLD (layer 3): construct the pronunciation dictionary — the first stage of
-    // the composite transformer whose single install sits below, after the letter
-    // speller (Stages E + J). Every utterance the controller speaks or synthesizes
-    // into its cache passes through the dictionary exactly once, after composition,
-    // so focus feedback, hints, and Harold's own announcements are all pronounced
-    // the user's way. The remaining stages slot into the same composite in the
-    // final chain order (dictionary -> shade -> launcher -> battery).
-    // Fail-open at construction too (the layer-3 audit lesson: a dictionary failure
-    // at construction must degrade to stock pronunciation, never kill the service):
-    // any error here nulls the field, and the composite installed below then runs
-    // without its dictionary stage (its per-stage fail-open covers the gap).
-    try {
-      pronunciationDictionary = new PronunciationDictionary(this);
-    } catch (RuntimeException e) {
-      LogUtils.e(TAG, "Pronunciation dictionary failed to install; its stage is skipped.");
-      pronunciationDictionary = null;
-    }
+    // HAROLD (2.2): the layer-3 pronunciation dictionary is EXCISED. The B3 batch
+    // ported the 1.x implementation into this base and wired it into service startup
+    // as the first speech-pipeline stage; on James's device test of 2.1 it crashed
+    // the service on start ("Harold keeps stopping", no speech at all), and James
+    // ruled the implementation incompatible with this build. Nothing of it remains
+    // in the startup path or the speech chain; a dictionary returns only as a fresh
+    // implementation built for this base, tested before it ships.
 
     if (FeatureFlagReader.enableAggressiveChunking(this)) {
       FeedbackProcessingUtils.enableAggressiveChunking();
@@ -2383,17 +2365,15 @@ public class TalkBackService extends AccessibilityServiceCompat
     processorPhoneticLetters = new ProcessorPhoneticLetters(this, globalVariables);
     speechController.setLetterSpeller(processorPhoneticLetters::getPhoneticForSpelling);
 
-    // HAROLD (Stages E + J): the speech transformer chain, installed at the speech
-    // controller's single choke point, in the final order — (1) the pronunciation
-    // dictionary (Stage E: its field declaration, import and construction lines sit
-    // immediately above this install at composition), (2) the shade-title
-    // substitution (D-34), (3) the launcher-page substitution (D-36 backstop),
-    // (4) the battery substitution (D-30 round 2). The whole-utterance stages run
-    // after the word-level dictionary and judge the final text; each stage's
-    // pattern is written so it cannot match an earlier stage's output.
+    // HAROLD (Stages J + 2.2): the speech transformer chain, installed at the speech
+    // controller's single choke point, in the final order — (1) the shade-title
+    // substitution (D-34), (2) the launcher-page substitution (D-36 backstop),
+    // (3) the battery substitution (D-30 round 2). The whole-utterance stages judge
+    // the final text; each stage's pattern is written so it cannot match an earlier
+    // stage's output. (The pronunciation dictionary stage was removed in 2.2 —
+    // see the excision note above.)
     speechController.setSpeechTextTransformer(
         new CompositeSpeechTextTransformer(
-            pronunciationDictionary,
             new ShadeTitleSpeechTransformer(),
             new LauncherPageSpeechTransformer(),
             new BatterySpeechTransformer(this)));
