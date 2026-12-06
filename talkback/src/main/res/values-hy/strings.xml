@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Փոխել ֆոկուսի ցուցիչը</string>
   <string name="title_pref_category_manage_gestures">Ժեստեր</string>
   <string name="title_pref_manage_labels">Հատուկ պիտակներ</string>
-  
   <string name="title_pref_category_context_menu">Հարմարեցնել TalkBack-ի ընտրացանկը</string>
   <string name="title_pref_category_selector_menu">Հարմարեցնել ընթերցման կառավարման տարրերը</string>
   <string name="title_pref_category_navigation_menu">Փոփոխել նավիգացիայի պարամետրերը</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">Միացնել ժեստերի հայտնաբերումը TalkBack-ում</string>
   <string name="toast_pref_talkback_gesture_detection">Կարգավորումն ակտիվացնելու համար անջատեք TalkBack-ը և նորից միացրեք։</string>
   <string name="title_pref_auto_image_captioning">Ավտոմատ նկարագրություններ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Ստացեք պատկերների մանրամասն նկարագրություններ՝ ստեղծված գեներատիվ արհեստական բանականության կողմից, երբ TalkBack-ի ընտրացանկից ընտրեք \«Նկարագրել պատկերը»\։\n\nԴուք նաև կարող եք ավտոմատ նկարագրություններ ստանալ՝ նշորդը պատկերի կամ պատկերակի վրա պահելով։ Ավտոմատ նկարագրությունների գործառույթն աշխատում է առանց ինտերնետ կապի։</string>
   <string name="title_pref_icon_detection">Պատկերակների ավտոմատ նկարագրություններ</string>
   <string name="title_pref_image_description">Պատկերների ավտոմատ նկարագրություններ</string>
   <string name="title_pref_text_recognition">Ավտոմատ նկարագրություններ պատկերներում առկա տեքստերի համար</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Ավելի երկար նկարագրություններ լսելու համար TalkBack-ի ընտրացանկում սեղմեք «%1$s»</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Պատկերները մշակվում են ձեր սարքում և երբեք չեն ուղարկվում Google-ին։\n\nԳեներատիվ արհեստական բանականությունը փորձնական է, ուստի այն կարող է սխալներ թույլ տալ։ Շարունակելով՝ դուք ընդունում եք %1$s։</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Պատկերակների, պատկերների և դրանց տեքստերի համար</string>
   <string name="summary_pref_auto_image_captioning_text_only">Պատկերներում առկա տեքստերի համար</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Պատկերներում առկա պատկերների և տեքստի համար</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Միացված է միայն չպիտակված պատկերակների համար</string>
   <string name="summary_pref_auto_icon_detection_disabled">Անջատված է</string>
   <string name="title_pref_enable_auto_image_caption">Բոլոր պատկերները</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Միայն չպիտակված պատկերները</string>
   <string name="title_pref_disable_auto_image_caption">Չնկարագրել պատկերները</string>
   <string name="title_pref_enable_auto_icon_detection">Բոլոր պատկերակները</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Միայն չպիտակված պատկերակները</string>
   <string name="title_pref_disable_auto_icon_detection">Չնկարագրել պատկերակները</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Էկրանը թաքցվեց</string>
   <string name="screen_brightness_restored">Էկրանը ցուցադրվում է</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack հատուկ գործառույթը թաքցրել է էկրանը</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Բարձրացրեք կամ ցածրացրեք հատուկ գործառույթների ձայնը</string>
   <string name="summary_support_change_touch_explore_latency">Մեծացրեք կամ փոքրացրեք մուտքագրման ընթացքում տարրի ընտրության հապաղումը</string>
   <string name="summary_support_change_touch_focus_latency">Մեծացնել կամ փոքրացնել տարրի ընտրության հապաղումը</string>
-  
   <string name="summary_screen_overview_no_actions">Լսել էկրանին ցուցադրված բովանդակության ամփոփումը</string>
   <string name="summary_image_caption">Հնչեցնում է ընտրված պատկերների տեքստը և պատկերակների նկարագրությունը</string>
   <string name="summary_summarize_view">Հնչեցնել ամփոփումը</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Իմացեք, թե ինչպես օգտագործել բրայլյան էկրանը TalkBack-ով։</string>
   <string name="update_welcome_talkback_16.1">TalkBack-ի այս թարմացման մեջ էկրանի նկարագրության գործառույթն աջակցում է ավելի շատ լեզուներ։ Բացի այդ՝ կատարվել են որակի այլ բարելավումներ, որոնց շնորհիվ TalkBack-ից օգտվելն ավելի հեշտ է դարձել։\n\nՓոփոխությունների մասին ավելի մանրամասն կիմանաք հաջորդ մի քանի էկրաններից։\n\nԱյս տեղեկություններին կարող եք ավելի ուշ ծանոթանալ՝ անցնելով TalkBack-ի կարգավորումներ &gt; Նոր գործառույթներ TalkBack-ում։</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-ի այս թարմացման մեջ էկրանի նկարագրության գործառույթն աջակցում է ավելի շատ լեզուներ։ Բացի այդ՝ կատարվել են որակի այլ բարելավումներ, որոնց շնորհիվ TalkBack-ից օգտվելն ավելի հեշտ է դարձել։\n\nՓոփոխությունների մասին ավելի մանրամասն կիմանաք հաջորդ մի քանի էկրաններից։\n\nԱյս տեղեկություններին կարող եք ավելի ուշ ծանոթանալ՝ անցնելով TalkBack-ի կարգավորումներ, ապա՝ Նոր գործառույթներ TalkBack-ում։</string>
-  
-  
   <string name="shortcut_for_dictation_title">Դյուրանցում ձայնային մուտքագրման համար</string>
   <string name="shortcut_for_dictation_content">Gboard-ն օգտագործելիս դուք կարող եք սկսել կամ դադարեցնել ձայնային մուտքագրումը՝ երկու մատով կրկնակի հպելով էկրանին։
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Բացվել է ձեր հեռախոսում</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Ստուգեք կապը</string>
   <string name="watch_remote_intent_error_confirmation_text">Ստուգեք՝ արդյոք հեռախոսը միացված է։</string>
-  
-  
   <string name="title_pref_thick_border">Հաստ եզրագծեր</string>
   <string name="title_pref_category_border_color">Գույն</string>
   <string name="title_pref_default_color">Կանխադրված</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Փոքրացնել տարրի ընտրության հապաղումը</string>
   <string name="detected_result">Հայտնաբերվել է՝ %1$s</string>
   <string name="title_image_caption">Նկարագրել պատկերը</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Անցնել Կարգավորումներ</string>
-  
-  
   <string name="detected_recognized_text">Տեքստ, «%1$s»։</string>
   <string name="detected_icon_label">Պատկերակ, «%1$s»։</string>
   <string name="detected_image_description">Պատկեր, «%1$s»։</string>
   <string name="medium_confidence_image_description">%1$s Նկարագրության ճշգրտությունը՝ միջին։</string>
   <string name="low_confidence_image_description">%1$s Նկարագրության ճշգրտությունը՝ ցածր։</string>
   <string name="action_activate">Ակտիվացնել</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Չհաջողվեց նկարագրել պատկերը</string>
   <string name="image_caption_with_hide_screen">Պատկերների նկարագրություններն անհասանելի են, երբ էկրանը թաքցված է։ Ցուցադրեք ձեր էկրանը և նորից փորձեք։</string>
   <string name="feedback_button_state_set">ընտրված է</string>
   <string name="feedback_button_state_unset">ընտրված չէ</string>
-  
-  
-  
-  
   <string name="action_not_supported">Գործողությունը չի աջակցվում։</string>
   <string name="hint_select_action">Ընտրեք աջակցվող գործողություն։</string>
   <string name="no_action_available">Գործողություններ չկան։</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">Պատկերակների ավտոմատ նկարագրությունները ջնջվեցին</string>
   <string name="delete_image_description_hint">Պատկերների ավտոմատ նկարագրությունները ջնջվեցին</string>
   <string name="delete_all_image_captioning_hint">Պատկերների և պատկերակների ավտոմատ նկարագրությունները ջնջվեցին</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Տեքստը փոխարինվել է</string>
   <string name="switch_gesture_set">Փոխել ժեստերի հավաքածուն</string>
   <string name="switch_gesture_set_to">Անցնել ժեստերի «%1$d» հավաքածուին</string>
