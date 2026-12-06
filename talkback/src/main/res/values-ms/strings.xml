@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Ubah penunjuk fokus</string>
   <string name="title_pref_category_manage_gestures">Gerak isyarat</string>
   <string name="title_pref_manage_labels">Label tersuai</string>
-  <string name="title_pref_manage_customize_menus">Edit menu</string>
+  
   <string name="title_pref_category_context_menu">Sesuaikan menu Talkback</string>
   <string name="title_pref_category_selector_menu">Sesuaikan kawalan bacaan</string>
   <string name="title_pref_category_navigation_menu">Edit pilihan navigasi</string>
@@ -365,27 +365,27 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="title_pref_talkback_gesture_detection">Kendalikan gerak isyarat dalam TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Matikan TalkBack kemudian hidupkan sekali lagi untuk mengaktifkan tetapan.</string>
   <string name="title_pref_auto_image_captioning">Perihalan automatik</string>
-  <string name="title_pref_gemini_settings">Tetapan Gemini</string>
-  <string name="title_pref_gemini_enabled">Perintah Suara Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Dapatkan perihalan imej AI yang terperinci apabila anda memilih \“Perihalkan imej\” daripada menu TalkBack.\n\nAnda juga boleh mendapatkan perihalan automatik apabila anda memfokuskan imej atau ikon. Perihalan automatik berfungsi tanpa sambungan Internet.</string>
   <string name="title_pref_icon_detection">Perihalan ikon automatik</string>
   <string name="title_pref_image_description">Perihalan imej automatik</string>
   <string name="title_pref_text_recognition">Perihalan automatik untuk teks dalam imej</string>
-  <string name="dialog_title_turn_on_image_description">Hidupkan perihalan imej dalam Tetapan</string>
-  <string name="dialog_message_turn_on_image_description">Anda boleh mencuba lagi selepas menghidupkan perihalan imej automatik atau terperinci</string>
-  <string name="title_pref_detailed_image_description">Perihalan imej terperinci</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Dengar perihalan lebih panjang apabila anda memilih \"%1$s\" daripada menu TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Anda akan mendengar perihalan ringkas apabila anda memfokuskan imej pada peranti yang disokong.\n\nImej diproses pada peranti anda dan tidak akan sekali-kali dihantar kepada Google. \n\nAI Generatif merupakan percubaan, maka fungsi ini akan membuat kesilapan. Dengan meneruskan proses, anda bersetuju untuk menerima <a href="https://policies.google.com/terms/generative-ai">Syarat Perkhidmatan</a> Google.</string>
-  <string name="enable_gemini">Hidupkan</string>
-  <string name="powered_by_gemini">Dikuasakan oleh AI Generatif</string>
-  <string name="detailed_image_description_ongoing_hint">Mendapatkan perihalan</string>
-  <string name="detailed_image_description_result_prefix">Dikesan: Imej. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Muat turun diperlukan untuk perihalan imej automatik</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Imej akan diproses pada peranti anda dan tidak akan sekali-kali dihantar kepada Google.\n\nAI Generatif bersifat percubaan, maka ciri ini akan membuat kesilapan. Dengan meneruskan proses, anda bersetuju untuk menerima %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Syarat Perkhidmatan Google</string>
-  <string name="message_aifeature_downloading">Memuat turun model AI. Proses ini mungkin mengambil sedikit masa. Anda akan diberitahu apabila proses ini selesai.</string>
-  <string name="message_aifeature_downloading_with_progress">Proses muat turun belum selesai. %1$d daripada %2$dMB dimuat turun.</string>
-  <string name="message_aifeature_download_complete">Model AI dimuat turun. Kini TalkBack boleh menjana perihalan imej.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Untuk ikon, imej dan teks dalam imej</string>
   <string name="summary_pref_auto_image_captioning_text_only">Untuk teks pada imej</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Untuk imej dan teks pada imej</string>
@@ -398,18 +398,18 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Dihidupkan untuk ikon tidak berlabel sahaja</string>
   <string name="summary_pref_auto_icon_detection_disabled">Mati</string>
   <string name="title_pref_enable_auto_image_caption">Semua imej</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Semua imej\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Meningkatkan penggunaan bateri secara ketara</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Imej tidak berlabel sahaja</string>
   <string name="title_pref_disable_auto_image_caption">Jangan perihalkan imej</string>
   <string name="title_pref_enable_auto_icon_detection">Semua ikon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Ikon tidak berlabel sahaja</string>
   <string name="title_pref_disable_auto_icon_detection">Jangan perihalkan ikon</string>
-  <string name="dialog_message_on_device_ai_model_download">Anda akan mendengar perihalan ringkas apabila anda memfokuskan imej pada peranti yang disokong.\n\nImej akan diproses pada peranti anda dan tidak akan sekali-kali dihantar kepada Google.\n\nAI Generatif bersifat percubaan, maka ciri ini akan membuat kesilapan. Dengan meneruskan proses, anda bersetuju untuk menerima %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Hidup</string>
-  <string name="title_pref_disable_gemini_support">Mati</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini didayakan</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini dilumpuhkan</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Skrin disembunyikan</string>
   <string name="screen_brightness_restored">Menunjukkan skrin</string>
   <string name="screen_dimming_exit_instruction_line1">Perkhidmatan kebolehaksesan TalkBack telah menyembunyikan skrin</string>
@@ -620,7 +620,7 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="summary_support_change_a11y_volume">Tambahkan atau kurangkan kelantangan kebolehaksesan</string>
   <string name="summary_support_change_touch_explore_latency">Tambahkan atau kurangkan penangguhan fokus menaip</string>
   <string name="summary_support_change_touch_focus_latency">Tambah atau kurangkan penangguhan fokus</string>
-  <string name="summary_screen_overview">Ringkaskan skrin dengan butang tindakan</string>
+  
   <string name="summary_screen_overview_no_actions">Dengar ringkasan kandungan pada skrin</string>
   <string name="summary_image_caption">Sebut teks dan ikon dalam imej yang dipilih</string>
   <string name="summary_summarize_view">Sebut ringkasan paparan</string>
@@ -961,8 +961,8 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="update_welcome_text_content_with_link">Ketahui cara menggunakan paparan braille anda dengan TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Kemaskinian TalkBack ini memperkenalkan sokongan untuk Perihalkan skrin dalam lebih banyak bahasa dan peningkatan kualiti lain yang lebih memudahkan penggunaan TalkBack.\n\nAnda akan mengetahui perubahan ini dengan lebih lanjut dalam beberapa skrin yang seterusnya.\n\nAnda boleh menyemak maklumat ini kemudian dalam tetapan TalkBack &gt; Ciri baharu dalam TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Kemaskinian TalkBack ini memperkenalkan sokongan untuk Perihalkan skrin dalam lebih banyak bahasa dan peningkatan kualiti lain yang lebih memudahkan penggunaan TalkBack.\n\nAnda akan mengetahui perubahan ini dengan lebih lanjut dalam beberapa skrin seterusnya.\n\nAnda boleh menyemak maklumat ini kemudian dalam tetapan TalkBack, kemudian Ciri baharu dalam TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Bahasa baharu untuk skrin Perihalkan dan Minta Gemini</string>
-  <string name="describe_screen_and_qna_content">Kini skrin Perihalkan dan Minta Gemini tersedia dalam bahasa tambahan. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Ketahui lebih lanjut dalam pusat bantuan&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Pintasan untuk penaipan suara</string>
   <string name="shortcut_for_dictation_content">Semasa menggunakan Gboard, kini anda boleh menggunakan ketik dua kali dengan dua jari untuk memulakan atau menghentikan penaipan suara.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="watch_remote_intent_success_confirmation_text">Dibuka pada telefon anda</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Semak sambungan</string>
   <string name="watch_remote_intent_error_confirmation_text">Sila semak sama ada telefon bersambung atau tidak.</string>
-  <string name="image_qna_voice_input_empty">Tiada pertuturan dikenal pasti.</string>
-  <string name="image_qna_answer_unavailable">Tiada jawapan tersedia.</string>
+  
+  
   <string name="title_pref_thick_border">Sempadan tebal</string>
   <string name="title_pref_category_border_color">Warna</string>
   <string name="title_pref_default_color">Lalai</string>
@@ -1242,76 +1242,44 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="title_decrease_touch_focus_latency">Kurangkan penangguhan fokus</string>
   <string name="detected_result">Dikesan: %1$s</string>
   <string name="title_image_caption">Perihalkan imej</string>
-  <string name="image_caption_with_gemini_prefix">Perihalkan imej ini. Jangan gunakan penanda dalam respons.</string>
-  <string name="image_qna_with_history">Perbualan antara pengguna dengan pembantu AI ini adalah tentang imej. Sila teruskan perbualan berdasarkan sejarah yang diberikan di bawah, memberikan respons kepada mesej terakhir PENGGUNA. Ikut arahan yang berikut:
-**Arahan:**
-* Mulakan respons anda dengan jawapan satu ayat untuk pertanyaan itu
-* Selepas itu, anda boleh menghuraikan dengan lebih terperinci jika huraian itu kelihatan membantu
-* Hanya berikan pendapat jika niat pengguna adalah untuk mendapatkan pendapat. Jika tidak, kekal dengan fakta
-* Jika pengguna bertanya tentang lokasi sesuatu pada skrin, perihalkan kedudukan item tersebut berbanding dengan keseluruhan skrin (mis. \"dalam bar tab berhampiran bahagian atas sebelah kanan\") bukan berbanding dengan elemen yang boleh dilihat pada skrin. Fikir dengan teliti untuk mengelakkan percampuran arah kiri dan kanan
-* Jika pengguna meminta anda berinteraksi dengan skrin (mis. ketik, tatal, ketik, cari), anda mestilah memberikan respons \"Maaf, saya hanya boleh menjawab pertanyaan tentang skrin pada masa ini\"
-* Jika pengguna bertanya tentang maklumat yang tidak dapat dilihat pada tangkapan skrin, jelaskan bahawa maklumat tersebut tidak dipaparkan pada skrin, kemudian jawab pertanyaan berdasarkan pengetahuan am anda
-* Jangan gunakan sebarang turunan dalam respons anda.
-**Sejarah Perbualan:**</string>
-  <string name="screen_qna_with_history">Perbualan antara pengguna dengan pembantu AI ini adalah tentang skrin. Sila teruskan perbualan berdasarkan sejarah yang diberikan di bawah, memberikan respons kepada mesej terakhir PENGGUNA. Ikut arahan yang berikut:
-**Arahan:**
-* Mulakan respons anda dengan jawapan satu ayat untuk pertanyaan itu
-* Selepas itu, anda boleh menghuraikan dengan lebih terperinci jika huraian itu kelihatan membantu
-* Hanya berikan pendapat jika niat pengguna adalah untuk mendapatkan pendapat. Jika tidak, kekal dengan fakta
-* Jika pengguna bertanya tentang lokasi sesuatu pada skrin, perihalkan kedudukan item tersebut berbanding dengan keseluruhan skrin (mis. \"dalam bar tab berhampiran bahagian atas sebelah kanan\") bukan berbanding dengan elemen yang boleh dilihat pada skrin. Fikir dengan teliti untuk mengelakkan percampuran arah kiri dan kanan
-* Jika pengguna meminta anda berinteraksi dengan skrin (mis. ketik, tatal, ketik, cari), anda mestilah memberikan respons \"Maaf, saya hanya boleh menjawab pertanyaan tentang skrin pada masa ini\"
-* Jika pengguna bertanya tentang maklumat yang tidak dapat dilihat pada tangkapan skrin, jelaskan bahawa maklumat tersebut tidak dipaparkan pada skrin, kemudian jawab pertanyaan berdasarkan pengetahuan am anda
-* Jangan gunakan sebarang turunan dalam respons anda.
-**Sejarah Perbualan:**</string>
-  <string name="image_qna_question_prefix">PENGGUNA: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Teruskan giliran PENGGUNA dan MODEL berselang-seli] ...</string>
-  <string name="screen_overview_with_screenshot">Tugas anda ialah membantu seseorang yang tidak dapat melihat telefon mereka untuk memahami perkara yang terdapat pada skrin telefon mereka. Perihalkan tangkapan skrin ini dalam beberapa ayat.
-
-Arahan
-Mulakan respons anda dengan \"Skrin memaparkan\"
-Permulaan respons mestilah memerihalkan kandungan yang paling penting dan menonjol pada skrin. Yang berikut ialah beberapa contoh kemungkinan perihalan kandungan yang paling penting dan menonjol
-*Pada apl sembang: penghantar dan teks mesej terbaharu
-* Pada apl media sosial: siaran pertama, termasuk orang yang membuat siaran, teks dan perihalan imej
-* Pada apl berita: tajuk artikel dan perihalan imej utama
-* Pada apl beli-belah: perihalan tentang produk yang dipaparkan dan harga
-* Pada apl kalendar: acara seterusnya dan bilangan acara lain yang dipaparkan selepas itu
-* Dalam senarai mesej: nama dan pratonton untuk mesej pertama, kemudian hanya nama untuk beberapa mesej seterusnya dalam senarai dan bilangan mesej yang belum dibaca
-
-Selepas itu, respons boleh memerihalkan lokasi ruang dan tujuan bar navigasi serta butang menonjol.
-Jangan sebutkan kandungan bar status pada bahagian atas (mis. masa, status rangkaian, bateri).
-Jangan gunakan sebarang turunan dalam respons anda.</string>
-  <string name="title_gemini_opt_in_dialog">Dapatkan perihalan imej terperinci?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Dapatkan perihalan imej?</string>
-  <string name="title_gemini_result_dialog">Dikesan: Imej</string>
-  <string name="title_gemini_result_bottom_sheet">Perihalan imej</string>
-  <string name="title_gemini_screen_overview_result_dialog">Perihalan skrin</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Ringkasan</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Tindakan</string>
-  <string name="positive_button_gemini_opt_in_dialog">Hidupkan</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Saya setuju</string>
-  <string name="negative_button_gemini_opt_in_dialog">Tidak perlu</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Akses Tetapan</string>
-  <string name="positive_button_gemini_download_dialog">Muat turun &amp; hidupkan</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Teks, \"%1$s\".</string>
   <string name="detected_icon_label">Ikon, \"%1$s\".</string>
   <string name="detected_image_description">Imej, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Ketepatan perihalan: sederhana.</string>
   <string name="low_confidence_image_description">%1$s Ketepatan perihalan: rendah.</string>
   <string name="action_activate">Aktifkan</string>
-  <string name="action_jump_focus">Langkau fokus kepada elemen</string>
-  <string name="screen_overview_top_images_header">Imej utama:</string>
-  <string name="screen_overview_heres_the_elements">Yang berikut ialah elemen yang saya temukan dalam apl:</string>
-  <string name="screen_overview_no_result">Tidak dapat meringkaskan skrin</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Tidak dapat menerangkan imej</string>
   <string name="image_caption_with_hide_screen">Perihalan imej tidak tersedia apabila skrin disembunyikan. Paparkan skrin anda dan cuba lagi.</string>
   <string name="feedback_button_state_set">dipilih</string>
   <string name="feedback_button_state_unset">tidak dipilih</string>
-  <string name="action_text_like_button">Tandai sebagai respons baik</string>
-  <string name="action_text_dislike_button">Tandai sebagai respons teruk</string>
-  <string name="action_text_clear_like_button">Kosongkan respons baik</string>
-  <string name="action_text_clear_dislike_button">Kosongkan respons teruk</string>
+  
+  
+  
+  
   <string name="action_not_supported">Tindakan tidak disokong.</string>
   <string name="hint_select_action">Sila pilih tindakan yang disokong.</string>
   <string name="no_action_available">Tiada tindakan.</string>
@@ -1360,36 +1328,36 @@ Jangan gunakan sebarang turunan dalam respons anda.</string>
   <string name="delete_icon_description_hint">Perihalan ikon automatik dipadamkan</string>
   <string name="delete_image_description_hint">Perihalan imej automatik dipadamkan</string>
   <string name="delete_all_image_captioning_hint">Perihalan imej &amp; ikon automatik dipadamkan</string>
-  <string name="gemini_enable_dialog_title">Gunakan Gemini pada TalkBack</string>
-  <string name="gemini_disable_dialog_message">Pemahaman skrin dengan Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Hidupkan untuk mendayakan pemahaman skrin dengan Gemini</string>
-  <string name="ai_services_update_dialog_title">Kemas kinikan apl %1$s untuk memerihalkan imej</string>
-  <string name="ai_services_update_dialog_message">Untuk mendengar perihalan imej, dapatkan versi terkini %1$s daripada Google Play.\n\nSetelah muat turun selesai, kembali kepada tetapan TalkBack dan hidupkan semula perihalan imej automatik.</string>
-  <string name="ai_services_update_dialog_button_text">Akses Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Ada masalah. Cuba lagi.</string>
-  <string name="gemini_block_message">Tidak dapat memproses imej ini</string>
-  <string name="gemini_network_error">Tiada sambungan Internet. Periksa sambungan Wi-Fi atau rangkaian mudah alih anda dan cuba lagi.</string>
-  <string name="gemini_screenshot_unavailable">Tangkapan skrin tidak tersedia</string>
-  <string name="gemini_error_parsing_result">Ralat penghuraian respons Gemini</string>
-  <string name="detailed_image_description_icon_result">Ikon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Teks dalam imej: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Gagal mendapatkan perihalan imej yang lebih terperinci.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Sambungkan kepada Internet untuk mendapatkan perihalan imej yang lebih terperinci.</string>
-  <string name="image_qna_button_text">Minta bantuan Gemini</string>
-  <string name="image_qna_voice_input_listening">Mendengar</string>
-  <string name="image_qna_voice_input_description">Tanya tentang imej</string>
-  <string name="image_qna_typing_button_text">Taip soalan untuk Gemini</string>
-  <string name="image_qna_send_button_text">Tanya</string>
-  <string name="image_qna_speak_question_description">Tuturkan soalan</string>
-  <string name="overviews_summary_intro">Ringkasan skrin apl ini: %1$s</string>
-  <string name="overviews_node_not_found">Harap maaf, saya tidak dapat menemukan bahagian skrin tersebut lagi.</string>
-  <string name="overviews_images_in_app">Imej Utama ditemukan</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Tindakan dalam apl</string>
-  <string name="overviews_actions_in_app_description">Yang berikut adalah tindakan utama yang boleh anda ambil daripada skrin apl ini:</string>
-  <string name="overviews_parent_type">Tindakan dalam apl</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Teks digantikan</string>
   <string name="switch_gesture_set">Tukar Set Gerak Isyarat</string>
   <string name="switch_gesture_set_to">Beralih kepada set gerak isyarat %1$d</string>
