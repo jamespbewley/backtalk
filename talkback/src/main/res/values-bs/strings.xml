@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Promijenite indikator fokusa</string>
   <string name="title_pref_category_manage_gestures">Pokreti</string>
   <string name="title_pref_manage_labels">Prilagođene oznake</string>
-  
   <string name="title_pref_category_context_menu">Prilagodite meni TalkBacka</string>
   <string name="title_pref_category_selector_menu">Prilagodite kontrole za čitanje</string>
   <string name="title_pref_category_navigation_menu">Uredite opcije navigacije</string>
@@ -365,27 +364,12 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="title_pref_talkback_gesture_detection">Upravljajte pokretima u TalkBacku</string>
   <string name="toast_pref_talkback_gesture_detection">Isključite TalkBack, a zatim ga uključite da aktivirate postavku.</string>
   <string name="title_pref_auto_image_captioning">Automatski opisi</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Dobijte detaljne opise AI slike kada odaberete \\"Opiši sliku\\" u meniju TalkBacka.\n\nTakođer možete dobijati automatske opise kada fokusirate sliku ili ikonu. Automatski opisi funkcioniraju bez internetske veze.</string>
   <string name="title_pref_icon_detection">Automatski opisi ikona</string>
   <string name="title_pref_image_description">Automatski opisi slika</string>
   <string name="title_pref_text_recognition">Automatski opisi teksta na slikama</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Čujte duže opise kada odaberete \"%1$s\" s menija TalkBacka.</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Slike se obrađuju na uređaju i nikada ne šalju Googleu.\n\nGenerativni AI je eksperimentalan, pa može pogriješiti. Ako nastavite, potvrđujete da prihvatate dokument %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Za ikone, slike i tekst na slikama</string>
   <string name="summary_pref_auto_image_captioning_text_only">Za tekst na slikama</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Za slike i tekst na slikama</string>
@@ -398,18 +382,11 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Uključeno je samo za neoznačene ikone</string>
   <string name="summary_pref_auto_icon_detection_disabled">Isključeno</string>
   <string name="title_pref_enable_auto_image_caption">Sve slike</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Samo neoznačene slike</string>
   <string name="title_pref_disable_auto_image_caption">Ne opisuj slike</string>
   <string name="title_pref_enable_auto_icon_detection">Sve ikone</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Samo neoznačene ikone</string>
   <string name="title_pref_disable_auto_icon_detection">Ne opisuj ikone</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ekran je sakriven</string>
   <string name="screen_brightness_restored">Prikazivanje ekrana</string>
   <string name="screen_dimming_exit_instruction_line1">Usluga pristupačnosti aplikacije TalkBack je sakrila ekran</string>
@@ -620,7 +597,6 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="summary_support_change_a11y_volume">Pojačajte ili smanjite jačinu zvuka za pristupačnost</string>
   <string name="summary_support_change_touch_explore_latency">Povećajte ili smanjite kašnjenje fokusa pisanja</string>
   <string name="summary_support_change_touch_focus_latency">Povećajte ili smanjite kašnjenje fokusa</string>
-  
   <string name="summary_screen_overview_no_actions">Poslušajte sažetak sadržaja ekrana</string>
   <string name="summary_image_caption">Izgovaranje teksta i ikona unutar odabrane slike</string>
   <string name="summary_summarize_view">Govorni sažetak prikaza</string>
@@ -961,8 +937,6 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="update_welcome_text_content_with_link">Saznajte kako koristiti Brailleov ekran uz TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Ovo ažuriranje TalkBacka uvodi podršku za Opisivanje ekrana na više jezika i druga poboljšanja kvaliteta koja olakšavaju korištenje TalkBacka.\n\nSaznat ćete više o ovim promjenama na nekoliko sljedećih ekrana.\n\nDa kasnije pregledate ove informacije, idite u Postavke TalkBacka &gt; Nove funkcije u TalkBacku.</string>
   <string name="update_welcome_talkback_16.1_tts">Ovo ažuriranje TalkBacka uvodi podršku za Opisivanje ekrana na više jezika i druga poboljšanja kvaliteta koja olakšavaju korištenje TalkBacka.\n\nSaznat ćete više o ovim promjenama na nekoliko sljedećih ekrana.\n\nDa kasnije pregledate ove informacije, idite u Postavke TalkBacka, a zatim Nove funkcije u TalkBacku.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Prečica za pisanje govorom</string>
   <string name="shortcut_for_dictation_content">Dok koristite Gboard tastaturu, sada možete dvaput dodirnuti s dva prsta da pokrenete ili zaustavite pisanje govorom.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="watch_remote_intent_success_confirmation_text">Otvoreno je na telefonu</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Provjerite vezu</string>
   <string name="watch_remote_intent_error_confirmation_text">Provjerite je li telefon povezan.</string>
-  
-  
   <string name="title_pref_thick_border">Debele ivice</string>
   <string name="title_pref_category_border_color">Boja</string>
   <string name="title_pref_default_color">Zadano</string>
@@ -1242,44 +1214,17 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="title_decrease_touch_focus_latency">Smanjivanje kašnjenja fokusa</string>
   <string name="detected_result">Otkrivena je stavka: %1$s</string>
   <string name="title_image_caption">Opis slike</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Idi u Postavke</string>
-  
-  
   <string name="detected_recognized_text">tekst, \"%1$s\".</string>
   <string name="detected_icon_label">ikona, \"%1$s\".</string>
   <string name="detected_image_description">slika, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s – tačnost opisa: srednja.</string>
   <string name="low_confidence_image_description">%1$s – tačnost opisa: niska.</string>
   <string name="action_activate">Aktiviranje</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Nije moguće opisati sliku</string>
   <string name="image_caption_with_hide_screen">Opisi slika nisu dostupni kada je ekran sakriven. Prikažite ekran i pokušajte ponovo.</string>
   <string name="feedback_button_state_set">odabrano</string>
   <string name="feedback_button_state_unset">nije odabrano</string>
-  
-  
-  
-  
   <string name="action_not_supported">Radnja nije podržana.</string>
   <string name="hint_select_action">Odaberite podržanu radnju.</string>
   <string name="no_action_available">Nema radnji.</string>
@@ -1328,36 +1273,6 @@ Kašnjenja ispod 0,3 s će promijeniti aktiviranje dvostrukim dodirom u aktivir
   <string name="delete_icon_description_hint">Automatski opisi ikona su izbrisani</string>
   <string name="delete_image_description_hint">Automatski opisi slika su izbrisani</string>
   <string name="delete_all_image_captioning_hint">Automatski opisi slika i ikona su izbrisani</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Tekst zamijenjen</string>
   <string name="switch_gesture_set">Promjena skupa pokreta</string>
   <string name="switch_gesture_set_to">Promijenite na skup pokreta %1$d</string>
