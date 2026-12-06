@@ -42,10 +42,6 @@
     <string name="pref_table_speak_row_column_numbers_summary">Oznamovat čísla řádků a sloupců u buněk tabulky</string>
 
     <!-- Gemini API consent text whose upstream meaning changed. -->
-    
-    
-    
-    
 
     <!-- Settings navigation. -->
     <string name="title_pref_touch_activation">Dotyk a aktivace</string>
