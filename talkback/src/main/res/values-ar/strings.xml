@@ -194,7 +194,7 @@
   <string name="title_pref_category_manage_focus_indicator">تغيير مؤشر التركيز</string>
   <string name="title_pref_category_manage_gestures">الإيماءات</string>
   <string name="title_pref_manage_labels">التصنيفات المخصصة</string>
-  <string name="title_pref_manage_customize_menus">تعديل القوائم</string>
+  
   <string name="title_pref_category_context_menu">‏تخصيص قائمة TalkBack</string>
   <string name="title_pref_category_selector_menu">تخصيص عناصر التحكّم في القراءة</string>
   <string name="title_pref_category_navigation_menu">تعديل خيارات التنقل</string>
@@ -477,28 +477,28 @@
   <string name="title_pref_talkback_gesture_detection">‏التعامل مع الإيماءات في ميزة TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">‏أَلْغِ تفعيل ميزة TalkBack، ثم فعّلها مجددًا لتنشيط الإعداد.</string>
   <string name="title_pref_auto_image_captioning">الأوصاف التلقائية</string>
-  <string name="title_pref_gemini_settings">‏إعدادات Gemini</string>
-  <string name="title_pref_gemini_enabled">‏الطلب الصوتي في Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">‏يمكنك الحصول على أوصاف تفصيلية للصور من إنشاء الذكاء الاصطناعي عند اختيار ”وصف الصورة“ من قائمة TalkBack.\n\nويمكنك أيضًا الحصول على أوصاف تلقائية عند التركيز على صورة أو رمز. تعمل الأوصاف التلقائية بدون اتصال بالإنترنت.</string>
   <string name="title_pref_icon_detection">الأوصاف التلقائية للرموز</string>
   <string name="title_pref_image_description">الأوصاف التلقائية للصور</string>
   <string name="title_pref_text_recognition">الأوصاف التلقائية للنصوص في الصور</string>
-  <string name="dialog_title_turn_on_image_description">تفعيل أوصاف الصور من خلال \"الإعدادات\"</string>
-  <string name="dialog_message_turn_on_image_description">يمكنك إعادة المحاولة بعد تفعيل الأوصاف التلقائية أو المفصَّلة للصور</string>
-  <string name="title_pref_detailed_image_description">أوصاف الصور التفصيلية</string>
+  
+  
+  
   <string name="summary_pref_ai_description">‏الاستماع إلى أوصاف أكثر تفصيلاً عند اختيار \"%1$s\" من قائمة TalkBack</string>
-  <string name="dialog_message_detailed_ai_description">‏تُرسَل الصور المحدَّدة إلى Gemini API من Google لوصفها. وعند تفعيل الذكاء الاصطناعي على الجهاز، يتم وصفها على هذا الهاتف بدلاً من ذلك ولا تُرسَل.\n\nعند استخدام مفتاح واجهة برمجة تطبيقات مجاني، قد تحتفظ Google بما تتلقّاه وتستخدمه لتحسين منتجاتها وتتيح لأشخاص مراجعته. والذكاء الاصطناعي التوليدي تجريبي، لذا سيرتكب أخطاءً. وتنطبق %1$s.</string>
-  <string name="dialog_message_on_device_ai_description">‏ستتمكّن من سماع وصف موجز عند التركيز على صورة في التطبيقات المتوافقة.\n\nتتم معالجة الصور على جهازك ولا يتم إرسالها إلى Google أبدًا. \n\nإنّ الذكاء الاصطناعي التوليدي هو تكنولوجيا تجريبية، لذا قد يقدِّم معلومات غير دقيقة. تعني المتابعة موافقتك على <a href="https://policies.google.com/terms/generative-ai">بنود الخدمة من Google</a>.</string>
-  <string name="enable_gemini">تفعيل</string>
-  <string name="powered_by_gemini">نشاط مستنِد إلى الذكاء الاصطناعي التوليدي</string>
-  <string name="detailed_image_description_ongoing_hint">جارٍ الحصول على وصف</string>
-  <string name="detailed_image_description_result_prefix">تم رصد صورة بالوصف \"%1$s\"</string>
-  <string name="dialog_title_on_device_ai_download_needed">يجب تنزيل النموذج لتتوفّر أوصاف تلقائية للصور</string>
+  
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">‏تتم معالجة الصور على جهازك ولا يتم إرسالها إلى Google مطلقًا.\n\nالذكاء الاصطناعي التوليدي هو تكنولوجيا تجريبية، لذا قد يقدِّم معلومات غير دقيقة. تشير المتابعة إلى موافقتك على %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">‏بنود خدمة Google</string>
-  <string name="message_aifeature_downloading">جارٍ تنزيل نموذج الذكاء الاصطناعي. قد يستغرق التنزيل بعض الوقت، وستتلقّى إشعارًا عند اكتماله.</string>
-  <string name="message_aifeature_downloading_with_progress">لم تكتمل عملية التنزيل بعد. تم تنزيل %1$d من %2$d ميغابايت.</string>
-  <string name="message_aifeature_download_complete">‏اكتمل تنزيل نموذج الذكاء الاصطناعي. بإمكان TalkBack الآن إنشاء أوصاف للصور.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">وصف الرموز والصور والنصوص في الصور</string>
   <string name="summary_pref_auto_image_captioning_text_only">الإعداد المخصّص للنص في الصور</string>
   <string name="summary_pref_auto_image_captioning_no_icon">الإعداد المخصّص للصور والنص في الصور</string>
@@ -511,20 +511,20 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">مفعَّلة للرموز غير المصنَّفة فقط</string>
   <string name="summary_pref_auto_icon_detection_disabled">غير مفعَّلة</string>
   <string name="title_pref_enable_auto_image_caption">كل الصور</string>
-  <string name="title_pref_enable_auto_image_caption_arg">‏جميع الصور\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">يؤدي تفعيل هذه الميزة إلى زيادة استخدام البطارية بشكل كبير</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">الصور غير المصنَّفة فقط</string>
   <string name="title_pref_disable_auto_image_caption">عدم وصف الصور</string>
   <string name="title_pref_enable_auto_icon_detection">كل الرموز</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">الرموز غير المصنَّفة فقط</string>
   <string name="title_pref_disable_auto_icon_detection">عدم وصف الرموز</string>
-  <string name="dialog_message_detailed_ai_promotion">‏تعتمد الأوصاف التفصيلية للصور على الذكاء الاصطناعي التوليدي. تُرسَل الصور المحدَّدة إلى Gemini API من Google لوصفها. وعند تفعيل الذكاء الاصطناعي على الجهاز، يتم وصفها على هذا الهاتف بدلاً من ذلك ولا تُرسَل.\n\nعند استخدام مفتاح واجهة برمجة تطبيقات مجاني، قد تحتفظ Google بما تتلقّاه وتستخدمه لتحسين منتجاتها وتتيح لأشخاص مراجعته. والذكاء الاصطناعي التوليدي تجريبي، لذا سيرتكب أخطاءً. ويمكنك إيقاف الأوصاف التفصيلية للصور في أي وقت من إعدادات Backtalk.\n\nوتنطبق %1$s.</string>
-  <string name="dialog_message_screen_overview_promotion">‏تُرسَل لقطة شاشة إلى Gemini API من Google لوصفها، ويستغرق ذلك عدة ثوانٍ. وعند تفعيل الذكاء الاصطناعي على الجهاز، يتم وصفها على هذا الهاتف بدلاً من ذلك ولا تُرسَل.\n\nعند استخدام مفتاح واجهة برمجة تطبيقات مجاني، قد تحتفظ Google بما تتلقّاه وتستخدمه لتحسين منتجاتها وتتيح لأشخاص مراجعته. والذكاء الاصطناعي التوليدي تجريبي، لذا سيرتكب أخطاءً. وتنطبق %1$s.</string>
-  <string name="dialog_message_on_device_ai_model_download">‏ستتمكّن من سماع وصف موجز عند التركيز على صورة في التطبيقات المتوافقة.\n\nتتم معالجة الصور على جهازك ولا يتم إرسالها إلى Google أبدًا.\n\nإنّ الذكاء الاصطناعي التوليدي هو تكنولوجيا تجريبية، لذا قد يقدِّم معلومات غير دقيقة. تعني المتابعة موافقتك على %1$s.</string>
-  <string name="title_pref_enable_gemini_support">تفعيل</string>
-  <string name="title_pref_disable_gemini_support">إيقاف</string>
-  <string name="summary_pref_gemini_support_enabled">‏ميزة Gemini مُفعَّلة</string>
-  <string name="summary_pref_gemini_support_disabled">‏ميزة Gemini غير مُفعَّلة</string>
+  
+  
+  
+  
+  
+  
+  
   <string name="screen_dimmed">تم تعتيم الشاشة</string>
   <string name="screen_brightness_restored">إلغاء تعتيم الشاشة</string>
   <string name="screen_dimming_exit_instruction_line1">‏أدت خدمة \"سهولة الاستخدام\" في TalkBack إلى تعتيم الشاشة.</string>
@@ -737,7 +737,7 @@
   <string name="summary_support_change_brightness">زيادة سطوع الشاشة أو خفضه، حتى عند إخفاء الشاشة</string>
   <string name="summary_support_change_touch_explore_latency">يمكنك زيادة مهلة الاستجابة أثناء الكتابة أو تقليلها</string>
   <string name="summary_support_change_touch_focus_latency">زيادة وقت الاستجابة للتركيز أو تقليله</string>
-  <string name="summary_screen_overview">يمكنك تلخيص محتوى الشاشة باستخدام أزرار الإجراءات</string>
+  
   <string name="summary_screen_overview_no_actions">سماع ملخص للمحتوى المعروض على الشاشة</string>
   <string name="summary_image_caption">يوفّر وصفًا شفهيًا للنص والرموز داخل صورة محدّدة.</string>
   <string name="summary_summarize_view">تلخيص صوتي لمحتوى الشاشة</string>
@@ -1130,8 +1130,8 @@
   <string name="update_welcome_text_content_with_link">‏إليك كيفية استخدام جهاز العرض بلغة برايل مع TalkBack.</string>
   <string name="update_welcome_talkback_16.1">‏يتضمّن تحديث TalkBack الأخير إضافة لغات جديدة إلى ميزة \"وصف محتوى الشاشة\"، وتحسينات أخرى على الجودة لتسهيل استخدامه.\n\nتعرض الصفحات القليلة التالية المزيد من التفاصيل حول هذه التغييرات.\n\nلمراجعة هذه المعلومات لاحقًا، يُرجى الانتقال إلى \"إعدادات TalkBack\" &gt; \"الميزات الجديدة في TalkBack\".</string>
   <string name="update_welcome_talkback_16.1_tts">‏يتضمّن تحديث TalkBack الأخير إضافة لغات جديدة إلى ميزة \"وصف محتوى الشاشة\"، وتحسينات أخرى على الجودة لتسهيل الاستخدام.\n\nتعرض الصفحات القليلة التالية المزيد من التفاصيل حول هذه التغييرات.\n\nلمراجعة هذه المعلومات لاحقًا، يُرجى الانتقال إلى \"إعدادات TalkBack\" ثم \"الميزات الجديدة في TalkBack\".</string>
-  <string name="describe_screen_and_qna_title">‏لغات جديدة لميزتَي \"وصف محتوى الشاشة\" و\"اسأل Gemini\"</string>
-  <string name="describe_screen_and_qna_content">‏تتوفّر الآن ميزتا \"وصف محتوى الشاشة\" و\"اسأل Gemini\" بلغات إضافية. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;مزيد من المعلومات في مركز المساعدة&lt;/a&gt;</string>
+  
+  
   <string name="shortcut_for_dictation_title">اختصار لميزة \"الكتابة بالصوت\"</string>
   <string name="shortcut_for_dictation_content">‏عند استخدام لوحة مفاتيح Gboard، يمكنك الآن النقر مرّتين بإصبعين لتفعيل الكتابة بالصوت أو إيقافها.
 &lt;br&gt;
@@ -1393,8 +1393,8 @@
   <string name="watch_remote_intent_success_confirmation_text">تم الفتح على هاتفك.</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">تأكَّد من اتصالك بالإنترنت</string>
   <string name="watch_remote_intent_error_confirmation_text">يُرجى التحقق ممّا إذا كان هاتفك متصلاً.</string>
-  <string name="image_qna_voice_input_empty">لم يتم التعرّف على أي كلام.</string>
-  <string name="image_qna_answer_unavailable">ما مِن إجابة متوفّرة.</string>
+  
+  
   <string name="title_pref_thick_border">حدود سميكة</string>
   <string name="title_pref_category_border_color">اللون</string>
   <string name="title_pref_default_color">تلقائي</string>
@@ -1411,75 +1411,44 @@
   <string name="title_decrease_touch_focus_latency">تقليل وقت الاستجابة للتركيز</string>
   <string name="detected_result">تم رصد: %1$s</string>
   <string name="title_image_caption">وصف الصورة</string>
-  <string name="image_caption_with_gemini_prefix">يُرجى وصف هذه الصورة مع عدم استخدام أي ترميز في الردّ.</string>
-  <string name="image_qna_with_history">هذه محادثة بين مستخدِم ومساعد مستنِد إلى الذكاء الاصطناعي حول الصورة. يُرجى مواصلة المحادثة استنادًا إلى السجلّ المُقدَّم أدناه، والرد على رسالة المستخدم الأخيرة. يُرجى اتّباع التعليمات التالية:
-**التعليمات:**
-* بدء الرد على السؤال بجملة واحدة
-* بعد ذلك، تقديم تفاصيل إضافية إن كان ذلك مفيدًا
-* عدم تقديم آراء إلا إذا كان هدف المستخدم هو الحصول على رأي وإلا، يجب الالتزام بالحقائق
-* إذا سأل المستخدم عن مكان عنصر على الشاشة، يجب وصف موضع هذا العنصر بالنسبة إلى الشاشة بأكملها (مثلاً \"في شريط علامات التبويب بالقرب من أعلى يمين الشاشة\") وليس بالنسبة إلى العناصر الأخرى الظاهرة على الشاشة. يُرجى التفكير بعناية لتجنُّب الخلط بين اليسار واليمين
-* إذا طلبَ منك المستخدم التفاعل مع الشاشة (مثل النقر أو الانتقال للأسفل أو للأعلى أو البحث)، عليك الرد بعبارة \"لا يمكنني سوى الإجابة عن الأسئلة المتعلقة بالشاشة في الوقت الحالي\"
-* إذا طلبَ المستخدم معلومات غير متوفّرة في لقطة الشاشة، عليك توضيح أنّ هذه المعلومات غير معروضة على الشاشة ثم الرد على السؤال استنادًا إلى معرفتك العامة
-* يجب عدم استخدام أي رموز تنسيق خاصة في ردك.
-**سجلّ المحادثة:**</string>
-  <string name="screen_qna_with_history">هذه محادثة بين مستخدِم ومساعد مستنِد إلى الذكاء الاصطناعي حول الشاشة. يُرجى مواصلة المحادثة استنادًا إلى السجلّ المُقدَّم أدناه، والرد على رسالة المستخدم الأخيرة. يُرجى اتّباع التعليمات التالية:
-**التعليمات:**
-* بدء الرد على السؤال بجملة واحدة
-* بعد ذلك، تقديم تفاصيل إضافية إن كان ذلك مفيدًا
-* عدم تقديم آراء إلا إذا كان هدف المستخدم هو الحصول على رأي وإلا، يجب الالتزام بالحقائق
-* إذا سأل المستخدم عن مكان عنصر على الشاشة، يجب وصف موضع هذا العنصر بالنسبة إلى الشاشة بأكملها (مثلاً \"في شريط علامات التبويب بالقرب من أعلى يمين الشاشة\") وليس بالنسبة إلى العناصر الأخرى الظاهرة على الشاشة. يُرجى التفكير بعناية لتجنُّب الخلط بين اليسار واليمين
-* إذا طلبَ منك المستخدم التفاعل مع الشاشة (مثل النقر أو الانتقال للأسفل أو للأعلى أو البحث)، عليك الرد بعبارة \"لا يمكنني سوى الإجابة عن الأسئلة المتعلقة بالشاشة في الوقت الحالي\"
-* إذا طلبَ المستخدم معلومات غير متوفّرة في لقطة الشاشة، عليك توضيح أنّ هذه المعلومات غير معروضة على الشاشة ثم الرد على السؤال استنادًا إلى معرفتك العامة
-* يجب عدم استخدام أي رموز تنسيق خاصة في ردك.
-**سجلّ المحادثة:**</string>
-  <string name="image_qna_question_prefix">المستخدِم: %1$s</string>
-  <string name="image_qna_answer_prefix">النموذج: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [يُرجى مواصلة التبديل بين دور المستخدم ودور النموذج] ...</string>
-  <string name="screen_overview_with_screenshot">مهمتك هي مساعدة شخص لا يستطيع رؤية شاشة هاتفه في فهم محتواها، فما عليك سوى وصف لقطة الشاشة هذه في بضع جمل.
-
-التعليمات:
-يجب بدء ردودك بعبارة \"تعرِض الشاشة\"
-يجب أن تصف بداية الردّ المحتوى الأكثر أهمية ووضوحًا على الشاشة. في ما يلي بعض الأمثلة على المحتوى الأكثر أهمية وبروزًا الذي يجب وصفه:
-* في تطبيق محادثات: مرسِل الرسالة الأخيرة ونصها
-* في تطبيق للتواصل الاجتماعي: المنشور الأول، بما في ذلك هوية ناشره ونصه ووصف الصورة
-* في تطبيق أخبار: عنوان المقالة ووصف الصورة الرئيسية
-* في تطبيق تسوّق: وصف المنتج المعروض وسعره
-* في تطبيق تقويم: الحدث التالي وعدد الأحداث الأخرى المعروضة بعده
-* في قائمة رسائل: اسم الرسالة الأولى ومعاينة لها، ثمّ أسماء بعض الرسائل التالية في القائمة وعدد الرسائل غير المقروءة
-
-بعد ذلك، يمكنك وصف أماكن ظهور أشرطة التنقّل والأزرار البارزة وأغراضها.
-ويُرجى عدم وصف محتوى شريط الحالة في الأعلى (مثل الوقت وحالة الشبكة والبطارية)، أو استخدام أي رموز خاصة في وصفك.</string>
-  <string name="title_gemini_opt_in_dialog">هل تريد الحصول على أوصاف مفصَّلة للصور؟</string>
-  <string name="title_on_device_gemini_opt_in_dialog">هل تريد الحصول على أوصاف للصور؟</string>
-  <string name="title_gemini_result_dialog">تم رصد صورة</string>
-  <string name="title_gemini_result_bottom_sheet">وصف الصورة</string>
-  <string name="title_gemini_screen_overview_result_dialog">وصف محتوى الشاشة</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">ملخّص</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">الإجراءات</string>
-  <string name="positive_button_gemini_opt_in_dialog">تفعيل</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">أوافق</string>
-  <string name="negative_button_gemini_opt_in_dialog">لا، شكرًا</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">الانتقال إلى الإعدادات</string>
-  <string name="positive_button_gemini_download_dialog">التنزيل والتفعيل</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">النص من \"%1$s\"</string>
   <string name="detected_icon_label">الرمز \"%1$s\"</string>
   <string name="detected_image_description">الصورة \"%1$s\"</string>
   <string name="medium_confidence_image_description">مستوى دقة الوصف %1$s: متوسط</string>
   <string name="low_confidence_image_description">مستوى دقة الوصف %1$s: منخفض</string>
   <string name="action_activate">تفعيل</string>
-  <string name="action_jump_focus">نقل التركيز إلى العنصر</string>
-  <string name="screen_overview_top_images_header">الصور الرئيسية:</string>
-  <string name="screen_overview_heres_the_elements">في ما يلي العناصر التي عثرتُ عليها في التطبيق:</string>
-  <string name="screen_overview_no_result">يتعذّر تلخيص محتوى الشاشة</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">يتعذّر وصف الصورة.</string>
   <string name="image_caption_with_hide_screen">لا تتوفّر أوصاف الصور عندما تكون الشاشة مخفية، لذا عليك إظهارها ثم إعادة المحاولة.</string>
   <string name="feedback_button_state_set">تم اختياره</string>
   <string name="feedback_button_state_unset">لم يتم اختياره</string>
-  <string name="action_text_like_button">وضع علامة \"ردّ جيّد\"</string>
-  <string name="action_text_dislike_button">وضع علامة \"ردّ سيئ\"</string>
-  <string name="action_text_clear_like_button">محو الردّ الجيّد</string>
-  <string name="action_text_clear_dislike_button">محو الردّ السيئ</string>
+  
+  
+  
+  
   <string name="action_not_supported">الإجراء غير متوافق.</string>
   <string name="hint_select_action">يُرجى اختيار إجراء متوافق.</string>
   <string name="no_action_available">ما من إجراءات</string>
@@ -1528,43 +1497,43 @@
   <string name="delete_icon_description_hint">تم حذف الأوصاف التلقائية للرموز</string>
   <string name="delete_image_description_hint">تم حذف الأوصاف التلقائية للصور</string>
   <string name="delete_all_image_captioning_hint">تم حذف الأوصاف التلقائية للصور والرموز</string>
-  <string name="gemini_enable_dialog_title">‏استخدام Gemini في TalkBack</string>
-  <string name="gemini_disable_dialog_message">‏التعرُّف على محتوى الشاشة باستخدام Gemini</string>
-  <string name="disable_gemini_dialog_subtext">‏فعِّل الميزة للسماح بالتعرُّف على محتوى الشاشة باستخدام Gemini</string>
-  <string name="ai_services_update_dialog_title">تحديث تطبيق \"%1$s\" لوصف الصور</string>
-  <string name="ai_services_update_dialog_message">‏لسماع أوصاف الصور، يجب تنزيل الإصدار الأخير من \"%1$s\" من خلال Google Play.\n\nبعد اكتمال عملية التنزيل، يُرجى الرجوع إلى إعدادات TalkBack وتفعيل ميزة أوصاف الصور التلقائية مرة أخرى.</string>
-  <string name="ai_services_update_dialog_button_text">‏الانتقال إلى Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">خدمات الحوسبة الخاصة</string>
-  <string name="gemini_error_message">حدث خطأ. يُرجى إعادة المحاولة.</string>
-  <string name="gemini_block_message">لا يمكن معالجة هذه الصورة</string>
-  <string name="gemini_network_error">‏لا يتوفّر اتصال بالإنترنت. يُرجى التحقّق من الاتصال بشبكة Wi-Fi أو شبكة الجوّال، ثم إعادة المحاولة.</string>
-  <string name="gemini_screenshot_unavailable">إمكانية تصوير الشاشة غير متاحة</string>
-  <string name="gemini_error_parsing_result">‏حدث خطأ في تحليل ردود Gemini</string>
-  <string name="gemini_error_api_key">‏لم يقبل Gemini مفتاح واجهة برمجة التطبيقات. تحقَّق من المفتاح في إعدادات الأوصاف التلقائية.</string>
-  <string name="gemini_error_quota">‏تم بلوغ حدّ الاستخدام لمفتاح Gemini API. أعِد المحاولة لاحقًا.</string>
-  <string name="gemini_error_busy">‏Gemini مشغول حاليًا. أعِد المحاولة بعد قليل.</string>
-  <string name="gemini_error_timeout">‏استغرق Gemini وقتًا طويلاً للردّ. أعِد المحاولة.</string>
-  <string name="gemini_error_with_code">‏تعذّر على Gemini الردّ، خطأ %1$d.</string>
-  <string name="gemini_error_with_details">‏تعذّر على Gemini الردّ، خطأ %1$d: %2$s.</string>
-  <string name="detailed_image_description_icon_result">الرمز: %1$s</string>
-  <string name="detailed_image_description_ocr_result">النص في الصورة: %1$s</string>
-  <string name="detailed_image_description_fallback_result">‫%1$s. يتعذَّر الحصول على وصف أكثر تفصيلاً للصورة.</string>
-  <string name="detailed_image_description_fallback_result_with_reason">%1$s. تعذّر الحصول على وصف أكثر تفصيلاً للصورة: %2$s</string>
-  <string name="detailed_image_description_fallback_result_network_error">‫%1$s. يجب الاتصال بالإنترنت للحصول على وصف أكثر تفصيلاً للصورة.</string>
-  <string name="image_qna_button_text">‏اسأل Gemini</string>
-  <string name="image_qna_voice_input_listening">جارٍ الاستماع</string>
-  <string name="image_qna_voice_input_description">طرح أسئلة حول الصورة</string>
-  <string name="image_qna_typing_button_text">‏كتابة سؤال لـ Gemini</string>
-  <string name="image_qna_send_button_text">طرح سؤال</string>
-  <string name="image_qna_speak_question_description">قراءة السؤال</string>
-  <string name="overviews_summary_intro">ملخّص محتوى شاشة هذا التطبيق: %1$s</string>
-  <string name="overviews_node_not_found">لا يمكنني العثور على هذا الجزء من الشاشة.</string>
-  <string name="overviews_images_in_app">تم العثور على صور رئيسية</string>
-  <string name="overviews_list_item">‫%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">الإجراءات في التطبيق</string>
-  <string name="overviews_actions_in_app_description">في ما يلي الإجراءات الرئيسية التي يمكنك اتخاذها من شاشة التطبيق هذه:</string>
-  <string name="overviews_parent_type">الإجراءات في التطبيق</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">تم استبدال النص.</string>
   <string name="switch_gesture_set">تبديل مجموعة الإيماءات</string>
   <string name="switch_gesture_set_to">التبديل إلى مجموعة الإيماءات %1$d</string>
