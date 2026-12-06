@@ -18,6 +18,7 @@ package com.google.android.accessibility.talkback.preference.base;
 import static com.google.android.accessibility.talkback.trainingcommon.TrainingUtils.GUP_SUPPORT_PORTAL_URL;
 
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
@@ -33,6 +34,8 @@ import androidx.preference.TwoStatePreference;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
 import com.google.android.accessibility.talkback.preference.TalkBackPreferencesActivity.HatsRequesterViewModel;
 import com.google.android.accessibility.talkback.HatsSurveyRequester;
+import com.google.android.accessibility.talkback.actor.SpeechRateAndPitchActor;
+import com.google.android.accessibility.talkback.gesture.GestureShortcutMapping;
 import com.google.android.accessibility.talkback.HelpAndFeedbackUtils;
 import com.google.android.accessibility.talkback.NotificationActivity;
 import com.google.android.accessibility.talkback.R;
@@ -49,8 +52,10 @@ import com.google.android.accessibility.utils.FeatureSupport;
 import com.google.android.accessibility.utils.FormFactorUtils;
 import com.google.android.accessibility.utils.NetworkUtils;
 import com.google.android.accessibility.utils.PreferenceSettingsUtils;
+import com.google.android.accessibility.utils.ServiceStateListener;
 import com.google.android.accessibility.utils.SettingsUtils;
 import com.google.android.accessibility.utils.SharedPreferencesUtils;
+import com.google.android.accessibility.utils.material.A11yAlertDialogWrapper;
 import com.google.android.accessibility.utils.monitor.InputDeviceMonitor;
 import java.util.Optional;
 
@@ -150,6 +155,9 @@ public class TalkBackPreferenceFragment extends TalkbackBaseFragment {
     }
     updateGeminiPreferenceState();
     Updater.setUpPreferences(this);
+
+    // HAROLD (layer 4, Batch I): wire the rebuilt main settings page's rows.
+    initHaroldMainSettings();
   }
 
   private void updateGeminiPreferenceState() {
@@ -229,6 +237,9 @@ public class TalkBackPreferenceFragment extends TalkbackBaseFragment {
     updateGeminiPreferenceState();
     updatePhysicalKeyboardPreference();
     updateTtsOverlay();
+
+    // HAROLD (layer 4, Batch I): the master row's state may have changed while away.
+    updateHaroldMasterRow();
 
     // Disable watermark when user enters TalkBack settings.
     disableTalkBackExitWatermark();
@@ -393,4 +404,169 @@ public class TalkBackPreferenceFragment extends TalkbackBaseFragment {
           return true;
         }
       };
+  // HAROLD (layer 4, Batch I): wiring for the rebuilt main settings page (decision 13;
+  // plan section 4.1). Study outcome for the plan's HaroldMainSettingsFragment question:
+  // this base fragment hosts every row type the photographed page needs — fragment
+  // rows, intent rows, a footer caption, switches, list preferences, and the speech
+  // rate seek bar — so the base class is reused and no new main fragment was created.
+  // The rows that need behavior are wired below, following this fragment's existing
+  // assign-intent patterns and SoundAndVibrationFragment's slider pattern.
+
+  private void initHaroldMainSettings() {
+    updateHaroldMasterRow();
+    assignHaroldWhatsNewIntent();
+    assignHaroldPracticeIntent();
+    assignHaroldTutorialIntent();
+    initializeHaroldSpeechRatePreference();
+    assignHaroldResetListener();
+  }
+
+  /**
+   * The master row (plan section 4.1 #1, constraint C9): shows Harold's service state
+   * and opens the system Accessibility settings, where the service is switched on and
+   * off. An accessibility service cannot toggle itself from its own settings page.
+   */
+  private void updateHaroldMasterRow() {
+    Preference masterRow = findPreferenceByResId(R.string.pref_harold_master_key);
+    if (masterRow == null) {
+      return;
+    }
+    masterRow.setSummary(
+        TalkBackService.getInstance() != null
+            ? R.string.value_harold_master_on
+            : R.string.value_harold_master_off);
+    masterRow.setOnPreferenceClickListener(
+        preference -> {
+          startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+          return true;
+        });
+  }
+
+  private void assignHaroldWhatsNewIntent() {
+    Preference whatsNew = findPreferenceByResId(R.string.pref_harold_whats_new_key);
+    if (whatsNew == null) {
+      return;
+    }
+    // The base's "What's new" surface on phones — the same intent the old
+    // new-features row used (assignNewFeaturesIntent); TV/XR keep no intent, as there.
+    if (FormFactorUtils.isAndroidTv() || FormFactorUtils.isAndroidXr()) {
+      return;
+    }
+    whatsNew.setIntent(OnboardingInitiator.createOnboardingIntentForSettings(context));
+  }
+
+  private void assignHaroldPracticeIntent() {
+    Preference practice = findPreferenceByResId(R.string.pref_practice_gestures_entry_point_key);
+    if (practice != null) {
+      practice.setIntent(TutorialInitiator.createPracticeGesturesIntent(context));
+    }
+  }
+
+  private void assignHaroldTutorialIntent() {
+    Preference tutorial = findPreferenceByResId(R.string.pref_harold_tutorial_key);
+    if (tutorial != null) {
+      tutorial.setIntent(TutorialInitiator.createTutorialIntent(getActivity()));
+    }
+  }
+
+  private void initializeHaroldSpeechRatePreference() {
+    Preference preference = findPreferenceByResId(R.string.pref_speech_rate_seekbar_key_int);
+    if (!(preference instanceof SpeechRatePreference ratePref)) {
+      return;
+    }
+    // Mirrors SoundAndVibrationFragment's wiring for the same preference class: the
+    // seek bar's int value mirrors the float speech-rate pref the engine reads.
+    ratePref.setMax((int) (SpeechRateAndPitchActor.RATE_MAXIMUM * 100));
+    ratePref.setMin((int) (SpeechRateAndPitchActor.RATE_MINIMUM * 100));
+    int speechRate =
+        (int)
+            (SharedPreferencesUtils.getFloatFromStringPref(
+                    prefs,
+                    context.getResources(),
+                    R.string.pref_speech_rate_key,
+                    R.string.pref_speech_rate_default)
+                * 100);
+    ratePref.setValue(speechRate);
+    ratePref.setOnPreferenceChangeListener(
+        (preference1, newValue) -> {
+          prefs
+              .edit()
+              .putString(
+                  context.getString(R.string.pref_speech_rate_key),
+                  Float.toString(((Integer) newValue).floatValue() / 100))
+              .apply();
+          return true;
+        });
+    setEnabled(
+        context,
+        R.string.pref_speech_rate_seekbar_key_int,
+        TalkBackService.getServiceState() == ServiceStateListener.SERVICE_STATE_ACTIVE);
+  }
+
+  private void assignHaroldResetListener() {
+    Preference reset = findPreferenceByResId(R.string.pref_harold_reset_settings_key);
+    if (reset == null) {
+      return;
+    }
+    // The confirm dialog is modeled on TalkBackGestureShortcutPreferenceFragment's
+    // reset-gestures dialog.
+    reset.setOnPreferenceClickListener(
+        preference -> {
+          A11yAlertDialogWrapper.materialDialogBuilder(
+                  context, getActivity().getSupportFragmentManager())
+              .setTitle(getString(R.string.title_harold_reset_settings))
+              .setMessage(getString(R.string.message_harold_reset_settings_confirm))
+              .setPositiveButton(
+                  R.string.reset_button_in_reset_gesture_settings_confirm_dialog,
+                  resetHaroldSettingsConfirmDialogPositive)
+              .setNegativeButton(android.R.string.cancel, (dialog, i) -> dialog.cancel())
+              .create()
+              .show();
+          return true;
+        });
+  }
+
+  private final DialogInterface.OnClickListener resetHaroldSettingsConfirmDialogPositive =
+      (dialogInterface, i) -> {
+        resetHaroldSettings();
+        PreferencesActivityUtils.announceText(
+            getString(R.string.harold_announce_settings_reset), getContext());
+        dialogInterface.dismiss();
+        if (getActivity() != null) {
+          // Rebuild the screen so every row rebinds to its (now default) value.
+          getActivity().recreate();
+        }
+      };
+
+  /**
+   * Reset Harold Settings (plan section 4.1 #27), modeled on {@code resetGestureShortcut}
+   * in TalkBackGestureShortcutPreferenceFragment: removing a stored value restores the
+   * resource default. Scope: gesture assignments for both gesture sets return to the
+   * Hybrid defaults; every {@code pref_harold_*} value is cleared; and the base-key
+   * rows this page surfaces (Large Cursor, Caption Panel, speech rate) are cleared
+   * with them. Base prefs this page does not surface are not touched.
+   */
+  private void resetHaroldSettings() {
+    SharedPreferences.Editor editor = prefs.edit();
+    String[] gesturePrefKeys = getResources().getStringArray(R.array.pref_shortcut_keys);
+    for (String gesturePrefKey : gesturePrefKeys) {
+      // Two gesture sets (GestureShortcutMapping.NUMBER_OF_GESTURE_SET is private;
+      // the set count is 2 per the pref_gesture_set registry's own comment).
+      for (int gestureSet = 0; gestureSet < 2; gestureSet++) {
+        editor.remove(
+            GestureShortcutMapping.getPrefKeyWithGestureSet(gesturePrefKey, gestureSet));
+      }
+    }
+    for (String key : prefs.getAll().keySet()) {
+      if (key.startsWith("pref_harold_")) {
+        editor.remove(key);
+      }
+    }
+    editor.remove(context.getString(R.string.pref_thick_border_key));
+    editor.remove(context.getString(R.string.pref_tts_overlay_key));
+    editor.remove(context.getString(R.string.pref_speech_rate_key));
+    editor.remove(context.getString(R.string.pref_speech_rate_seekbar_key_int));
+    editor.apply();
+  }
+
 }

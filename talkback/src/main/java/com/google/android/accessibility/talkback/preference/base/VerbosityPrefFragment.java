@@ -218,10 +218,26 @@ public class VerbosityPrefFragment extends TalkbackBaseFragment {
       return detailedPrefs;
     }
 
-    // For each preference... collect
+    // For each preference... collect the verbosity-controlled ones.
+    // HAROLD (layer 4, Batch K): the rebuilt Verbosity page's preset category also
+    // holds Harold's stored-only rows (System Notifications, Deleting Text, Links,
+    // Actions, More Content, Container Descriptions, Numbers, Emoji), which are NOT
+    // verbosity-preset-controlled. Collecting them here would let the preset
+    // machinery remap their keys (pref_verbosity_preset_value_*), silently
+    // disconnecting them from the values the page displays. Only children whose
+    // restored key is in the switch/list key maps buildMap() builds — the base's
+    // own verbosity-controlled set — are collected, exactly as in the old form.
     for (int p = 0; p < prefGroup.getPreferenceCount(); p++) {
       Preference preference = prefGroup.getPreference(p);
-      if (preference != null) {
+      if (preference == null) {
+        continue;
+      }
+      String key =
+          VerbosityPreferences.restoreToCustomVerbosityPrefKey(
+              getResources(), preference.getKey());
+      if (key != null
+          && (switchPreferenceKeyValueMap.containsKey(key)
+              || listPreferenceKeyValueMap.containsKey(key))) {
         detailedPrefs.add(preference);
       }
     }
