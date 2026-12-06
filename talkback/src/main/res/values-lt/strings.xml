@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Keisti fokusavimo indikatorių</string>
   <string name="title_pref_category_manage_gestures">Gestai</string>
   <string name="title_pref_manage_labels">Tinkintos etiketės</string>
-  
   <string name="title_pref_category_context_menu">Tinkinti „TalkBack“ meniu</string>
   <string name="title_pref_category_selector_menu">Tinkinti skaitymo valdiklius</string>
   <string name="title_pref_category_navigation_menu">Redaguoti naršymo parinktis</string>
@@ -365,27 +364,12 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="title_pref_talkback_gesture_detection">Gestų apdorojimas naudojant „TalkBack“</string>
   <string name="toast_pref_talkback_gesture_detection">Išjunkite, tada vėl įjunkite „TalkBack“, kad suaktyvintumėte nustatymą.</string>
   <string name="title_pref_auto_image_captioning">Automatiniai aprašai</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Gaukite išsamius DI vaizdų apibūdinimus „TalkBack“ meniu pasirinkę „Apibūdinti vaizdą“.\n\nTaip pat galite gauti automatinius apibūdinimus paryškinę vaizdą ar piktogramą. Automatiniai apibūdinimai veikia be interneto ryšio.</string>
   <string name="title_pref_icon_detection">Automatiniai piktogramų aprašymai</string>
   <string name="title_pref_image_description">Automatiniai vaizdų aprašymai</string>
   <string name="title_pref_text_recognition">Automatiniai teksto vaizduose aprašymai</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Klausykitės ilgesnių aprašų, „TalkBack“ meniu pasirinkę „%1$s“</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Vaizdai apdorojami jūsų įrenginyje ir niekada nesiunčiami „Google“.\n\nGeneratyvinis DI yra eksperimentinis, todėl gali daryti klaidų. Tęsdami sutinkate su %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Piktogramoms, vaizdams ir tekstui vaizduose</string>
   <string name="summary_pref_auto_image_captioning_text_only">Skirta tekstui vaizduose</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Skirta vaizdams ir tekstui vaizduose</string>
@@ -398,18 +382,11 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Įjungta tik nepažymėtoms piktogramoms</string>
   <string name="summary_pref_auto_icon_detection_disabled">Išjungta</string>
   <string name="title_pref_enable_auto_image_caption">Visi vaizdai</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Tik nepažymėti vaizdai</string>
   <string name="title_pref_disable_auto_image_caption">Neapibūdinti vaizdų</string>
   <string name="title_pref_enable_auto_icon_detection">Visos piktogramos</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Tik nepažymėtos piktogramos</string>
   <string name="title_pref_disable_auto_icon_detection">Neapibūdinti piktogramų</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ekranas slepiamas</string>
   <string name="screen_brightness_restored">Ekranas rodomas</string>
   <string name="screen_dimming_exit_instruction_line1">Ekranas paslėptas naudojant „TalkBack“ pritaikymo neįgaliesiems paslaugą</string>
@@ -620,7 +597,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="summary_support_change_a11y_volume">Padidinti arba sumažinti pritaikomumo garsumą</string>
   <string name="summary_support_change_touch_explore_latency">Padidinti arba sumažinti teksto vedimo fokusavimo delsą</string>
   <string name="summary_support_change_touch_focus_latency">Padidinti arba sumažinti fokusavimo delsą</string>
-  
   <string name="summary_screen_overview_no_actions">Klausyti ekrane rodomos informacijos santraukos</string>
   <string name="summary_image_caption">Ištarti pasirinkto vaizdo tekstą ir piktogramas</string>
   <string name="summary_summarize_view">Pateikite rodinio suvestinę balsu</string>
@@ -961,8 +937,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="update_welcome_text_content_with_link">Sužinokite, kaip naudoti Brailio rašmenų ekraną su „TalkBack“.</string>
   <string name="update_welcome_talkback_16.1">Šiame „TalkBack“ atnaujinime pristatomas ekrano aprašymo palaikymas daugiau kalbų ir kiti kokybės patobulinimai, palengvinantys „TalkBack“ naudojimą.\n\nDaugiau apie šiuos pakeitimus sužinosite keliuose kituose ekranuose.\n\nVėliau šią informaciją galėsite peržiūrėti skiltyje „TalkBack“ nustatymai“ &gt; „Naujos „TalkBack“ funkcijos“.</string>
   <string name="update_welcome_talkback_16.1_tts">Šiame „TalkBack“ atnaujinime pristatomas ekrano aprašymo palaikymas daugiau kalbų ir kiti kokybės patobulinimai, palengvinantys „TalkBack“ naudojimą.\n\nDaugiau apie šiuos pakeitimus sužinosite keliuose kituose ekranuose.\n\nVėliau šią informaciją galėsite peržiūrėti skiltyje „TalkBack“ nustatymai“, tada – „Naujos „TalkBack“ funkcijos“.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Spartusis rašymo balsu klavišas</string>
   <string name="shortcut_for_dictation_content">Naudodami „Gboard“ dabar galite dukart palietę ekraną dviem pirštais pradėti arba sustabdyti rašymą balsu.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="watch_remote_intent_success_confirmation_text">Atidaryta jūsų telefone</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Patikrinkite ryšį</string>
   <string name="watch_remote_intent_error_confirmation_text">Patikrinkite, ar telefonas prijungtas.</string>
-  
-  
   <string name="title_pref_thick_border">Storos kraštinės</string>
   <string name="title_pref_category_border_color">Spalva</string>
   <string name="title_pref_default_color">Numatytoji</string>
@@ -1242,44 +1214,17 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="title_decrease_touch_focus_latency">Sumažinti fokusavimo delsą</string>
   <string name="detected_result">Aptikta: %1$s</string>
   <string name="title_image_caption">Vaizdo apibūdinimas</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Eiti į nustatymus</string>
-  
-  
   <string name="detected_recognized_text">Tekstas, „%1$s“.</string>
   <string name="detected_icon_label">Piktograma, „%1$s“.</string>
   <string name="detected_image_description">Vaizdas, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Aprašo tikslumas: vidutinis.</string>
   <string name="low_confidence_image_description">%1$s Aprašo tikslumas: mažas.</string>
   <string name="action_activate">Suaktyvinti</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Vaizdo apibūdinti nepavyko</string>
   <string name="image_caption_with_hide_screen">Vaizdų aprašai nepasiekiami, kai ekranas paslėptas. Rodykite ekraną ir bandykite dar kartą.</string>
   <string name="feedback_button_state_set">pasirinkta</string>
   <string name="feedback_button_state_unset">nepasirinkta</string>
-  
-  
-  
-  
   <string name="action_not_supported">Veiksmas nepalaikomas.</string>
   <string name="hint_select_action">Pasirinkite palaikomą veiksmą.</string>
   <string name="no_action_available">Nėra jokių veiksmų.</string>
@@ -1328,36 +1273,6 @@ Jei delsa bus mažesnė nei 0,3 sek., dvigubas suaktyvinimo palietimas bus pakei
   <string name="delete_icon_description_hint">Automatiniai piktogramų apibūdinimai ištrinti</string>
   <string name="delete_image_description_hint">Automatiniai vaizdų apibūdinimai ištrinti</string>
   <string name="delete_all_image_captioning_hint">Automatiniai vaizdų ir piktogramų apibūdinimai ištrinti</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Tekstas pakeistas</string>
   <string name="switch_gesture_set">Perjungti gestų rinkinį</string>
   <string name="switch_gesture_set_to">Perjungti į gestų rinkinį %1$d</string>
