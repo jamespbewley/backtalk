@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Canvia l\'indicador de focus</string>
   <string name="title_pref_category_manage_gestures">Gestos</string>
   <string name="title_pref_manage_labels">Etiquetes personalitzades</string>
-  
   <string name="title_pref_category_context_menu">Personalitza el menú de TalkBack</string>
   <string name="title_pref_category_selector_menu">Personalitza els controls de lectura</string>
   <string name="title_pref_category_navigation_menu">Edita les opcions de navegació</string>
@@ -365,27 +364,12 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="title_pref_talkback_gesture_detection">Gestiona els gestos a TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Desactiva i torna a activar TalkBack per activar aquesta opció de configuració.</string>
   <string name="title_pref_auto_image_captioning">Descripcions automàtiques</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Obtén descripcions detallades d\'imatges amb IA quan seleccionis \“Descriu la imatge\” al menú de TalkBack.\n\nTambé pots obtenir descripcions automàtiques quan posis el focus en una imatge o en una icona. Les descripcions automàtiques funcionen sense connexió a Internet.</string>
   <string name="title_pref_icon_detection">Descripcions automàtiques d\'icones</string>
   <string name="title_pref_image_description">Descripcions automàtiques d\'imatges</string>
   <string name="title_pref_text_recognition">Descripcions automàtiques de text en imatges</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Escolta descripcions més llargues quan seleccionis %1$s al menú de TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Les imatges es processen al teu dispositiu i no s\'envien mai a Google.\n\nLa IA generativa és experimental, de manera que cometrà errors. En continuar, acceptes les %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Per a les icones, les imatges i el text en imatges</string>
   <string name="summary_pref_auto_image_captioning_text_only">Per al text en imatges</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Per a les imatges i el text en imatges</string>
@@ -398,18 +382,11 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activat només per a les icones sense etiquetar</string>
   <string name="summary_pref_auto_icon_detection_disabled">Desactivat</string>
   <string name="title_pref_enable_auto_image_caption">Totes les imatges</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Només les imatges sense etiquetar</string>
   <string name="title_pref_disable_auto_image_caption">No descriguis les imatges</string>
   <string name="title_pref_enable_auto_icon_detection">Totes les icones</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Només les icones sense etiquetar</string>
   <string name="title_pref_disable_auto_icon_detection">No descriguis les icones</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">S\'ha amagat la pantalla</string>
   <string name="screen_brightness_restored">Es mostra la pantalla</string>
   <string name="screen_dimming_exit_instruction_line1">El servei d\'accessibilitat TalkBack ha amagat la pantalla</string>
@@ -620,7 +597,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="summary_support_change_a11y_volume">Apuja o abaixa el volum d\'accessibilitat</string>
   <string name="summary_support_change_touch_explore_latency">Augmenta o disminueix el retard del focus d\'escriptura</string>
   <string name="summary_support_change_touch_focus_latency">Augmenta o disminueix el retard del focus</string>
-  
   <string name="summary_screen_overview_no_actions">Escolta un resum del contingut que hi ha a la pantalla</string>
   <string name="summary_image_caption">Enuncia el text i les icones d\'una imatge seleccionada</string>
   <string name="summary_summarize_view">Enuncia el resum de la visualització</string>
@@ -961,8 +937,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="update_welcome_text_content_with_link">Obtén informació sobre com pots utilitzar la pantalla braille amb TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Aquesta actualització de TalkBack introdueix la compatibilitat amb Descriu la pantalla en més idiomes i altres millores de qualitat que fan que sigui més fàcil d\'utilitzar.\n\nA les pantalles següents, obtindràs més informació sobre aquests canvis.\n\nPots revisar aquesta informació més tard a Configuració de TalkBack &gt; Funcions noves a TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Aquesta actualització de TalkBack introdueix la compatibilitat amb Descriu la pantalla en més idiomes i altres millores de qualitat que fan que sigui més fàcil d\'utilitzar.\n\nA les pantalles següents, obtindràs més informació sobre aquests canvis.\n\nPots revisar aquesta informació més tard a Configuració de TalkBack i, a continuació, Funcions noves a TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Drecera per a l\'escriptura per veu</string>
   <string name="shortcut_for_dictation_content">Mentre utilitzes Gboard, ara pots fer doble toc amb dos dits per iniciar o aturar l\'escriptura per veu.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="watch_remote_intent_success_confirmation_text">S\'ha obert al telèfon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Comprova la connexió</string>
   <string name="watch_remote_intent_error_confirmation_text">Comprova que el telèfon estigui connectat.</string>
-  
-  
   <string name="title_pref_thick_border">Vores gruixudes</string>
   <string name="title_pref_category_border_color">Color</string>
   <string name="title_pref_default_color">Predeterminat</string>
@@ -1242,44 +1214,17 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="title_decrease_touch_focus_latency">Redueix el retard del focus</string>
   <string name="detected_result">S\'ha detectat %1$s</string>
   <string name="title_image_caption">Descriu la imatge</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ves a Configuració</string>
-  
-  
   <string name="detected_recognized_text">Text, %1$s.</string>
   <string name="detected_icon_label">Icona, %1$s.</string>
   <string name="detected_image_description">Imatge, %1$s.</string>
   <string name="medium_confidence_image_description">%1$s Precisió de la descripció: mitja.</string>
   <string name="low_confidence_image_description">%1$s Precisió de la descripció: baixa.</string>
   <string name="action_activate">Activa</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">No es pot descriure la imatge</string>
   <string name="image_caption_with_hide_screen">Les descripcions d\'imatges no estan disponibles quan la pantalla està amagada. Mostra la pantalla i torna-ho a provar.</string>
   <string name="feedback_button_state_set">seleccionat</string>
   <string name="feedback_button_state_unset">no seleccionat</string>
-  
-  
-  
-  
   <string name="action_not_supported">L\'acció no s\'admet.</string>
   <string name="hint_select_action">Selecciona una acció admesa.</string>
   <string name="no_action_available">Cap acció.</string>
@@ -1328,36 +1273,6 @@ Si els retards són inferiors a 0,3 segons, el doble toc per activar es canviar�
   <string name="delete_icon_description_hint">S\'han suprimit les descripcions automàtiques d\'icones</string>
   <string name="delete_image_description_hint">S\'han suprimit les descripcions automàtiques d\'imatges</string>
   <string name="delete_all_image_captioning_hint">S\'han suprimit les descripcions automàtiques d\'imatges i d\'icones</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">S\'ha substituït el text</string>
   <string name="switch_gesture_set">Canvia de conjunt de gestos</string>
   <string name="switch_gesture_set_to">Canvia al conjunt de gestos %1$d</string>
