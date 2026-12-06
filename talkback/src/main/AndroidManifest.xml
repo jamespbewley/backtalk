@@ -70,8 +70,6 @@
     <!-- Required for posting notifications, beginning in Android T. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
-    <!-- Required for binding AICore service for on-device AI features. -->
-    <uses-permission android:name="com.google.android.apps.aicore.service.BIND_SERVICE"/>
 
     <!-- Hardware compatibility. -->
     <uses-feature
@@ -139,11 +137,6 @@
     <application
         android:supportsRtl="true">
 
-        <!-- Keeps the on-device model download running and shows its progress. -->
-        <service
-            android:name="com.google.android.accessibility.talkback.actor.gemini.local.ModelDownloadService"
-            android:exported="false"
-            android:foregroundServiceType="dataSync" />
 
         <!-- Moves calls to the speaker when the phone is away from the ear. Android binds it
              during calls only while the user has granted MANAGE_ONGOING_CALLS with adb. -->
@@ -157,16 +150,7 @@
                 <action android:name="android.telecom.InCallService" />
             </intent-filter>
         </service>
-        <!-- Runs the on-device model in its own process, so running out of memory stops the
-             model and not the screen reader. -->
-        <service
-            android:name="com.google.android.accessibility.talkback.actor.gemini.local.LocalModelService"
-            android:exported="false"
-            android:process=":ondeviceai" />
 
-        <!-- The on-device model can run on the GPU when these are present. -->
-        <uses-native-library android:name="libvndksupport.so" android:required="false" />
-        <uses-native-library android:name="libOpenCL.so" android:required="false" />
 
         <!-- Allows local profiling on release builds -->
         <profileable android:shell="true" />
