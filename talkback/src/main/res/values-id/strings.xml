@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Ubah indikator fokus</string>
   <string name="title_pref_category_manage_gestures">Gestur</string>
   <string name="title_pref_manage_labels">Label khusus</string>
-  
   <string name="title_pref_category_context_menu">Sesuaikan menu TalkBack</string>
   <string name="title_pref_category_selector_menu">Sesuaikan kontrol pembacaan</string>
   <string name="title_pref_category_navigation_menu">Edit opsi navigasi</string>
@@ -365,27 +364,12 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="title_pref_talkback_gesture_detection">Kelola gestur di TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Nonaktifkan TalkBack lalu aktifkan lagi untuk mengaktifkan setelan.</string>
   <string name="title_pref_auto_image_captioning">Deskripsi otomatis</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Dapatkan deskripsi gambar AI yang mendetail saat Anda memilih \“Deskripsikan gambar\” dari menu TalkBack.\n\nAnda juga bisa mendapatkan deskripsi otomatis saat berfokus pada gambar atau ikon. Deskripsi otomatis berfungsi tanpa koneksi internet.</string>
   <string name="title_pref_icon_detection">Deskripsi ikon otomatis</string>
   <string name="title_pref_image_description">Deskripsi gambar otomatis</string>
   <string name="title_pref_text_recognition">Deskripsi otomatis untuk teks dalam gambar</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Dengarkan deskripsi yang lebih panjang saat Anda memilih \"%1$s\" dari menu TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Gambar diproses di perangkat Anda dan tidak pernah dikirim ke Google.\n\nAI generatif bersifat eksperimental sehingga dapat melakukan kesalahan. Dengan melanjutkan, Anda menyetujui %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Untuk ikon, gambar, dan teks dalam gambar</string>
   <string name="summary_pref_auto_image_captioning_text_only">Untuk teks dalam gambar</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Untuk gambar dan teks dalam gambar</string>
@@ -398,18 +382,11 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Aktifkan hanya untuk ikon tidak berlabel</string>
   <string name="summary_pref_auto_icon_detection_disabled">Nonaktif</string>
   <string name="title_pref_enable_auto_image_caption">Semua gambar</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Hanya gambar tidak berlabel</string>
   <string name="title_pref_disable_auto_image_caption">Jangan deskripsikan gambar</string>
   <string name="title_pref_enable_auto_icon_detection">Semua ikon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Hanya ikon tidak berlabel</string>
   <string name="title_pref_disable_auto_icon_detection">Jangan deskripsikan ikon</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Layar disembunyikan</string>
   <string name="screen_brightness_restored">Menampilkan layar</string>
   <string name="screen_dimming_exit_instruction_line1">Layar disembunyikan oleh layanan aksesibilitas TalkBack</string>
@@ -620,7 +597,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="summary_support_change_a11y_volume">Naikkan atau turunkan volume aksesibilitas</string>
   <string name="summary_support_change_touch_explore_latency">Naikkan atau turunkan penundaan fokus pengetikan</string>
   <string name="summary_support_change_touch_focus_latency">Naikkan atau turunkan penundaan fokus</string>
-  
   <string name="summary_screen_overview_no_actions">Dengarkan ringkasan konten di layar</string>
   <string name="summary_image_caption">Ucapkan teks dan ikon dalam gambar yang dipilih</string>
   <string name="summary_summarize_view">Mengucapkan ringkasan tampilan</string>
@@ -961,8 +937,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="update_welcome_text_content_with_link">Pelajari cara menggunakan penampil braille dengan TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Update TalkBack ini memperkenalkan dukungan untuk fitur Deskripsikan layar dalam lebih banyak bahasa dan peningkatan kualitas lainnya yang mempermudah penggunaan TalkBack.\n\nAnda akan mempelajari lebih lanjut perubahan ini di beberapa layar berikutnya.\n\nAnda dapat meninjau informasi ini nanti di setelan TalkBack &gt; Fitur baru di TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Update TalkBack ini memperkenalkan dukungan untuk fitur Deskripsikan layar dalam lebih banyak bahasa dan peningkatan kualitas lainnya yang mempermudah penggunaan TalkBack.\n\nAnda akan mempelajari lebih lanjut perubahan ini di beberapa layar berikutnya.\n\nAnda dapat meninjau informasi ini nanti di setelan TalkBack, lalu Fitur baru di TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Pintasan untuk dikte</string>
   <string name="shortcut_for_dictation_content">Saat menggunakan Gboard, Anda kini dapat menggunakan ketuk dua kali dengan dua jari untuk memulai atau menghentikan dikte.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="watch_remote_intent_success_confirmation_text">Dibuka pada ponsel</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Periksa koneksi</string>
   <string name="watch_remote_intent_error_confirmation_text">Periksa apakah ponsel telah terhubung.</string>
-  
-  
   <string name="title_pref_thick_border">Batas tebal</string>
   <string name="title_pref_category_border_color">Warna</string>
   <string name="title_pref_default_color">Default</string>
@@ -1242,44 +1214,17 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="title_decrease_touch_focus_latency">Turunkan penundaan fokus</string>
   <string name="detected_result">Terdeteksi: %1$s</string>
   <string name="title_image_caption">Deskripsikan gambar</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Buka Setelan</string>
-  
-  
   <string name="detected_recognized_text">Teks, \"%1$s\".</string>
   <string name="detected_icon_label">Ikon, \"%1$s\".</string>
   <string name="detected_image_description">Gambar, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Akurasi deskripsi: sedang.</string>
   <string name="low_confidence_image_description">%1$s Akurasi deskripsi: rendah.</string>
   <string name="action_activate">Aktifkan</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Tidak dapat mendeskripsikan gambar</string>
   <string name="image_caption_with_hide_screen">Deskripsi gambar tidak tersedia saat layar disembunyikan. Tampilkan layar Anda, lalu coba lagi.</string>
   <string name="feedback_button_state_set">dipilih</string>
   <string name="feedback_button_state_unset">tidak dipilih</string>
-  
-  
-  
-  
   <string name="action_not_supported">Tindakan tidak didukung.</string>
   <string name="hint_select_action">Pilih tindakan yang didukung.</string>
   <string name="no_action_available">Tidak ada tindakan.</string>
@@ -1328,36 +1273,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="delete_icon_description_hint">Deskripsi ikon otomatis dihapus</string>
   <string name="delete_image_description_hint">Deskripsi gambar otomatis dihapus</string>
   <string name="delete_all_image_captioning_hint">Deskripsi gambar &amp; ikon otomatis dihapus</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Teks diganti</string>
   <string name="switch_gesture_set">Beralih Rangkaian Gestur</string>
   <string name="switch_gesture_set_to">Beralih ke rangkaian gestur %1$d</string>
