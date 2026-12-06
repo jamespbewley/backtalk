@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Промяна на индикатора за фокус</string>
   <string name="title_pref_category_manage_gestures">Жестове</string>
   <string name="title_pref_manage_labels">Персонализирани етикети</string>
-  
   <string name="title_pref_category_context_menu">Персонализиране на менюто на TalkBack</string>
   <string name="title_pref_category_selector_menu">Персонализиране на контролите за четене</string>
   <string name="title_pref_category_navigation_menu">Редактиране на опциите за навигация</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">Обработване на жестовете в TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Изключете функцията TalkBack и я включете отново, за да активирате настройката.</string>
   <string name="title_pref_auto_image_captioning">Автоматични описания</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Получавайте подробни генерирани от AI описания на изображенията, когато изберете „Описание на изображението“ от менюто на TalkBack.\n\nМожете също да получавате автоматични описания, когато поставите фокуса върху изображение или икона. Автоматичните описания работят без връзка с интернет.</string>
   <string name="title_pref_icon_detection">Автоматични описания на иконите</string>
   <string name="title_pref_image_description">Автоматични описания на изображенията</string>
   <string name="title_pref_text_recognition">Автоматични описания на текста в изображенията</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Получавайте по-подробни описания, когато изберете „%1$s“ от менюто на TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Изображенията се обработват на устройството ви и никога не се изпращат до Google.\n\nГенеративният AI е експериментална технология и ще допуска грешки. Продължавайки, приемате %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">За икони, изображения и текст в изображения</string>
   <string name="summary_pref_auto_image_captioning_text_only">За текст в изображения</string>
   <string name="summary_pref_auto_image_captioning_no_icon">За изображения и текст в изображения</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Включено само за необозначените икони</string>
   <string name="summary_pref_auto_icon_detection_disabled">Изкл.</string>
   <string name="title_pref_enable_auto_image_caption">Всички изображения</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Само необозначени изображения</string>
   <string name="title_pref_disable_auto_image_caption">Без описване на изображения</string>
   <string name="title_pref_enable_auto_icon_detection">Всички икони</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Само необозначени икони</string>
   <string name="title_pref_disable_auto_icon_detection">Без описване на икони</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Екранът е затъмнен</string>
   <string name="screen_brightness_restored">Екранът е осветен</string>
   <string name="screen_dimming_exit_instruction_line1">Услугата за достъпност TalkBack затъмни екрана</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Увеличаване или намаляване на силата на звука на услугите за достъпност</string>
   <string name="summary_support_change_touch_explore_latency">Увеличаване или намаляване на забавянето на фокуса при въвеждане</string>
   <string name="summary_support_change_touch_focus_latency">Увеличаване или намаляване на забавянето на фокуса</string>
-  
   <string name="summary_screen_overview_no_actions">Чуйте обобщение на съдържанието на екрана</string>
   <string name="summary_image_caption">Изговаряне на текст и описания на икони в избраното изображение</string>
   <string name="summary_summarize_view">Изговаряне на обобщената информация за изгледа</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Научете как да използвате екрана си за брайлово писмо с TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Тази актуализация на TalkBack въвежда поддръжка на „Описание на екрана“ на повече езици и други подобрения на качеството, които улесняват използването на услугата.\n\nЩе научите повече за тези промени на следващите няколко екрана.\n\nМожете да прегледате тази информация по-късно от „Настройки на TalkBack &gt; Нови функции в TalkBack“.</string>
   <string name="update_welcome_talkback_16.1_tts">Тази актуализация на TalkBack въвежда поддръжка на „Описание на екрана“ на повече езици и други подобрения на качеството, които улесняват използването на услугата.\n\nЩе научите повече за тези промени на следващите няколко екрана.\n\nМожете да прегледате тази информация по-късно, като отворите „Настройки на TalkBack“ и след това „Нови функции в TalkBack“.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Пряк път за печатане с глас</string>
   <string name="shortcut_for_dictation_content">Когато използвате Gboard, вече можете да докоснете двукратно с два пръста, за да стартирате или спрете печатането с глас.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Отворено на телефона ви</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Проверка на връзката</string>
   <string name="watch_remote_intent_error_confirmation_text">Моля, проверете дали телефонът е свързан.</string>
-  
-  
   <string name="title_pref_thick_border">Дебели контури</string>
   <string name="title_pref_category_border_color">Цвят</string>
   <string name="title_pref_default_color">По подразбиране</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Намаляване на забавянето на фокуса</string>
   <string name="detected_result">Разпознато: %1$s</string>
   <string name="title_image_caption">Описание на изображението</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Към настройките</string>
-  
-  
   <string name="detected_recognized_text">Текст (%1$s).</string>
   <string name="detected_icon_label">Икона (%1$s).</string>
   <string name="detected_image_description">Изображение (%1$s).</string>
   <string name="medium_confidence_image_description">%1$s – точност на описанието: средно.</string>
   <string name="low_confidence_image_description">%1$s – точност на описанието: ниско.</string>
   <string name="action_activate">Активиране</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Описването на изображението не е възможно</string>
   <string name="image_caption_with_hide_screen">Описанията на изображенията не са налице, когато екранът е затъмнен. Осветете екрана и опитайте отново.</string>
   <string name="feedback_button_state_set">избрано</string>
   <string name="feedback_button_state_unset">не е избрано</string>
-  
-  
-  
-  
   <string name="action_not_supported">Действието не се поддържа.</string>
   <string name="hint_select_action">Моля, изберете поддържано действие.</string>
   <string name="no_action_available">Няма действия.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">Функцията за автоматични описания на иконите бе изтрита</string>
   <string name="delete_image_description_hint">Функцията за автоматични описания на изображенията бе изтрита</string>
   <string name="delete_all_image_captioning_hint">Функцията за автоматични описания на изображенията и иконите бе изтрита</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Текстът бе заменен</string>
   <string name="switch_gesture_set">Превключване на набора от жестове</string>
   <string name="switch_gesture_set_to">Превключване към набор от жестове %1$d</string>
