@@ -225,7 +225,7 @@ public class TalkBackPreferenceFilter {
         R.string.pref_show_context_menu_vibration_feedback_setting_key, HIDDEN_NO_VIBRATION),
     CUSTOMIZE_TALKBACK_MENU_SCREEN_OVERVIEW(
         R.string.pref_show_context_menu_summarize_view_setting_key,
-        HIDE_SCREEN_OVERVIEW | HIDDEN_ON_XR),
+        HIDDEN_ON_XR),
     CUSTOMIZE_TALKBACK_MENU_IMAGE_CAPTION(
         R.string.pref_show_context_menu_image_caption_setting_key, HIDDEN_ON_XR),
     CUSTOMIZE_TALKBACK_MENU_DIM_OR_BRIGHTEN(
