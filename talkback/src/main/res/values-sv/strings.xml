@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Ändra fokusindikator</string>
   <string name="title_pref_category_manage_gestures">Rörelser</string>
   <string name="title_pref_manage_labels">Anpassade etiketter</string>
-  
   <string name="title_pref_category_context_menu">Anpassa TalkBack-menyn</string>
   <string name="title_pref_category_selector_menu">Anpassa läsinställningarna</string>
   <string name="title_pref_category_navigation_menu">Redigera navigerings­alternativ</string>
@@ -365,27 +364,12 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="title_pref_talkback_gesture_detection">Hantera rörelser i TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Inaktivera och återaktivera TalkBack för att aktivera den här inställningen.</string>
   <string name="title_pref_auto_image_captioning">Automatiska beskrivningar</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Få detaljerade bildbeskrivningar med hjälp av AI när du väljer ”Beskriv bild” i TalkBack-menyn.\n\nDu kan även få automatiska beskrivningar när du fokuserar på bilder eller ikoner. Automatiska beskrivningar fungerar utan internetanslutning.</string>
   <string name="title_pref_icon_detection">Automatiska ikonbeskrivningar</string>
   <string name="title_pref_image_description">Automatiska bildbeskrivningar</string>
   <string name="title_pref_text_recognition">Automatiska beskrivningar av text i bilder</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Få längre beskrivningar upplästa när du väljer %1$s i TalkBack-menyn</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Bilder behandlas på din enhet och skickas aldrig till Google.\n\nGenerativ AI är experimentell, så den kommer att göra fel. Genom att fortsätta godkänner du %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">För ikoner, bilder och text i bilder</string>
   <string name="summary_pref_auto_image_captioning_text_only">För text i bilder</string>
   <string name="summary_pref_auto_image_captioning_no_icon">För bilder och text i bilder</string>
@@ -398,18 +382,11 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Endast på för ikoner utan etikett</string>
   <string name="summary_pref_auto_icon_detection_disabled">Av</string>
   <string name="title_pref_enable_auto_image_caption">Alla bilder</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Endast bilder utan etikett</string>
   <string name="title_pref_disable_auto_image_caption">Beskriv inte bilder</string>
   <string name="title_pref_enable_auto_icon_detection">Alla ikoner</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Endast ikoner utan etikett</string>
   <string name="title_pref_disable_auto_icon_detection">Beskriv inte ikoner</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Skärmen har dolts</string>
   <string name="screen_brightness_restored">Skärmen visas</string>
   <string name="screen_dimming_exit_instruction_line1">Skärmen har dolts via tillgänglighetstjänsten TalkBack</string>
@@ -620,7 +597,6 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="summary_support_change_a11y_volume">Höja eller sänka volym för tillgänglighetsfunktionerna</string>
   <string name="summary_support_change_touch_explore_latency">Öka eller minska fokusfördröjningen för att skriva</string>
   <string name="summary_support_change_touch_focus_latency">Öka eller minska fokusfördröjningen</string>
-  
   <string name="summary_screen_overview_no_actions">Hör en sammanfattning av innehållet på skärmen</string>
   <string name="summary_image_caption">Läs upp text och ikoner på en markerad bild</string>
   <string name="summary_summarize_view">Läs upp en sammanfattning av vyn</string>
@@ -961,8 +937,6 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="update_welcome_text_content_with_link">Läs mer om hur du använder punktskriftsskärmen med TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Den här TalkBack-uppdateringen introducerar stöd för Beskriv skärmen på fler språk och andra kvalitetsförbättringar som förenklar användningen av TalkBack.\n\nDu får mer information om dessa ändringar på skärmarna som följer.\n\nDu kan granska den här informationen senare i TalkBack-inställningarna &gt; Nya funktioner i TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Den här TalkBack-uppdateringen introducerar stöd för Beskriv skärmen på fler språk och andra kvalitetsförbättringar som förenklar användningen av TalkBack.\n\nDu får mer information om dessa ändringar på skärmarna som följer.\n\nDu kan granska den här informationen senare i TalkBack-inställningarna följt av Nya funktioner i TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Kortkommando för röstinmatning</string>
   <string name="shortcut_for_dictation_content">När du använder Gboard kan du nu starta eller stoppa röstinmatning genom att dubbeltrycka med två fingrar.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="watch_remote_intent_success_confirmation_text">Öppnades på telefonen</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kontrollera anslutningen</string>
   <string name="watch_remote_intent_error_confirmation_text">Kontrollera att telefonen är ansluten.</string>
-  
-  
   <string name="title_pref_thick_border">Tjocka kanter</string>
   <string name="title_pref_category_border_color">Färg</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,44 +1214,17 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="title_decrease_touch_focus_latency">Minska fokusfördröjningen</string>
   <string name="detected_result">Identifierades: %1$s</string>
   <string name="title_image_caption">Beskriv bild</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Öppna Inställningar</string>
-  
-  
   <string name="detected_recognized_text">Text, ”%1$s”.</string>
   <string name="detected_icon_label">Ikon, ”%1$s”.</string>
   <string name="detected_image_description">Bild, ”%1$s”.</string>
   <string name="medium_confidence_image_description">%1$s Beskrivningens exakthet: medelhög.</string>
   <string name="low_confidence_image_description">%1$s Beskrivningens exakthet: låg.</string>
   <string name="action_activate">Aktivera</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Det gick inte att beskriva bilden</string>
   <string name="image_caption_with_hide_screen">Bildbeskrivningar är inte tillgängliga när skärmen är dold. Visa skärmen och försök igen.</string>
   <string name="feedback_button_state_set">markerad</string>
   <string name="feedback_button_state_unset">avmarkerad</string>
-  
-  
-  
-  
   <string name="action_not_supported">Åtgärden stöds inte.</string>
   <string name="hint_select_action">Välj en åtgärd som stöds.</string>
   <string name="no_action_available">Inga åtgärder.</string>
@@ -1328,36 +1273,6 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="delete_icon_description_hint">Automatiska ikonbeskrivningar har raderats</string>
   <string name="delete_image_description_hint">Automatiska bildbeskrivningar har raderats</string>
   <string name="delete_all_image_captioning_hint">Automatiska bild- och ikonbeskrivningar har raderats</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Texten har ersatts</string>
   <string name="switch_gesture_set">Byt rörelseuppsättning</string>
   <string name="switch_gesture_set_to">Byt till rörelseuppsättningen %1$d</string>
