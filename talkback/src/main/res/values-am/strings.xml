@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">የትኩረት አመልካችን ለውጥ</string>
   <string name="title_pref_category_manage_gestures">የጣት ሸርተቴዎች</string>
   <string name="title_pref_manage_labels">ብጁ መሰየሚያዎች</string>
-  <string name="title_pref_manage_customize_menus">ምናሌዎችን አርትዕ</string>
+  
   <string name="title_pref_category_context_menu">የTalkback ምናሌን አብጅ</string>
   <string name="title_pref_category_selector_menu">የንባብ መቆጣጠሪያዎችን አብጅ</string>
   <string name="title_pref_category_navigation_menu">የዳሰሳ አማራጮችን አርትዕ</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">በTalkBack ውስጥ ምልክቶችን ይያዙ</string>
   <string name="toast_pref_talkback_gesture_detection">ቅንብሩን ለማግበር TalkBackን ያጥፉ እና ከዚያ ያብሩት።</string>
   <string name="title_pref_auto_image_captioning">ራስ-ሰር መግለጫዎች</string>
-  <string name="title_pref_gemini_settings">የGemini ቅንብሮች</string>
-  <string name="title_pref_gemini_enabled">የGemini የድምጽ ትዕዛዝ</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">ከTalkBack ምናሌ \«ምስልን ግለጽ» የሚለውን ሲመርጡ ዝርዝር የሰው ሠራሽ አስተውሎት ምስል መግለጫዎችን ያግኙ።\n\nnእንዲሁም በምስል ወይም አዶ ላይ ትኩረት ሲያደርጉ ራስ ሰር መግለጫዎችን ማግኘት ይችላሉ። ራስ ሰር መግለጫዎች ከበይነመረብ ግንኙነት ውጪ ይሠራሉ።</string>
   <string name="title_pref_icon_detection">ራስ-ሰር የአዶ መግለጫዎች</string>
   <string name="title_pref_image_description">ራስ-ሰር የምስል መግለጫዎች</string>
   <string name="title_pref_text_recognition">ራስ-ሰር መግለጫዎች ለጽሁፍ በምስሎች ውስጥ</string>
-  <string name="dialog_title_turn_on_image_description">ቅንብሮች ውስጥ የምስል መግለጫዎችን ያብሩ</string>
-  <string name="dialog_message_turn_on_image_description">ራስ-ሰር ወይም ዝርዝር የምስል መግለጫዎችን ካበሩ በኋላ እንደገና መሞከር ይችላሉ</string>
-  <string name="title_pref_detailed_image_description">ዝርዝር የምስል መግለጫዎች</string>
+  
+  
+  
   <string name="summary_pref_ai_description">ከTalkBack ምናሌው ላይ «%1$s»ን ሲመርጡ ረዘም ያሉ መግለጫዎችን ይስሙ</string>
-  <string name="dialog_message_on_device_ai_description">በሚደገፉ መተግበሪያዎች ውስጥ ባለ ምስል ላይ ትኩረት ሲያደርጉ አጭር መግለጫ ይሰማሉ።\n\nምስሎች በመሣሪያዎ ላይ ይሰናዳሉ እና ወደ Google በጭራሽ አይላኩም። \n\nአመንጪ ሰው ሠራሽ አስተውሎት የሙከራ ነው፣ ስለዚህ ስህተቶች ይሠራል። በመቀጠልዎ <a href="https://policies.google.com/terms/generative-ai">በGoogle የአገልግሎት ውል</a> ተስማምተዋል።</string>
-  <string name="enable_gemini">አብራ</string>
-  <string name="powered_by_gemini">በአመንጪ ሰው ሠራሽ አስተውሎት የጎለበተ</string>
-  <string name="detailed_image_description_ongoing_hint">መግለጫን በማግኘት ላይ</string>
-  <string name="detailed_image_description_result_prefix">ታውቋል፦ ምስል። %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">ለራስ-ሰር የምስል መግለጫዎች ማውረድ ያስፈልጋል</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">ምስሎች በመሣሪያዎ ላይ ይሰናዳሉ እና መቼም ወደ Google አይላኩም።\n\nአመንጪ ሰው ሠራሽ አስተውሎት የሙከራ ነው፣ ስለዚህ ስህተቶች ይሠራል። በመቀጠል፣ በ%1$s ተስማምተዋል።</string>
-  <string name="dialog_message_gen_ai_tos_link">የGoogle የአገልግሎት ውል</string>
-  <string name="message_aifeature_downloading">ሰው ሠራሽ አስተውሎት ሞዴል በማውረድ ላይ። ይህ ትንሽ ጊዜ ሊወስድ ይችላል። ሲጠናቀቅ ማሳወቂያ ይደርስዎታል።</string>
-  <string name="message_aifeature_downloading_with_progress">ማውረድ አሁንም በሂደት ላይ ነው። %1$d ከ%2$dሜባ ወርዷል።</string>
-  <string name="message_aifeature_download_complete">ሰው ሠራሽ አስተውሎት ሞዴል ወርዷል። TalkBack አሁን የምስል መግለጫዎች ማመንጨት ይችላል።</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">በምስሎች ውስጥ ላሉ አዶዎች፣ ምስሎች እና ጽሁፍ</string>
   <string name="summary_pref_auto_image_captioning_text_only">በምስሎች ውስጥ ላለ ጽሁፍ</string>
   <string name="summary_pref_auto_image_captioning_no_icon">በምስሎች ውስጥ ላሉ ምስሎች እና ጽሁፍ</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ላልተሰየሙ አዶዎች ብቻ በርቷል</string>
   <string name="summary_pref_auto_icon_detection_disabled">ጠፍቷል</string>
   <string name="title_pref_enable_auto_image_caption">ሁሉም ምስሎች</string>
-  <string name="title_pref_enable_auto_image_caption_arg">ሁሉም ምስሎች\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">የባትሪ አጠቃቀምን ጉልህ በሆነ መልኩ ይጨምራል</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ያልተሰየሙ ምስሎች ብቻ</string>
   <string name="title_pref_disable_auto_image_caption">ምስሎችን አትግለጽ</string>
   <string name="title_pref_enable_auto_icon_detection">ሁሉም አዶዎች</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ያልተሰየሙ አዶዎች ብቻ</string>
   <string name="title_pref_disable_auto_icon_detection">አዶዎችን አትግለጽ</string>
-  <string name="dialog_message_on_device_ai_model_download">በሚደገፉ መተግበሪያዎች ውስጥ ባለ ምስል ላይ ትኩረት ሲያደርጉ አጭር መግለጫ ይሰማሉ።\n\nምስሎች በመሣሪያዎ ላይ ይሰናዳሉ እና ወደ Google በጭራሽ አይላኩም።\n\nአመንጪ ሰው ሠራሽ አስተውሎት የሙከራ ነው ስለዚህ ስህተቶች ይሠራል። በመቀጠልዎ፣ በ%1$s ተስማምተዋል።</string>
-  <string name="title_pref_enable_gemini_support">አብራ</string>
-  <string name="title_pref_disable_gemini_support">አጥፋ</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini ነቅቷል</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini ተሰናክሏል</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">የተደበቀ ማያ ገፅ</string>
   <string name="screen_brightness_restored">ማያ ገፅ በማሳየት ላይ</string>
   <string name="screen_dimming_exit_instruction_line1">የTalkBack ተደራሽነት አገልግሎት ማያ ገጹን አደብዝዞታል</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">የተደራሽነት መጠን ይጨምሩ ወይም ይቀንሱ</string>
   <string name="summary_support_change_touch_explore_latency">የመተየብ ትኩረት መዘግየትን ይጨምሩ ወይም ይቀንሱ</string>
   <string name="summary_support_change_touch_focus_latency">የትኩረት መዘግየትን ጨምር ወይም ቀንስ</string>
-  <string name="summary_screen_overview">ማያ ገፁን በድርጊት አዝራሮች አጠቃልል</string>
+  
   <string name="summary_screen_overview_no_actions">በማያ ገፁ ላይ የይዘቱን ማጠቃለያ ይስሙ</string>
   <string name="summary_image_caption">በተመረጠው ምስል ውስጥ ጽሁፍ እና አዶዎችን ይናገሩ</string>
   <string name="summary_summarize_view">የዕይታ ማጠቃለያን ተናገር</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">እንዴት በTalkBack የእርስዎን የብሬይል ማሳያ መጠቀም እንደሚቻል ይወቁ።</string>
   <string name="update_welcome_talkback_16.1">ይህ የTalkBack ዝማኔ ለመግለጫ ማያ ገፅ በተጨማሪ ቋንቋዎች እና TalkBackን ለአጠቃቀም ቀላል ለሚያደርጉት ሌሎች የጥራት ማሻሻያዎች ድጋፍን ያስተዋውቃል።\n\nበቀጣዮቹ ጥቂት ማያ ገፆች ስለእነዚህ ለውጦች የበለጠ ያውቃሉ።\n\nይህን መረጃ በኋላ ላይ TalkBack ቅንብሮች &gt; TalkBack ውስጥ አዳዲስ ባህሪያት ውስጥ ሊገመግሟቸው ይችላሉ።</string>
   <string name="update_welcome_talkback_16.1_tts">ይህ የTalkBack ዝማኔ ለመግለጫ ማያ ገፅ በተጨማሪ ቋንቋዎች እና TalkBackን ለአጠቃቀም ቀላል ለሚያደርጉት ሌሎች የጥራት ማሻሻያዎች ድጋፍን ያስተዋውቃል።\n\nበቀጣዮቹ ጥቂት ማያ ገፆች ስለነዚህ ለውጦች የበለጠ ያውቃሉ።\n\nይህን መረጃ በኋላ ላይ TalkBack ቅንብሮች ከዚያም TalkBack ውስጥ አዳዲስ ባህሪያት ውስጥ ሊገመግሟቸው ይችላሉ።</string>
-  <string name="describe_screen_and_qna_title">ለመግለጫ ማያ ገጽ እና Gemini ጠይቅ አዳዲስ ቋንቋዎች</string>
-  <string name="describe_screen_and_qna_content">መግለጫ ማያ ገጽ እና Gemini ጠይቅ አሁን በተጨማሪ ቋንቋዎች ይገኛሉ። &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;የእገዛ ማዕከል ውስጥ የበለጠ ይወቁ&lt;/a&gt;።</string>
+  
+  
   <string name="shortcut_for_dictation_title">ለድምፅ ትየባ አቋራጭ</string>
   <string name="shortcut_for_dictation_content">Gboard እየተጠቀሙ ሳለ፣ አሁን የድምፅ ትየባን ለመጀመር ወይም ለማቆም የሁለት ጣት ሁለቴ መታ ማድረግን መጠቀም ይችላሉ።
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">በስልክዎ ላይ ተከፍቷል</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ግንኙነትን ይፈትሹ</string>
   <string name="watch_remote_intent_error_confirmation_text">እባክህ ስልኩ መገናኘቱን ያረጋግጡ።</string>
-  <string name="image_qna_voice_input_empty">ምንም ንግግር አልታወቀም።</string>
-  <string name="image_qna_answer_unavailable">ምንም መልስ አይገኝም።</string>
+  
+  
   <string name="title_pref_thick_border">ወፍራም ክፈፎች</string>
   <string name="title_pref_category_border_color">ቀለም</string>
   <string name="title_pref_default_color">ነባሪ</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">የትኩረት መዘግየትን ይቀንሱ</string>
   <string name="detected_result">የተገኘ፦ %1$s</string>
   <string name="title_image_caption">ምስሉን ይግለጹት</string>
-  <string name="image_caption_with_gemini_prefix">ይህን ምስል አብራራ። በምላሹ ውስጥ ምንም ምልክት ማድረጊያ አትጠቀም።</string>
-  <string name="image_qna_with_history">ይህ በተጠቃሚ እና በሰው ሠራሽ አስተውሎት ረዳት መካከል ስለ ምስሉ የሚደረግ ውይይት ነው። እባክዎ ከታች በቀረበው ታሪክ ላይ በመመሥረት ለመጨረሻው የተጠቃሚ መልዕክት ምላሽ በመስጠት ውይይቱን ይቀጥሉ። እነዚህን መመሪያዎች ይከተሉ።
-** መመሪያዎች፦ ***
-* ለጥያቄው አንድ-ዓረፍተ ነገር መልስ በመስጠት ምላሽዎን ይጀምሩ
-* ከዚያ በኋላ ጠቃሚ መስሎ ከታየ በበለጠ ዝርዝር ማብራሪያ መስጠት ይችላሉ።
-* የተጠቃሚው ሀሳብ አስተያየት ለማግኘት ከሆነ ብቻ አስተያየቶችን ይስጡ። ያለበለዚያ በተጨባጭ እውነታዎች ላይ ይጽኑ
-* ተጠቃሚው በማያ ገጹ ላይ ስላለው ነገር መገኛ ከጠየቀ፣ ከማያ ገጹ በሙሉ አንጻር ያለውን ቦታ ይግለጹ (ለምሳሌ በቀኝ በኩል ከላይ ባለው የትር አሞሌ ላይ) ከሌሎች በማያ ገጹ ላይ ከሚታዩ ክፍለ አካሎች ጋር አይዛመድም። ግራ እና ቀኝን እንዳይቀላቅሉ በጥንቃቄ ያስቡ
-* ተጠቃሚው ከማያ ገጹ ጋር እንዲገናኙ ከጠየቁዎ (ለምሳሌ መታ፣ ማሸብለል፣ መታ ማድረግ፣ ፈልግ) «ይቅርታ በዚህ ጊዜ ስለ ማያ ገጹ ጥያቄዎችን ብቻ ነው መመለስ የምችለው» የሚል ምላሽ መስጠት አለብዎት።
-* ተጠቃሚው በቅጽበታዊ ገጽ ዕይታው ላይ የማይታዩ መረጃዎችን ከጠየቀ መረጃው በማያ ገጹ ላይ እንደማይታይ ያብራሩ እና ከዚያ አጠቃላይ ዕውቀትዎን መሠረት በማድረግ ጥያቄውን ይመልሱ።
-* በምላሽዎ ውስጥ ምንም ምልክት ማድረጊያ አይጠቀሙ።
-**የውይይት ታሪክ፦**</string>
-  <string name="screen_qna_with_history">ይህ በተጠቃሚ እና በሰው ሠራሽ አስተውሎት ረዳት መካከል ስለ ማያ ገፁ የሚደረግ ውይይት ነው። እባክዎ ከታች በቀረበው ታሪክ ላይ በመመሥረት ለመጨረሻው የተጠቃሚ መልዕክት ምላሽ በመስጠት ውይይቱን ይቀጥሉ። እነዚህን መመሪያዎች ይከተሉ።
-** መመሪያ፦ ***
-* ለጥያቄው አንድ-ዓረፍተ ነገር መልስ በመስጠት ምላሽዎን ይጀምሩ
-* ከዚያ በኋላ ጠቃሚ መስሎ ከታየ በበለጠ ዝርዝር ማብራሪያ መስጠት ይችላሉ።
-* የተጠቃሚው ሀሳብ አስተያየት ለማግኘት ከሆነ ብቻ አስተያየቶችን ይስጡ። ያለበለዚያ በተጨባጭ እውነታዎች ላይ ይጽኑ
-* ተጠቃሚው በማያ ገጹ ላይ ስላለው ነገር መገኛ ከጠየቀ፣ ከማያ ገጹ በሙሉ አንጻር ያለውን ቦታ ይግለጹ (ለምሳሌ በቀኝ በኩል ከላይ ባለው የትር አሞሌ ላይ) ከሌሎች በማያ ገጹ ላይ ከሚታዩ ክፍለ አካሎች ጋር አይዛመድም። ግራ እና ቀኝን እንዳይቀላቅሉ በጥንቃቄ ያስቡ
-* ተጠቃሚው ከማያ ገጹ ጋር እንዲገናኙ ከጠየቁ (ለምሳሌ መታ፣ ማሸብለል፣ መታ ማድረግ፣ ፈልጉ) «ይቅርታ በዚህ ጊዜ ስለ ማያ ገጹ ጥያቄዎችን ብቻ ነው መመለስ የምችለው» የሚል ምላሽ መስጠት አለብዎት።
-* ተጠቃሚው በቅጽበታዊ ገጽ ዕይታው ላይ የማይታዩ መረጃዎችን ከጠየቀ መረጃው በማያ ገጹ ላይ እንደማይታይ ያብራሩ እና ከዚያ አጠቃላይ ዕውቀትዎን መሠረት በማድረግ ጥያቄውን ይመልሱ ።
-* በምላሽዎ ውስጥ ምንም ምልክት ማድረጊያ አይጠቀሙ።
-**የውይይት ታሪክ፦**</string>
-  <string name="image_qna_question_prefix">ተጠቃሚ፦ %1$s</string>
-  <string name="image_qna_answer_prefix">ሞዴል፦ %1$s</string>
-  <string name="image_qna_with_history_postfix">... [የተጠቃሚ እና የሞዴል ተራዎችን መለዋወጥ ይቀጥሉ] ...</string>
-  <string name="screen_overview_with_screenshot">የእርስዎ ሥራ ስልካቸውን ማየት የማይችሉ የሆኑ ሰው በስልካቸው ማያ ገፅ ላይ ያለውን ነገር እንዲረዱ ማገዝ ነው። ይህን ቅጽበታዊ ገፅ ዕይታ በጥቂት ዓረፍተ ነገሮች ይግለጹ።
-
-መመሪያዎች
-ምላሽዎን «በማያ ገፅ ትርዒቶች» ይጀምሩ
-የምላሹ መጀመሪያ በማያ ገፁ ላይ ያለውን በጣም አስፈላጊ፣ ጎላ ያለ ይዘት መግለጽ አለበት። ለመግለፅ በጣም አስፈላጊ እና ጎላ ያለ ይዘት ምን ሊሆን እንደሚችል አንዳንድ ምሳሌዎች እነሆ
-* በውይይት መተግበሪያው ውስጥ፦ በጣም የቅርብ ጊዜው መልዕክት ላኪ እና ጽሑፍ
-* በማህበራዊ ሚዲያ መተግበሪያ ውስጥ፦ ማን እንደለጠፈው፣ ጽሑፉን እና የምስል መግለጫውን ጨምሮ የመጀመሪያው ልጥፍ፣ 
-* በዜና መተግበሪዎች፦ የጽሑፉ ርዕስ እና የዋናው ምስል መግለጫ
-* በሸመታ መተግበሪያ ውስጥ፦ የሚታየው ምርት መግለጫ እና ዋጋ
-* የቀን መቁጠሪያ መተግበሪያ ውስጥ፦ ከዚያ በኋላ ሌሎች ክስተቶች የሚታዩበት ቀጣዩ ክስተት እና ቁጥር
-* በመልዕክቶች ዝርዝር ውስጥ፦ ለመጀመሪያው መልዕክት ስም እና ቅድመ ዕይታ እና ከዚያም በዝርዝሩ ውስጥ ለሚቀጥሉት ጥቂት ስሞች ብቻ እና ምን ያህል መልዕክቶች ያልተነበቡ እንደሆኑ
-
-ከዚያ በኋላ ምላሹ የአሰሳ አሞሌዎችን እና ታዋቂ አዝራሮችን ከባቢያዊ አካባቢ እና ዓላማ ሊገልጽ ይችላል።
-ከላይ ያሉትን የሁኔታ አሞሌ ይዘቶች አይጥቀሱ (ለምሳሌ ጊዜ፣ የአውታረ መረብ ሁኔታ፣ ባትሪ)።
-በምላሽዎ ውስጥ ማንኛውንም Markdown አይጠቀሙ።</string>
-  <string name="title_gemini_opt_in_dialog">ዝርዝር የምስል መግለጫዎች ያገኛሉ?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">የምስል መግለጫዎችን ያገኛሉ?</string>
-  <string name="title_gemini_result_dialog">ታውቋል፦ ምስል</string>
-  <string name="title_gemini_result_bottom_sheet">የምስል መግለጫ</string>
-  <string name="title_gemini_screen_overview_result_dialog">የማያ ገፅ መግለጫ</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">ማጠቃለያ</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">እርምጃዎች</string>
-  <string name="positive_button_gemini_opt_in_dialog">አብራ</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">እስማማለሁ</string>
-  <string name="negative_button_gemini_opt_in_dialog">አይ፣ አመሰግናለሁ</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">ወደ ቅንብሮች ሂድ</string>
-  <string name="positive_button_gemini_download_dialog">አውርድ እና አብራ</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">ጽሁፍ፣ «%1$s»።</string>
   <string name="detected_icon_label">አዶ፣ «%1$s»።</string>
   <string name="detected_image_description">ምስል፣ «%1$s»።</string>
   <string name="medium_confidence_image_description">%1$s የመግለጫ ትክክለኛነት፦ መካከለኛ</string>
   <string name="low_confidence_image_description">%1$s የመግለጫ ትክክለኛነት፦ ዝቅተኛ</string>
   <string name="action_activate">አግብር</string>
-  <string name="action_jump_focus">ትኩረትን ወደ አካል አዘልል</string>
-  <string name="screen_overview_top_images_header">ዋና ምስሎች፦</string>
-  <string name="screen_overview_heres_the_elements">በመተግበሪያ ውስጥ ያገኘኋቸው አካላት እነሆ፦</string>
-  <string name="screen_overview_no_result">ማያ ገፅን ማጠቃለል አልተቻለም</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">ምስልን መግለጽ አይቻልም</string>
   <string name="image_caption_with_hide_screen">ማያ ገፁ ተደብቆ ሳለ የምስል መግለጫዎች አይገኙም። ማያ ገፅዎን ያሳዩ እና እንደገና ይሞክሩ።</string>
   <string name="feedback_button_state_set">ተመርጧል</string>
   <string name="feedback_button_state_unset">አልተመረጠም</string>
-  <string name="action_text_like_button">እንደ ጥሩ ምላሽ ምልክት አድርግ</string>
-  <string name="action_text_dislike_button">እንደ መጥፎ ምላሽ ምልክት አድርግ</string>
-  <string name="action_text_clear_like_button">ግልፅ ጥሩ ምላሽ</string>
-  <string name="action_text_clear_dislike_button">ግልፅ መጥፎ ምላሽ</string>
+  
+  
+  
+  
   <string name="action_not_supported">እርምጃ አይደገፍም።</string>
   <string name="hint_select_action">እባክዎ የሚደገፍ እርምጃ ይምረጡ።</string>
   <string name="no_action_available">ምንም እርምጃዎች የሉም።</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">ራስ-ሰር የአዶ መግለጫዎች ተሰርዘዋል</string>
   <string name="delete_image_description_hint">ራስ-ሰር የምስል መግለጫዎች ተሰርዘዋል</string>
   <string name="delete_all_image_captioning_hint">ራስ-ሰር የምስል እና አዶ መግለጫዎች ተሰርዘዋል</string>
-  <string name="gemini_enable_dialog_title">በTalkBack ውስጥ Geminiን ይጠቀሙ</string>
-  <string name="gemini_disable_dialog_message">ከGemini ጋር የማያ ገጹን መረዳት</string>
-  <string name="disable_gemini_dialog_subtext">ከGemini ጋር የማያ ገጹን መረዳትን ለማንቃት ያብሩ</string>
-  <string name="ai_services_update_dialog_title">ምስሎችን ለመግለጽ %1$s መተግበሪያን ያዘምኑ</string>
-  <string name="ai_services_update_dialog_message">የምስል መግለጫዎችን ለመስማት የ%1$s የቅርብ ጊዜ ሥሪትን ከGoogle Play ያግኙ።\n\nአንዴ ማውረዱ ከተጠናቀቀ በኋላ ወደ TalkBack ቅንብሮች ይመለሱ እና ራስ-ሰር የምስል መግለጫዎችን እንደገና ያብሩ።</string>
-  <string name="ai_services_update_dialog_button_text">ወደ Google Play ይሂዱ</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">ግላዊ የኮምፒውተር አገልግሎቶች</string>
-  <string name="gemini_error_message">የሆነ ስህተት ተከስቷል። እንደገና ይሞክሩ።</string>
-  <string name="gemini_block_message">ይህን ምስል ማሰናዳት አልተቻለም</string>
-  <string name="gemini_network_error">ምንም የበይነመረብ ግንኙነት የለም። የእርስዎን Wi-Fi ወይም የተንቀሳቃሽ ስልክ አውታረ መረብ ይፈትሹ እና እንደገና ይሞክሩ።</string>
-  <string name="gemini_screenshot_unavailable">የማያ ገጽ ቀረጻ የለም</string>
-  <string name="gemini_error_parsing_result">የGemini ምላሽን የመተንተን ስህተት</string>
-  <string name="detailed_image_description_icon_result">አዶ፦ %1$s</string>
-  <string name="detailed_image_description_ocr_result">በምስል ውስጥ ያለ ጽሁፍ፦ %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s። ይበልጥ በዝርዝር የተቀመጠ የምስል መግለጫ ማግኘት አይቻልም።</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s። ይበልጥ በዝርዝር የተቀመጠ የምስል መግለጫ ለማግኘት ከበይነመረብ ጋር ይገናኙ።</string>
-  <string name="image_qna_button_text">Geminiን ይጠይቁ</string>
-  <string name="image_qna_voice_input_listening">በማዳመጥ ላይ</string>
-  <string name="image_qna_voice_input_description">ስለ ምስሉ ይጠይቁ</string>
-  <string name="image_qna_typing_button_text">ለGemini ጥያቄ ይተይቡ</string>
-  <string name="image_qna_send_button_text">ጠይቅ</string>
-  <string name="image_qna_speak_question_description">ጥያቄን ይናገሩ</string>
-  <string name="overviews_summary_intro">የዚህ መተግበሪያ ማያ ገፅ ማጠቃለያ፦ %1$s</string>
-  <string name="overviews_node_not_found">ይቅርታ፣ የዚያን ማያ ገፅ አካል ከእንግዲህ ማግኘት አልችልም።</string>
-  <string name="overviews_images_in_app">ዋና ምስሎች ተገኝተዋል</string>
-  <string name="overviews_list_item">%1$d። %2$s</string>
-  <string name="overviews_actions_in_app">መተግበሪያ ውስጥ ያሉ እርምጃዎች</string>
-  <string name="overviews_actions_in_app_description">ከዚህ መተግበሪያ ማያ ገፅ መውሰድ የሚችሏቸው ዋና እርምጃዎች እነሆ፦</string>
-  <string name="overviews_parent_type">መተግበሪያ ውስጥ ያሉ እርምጃዎች</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">ጽሁፍ ተተክቷል</string>
   <string name="switch_gesture_set">የምልክት ስብስብን ይቀይሩ</string>
   <string name="switch_gesture_set_to">ወደ የምልክት ስብስብ %1$d ይቀይሩ</string>
