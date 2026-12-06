@@ -84,6 +84,32 @@ public class PassThroughModeActor {
 
   public final PassThroughModeActor.State state = new PassThroughModeActor.State();
 
+  /**
+   * HAROLD Stage G: the Direct Touch toggle seam. The actor owns no Direct
+   * Touch state on this base — DirectTouchController does — so the toggle
+   * action (rotor step, Harold menu, keyboard combo, all of which speak
+   * only Feedback) is forwarded to a handler TalkBackService installs when
+   * it creates the controller. Without a handler the toggle is a no-op,
+   * never a crash.
+   */
+  public interface DirectTouchToggleHandler {
+    boolean toggleDirectTouch();
+  }
+
+  private @Nullable DirectTouchToggleHandler directTouchToggleHandler;
+
+  public void setDirectTouchToggleHandler(
+      @Nullable DirectTouchToggleHandler directTouchToggleHandler) {
+    this.directTouchToggleHandler = directTouchToggleHandler;
+  }
+
+  /** Forwards a Direct Touch toggle to the installed handler, if any. */
+  public void toggleDirectTouch() {
+    if (directTouchToggleHandler != null) {
+      directTouchToggleHandler.toggleDirectTouch();
+    }
+  }
+
   public PassThroughModeActor(AccessibilityService service) {
     this.service = service;
     passThroughDialog = new PassThroughModeDialog(service);
