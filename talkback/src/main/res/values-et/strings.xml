@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Fookusenäidiku muutmine</string>
   <string name="title_pref_category_manage_gestures">Liigutused</string>
   <string name="title_pref_manage_labels">Kohandatud sildid</string>
-  <string name="title_pref_manage_customize_menus">Menüüde muutmine</string>
+  
   <string name="title_pref_category_context_menu">TalkBacki menüü kohandamine</string>
   <string name="title_pref_category_selector_menu">Lugemise juhtelementide kohandamine</string>
   <string name="title_pref_category_navigation_menu">Navigeerimisvalikute muutmine</string>
@@ -365,27 +365,27 @@ Alla 0,3-sekundiliste viivituste korral muutub aktiveerimiseks määratud topelt
   <string name="title_pref_talkback_gesture_detection">Liigutuste töötlemine TalkBackis</string>
   <string name="toast_pref_talkback_gesture_detection">Lülitage TalkBack välja ja siis uuesti sisse, et seade aktiveerida.</string>
   <string name="title_pref_auto_image_captioning">Automaatsed kirjeldused</string>
-  <string name="title_pref_gemini_settings">Gemini seaded</string>
-  <string name="title_pref_gemini_enabled">Gemini häälkäsklus</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">AI üksikasjalike pildikirjelduste kuulamiseks tehke TalkBacki menüüs valik „Pildi kirjeldamine“.\n\nSamuti võite kuulata automaatseid kirjeldusi, kui tõstate esile pildi või ikooni. Automaatsed kirjeldused toimivad ilma internetiühenduseta.</string>
   <string name="title_pref_icon_detection">Automaatsed ikoonikirjeldused</string>
   <string name="title_pref_image_description">Automaatsed pildikirjeldused</string>
   <string name="title_pref_text_recognition">Automaatsed kirjeldused piltide teksti jaoks</string>
-  <string name="dialog_title_turn_on_image_description">Lülitage seadetes pildikirjeldused sisse</string>
-  <string name="dialog_message_turn_on_image_description">Võite pärast automaatsete või üksikasjalike pildikirjelduste sisselülitamist uuesti proovida</string>
-  <string name="title_pref_detailed_image_description">Piltide üksikasjalikud kirjeldused</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Kuulete pikemaid kirjeldusi, kui teete TalkBacki menüüs valiku „%1$s“</string>
-  <string name="dialog_message_on_device_ai_description">Kui tõstate toetatud rakendustes esile pildi, kuulete lühikirjeldust.\n\nPilte töödeldakse teie seadmes ja neid ei saadeta kunagi Google’ile. \n\nGeneratiivne AI on katsejärgus, mistõttu teeb see vigu. Jätkates nõustute <a href="https://policies.google.com/terms/generative-ai">Google’i teenusetingimustega</a>.</string>
-  <string name="enable_gemini">Lülita sisse</string>
-  <string name="powered_by_gemini">Toimib generatiivse AI platvormil</string>
-  <string name="detailed_image_description_ongoing_hint">Kirjelduse hankimine</string>
-  <string name="detailed_image_description_result_prefix">Tuvastatud: pilt. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Automaatsete pildikirjelduste jaoks on vaja mudel alla laadida</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Pilte töödeldakse teie seadmes ja neid ei saadeta kunagi Google\'ile.\n\nGeneratiivne AI on katsejärgus, mistõttu teeb see vigu. Jätkates kinnitate, et nõustute dokumendi %1$s tingimustega.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google\'i teenusetingimused</string>
-  <string name="message_aifeature_downloading">AI-mudeli allalaadimine. See võib pisut aega võtta. Teid teavitatakse, kui see on lõpule jõudnud.</string>
-  <string name="message_aifeature_downloading_with_progress">Allalaadimine on alles pooleli. %1$d/%2$d MB on alla laaditud.</string>
-  <string name="message_aifeature_download_complete">AI-mudel on alla laaditud. TalkBack saab nüüd genereerida pildikirjeldusi.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Ikoonide, piltide ja piltidel oleva teksti jaoks</string>
   <string name="summary_pref_auto_image_captioning_text_only">Piltidel oleva teksti kohta</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Piltidel olevate kujutiste ja teksti kohta</string>
@@ -398,18 +398,18 @@ Alla 0,3-sekundiliste viivituste korral muutub aktiveerimiseks määratud topelt
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Sisse lülitatud ainult siltideta ikoonide jaoks</string>
   <string name="summary_pref_auto_icon_detection_disabled">Väljas</string>
   <string name="title_pref_enable_auto_image_caption">Kõik pildid</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Kõik pildid\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Suurendab märkimisväärselt akukasutust</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Ainult siltideta pildid</string>
   <string name="title_pref_disable_auto_image_caption">Ära kirjelda pilte</string>
   <string name="title_pref_enable_auto_icon_detection">Kõik ikoonid</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Ainult siltideta ikoonid</string>
   <string name="title_pref_disable_auto_icon_detection">Ära kirjelda ikoone</string>
-  <string name="dialog_message_on_device_ai_model_download">Kui tõstate toetatud rakendustes esile pildi, kuulete lühikirjeldust.\n\nPilte töödeldakse teie seadmes ja neid ei saadeta kunagi Google’ile.\n\nGeneratiivne AI on katsejärgus, mistõttu teeb see vigu. Jätkates nõustute dokumendiga %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Sees</string>
-  <string name="title_pref_disable_gemini_support">Väljas</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini on lubatud</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini on keelatud</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Ekraanikuva on peidetud</string>
   <string name="screen_brightness_restored">Ekraanikuva on nähtav</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBacki juurdepääsetavuse teenus on ekraanikuva peitnud</string>
@@ -620,7 +620,7 @@ Alla 0,3-sekundiliste viivituste korral muutub aktiveerimiseks määratud topelt
   <string name="summary_support_change_a11y_volume">Saate suurendada või vähendada juurdepääsufunktsioonide helitugevust</string>
   <string name="summary_support_change_touch_explore_latency">Pikendage või lühendage sisestamise fookuse viivitust.</string>
   <string name="summary_support_change_touch_focus_latency">Fookuse viivituse suurendamine või vähendamine</string>
-  <string name="summary_screen_overview">Toimingunuppude abil ekraanikuvast kokkuvõtte tegemine</string>
+  
   <string name="summary_screen_overview_no_actions">Kuulete ekraanil kuvatava sisu kokkuvõtet</string>
   <string name="summary_image_caption">Valitud pildi teksti ettelugemine ja ikoonide kirjeldamine</string>
   <string name="summary_summarize_view">Vaate kokkuvõtte ütlemine</string>
@@ -961,8 +961,8 @@ Alla 0,3-sekundiliste viivituste korral muutub aktiveerimiseks määratud topelt
   <string name="update_welcome_text_content_with_link">Lugege, kuidas kasutada oma Braille ekraani TalkBackiga.</string>
   <string name="update_welcome_talkback_16.1">See TalkBacki värskendus hõlmab rohkemates keeltes ekraani kirjeldamise tuge ja muid kvaliteeditäiustusi, mis hõlbustavad TalkBacki kasutamist.\n\nJärgmistel kuvadel saate nende muudatuste kohta lisateavet.\n\nKui soovite selle teabe hiljem üle vaadata, leiate selle menüüst TalkBacki seaded &gt; TalkBacki uued funktsioonid.</string>
   <string name="update_welcome_talkback_16.1_tts">See TalkBacki värskendus hõlmab rohkemates keeltes ekraani kirjeldamise tuge ja muid kvaliteeditäiustusi, mis hõlbustavad TalkBacki kasutamist.\n\nJärgmistel kuvadel saate nende muudatuste kohta lisateavet.\n\nKui soovite selle teabe hiljem üle vaadata, avage menüü TalkBacki seaded ja tehke valik TalkBacki uued funktsioonid.</string>
-  <string name="describe_screen_and_qna_title">Ekraani kirjeldamise ja Geminilt küsimise uued keeled</string>
-  <string name="describe_screen_and_qna_content">Ekraani kirjeldamine ja Geminilt küsimine on nüüd saadaval täiendavates keeltes. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Lugege lisateavet abikeskuses&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Häälsisestuse otsetee</string>
   <string name="shortcut_for_dictation_content">Gboardi kasutades saate nüüd kasutada kahe sõrmega topeltpuudutust, et käivitada või peatada häälsisestus.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Alla 0,3-sekundiliste viivituste korral muutub aktiveerimiseks määratud topelt
   <string name="watch_remote_intent_success_confirmation_text">Avatud teie telefonis</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kontrollige ühendust</string>
   <string name="watch_remote_intent_error_confirmation_text">Kontrollige, kas telefon on ühendatud.</string>
-  <string name="image_qna_voice_input_empty">Kõnet ei tuvastatud.</string>
-  <string name="image_qna_answer_unavailable">Ühtegi vastust pole saadaval.</string>
+  
+  
   <string name="title_pref_thick_border">Paksud äärised</string>
   <string name="title_pref_category_border_color">Värv</string>
   <string name="title_pref_default_color">Vaikeseade</string>
@@ -1242,76 +1242,44 @@ Alla 0,3-sekundiliste viivituste korral muutub aktiveerimiseks määratud topelt
   <string name="title_decrease_touch_focus_latency">Vähenda fookuse viivitust</string>
   <string name="detected_result">Tuvastati: %1$s</string>
   <string name="title_image_caption">Pildi kirjeldamine</string>
-  <string name="image_caption_with_gemini_prefix">Kirjelda seda pilti. Ära kasuta vastuses märgistusi.</string>
-  <string name="image_qna_with_history">See on kasutaja ja AI-assistendi vaheline vestlus seoses pildiga. Jätkake vestlust alltoodud ajaloo põhjal, vastates KASUTAJA viimasele sõnumile. Järgige neid juhiseid.
-**Juhised.**
-* Alustage oma vastust ühelauselise vastusega küsimusele
-* Pärast seda võite seda üksikasjadega laiendada, kui see tundub vajalik
-* Esitage arvamusi ainult siis, kui kasutaja kavatsus on saada arvamust. Vastasel korral piirduge faktidega
-* Kui kasutaja küsib mõne ekraanil kuvatud objekti asukohta, kirjeldage seda suhtes kogu ekraaniga (nt „parempoolse külje ülaosa lähedal oleval vahekaardiribal“), mitte suhtes teiste ekraanil nähtavate elementidega. Mõelge hoolikalt, et mitte segamini ajada vasakut ja paremat
-* Kui kasutaja palub teil suhelda ekraaniga (nt puudutada, kerida, puudutada, otsida), peate vastama „Kahjuks saan praegu vastata ainult küsimustele ekraani kohta“)
-* Kui kasutaja küsib teavet, mis pole ekraanipildil nähtav, selgitage, et teave pole ekraanil kuvatud, ja siis vastake küsimusele oma üldiste teadmiste põhjal
-* Ärge kasutage oma vastuses Markdowni.
-**Vestluste ajalugu**</string>
-  <string name="screen_qna_with_history">See on kasutaja ja AI-assistendi vaheline vestlus seoses ekraani sisuga. Jätkake vestlust alltoodud ajaloo põhjal, vastates KASUTAJA viimasele sõnumile. Järgige neid juhiseid.
-**Juhised.**
-* Alustage oma vastust ühelauselise vastusega küsimusele
-* Pärast seda võite seda üksikasjadega laiendada, kui see tundub vajalik
-* Esitage arvamusi ainult siis, kui kasutaja kavatsus on saada arvamust. Vastasel korral piirduge faktidega
-* Kui kasutaja küsib mõne ekraanil kuvatud objekti asukohta, kirjeldage seda suhtes kogu ekraaniga (nt „parempoolse külje ülaosa lähedal oleval vahekaardiribal“), mitte suhtes teiste ekraanil nähtavate elementidega. Mõelge hoolikalt, et mitte segamini ajada vasakut ja paremat
-* Kui kasutaja palub teil suhelda ekraaniga (nt puudutada, kerida, puudutada, otsida), peate vastama „Kahjuks saan praegu vastata ainult küsimustele ekraani kohta“)
-* Kui kasutaja küsib teavet, mis pole ekraanipildil nähtav, selgitage, et teave pole ekraanil kuvatud, ja siis vastake küsimusele oma üldiste teadmiste põhjal
-* Ärge kasutage oma vastuses Markdowni.
-**Vestluste ajalugu**</string>
-  <string name="image_qna_question_prefix">KASUTAJA: %1$s</string>
-  <string name="image_qna_answer_prefix">MUDEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Jätka vaheldumisi vastamist (KASUTAJA–MUDEL–KASUTAJA…)] ...</string>
-  <string name="screen_overview_with_screenshot">Teie ülesanne on aidata inimesel, kes oma telefoni ei näe, aru saada, mis on tema telefoni ekraanil. Kirjeldage seda ekraanipilti paari lausega.
-
-Juhised
-Alustage oma vastust sõnadega „Ekraanil kuvatakse”.
-Vastuse algus peab kirjeldama ekraanil kuvatavat kõige olulisemat ja silmapaistvamat sisu. Siin on mõned näited kõige olulisema ja silmapaistvama kirjeldatava sisu kohta.
-* Vestlusrakenduses: viimase sõnumi saatja ja tekst.
-* Sotsiaalmeediarakenduses: esimene postitus, sh postitaja, tekst ja pildi kirjeldus.
-* Uudisterakenduses: artikli pealkiri ja peamise pildi kirjeldus.
-* Ostlemisrakenduses: kuvatava toote kirjeldus ja hind.
-* Kalendrirakenduses: järgmine sündmus ja sellele järgnevate sündmuste arv.
-* Sõnumite loendis: esimese sõnumi nimi ja eelvaade ning seejärel ainult mõne järgmise loendis oleva sõnumi nimi ja lugemata sõnumite arv.
-
-Pärast seda saab vastuses kirjeldada navigeerimisribade ja silmapaistvate nuppude ruumilist asukohta ning otstarvet.
-Ärge mainige ülaosas oleva olekuriba sisu (nt kellaaeg, võrgu olek, aku).
-Ärge kasutage oma vastuses Markdowni.</string>
-  <string name="title_gemini_opt_in_dialog">Kas soovite üksikasjalikke pildikirjeldusi?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Kas soovite pildikirjeldusi?</string>
-  <string name="title_gemini_result_dialog">Tuvastatud: pilt</string>
-  <string name="title_gemini_result_bottom_sheet">Kujutise kirjeldus</string>
-  <string name="title_gemini_screen_overview_result_dialog">Ekraanikuva kirjeldus</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Kokkuvõte</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Toimingud</string>
-  <string name="positive_button_gemini_opt_in_dialog">Lülita sisse</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Nõustun</string>
-  <string name="negative_button_gemini_opt_in_dialog">Tänan, ei</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ava seaded</string>
-  <string name="positive_button_gemini_download_dialog">Laadi alla ja lülita sisse</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Tekst, „%1$s“.</string>
   <string name="detected_icon_label">Ikoon, „%1$s“.</string>
   <string name="detected_image_description">Pilt, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Kirjelduse täpsus: keskmine.</string>
   <string name="low_confidence_image_description">%1$s Kirjelduse täpsus: madal.</string>
   <string name="action_activate">Aktiveeri</string>
-  <string name="action_jump_focus">Suuna fookus elemendile</string>
-  <string name="screen_overview_top_images_header">Tähtsad pildid:</string>
-  <string name="screen_overview_heres_the_elements">Elemendid, mille rakendusest leidsin:</string>
-  <string name="screen_overview_no_result">Ekraanikuvast ei saa kokkuvõtet teha</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Ei saa pilti kirjeldada</string>
   <string name="image_caption_with_hide_screen">Piltide kirjeldused ei ole saadaval, kui ekraan on peidetud. Kuvage ekraan ja proovige uuesti.</string>
   <string name="feedback_button_state_set">valitud</string>
   <string name="feedback_button_state_unset">pole valitud</string>
-  <string name="action_text_like_button">Märgi heaks vastuseks</string>
-  <string name="action_text_dislike_button">Märgi halvaks vastuseks</string>
-  <string name="action_text_clear_like_button">Kustuta hea vastus</string>
-  <string name="action_text_clear_dislike_button">Kustuta halb vastus</string>
+  
+  
+  
+  
   <string name="action_not_supported">Toimingut ei toetata.</string>
   <string name="hint_select_action">Valige toetatud toiming.</string>
   <string name="no_action_available">Toiminguid ei ole.</string>
@@ -1360,36 +1328,36 @@ Pärast seda saab vastuses kirjeldada navigeerimisribade ja silmapaistvate nuppu
   <string name="delete_icon_description_hint">Automaatsed ikoonikirjeldused on kustutatud</string>
   <string name="delete_image_description_hint">Automaatsed pildikirjeldused on kustutatud</string>
   <string name="delete_all_image_captioning_hint">Automaatsed pildi- ja ikoonikirjeldused on kustutatud</string>
-  <string name="gemini_enable_dialog_title">Gemini kasutamine funktsioonis TalkBack</string>
-  <string name="gemini_disable_dialog_message">Ekraani mõistmine Geminiga</string>
-  <string name="disable_gemini_dialog_subtext">Lülitage sisse, et võimaldada Gemini abil ekraani mõistmine</string>
-  <string name="ai_services_update_dialog_title">Piltide kirjeldamiseks värskendage rakendust %1$s</string>
-  <string name="ai_services_update_dialog_message">Piltide kirjelduste kuulamiseks hankige Google Playst rakenduse %1$s uusim versioon.\n\nKui allalaadimine on lõppenud, naaske TalkBacki seadetesse ja lülitage automaatsed piltide kirjeldused uuesti sisse.</string>
-  <string name="ai_services_update_dialog_button_text">Ava Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Midagi läks valesti. Proovige uuesti.</string>
-  <string name="gemini_block_message">Seda pilti ei saa töödelda</string>
-  <string name="gemini_network_error">Internetiühendus puudub. Kontrollige WiFi- või mobiilsidevõrgu ühendust ja proovige uuesti.</string>
-  <string name="gemini_screenshot_unavailable">Ekraanikuva jäädvustamine pole saadaval</string>
-  <string name="gemini_error_parsing_result">Gemini vastuse sõelumise viga</string>
-  <string name="detailed_image_description_icon_result">Ikoon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Tekst pildil: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Täpsemat pildikirjeldust ei saa hankida.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Täpsema pildikirjelduse saamiseks looge internetiühendus.</string>
-  <string name="image_qna_button_text">Küsige Geminilt</string>
-  <string name="image_qna_voice_input_listening">Kuulamine</string>
-  <string name="image_qna_voice_input_description">Küsige pildi kohta</string>
-  <string name="image_qna_typing_button_text">Sisestage Geminile küsimus</string>
-  <string name="image_qna_send_button_text">Küsige</string>
-  <string name="image_qna_speak_question_description">Ütle küsimus</string>
-  <string name="overviews_summary_intro">Selle rakendusekuva kokkuvõte: %1$s</string>
-  <string name="overviews_node_not_found">Vabandust, ma ei leia enam ekraanikuva seda osa.</string>
-  <string name="overviews_images_in_app">Leitud tähtsad pildid</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Toimingud rakenduses</string>
-  <string name="overviews_actions_in_app_description">Peamised toimingud, mida saate rakenduse ekraanil teha, on järgmised.</string>
-  <string name="overviews_parent_type">Toimingud rakenduses</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Tekst asendati</string>
   <string name="switch_gesture_set">Liigutuste komplekti vahetamine</string>
   <string name="switch_gesture_set_to">Liigutuste komplektile %1$d vahetamine</string>
