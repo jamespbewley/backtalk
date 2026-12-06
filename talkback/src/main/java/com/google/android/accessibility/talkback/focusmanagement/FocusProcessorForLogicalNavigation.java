@@ -719,14 +719,79 @@ public class FocusProcessorForLogicalNavigation {
         scrollableNode = AccessibilityNodeInfoUtils.searchFromBfs(rootNode, nodeFilter);
       }
     }
-    return (scrollableNode != null)
-        && performScrollActionInternal(
+    if (scrollableNode != null) {
+      return performScrollActionInternal(
+          ScrollActionRecord.ACTION_SCROLL_COMMAND,
+          scrollableNode,
+          pivot,
+          scrollAction,
+          navigationAction,
+          eventId);
+    }
+    // HAROLD (D-21): page-action fallback. Some containers — pagers above all — expose
+    // paging only through the framework ACTION_PAGE_* actions and never advertise
+    // ACTION_SCROLL_FORWARD/BACKWARD, so the search above finds no node and the
+    // three-finger page scroll silently does nothing in that direction (in practice,
+    // backward). Retry once with a page-action filter mirroring
+    // getScrollOrPageActionFilter before giving up. Decision 21's home-screen page
+    // turning (D-23(b,c)) rides this same fallback: the launcher's pages are reached
+    // the same way. Fail-open: if no node advertises a page action either, this
+    // returns false exactly as the base did. Scoped to this
+    // SCROLL_FORWARD/SCROLL_BACKWARD branch only; the directional (two-finger)
+    // scroll family is untouched.
+    return onPageActionFallback(pivot, navigationAction, rootNode, eventId);
+  }
+
+  /**
+   * HAROLD (D-21): fallback for {@link #onScrollAction} — searches for a node that
+   * advertises a framework page action matching the scroll direction and performs it.
+   * Forward prefers the horizontal next-page action, then the vertical one; backward
+   * mirrors that. Returns {@code false} (the base's silent no-op) when no node
+   * advertises a page action.
+   */
+  private boolean onPageActionFallback(
+      @NonNull AccessibilityNodeInfoCompat pivot,
+      NavigationAction navigationAction,
+      @Nullable AccessibilityNodeInfoCompat rootNode,
+      EventId eventId) {
+    final int[] pageActions =
+        (navigationAction.actionType == NavigationAction.SCROLL_FORWARD)
+            ? new int[] {ACTION_PAGE_RIGHT.getId(), ACTION_PAGE_DOWN.getId()}
+            : new int[] {ACTION_PAGE_LEFT.getId(), ACTION_PAGE_UP.getId()};
+    final Filter<AccessibilityNodeInfoCompat> pageFilter =
+        new NodeActionFilter(pageActions[0]).or(new NodeActionFilter(pageActions[1]));
+
+    AccessibilityNodeInfoCompat pageNode = null;
+    if (AccessibilityNodeInfoUtils.supportsAction(pivot, pageActions[0])
+        || AccessibilityNodeInfoUtils.supportsAction(pivot, pageActions[1])) {
+      // Try the node itself first, mirroring the scroll-action search above.
+      pageNode = pivot;
+    } else if (pivot.isAccessibilityFocused()) {
+      pageNode = AccessibilityNodeInfoUtils.getSelfOrMatchingAncestor(pivot, pageFilter);
+    }
+
+    if (pageNode == null) {
+      AccessibilityNodeInfoCompat root =
+          (rootNode != null) ? rootNode : AccessibilityNodeInfoUtils.getRoot(pivot);
+      if (root != null) {
+        pageNode = AccessibilityNodeInfoUtils.searchFromBfs(root, pageFilter);
+      }
+    }
+    if (pageNode == null) {
+      return false;
+    }
+    for (int pageAction : pageActions) {
+      if (AccessibilityNodeInfoUtils.supportsAction(pageNode, pageAction)) {
+        return performScrollActionInternal(
             ScrollActionRecord.ACTION_SCROLL_COMMAND,
-            scrollableNode,
+            pageNode,
             pivot,
-            scrollAction,
+            pageAction,
             navigationAction,
             eventId);
+      }
+    }
+    return false;
   }
 
   /**

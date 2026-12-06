@@ -123,7 +123,7 @@ public class FocusProcessorForTapAndTouchExploration {
   private boolean isSingleTapEnabled = false;
 
   /** Indicates the current input type. */
-  @TypingMethod private int typingMethod = LIFT_TO_TYPE;
+  @TypingMethod private int typingMethod = DOUBLE_TAP;
 
   //////////////////////////////////////////////////////////////////////////////////////////////////
   // Boolean values representing states in the state machine.
