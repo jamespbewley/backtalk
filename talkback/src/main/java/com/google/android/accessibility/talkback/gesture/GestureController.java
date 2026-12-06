@@ -862,7 +862,16 @@ public class GestureController {
 
     if (!result) {
       // Show failure hint if perform action fail.
-      pipeline.returnFeedback(eventId, Feedback.sound(R.raw.complete));
+      // HAROLD (Decisions 20/24, VO-3): a failed action is the BOUNDARY event — the
+      // active style's "that didn't work" sound. This is the one complete.ogg site
+      // interposed: the routine action-completion tail elsewhere keeps the base
+      // sound in every style in v1 (the audit's named leak — its playback choke
+      // straddles the utils boundary and did not pin inside this module).
+      pipeline.returnFeedback(
+          eventId,
+          Feedback.sound(
+              HaroldSoundSets.soundFor(
+                  service, HaroldSoundSets.SoundEvent.BOUNDARY, R.raw.complete)));
     }
   }
 
@@ -899,6 +908,26 @@ public class GestureController {
         action = service.getString(R.string.shortcut_value_column_right);
       }
     }
+    // HAROLD (Decision 24): VoiceOver's status-bar doors. Under VoiceOver Familiar, a
+    // three-finger swipe down or up performed with the status bar touched — the status
+    // bar window holding accessibility focus — opens Notification Center / Control
+    // Center instead of scrolling: the doors VoiceOver puts on the status bar. The
+    // remap substitutes this controller's existing notifications / quick-settings
+    // action values, so dispatch, the spoken panel name and the global action are the
+    // proven ones. Any miss — another recorded preset, no accessibility-focused
+    // window, a focused window that is not the status bar — falls through to the
+    // mapped action, unchanged.
+    // D-46 verification: this door can only fire while the STATUS BAR window holds
+    // accessibility focus. While an IME window is active, accessibility focus is in
+    // the IME window, not the status bar, so isStatusBarAccessibilityFocused() is
+    // false and no door condition can fire over a keyboard.
+    if (isVoiceOverPresetRecorded() && isStatusBarAccessibilityFocused()) {
+      if (gestureId == AccessibilityService.GESTURE_3_FINGER_SWIPE_DOWN) {
+        action = service.getString(R.string.shortcut_value_notifications);
+      } else if (gestureId == AccessibilityService.GESTURE_3_FINGER_SWIPE_UP) {
+        action = service.getString(R.string.shortcut_value_quick_settings);
+      }
+    }
     LogUtils.v(
         LOG_TAG,
         "Recognized gesture id: %d [%s] , action: [%s]",
@@ -927,6 +956,46 @@ public class GestureController {
       return;
     }
     performAction(action, eventId);
+  }
+
+  /**
+   * HAROLD (Decision 24): whether the gesture preset of record is VoiceOver Familiar,
+   * read live from the recorded preset key (never a derived preset) — the same read
+   * BatteryMonitor performs for the battery phrasing default.
+   */
+  private boolean isVoiceOverPresetRecorded() {
+    SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(service);
+    String preset =
+        SharedPreferencesUtils.getStringPref(
+            prefs,
+            service.getResources(),
+            R.string.pref_harold_gesture_preset_key,
+            R.string.pref_harold_gesture_preset_default);
+    return service
+        .getString(R.string.pref_harold_gesture_preset_value_voiceover)
+        .equals(preset);
+  }
+
+  /**
+   * HAROLD (Decision 24): whether the status bar is the surface under touch, tested as
+   * the accessibility-focused window being the status bar window per {@link
+   * WindowUtils#isStatusBar}. VoiceOver's doors live on the status bar: the user
+   * touches the status bar — moving accessibility focus into it — and then swipes.
+   * The window scan mirrors the one ImageCaptioner performs over the service's
+   * windows. Fails open to false on any error, leaving the gesture's mapped action in
+   * force.
+   */
+  private boolean isStatusBarAccessibilityFocused() {
+    try {
+      for (AccessibilityWindowInfo window : service.getWindows()) {
+        if (window.isAccessibilityFocused() && WindowUtils.isStatusBar(service, window)) {
+          return true;
+        }
+      }
+    } catch (Exception e) {
+      // Fall through: no door remap.
+    }
+    return false;
   }
 
   public void setCaptureGestureIdToAnnouncements(
