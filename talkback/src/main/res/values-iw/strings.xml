@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">שינוי אינדיקטור המיקוד</string>
   <string name="title_pref_category_manage_gestures">תנועות לביצוע פעולות</string>
   <string name="title_pref_manage_labels">תוויות מותאמות אישית</string>
-  
   <string name="title_pref_category_context_menu">‏התאמה של תפריט TalkBack</string>
   <string name="title_pref_category_selector_menu">התאמה של כפתורי ההקראה</string>
   <string name="title_pref_category_navigation_menu">עריכת אפשרויות הניווט</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">‏ניהול התנועות ב-TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">‏יש להשבית ולהפעיל מחדש את TalkBack כדי להפעיל את ההגדרה.</string>
   <string name="title_pref_auto_image_captioning">תיאורים אוטומטיים</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">‏בוחרים באפשרות \'תיאור התמונה\' בתפריט TalkBack ומקבלים תיאורים מפורטים של תוכן ויזואלי באמצעות AI.‏\n\nאפשר גם לקבל תיאורים אוטומטיים כשמתמקדים בתמונה או בסמל. התיאורים האוטומטיים פועלים גם בלי חיבור לאינטרנט.</string>
   <string name="title_pref_icon_detection">תיאורים אוטומטיים של סמלים</string>
   <string name="title_pref_image_description">תיאורי תמונות אוטומטיים</string>
   <string name="title_pref_text_recognition">תיאורים אוטומטיים של טקסט בתמונות</string>
-  
-  
-  
   <string name="summary_pref_ai_description">‏אפשר לשמוע תיאורים ארוכים יותר כשבוחרים באפשרות ׳%1$s׳ מתפריט TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">‏התמונות מעובדות במכשיר שלך ולעולם לא נשלחות אל Google‏.\n\n‏AI גנרטיבי הוא טכנולוגיה ניסיונית כך שעלולות להיות טעויות. המשך התהליך מבטא את הסכמתך ל%1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">לסמלים, לתמונות ולטקסטים בתמונות</string>
   <string name="summary_pref_auto_image_captioning_text_only">לטקסט בתמונות</string>
   <string name="summary_pref_auto_image_captioning_no_icon">לתמונות ולטקסט בתמונות</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">רק סמלים בלי תווית יתוארו</string>
   <string name="summary_pref_auto_icon_detection_disabled">אף סמל לא יתואר</string>
   <string name="title_pref_enable_auto_image_caption">כל התמונות</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">רק תמונות בלי תווית</string>
   <string name="title_pref_disable_auto_image_caption">לא לתאר תמונות</string>
   <string name="title_pref_enable_auto_icon_detection">כל הסמלים</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">רק סמלים בלי תווית</string>
   <string name="title_pref_disable_auto_icon_detection">לא לתאר סמלים</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">המסך מוסתר</string>
   <string name="screen_brightness_restored">המסך מוצג</string>
   <string name="screen_dimming_exit_instruction_line1">‏שירות הנגישות TalkBack עמעם את המסך</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">הגברה או הפחתה של עוצמת הקול לנגישות</string>
   <string name="summary_support_change_touch_explore_latency">הארכה או קיצור של השהיית המיקוד בהקלדה</string>
   <string name="summary_support_change_touch_focus_latency">הגדלה או הקטנה של השהיית המיקוד</string>
-  
   <string name="summary_screen_overview_no_actions">השמעת סיכום של התוכן שמוצג במסך</string>
   <string name="summary_image_caption">הקראה של הטקסט והסמלים בתוך תמונה שנבחרה</string>
   <string name="summary_summarize_view">הקראת סיכום של התצוגה</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">‏אפשר לקרוא הוראות לשימוש בצג הברייל עם TalkBack.</string>
   <string name="update_welcome_talkback_16.1">‏בעדכון הזה של TalkBack הוספנו תמיכה בתכונה \"תיאור המסך\" בעוד שפות וביצענו שיפורים נוספים באיכות שהופכים את השימוש בתכונה לקל יותר.\n\nבמסכים הבאים יש מידע נוסף על השינויים האלו.\n\nרוצה לקרוא את זה אחר כך? אפשר לקרוא את המידע ב-\"הגדרות TalkBack\" &gt; \"תכונות חדשות ב-TalkBack\".</string>
   <string name="update_welcome_talkback_16.1_tts">‏בעדכון הזה של TalkBack הוספנו תמיכה בתכונה \"תיאור המסך\" בעוד שפות וביצענו שיפורים נוספים באיכות שהופכים את השימוש בתכונה לקל יותר.\n\nבמסכים הבאים יש מידע נוסף על השינויים האלו.\n\nרוצה לקרוא את זה אחר כך? אפשר לקרוא את המידע ב-\"הגדרות TalkBack\" ולאחר מכן \"תכונות חדשות ב-TalkBack\".</string>
-  
-  
   <string name="shortcut_for_dictation_title">קיצור דרך להכתבה</string>
   <string name="shortcut_for_dictation_content">‏בשימוש ב-Gboard, אפשר ללחוץ לחיצה כפולה בשתי אצבעות כדי להתחיל או להפסיק הכתבה.
 ‫&lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">נפתח בטלפון שלך</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">צריך לבדוק את החיבור</string>
   <string name="watch_remote_intent_error_confirmation_text">צריך לוודא שהטלפון מחובר.</string>
-  
-  
   <string name="title_pref_thick_border">גבולות עבים</string>
   <string name="title_pref_category_border_color">צבע</string>
   <string name="title_pref_default_color">ברירת מחדל</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">הקטנת משך ההשהיה של המיקוד</string>
   <string name="detected_result">בוצע זיהוי: %1$s</string>
   <string name="title_image_caption">תיאור תמונה</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">מעבר להגדרות</string>
-  
-  
   <string name="detected_recognized_text">טקסט, \"%1$s\".</string>
   <string name="detected_icon_label">סמל, \"%1$s\".</string>
   <string name="detected_image_description">תמונה, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s דיוק התיאור: בינוני.</string>
   <string name="low_confidence_image_description">%1$s דיוק התיאור: נמוך.</string>
   <string name="action_activate">הפעלה</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">לא ניתן לתאר את התמונה</string>
   <string name="image_caption_with_hide_screen">תיאורי התמונות לא זמינים כשהמסך מוסתר. כדאי להציג את המסך ולנסות שוב.</string>
   <string name="feedback_button_state_set">נבחר</string>
   <string name="feedback_button_state_unset">לא נבחר</string>
-  
-  
-  
-  
   <string name="action_not_supported">הפעולה אינה נתמכת.</string>
   <string name="hint_select_action">צריך לבחור פעולה נתמכת.</string>
   <string name="no_action_available">אין פעולות.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">תיאורי הסמלים האוטומטיים נמחקו</string>
   <string name="delete_image_description_hint">תיאורי התמונות האוטומטיים נמחקו</string>
   <string name="delete_all_image_captioning_hint">תיאורי התמונות והסמלים להשמעה אוטומטית נמחקו</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">הטקסט הוחלף</string>
   <string name="switch_gesture_set">החלפת קבוצת תנועות</string>
   <string name="switch_gesture_set_to">החלפה לקבוצת התנועות %1$d</string>
