@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Fókuszjelző módosítása</string>
   <string name="title_pref_category_manage_gestures">Kézmozdulatok</string>
   <string name="title_pref_manage_labels">Egyéni címkék</string>
-  <string name="title_pref_manage_customize_menus">Menük szerkesztése</string>
   <string name="title_pref_category_context_menu">A TalkBack-menü személyre szabása</string>
   <string name="title_pref_category_selector_menu">Olvasási vezérlők személyre szabása</string>
   <string name="title_pref_category_navigation_menu">Navigációs beállítások szerkesztése</string>
@@ -365,27 +364,12 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="title_pref_talkback_gesture_detection">Kézmozdulatok kezelése a TalkBackben</string>
   <string name="toast_pref_talkback_gesture_detection">A beállítás aktiválásához kapcsolja ki, majd újra be a TalkBack funkciót.</string>
   <string name="title_pref_auto_image_captioning">Automatikus leírások</string>
-  <string name="title_pref_gemini_settings">Gemini-beállítások</string>
-  <string name="title_pref_gemini_enabled">Gemini – hangalapú utasítás</string>
   <string name="title_pref_category_automatic_description_summary">Részletes AI-képleírásokat kaphat, ha a TalkBack-menüben a „Képleírás” lehetőséget választja.\n\nAutomatikus leírásokat is kaphat, ha egy képre vagy ikonra fókuszál. Az automatikus leírások internetkapcsolat nélkül is működnek.</string>
   <string name="title_pref_icon_detection">Automatikus ikonleírások</string>
   <string name="title_pref_image_description">Automatikus képleírások</string>
   <string name="title_pref_text_recognition">Automatikus leírások a képeken található szövegekhez</string>
-  <string name="dialog_title_turn_on_image_description">A képleírásokat a Beállításokban kapcsolhatja be</string>
-  <string name="dialog_message_turn_on_image_description">Próbálja újra az automatikus vagy részletes képleírások bekapcsolását követően</string>
-  <string name="title_pref_detailed_image_description">Részletes képleírások</string>
   <string name="summary_pref_ai_description">Hosszabb leírások meghallgatása a TalkBack-menü „%1$s” lehetőségének kiválasztásakor</string>
-  <string name="dialog_message_on_device_ai_description">Rövid leírást hallhat, amikor a támogatott alkalmazásokban valamelyik képre fókuszál.\n\nA képeket az eszközön dolgozza fel a rendszer, és soha nem küldi el őket a Google-nak. \n\nA generatív AI kísérleti fázisban van, ezért elkövet hibákat. A továbblépéssel elfogadja a <a href="https://policies.google.com/terms/generative-ai">Google Általános Szerződési Feltételeit</a>.</string>
-  <string name="enable_gemini">Bekapcsolás</string>
-  <string name="powered_by_gemini">A generatív AI támogatásával</string>
-  <string name="detailed_image_description_ongoing_hint">A leírás lekérdezése folyamatban van</string>
-  <string name="detailed_image_description_result_prefix">Észlelve: kép. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Az automatikus képleírások megjelenítéséhez letöltés szükséges</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">A képeket az eszközön dolgozza fel a rendszer, nem küldi el őket a Google-nak.\n\nA generatív AI kísérleti fázisban van, ezért elkövet hibákat. A folytatással elfogadja a következőt: %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">A Google Általános Szerződési Feltételei</string>
-  <string name="message_aifeature_downloading">Folyamatban van az AI-modell letöltése. Ez eltarthat egy ideig. Értesítjük, ha befejeződött a folyamat.</string>
-  <string name="message_aifeature_downloading_with_progress">Még folyamatban van a letöltés. %2$d/%1$d MB letöltve.</string>
-  <string name="message_aifeature_download_complete">AI-modell letöltve. A TalkBack mostantól képes képleírások generálására.</string>
   <string name="summary_pref_auto_image_captioning">Képeken található ikonoknál, képeknél és szövegeknél</string>
   <string name="summary_pref_auto_image_captioning_text_only">Képeken lévő szöveghez</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Képekhez és képeken lévő szöveghez</string>
@@ -398,18 +382,11 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Bekapcsolva csak a címke nélküli ikonoknál</string>
   <string name="summary_pref_auto_icon_detection_disabled">Ki</string>
   <string name="title_pref_enable_auto_image_caption">Minden kép</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Minden kép\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Ez jelentős mértékben növeli az akkumulátorhasználatot</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Csak címke nélküli képek</string>
   <string name="title_pref_disable_auto_image_caption">Ne legyen képleírás</string>
   <string name="title_pref_enable_auto_icon_detection">Minden ikon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Csak címke nélküli ikonok</string>
   <string name="title_pref_disable_auto_icon_detection">Ne legyen ikonleírás</string>
-  <string name="dialog_message_on_device_ai_model_download">Rövid leírást hallhat, amikor egy képre fókuszál egy támogatott alkalmazásban.\n\nA képeket az eszközön dolgozza fel a rendszer, nem küldi el őket a Google-nak.\n\nA generatív AI kísérleti fázisban van, ezért elkövet hibákat. A folytatással elfogadja a következőt: %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Be</string>
-  <string name="title_pref_disable_gemini_support">Ki</string>
-  <string name="summary_pref_gemini_support_enabled">A Gemini be van kapcsolva</string>
-  <string name="summary_pref_gemini_support_disabled">A Gemini ki van kapcsolva</string>
   <string name="screen_dimmed">Képernyő elrejtve</string>
   <string name="screen_brightness_restored">Képernyő megjelenítve</string>
   <string name="screen_dimming_exit_instruction_line1">A TalkBack kisegítő szolgáltatás elrejtette a képernyőt</string>
@@ -620,7 +597,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="summary_support_change_a11y_volume">Kisegítő lehetőségek hangerejének növelése vagy csökkentése</string>
   <string name="summary_support_change_touch_explore_latency">Gépelési fókusz késleltetésének növelése vagy csökkentése</string>
   <string name="summary_support_change_touch_focus_latency">Fókusz késleltetésének növelése vagy csökkentése</string>
-  <string name="summary_screen_overview">A képernyő összefoglalása műveletgombokkal</string>
   <string name="summary_screen_overview_no_actions">A képernyőn megjelenő tartalom összefoglalójának meghallgatása</string>
   <string name="summary_image_caption">A kijelölt képen belüli szöveg és ikonok felolvasása</string>
   <string name="summary_summarize_view">A látvány hangos összefoglalása</string>
@@ -961,8 +937,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="update_welcome_text_content_with_link">További információ a Braille-kijelzőnek a TalkBack szolgáltatással való használatáról.</string>
   <string name="update_welcome_talkback_16.1">Ez a TalkBack-frissítés több nyelven támogatja a Képernyő leírása funkciót, valamint egyéb olyan minőségbeli javításokat tartalmaz, amelyek megkönnyítik a TalkBack használatát.\n\nA következő néhány képernyőn további információkat talál ezekről az újdonságokról.\n\nAz információkat később A TalkBack beállításai &gt; A TalkBack új funkciói pontban tekintheti át.</string>
   <string name="update_welcome_talkback_16.1_tts">Ez a TalkBack-frissítés több nyelven is támogatja a Képernyő leírása funkciót, valamint egyéb olyan minőségbeli javításokat tartalmaz, amelyek megkönnyítik a TalkBack használatát.\n\nA következő néhány képernyőn további információkat talál ezekről az újdonságokról.\n\nAz információkat később A TalkBack beállításai &gt; A TalkBack új funkciói pontban tekintheti át.</string>
-  <string name="describe_screen_and_qna_title">Új nyelvek a Képernyő leírása és a Kérdezés a Geminitől funkciókhoz</string>
-  <string name="describe_screen_and_qna_content">A Képernyő leírása és a Kérdezés a Geminitől funkció mostantól további nyelveken is rendelkezésre áll. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;További információ a Súgóban&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">A hangvezérelt írás gyorsparancsa</string>
   <string name="shortcut_for_dictation_content">A Gboard használata közben két ujjal duplán koppintva indíthatja el vagy állíthatja le a hangvezérelt írást.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="watch_remote_intent_success_confirmation_text">Megnyitva a telefonján</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kapcsolat ellenőrzése</string>
   <string name="watch_remote_intent_error_confirmation_text">Ellenőrizze, hogy csatlakoztatva van-e a telefon.</string>
-  <string name="image_qna_voice_input_empty">Nem ismerhető fel beszéd.</string>
-  <string name="image_qna_answer_unavailable">Nem áll rendelkezésre válasz.</string>
   <string name="title_pref_thick_border">Vastag szegélyek</string>
   <string name="title_pref_category_border_color">Szín</string>
   <string name="title_pref_default_color">Alapértelmezett</string>
@@ -1242,75 +1214,17 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="title_decrease_touch_focus_latency">Fókusz késleltetésének csökkentése</string>
   <string name="detected_result">Észlelve: %1$s</string>
   <string name="title_image_caption">Képleírás</string>
-  <string name="image_caption_with_gemini_prefix">Írd le nekem ezt a képet. Ne használj jelölést a válaszban.</string>
-  <string name="image_qna_with_history">Ez egy felhasználó és egy AI-asszisztens közötti beszélgetés a képről. Folytassa a beszélgetést az alábbi előzmények alapján, válaszolva a FELHASZNÁLÓ utolsó üzenetére. Kövesd az alábbi utasításokat:
-**Utasítások:**
-* Kezdd a válaszod a kérdésre adott egymondatos válasszal.
-* Ezt követően részletesebben is kifejtheted a választ, ha ez hasznosnak tűnik.
-* Csak akkor fűzz hozzá véleményt, ha a felhasználó szándéka az, hogy véleményt kapjon. Egyébként tartsd magad a tényekhez.
-* Ha a felhasználó megkérdezi, hogy valami hol található a képernyőn, akkor a teljes képernyőhöz viszonyított pozícióját írd le (pl. „a lapsáv jobb oldalán fent”), nem pedig a képernyőn látható egyéb elemekhez viszonyítva. Jól gondold végig, hogy ne keverd össze a bal és a jobb oldalt.
-* Ha a felhasználó arra kér, hogy végezz el egy műveletet a képernyőn (pl. koppintás, görgetés, keresés), akkor válaszolj a következőképpen: „Sajnos jelenleg csak a képernyővel kapcsolatos kérdésekre tudok válaszolni.”
-* Ha a felhasználó olyan információkról kérdez, amelyek nem láthatók a képernyőképen, tisztázd, hogy az információk nem jelennek meg a képernyőn, majd válaszolj a kérdésre az általános ismereteid alapján.
-* Ne használj jelöléseket a válaszodban.
-**Beszélgetés előzményei:**</string>
-  <string name="screen_qna_with_history">Ez egy felhasználó és egy AI-asszisztens közötti beszélgetés a képernyőről. Folytassa a beszélgetést az alábbi előzmények alapján, válaszolva a FELHASZNÁLÓ utolsó üzenetére. Kövesd az alábbi utasításokat:
-**Utasítások:**
-* Kezdd a válaszod a kérdésre adott egymondatos válasszal.
-* Ezt követően részletesebben is kifejtheted a választ, ha ez hasznosnak tűnik.
-* Csak akkor fűzz hozzá véleményt, ha a felhasználó szándéka az, hogy véleményt kapjon. Egyébként tartsd magad a tényekhez.
-* Ha a felhasználó megkérdezi, hogy valami hol található a képernyőn, akkor a teljes képernyőhöz viszonyított pozícióját írd le (pl. „a lapsáv jobb oldalán fent”), nem pedig a képernyőn látható egyéb elemekhez viszonyítva. Jól gondold végig, hogy ne keverd össze a bal és a jobb oldalt.
-* Ha a felhasználó arra kér, hogy végezz el egy műveletet a képernyőn (pl. koppintás, görgetés, keresés), akkor válaszolj a következőképpen: „Sajnos jelenleg csak a képernyővel kapcsolatos kérdésekre tudok válaszolni.”
-* Ha a felhasználó olyan információkról kérdez, amelyek nem láthatók a képernyőképen, tisztázd, hogy az információk nem jelennek meg a képernyőn, majd válaszolj a kérdésre az általános ismereteid alapján.
-* Ne használj jelöléseket a válaszodban.
-**Beszélgetés előzményei:**</string>
-  <string name="image_qna_question_prefix">FELHASZNÁLÓ: %1$s</string>
-  <string name="image_qna_answer_prefix">MODELL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Folytassa a FELHASZNÁLÓ és a MODELL közötti váltást] ...</string>
-  <string name="screen_overview_with_screenshot">A feladata az, hogy segítsen egy olyan személynek, aki nem látja a telefonját, hogy megértse, mi látható a telefon képernyőjén. Ismertesse néhány mondatban ezt a képernyőképet.
-
-Útmutatás
-A választ a „The screen shows” (A képernyőn a következő látható:) kifejezéssel kezdje
-A válasz elején a képernyőn látható legfontosabb, legszembetűnőbb tartalmat kell leírni. Íme néhány példa arra, hogy mi lehet a legfontosabb, legszembetűnőbb tartalom:
-* Csevegőalkalmazásban: a legutóbbi üzenet feladója és szövege
-* Közösségimédia-alkalmazásban: az első bejegyzés (és a közzétevő személy), a szöveg és a kép leírása
-* Híralkalmazásban: a cikk címe és az elsődleges kép leírása
-* Vásárlási alkalmazásban: a megjelenített termék leírása és ára
-* Naptáralkalmazásban: a következő esemény és az utána következő események száma
-* Üzenetlistában: az első üzenet neve és előnézete, majd a lista következő néhány elemének csak a neve, valamint az olvasatlan üzenetek száma
-Ezután a válasz leírhatja a navigációs sávok és a kiemelt gombok térbeli elhelyezkedését és célját.
-Ne említse a felső állapotsor tartalmát (pl. idő, hálózatállapot, akkumulátor).
-Ne használjon Markdown-formázást a válaszában.</string>
-  <string name="title_gemini_opt_in_dialog">Részletes képleírásokat szeretne kérni?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Képleírásokat szeretne kérni?</string>
-  <string name="title_gemini_result_dialog">Észlelve: kép</string>
-  <string name="title_gemini_result_bottom_sheet">Kép leírása</string>
-  <string name="title_gemini_screen_overview_result_dialog">Képernyő leírása</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Összegzés</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Műveletek</string>
-  <string name="positive_button_gemini_opt_in_dialog">Bekapcsolás</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Elfogadom</string>
-  <string name="negative_button_gemini_opt_in_dialog">Most nem</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Ugrás a Beállításokhoz</string>
-  <string name="positive_button_gemini_download_dialog">Letöltés és bekapcsolás</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Szöveg, „%1$s”</string>
   <string name="detected_icon_label">Ikon, „%1$s”</string>
   <string name="detected_image_description">Kép, „%1$s”</string>
   <string name="medium_confidence_image_description">%1$s Leírás pontossága: közepes.</string>
   <string name="low_confidence_image_description">%1$s Leírás pontossága: alacsony.</string>
   <string name="action_activate">Bekapcsolás</string>
-  <string name="action_jump_focus">Fókusz áthelyezése az elemre</string>
-  <string name="screen_overview_top_images_header">Főbb képek:</string>
-  <string name="screen_overview_heres_the_elements">Ezeket az elemeket találtam az alkalmazásban:</string>
-  <string name="screen_overview_no_result">Nem sikerült összefoglalni a képernyő tartalmát</string>
   <string name="image_caption_no_result">Nem sikerült leírni a szöveget</string>
   <string name="image_caption_with_hide_screen">A képleírások nem állnak rendelkezésre, ha a képernyő el van rejtve. Mutassa meg a képernyőt, és próbálja újra.</string>
   <string name="feedback_button_state_set">kiválasztva</string>
   <string name="feedback_button_state_unset">nincs kiválasztva</string>
-  <string name="action_text_like_button">Megjelölés jó válaszként</string>
-  <string name="action_text_dislike_button">Megjelölés rossz válaszként</string>
-  <string name="action_text_clear_like_button">Jó válasz törlése</string>
-  <string name="action_text_clear_dislike_button">Rossz válasz törlése</string>
   <string name="action_not_supported">A művelet nem támogatott.</string>
   <string name="hint_select_action">Válasszon támogatott műveletet.</string>
   <string name="no_action_available">Nincs művelet.</string>
@@ -1359,36 +1273,6 @@ Ne használjon Markdown-formázást a válaszában.</string>
   <string name="delete_icon_description_hint">Automatikus ikonleírások törölve</string>
   <string name="delete_image_description_hint">Automatikus képleírások törölve</string>
   <string name="delete_all_image_captioning_hint">Automatikus kép- és ikonleírások törölve</string>
-  <string name="gemini_enable_dialog_title">A Gemini használata a TalkBack funkcióval</string>
-  <string name="gemini_disable_dialog_message">A képernyő értelmezése a Gemini szolgáltatással</string>
-  <string name="disable_gemini_dialog_subtext">Kapcsolja be a képernyőn lévő tartalmak Gemini szolgáltatással való értelmezéséhez</string>
-  <string name="ai_services_update_dialog_title">A(z) %1$s alkalmazás frissítésével képleírásokat kaphat</string>
-  <string name="ai_services_update_dialog_message">Ha képleírásokat szeretne hallani, töltse le a(z) %1$s legfrissebb verzióját a Google Playről.\n\nA letöltést követően térjen vissza a TalkBack beállításaihoz, és kapcsolja be újra az automatikus képleírásokat.</string>
-  <string name="ai_services_update_dialog_button_text">A Google Play megnyitása</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Hiba történt. Próbálja újra.</string>
-  <string name="gemini_block_message">A kép nem dolgozható fel</string>
-  <string name="gemini_network_error">Nincs internetkapcsolat. Ellenőrizze a Wi-Fi- vagy mobilhálózatot, majd próbálja újra.</string>
-  <string name="gemini_screenshot_unavailable">A képernyőfelvétel nem használható</string>
-  <string name="gemini_error_parsing_result">Hiba történt a Gemini-válasz elemzése során</string>
-  <string name="detailed_image_description_icon_result">Ikon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Szöveg a képen: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Nem sikerült részletesebb képleírást generálni.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Részletesebb képleírásért csatlakozzon az internethez.</string>
-  <string name="image_qna_button_text">Utasítsa a Geminit</string>
-  <string name="image_qna_voice_input_listening">Hallgatom…</string>
-  <string name="image_qna_voice_input_description">Kérdés a képről</string>
-  <string name="image_qna_typing_button_text">Kérdés beírása a Gemininek</string>
-  <string name="image_qna_send_button_text">Kérdezés</string>
-  <string name="image_qna_speak_question_description">Kérdés feltevése hanggal</string>
-  <string name="overviews_summary_intro">Ennek az alkalmazás-képernyőnek az összefoglalása: %1$s</string>
-  <string name="overviews_node_not_found">Sajnálom, a képernyőnek ezt a részét már nem találom.</string>
-  <string name="overviews_images_in_app">Főbb képek találhatók</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Alkalmazáson belüli műveletek</string>
-  <string name="overviews_actions_in_app_description">Az alábbi főbb műveleteket végezheti el ezen az alkalmazásképernyőn:</string>
-  <string name="overviews_parent_type">Alkalmazáson belüli műveletek</string>
   <string name="text_replaced_feedback">Szöveg lecserélve</string>
   <string name="switch_gesture_set">Kézmozdulatkészlet váltása</string>
   <string name="switch_gesture_set_to">Váltás a következő kézmozdulatkészletre: %1$d</string>

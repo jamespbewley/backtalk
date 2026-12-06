@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Ubah indikator fokus</string>
   <string name="title_pref_category_manage_gestures">Gestur</string>
   <string name="title_pref_manage_labels">Label khusus</string>
-  <string name="title_pref_manage_customize_menus">Edit menu</string>
   <string name="title_pref_category_context_menu">Sesuaikan menu TalkBack</string>
   <string name="title_pref_category_selector_menu">Sesuaikan kontrol pembacaan</string>
   <string name="title_pref_category_navigation_menu">Edit opsi navigasi</string>
@@ -365,27 +364,12 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="title_pref_talkback_gesture_detection">Kelola gestur di TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Nonaktifkan TalkBack lalu aktifkan lagi untuk mengaktifkan setelan.</string>
   <string name="title_pref_auto_image_captioning">Deskripsi otomatis</string>
-  <string name="title_pref_gemini_settings">Setelan Gemini</string>
-  <string name="title_pref_gemini_enabled">Perintah Suara Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Dapatkan deskripsi gambar AI yang mendetail saat Anda memilih \“Deskripsikan gambar\” dari menu TalkBack.\n\nAnda juga bisa mendapatkan deskripsi otomatis saat berfokus pada gambar atau ikon. Deskripsi otomatis berfungsi tanpa koneksi internet.</string>
   <string name="title_pref_icon_detection">Deskripsi ikon otomatis</string>
   <string name="title_pref_image_description">Deskripsi gambar otomatis</string>
   <string name="title_pref_text_recognition">Deskripsi otomatis untuk teks dalam gambar</string>
-  <string name="dialog_title_turn_on_image_description">Aktifkan deskripsi gambar di Setelan</string>
-  <string name="dialog_message_turn_on_image_description">Anda dapat mencoba lagi setelah mengaktifkan deskripsi gambar otomatis atau mendetail</string>
-  <string name="title_pref_detailed_image_description">Deskripsi gambar mendetail</string>
   <string name="summary_pref_ai_description">Dengarkan deskripsi yang lebih panjang saat Anda memilih \"%1$s\" dari menu TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Anda akan mendengar deskripsi singkat saat berfokus pada gambar di aplikasi yang didukung.\n\nGambar diproses di perangkat Anda dan tidak pernah dikirim ke Google. \n\nAI generatif bersifat eksperimental sehingga akan membuat kesalahan. Dengan melanjutkan, Anda menyetujui <a href="https://policies.google.com/terms/generative-ai">Persyaratan Layanan Google</a>.</string>
-  <string name="enable_gemini">Aktifkan</string>
-  <string name="powered_by_gemini">Didukung oleh AI generatif</string>
-  <string name="detailed_image_description_ongoing_hint">Mendapatkan deskripsi</string>
-  <string name="detailed_image_description_result_prefix">Terdeteksi: Gambar. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Anda perlu mendownload modul untuk menggunakan deskripsi gambar otomatis</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Gambar diproses di perangkat Anda dan tidak pernah dikirim ke Google.\n\nAI generatif bersifat eksperimental sehingga dapat melakukan kesalahan. Dengan melanjutkan, Anda menyetujui %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Persyaratan Layanan Google</string>
-  <string name="message_aifeature_downloading">Mendownload model AI. Proses ini mungkin memerlukan waktu beberapa saat. Anda akan menerima notifikasi saat download selesai.</string>
-  <string name="message_aifeature_downloading_with_progress">Proses download sedang berlangsung. %1$d dari %2$d MB didownload.</string>
-  <string name="message_aifeature_download_complete">Model AI didownload. TalkBack kini dapat membuat deskripsi gambar.</string>
   <string name="summary_pref_auto_image_captioning">Untuk ikon, gambar, dan teks dalam gambar</string>
   <string name="summary_pref_auto_image_captioning_text_only">Untuk teks dalam gambar</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Untuk gambar dan teks dalam gambar</string>
@@ -398,18 +382,11 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Aktifkan hanya untuk ikon tidak berlabel</string>
   <string name="summary_pref_auto_icon_detection_disabled">Nonaktif</string>
   <string name="title_pref_enable_auto_image_caption">Semua gambar</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Semua gambar\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Meningkatkan penggunaan baterai secara signifikan</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Hanya gambar tidak berlabel</string>
   <string name="title_pref_disable_auto_image_caption">Jangan deskripsikan gambar</string>
   <string name="title_pref_enable_auto_icon_detection">Semua ikon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Hanya ikon tidak berlabel</string>
   <string name="title_pref_disable_auto_icon_detection">Jangan deskripsikan ikon</string>
-  <string name="dialog_message_on_device_ai_model_download">Anda akan mendengar deskripsi singkat saat berfokus pada gambar di aplikasi yang didukung.\n\nGambar diproses di perangkat Anda dan tidak pernah dikirim ke Google.\n\nAI generatif bersifat eksperimental, sehingga akan melakukan kesalahan. Dengan melanjutkan, Anda menyetujui %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Aktif</string>
-  <string name="title_pref_disable_gemini_support">Nonaktif</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini diaktifkan</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini dinonaktifkan</string>
   <string name="screen_dimmed">Layar disembunyikan</string>
   <string name="screen_brightness_restored">Menampilkan layar</string>
   <string name="screen_dimming_exit_instruction_line1">Layar disembunyikan oleh layanan aksesibilitas TalkBack</string>
@@ -620,7 +597,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="summary_support_change_a11y_volume">Naikkan atau turunkan volume aksesibilitas</string>
   <string name="summary_support_change_touch_explore_latency">Naikkan atau turunkan penundaan fokus pengetikan</string>
   <string name="summary_support_change_touch_focus_latency">Naikkan atau turunkan penundaan fokus</string>
-  <string name="summary_screen_overview">Meringkas layar dengan tombol tindakan</string>
   <string name="summary_screen_overview_no_actions">Dengarkan ringkasan konten di layar</string>
   <string name="summary_image_caption">Ucapkan teks dan ikon dalam gambar yang dipilih</string>
   <string name="summary_summarize_view">Mengucapkan ringkasan tampilan</string>
@@ -961,8 +937,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="update_welcome_text_content_with_link">Pelajari cara menggunakan penampil braille dengan TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Update TalkBack ini memperkenalkan dukungan untuk fitur Deskripsikan layar dalam lebih banyak bahasa dan peningkatan kualitas lainnya yang mempermudah penggunaan TalkBack.\n\nAnda akan mempelajari lebih lanjut perubahan ini di beberapa layar berikutnya.\n\nAnda dapat meninjau informasi ini nanti di setelan TalkBack &gt; Fitur baru di TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Update TalkBack ini memperkenalkan dukungan untuk fitur Deskripsikan layar dalam lebih banyak bahasa dan peningkatan kualitas lainnya yang mempermudah penggunaan TalkBack.\n\nAnda akan mempelajari lebih lanjut perubahan ini di beberapa layar berikutnya.\n\nAnda dapat meninjau informasi ini nanti di setelan TalkBack, lalu Fitur baru di TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Bahasa baru untuk fitur Deskripsikan layar dan Minta Gemini</string>
-  <string name="describe_screen_and_qna_content">Deskripsikan layar dan Minta Gemini kini tersedia dalam lebih banyak bahasa. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Pelajari lebih lanjut di pusat bantuan&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Pintasan untuk dikte</string>
   <string name="shortcut_for_dictation_content">Saat menggunakan Gboard, Anda kini dapat menggunakan ketuk dua kali dengan dua jari untuk memulai atau menghentikan dikte.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="watch_remote_intent_success_confirmation_text">Dibuka pada ponsel</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Periksa koneksi</string>
   <string name="watch_remote_intent_error_confirmation_text">Periksa apakah ponsel telah terhubung.</string>
-  <string name="image_qna_voice_input_empty">Ucapan tidak dikenali.</string>
-  <string name="image_qna_answer_unavailable">Tidak ada jawaban yang tersedia.</string>
   <string name="title_pref_thick_border">Batas tebal</string>
   <string name="title_pref_category_border_color">Warna</string>
   <string name="title_pref_default_color">Default</string>
@@ -1242,76 +1214,17 @@ Penundaan di bawah 0,3 detik akan mengubah gestur ketuk dua kali untuk mengaktif
   <string name="title_decrease_touch_focus_latency">Turunkan penundaan fokus</string>
   <string name="detected_result">Terdeteksi: %1$s</string>
   <string name="title_image_caption">Deskripsikan gambar</string>
-  <string name="image_caption_with_gemini_prefix">Jelaskan gambar ini. Jangan gunakan markup dalam respons.</string>
-  <string name="image_qna_with_history">Ini adalah percakapan tentang gambar antara pengguna dan asisten AI. Lanjutkan percakapan berdasarkan histori yang disediakan di bawah ini, yang merespons pesan terakhir PENGGUNA. Ikuti petunjuk berikut:
-**Petunjuk:**
-* Mulai respons Anda dengan satu kalimat yang menjawab pertanyaan tersebut
-* Setelah itu, Anda dapat memberikan penjelasan yang lebih mendetail jika dirasa membantu
-* Hanya berikan pendapat jika pengguna memang meminta pendapat. Jika tidak, tetap berikan fakta
-* Jika pengguna menanyakan lokasi sesuatu di layar, jelaskan posisinya secara relatif terhadap keseluruhan layar (misalnya, \"di panel tab dekat bagian atas di sisi kanan\"), bukan secara relatif terhadap elemen lain yang terlihat di layar. Pertimbangkan dengan cermat untuk menghindari kesalahan antara kiri dan kanan
-* Jika pengguna meminta Anda berinteraksi dengan layar (misalnya mengetuk, men-scroll, mengetuk, menelusuri), Anda harus merespons \"Maaf, saya hanya bisa menjawab pertanyaan tentang layar saat ini\"
-* Jika pengguna menanyakan informasi yang tidak terlihat di screenshot, jelaskan bahwa informasi tersebut tidak ditampilkan di layar, lalu berikan jawaban berdasarkan pengetahuan umum Anda
-* Jangan gunakan markdown apa pun dalam respons Anda.
-**Histori Percakapan:**</string>
-  <string name="screen_qna_with_history">Ini adalah percakapan tentang layar antara pengguna dan asisten AI. Lanjutkan percakapan berdasarkan histori yang disediakan di bawah ini, yang merespons pesan terakhir PENGGUNA. Ikuti petunjuk berikut:
-**Petunjuk:**
-* Mulai respons Anda dengan satu kalimat yang menjawab pertanyaan tersebut
-* Setelah itu, Anda dapat memberikan penjelasan yang lebih mendetail jika dirasa membantu
-* Hanya berikan pendapat jika pengguna memang meminta pendapat. Jika tidak, tetap berikan fakta
-* Jika pengguna menanyakan lokasi sesuatu di layar, jelaskan posisinya secara relatif terhadap keseluruhan layar (misalnya, \"di panel tab dekat bagian atas di sisi kanan\"), bukan secara relatif terhadap elemen lain yang terlihat di layar. Pertimbangkan dengan cermat untuk menghindari kesalahan antara kiri dan kanan
-* Jika pengguna meminta Anda berinteraksi dengan layar (misalnya mengetuk, men-scroll, mengetuk, menelusuri), Anda harus merespons \"Maaf, saya hanya bisa menjawab pertanyaan tentang layar saat ini\"
-* Jika pengguna menanyakan informasi yang tidak terlihat di screenshot, jelaskan bahwa informasi tersebut tidak ditampilkan di layar, lalu berikan jawaban berdasarkan pengetahuan umum Anda
-* Jangan gunakan markdown apa pun dalam respons Anda.
-**Histori Percakapan:**</string>
-  <string name="image_qna_question_prefix">PENGGUNA: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Lanjutkan giliran PENGGUNA dan MODEL secara bergantian] ...</string>
-  <string name="screen_overview_with_screenshot">Tugas Anda adalah membantu seseorang yang tidak dapat melihat ponselnya untuk memahami apa yang ada di layar ponselnya. Deskripsikan screenshot ini dalam beberapa kalimat.
-
-Petunjuk
-Awali respons Anda dengan \"Layar menampilkan\"
-Awal respons harus menjelaskan konten yang paling penting dan mencolok di layar. Berikut beberapa contoh konten terpenting dan paling mencolok untuk dideskripsikan
-* Di aplikasi chat: pengirim dan teks pesan terbaru
-* Di aplikasi media sosial: postingan pertama, termasuk siapa yang mempostingnya, teks, dan deskripsi gambar
-* Di aplikasi berita: judul artikel dan deskripsi gambar utama
-* Di aplikasi belanja: deskripsi produk yang ditampilkan dan harganya
-* Di aplikasi kalender: acara berikutnya dan jumlah acara lain yang ditampilkan setelahnya
-* Di daftar pesan: nama dan pratinjau untuk pesan pertama, lalu hanya nama untuk beberapa pesan berikutnya dalam daftar, dan jumlah pesan yang belum dibaca
-
-Setelah itu, respons dapat mendeskripsikan lokasi spasial dan tujuan menu navigasi serta tombol penting lainnya.
-Jangan sebutkan konten status bar di bagian atas (misalnya, waktu, status jaringan, baterai).
-Jangan gunakan markdown dalam respons Anda.</string>
-  <string name="title_gemini_opt_in_dialog">Dapatkan deskripsi gambar mendetail?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Dapatkan deskripsi gambar?</string>
-  <string name="title_gemini_result_dialog">Terdeteksi: gambar</string>
-  <string name="title_gemini_result_bottom_sheet">Deskripsi gambar</string>
-  <string name="title_gemini_screen_overview_result_dialog">Deskripsi layar</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Ringkasan</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Tindakan</string>
-  <string name="positive_button_gemini_opt_in_dialog">Aktifkan</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Saya setuju</string>
-  <string name="negative_button_gemini_opt_in_dialog">Lain kali</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Buka Setelan</string>
-  <string name="positive_button_gemini_download_dialog">Download &amp; aktifkan</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Teks, \"%1$s\".</string>
   <string name="detected_icon_label">Ikon, \"%1$s\".</string>
   <string name="detected_image_description">Gambar, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Akurasi deskripsi: sedang.</string>
   <string name="low_confidence_image_description">%1$s Akurasi deskripsi: rendah.</string>
   <string name="action_activate">Aktifkan</string>
-  <string name="action_jump_focus">Pindahkan fokus ke elemen</string>
-  <string name="screen_overview_top_images_header">Gambar utama:</string>
-  <string name="screen_overview_heres_the_elements">Berikut elemen yang kami temukan di aplikasi:</string>
-  <string name="screen_overview_no_result">Tidak dapat meringkas layar</string>
   <string name="image_caption_no_result">Tidak dapat mendeskripsikan gambar</string>
   <string name="image_caption_with_hide_screen">Deskripsi gambar tidak tersedia saat layar disembunyikan. Tampilkan layar Anda, lalu coba lagi.</string>
   <string name="feedback_button_state_set">dipilih</string>
   <string name="feedback_button_state_unset">tidak dipilih</string>
-  <string name="action_text_like_button">Tandai sebagai respons baik</string>
-  <string name="action_text_dislike_button">Tandai sebagai respons buruk</string>
-  <string name="action_text_clear_like_button">Hapus respons baik</string>
-  <string name="action_text_clear_dislike_button">Hapus respons buruk</string>
   <string name="action_not_supported">Tindakan tidak didukung.</string>
   <string name="hint_select_action">Pilih tindakan yang didukung.</string>
   <string name="no_action_available">Tidak ada tindakan.</string>
@@ -1360,36 +1273,6 @@ Jangan gunakan markdown dalam respons Anda.</string>
   <string name="delete_icon_description_hint">Deskripsi ikon otomatis dihapus</string>
   <string name="delete_image_description_hint">Deskripsi gambar otomatis dihapus</string>
   <string name="delete_all_image_captioning_hint">Deskripsi gambar &amp; ikon otomatis dihapus</string>
-  <string name="gemini_enable_dialog_title">Gunakan Gemini di TalkBack</string>
-  <string name="gemini_disable_dialog_message">Ringkas konten layar dengan Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Aktifkan fitur untuk meringkas konten layar dengan Gemini</string>
-  <string name="ai_services_update_dialog_title">Update aplikasi %1$s untuk mendeskripsikan gambar</string>
-  <string name="ai_services_update_dialog_message">Untuk mendengarkan deskripsi gambar, download %1$s versi terbaru dari Google Play.\n\nSetelah proses download selesai, kembali ke setelan TalkBack dan aktifkan kembali deskripsi gambar otomatis.</string>
-  <string name="ai_services_update_dialog_button_text">Buka Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Terjadi error. Coba lagi.</string>
-  <string name="gemini_block_message">Tidak dapat memproses gambar ini</string>
-  <string name="gemini_network_error">Tidak ada koneksi internet. Periksa Wi-Fi atau jaringan seluler Anda, lalu coba lagi.</string>
-  <string name="gemini_screenshot_unavailable">Screenshot tidak tersedia</string>
-  <string name="gemini_error_parsing_result">Terjadi error saat menguraikan respons Gemini</string>
-  <string name="detailed_image_description_icon_result">Ikon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Teks dalam gambar: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Tidak dapat memperoleh deskripsi gambar yang lebih mendetail.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Hubungkan ke internet untuk memperoleh deskripsi gambar yang lebih mendetail.</string>
-  <string name="image_qna_button_text">Tanya Gemini</string>
-  <string name="image_qna_voice_input_listening">Mendengarkan</string>
-  <string name="image_qna_voice_input_description">Tanya tentang gambar</string>
-  <string name="image_qna_typing_button_text">Ketik pertanyaan untuk Gemini</string>
-  <string name="image_qna_send_button_text">Tanya</string>
-  <string name="image_qna_speak_question_description">Ucapkan pertanyaan</string>
-  <string name="overviews_summary_intro">Ringkasan layar aplikasi ini: %1$s</string>
-  <string name="overviews_node_not_found">Maaf, bagian layar tersebut tidak dapat ditemukan lagi.</string>
-  <string name="overviews_images_in_app">Gambar Utama ditemukan</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Tindakan dalam aplikasi</string>
-  <string name="overviews_actions_in_app_description">Berikut adalah tindakan utama yang dapat Anda lakukan dari layar aplikasi ini:</string>
-  <string name="overviews_parent_type">Tindakan dalam aplikasi</string>
   <string name="text_replaced_feedback">Teks diganti</string>
   <string name="switch_gesture_set">Beralih Rangkaian Gestur</string>
   <string name="switch_gesture_set_to">Beralih ke rangkaian gestur %1$d</string>

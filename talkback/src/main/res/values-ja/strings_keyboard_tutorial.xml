@@ -11,7 +11,6 @@
   <string name="image_descriptions_link_subtext">画像の説明を聞いてみる</string>
   <string name="keyboard_shortcuts_link_text">キーボード ショートカットの練習</string>
   <string name="keyboard_shortcuts_link_subtext">キーを押したり、キーを組み合わせて押したりして、その機能を確認しましょう</string>
-  <string name="keyboard_tutorial_welcome_to_talkback_page_text">TalkBack から音声フィードバックが出力されるので、画面を見ずにデバイスを使用できます。TalkBack は目の不自由な方に役立つ機能です。TalkBack が ON の場合、画面上のフォーカスのある項目が読み上げられます。\n\nまず、キーボードに慣れましょう。Action キーは左の Shift キーの上にあります。では、キーボードの右下にある矢印キーを探しましょう。Action+右矢印キーを押すと、次の項目に移動します。</string>
   <string name="keyboard_tutorial_welcome_to_talkback_next_item_text">これが次の項目です。前の項目に戻るには、Action+左矢印キーを押します。\n\nボタンなどの操作可能な項目に移動した場合は、Action+Space キーを押すとその項目が有効になります。[次へ] ボタンを見つけて、チュートリアルを続けましょう。</string>
   <string name="keyboard_tutorial_chars_words_paragraphs_page_title">文字単位、単語単位、段落単位での読み上げ</string>
   <string name="keyboard_tutorial_chars_words_paragraphs_page_text">1 文字ずつテキストを読み上げることもできます。\n\nこの機能には、読み上げコントロールのナビゲーションを使用できます。「文字」という音声が流れるまで、Action+Shift+右矢印または左矢印キーを押します。\n\n次に、Action+上矢印キーを押すと、操作フォーカスが前の文字に戻ります。Action+下矢印キーを押すと、操作フォーカスが次の文字に移動します。\n\nでは、やってみましょう。Action+Shift+右矢印または左矢印キーを使用して、単語単位、行単位、段落単位での読み上げに切り替えることもできます。</string>
@@ -23,7 +22,6 @@
   <string name="keyboard_tutorial_more_keyboard_shortcuts_page_text">TalkBack メニューには、必要になることが多い設定やコントロールがあります。\n\nTalkBack メニューを開くには、Action+Ctrl+M キーを押します。TalkBack メニューと読み上げコントロールは、[TalkBack の設定] で後からカスタマイズできます。\n\nTalkBack のキーボード ショートカット メニューには、使用できるすべてのキーボード ショートカットが含まれています。\n\nキーボード ショートカット メニューを開くには、Action+Shift+/ キーを押します。\n\nキーボードの詳細を確認したり、キーボード ショートカットを練習したりするには、Action+0 キーを押して練習画面を開いてください。</string>
   <string name="keyboard_tutorial_finished_page_title">設定完了</string>
   <string name="keyboard_tutorial_finished_page_text">TalkBack を使用できるようになりました。\n\n引き続き、その他のトピックをご覧ください。なお、この情報はいつでも TalkBack の設定で確認できます。\n\nTalkBack の ON / OFF は、Action+Alt+T キーでいつでも切り替えられます。</string>
-  <string name="keyboard_tutorial_browse_mode_page_title">ブラウズモードでウェブ コンテンツ内をすばやく移動</string>
   <string name="keyboard_tutorial_browse_mode_page_text">ブラウザやウェブアプリを使用しているときに、ブラウズモードを ON にすると、キーを 1 回押すだけで読み上げ単位の切り替えやコントロール間の移動を行えるようになります。ページ内を移動する際の操作方法は、テキスト編集ボックス内の場合と同じです。文字単位で移動するには左右の矢印キー、行単位で移動するには上下の矢印キーを使用します。\n\nブラウズモードの ON / OFF を切り替えるには、Action キーを 2 回押します。\n\nブラウズモードが ON のときに、D キーを押すと次のランドマークに移動し、F キーを押すと次のコントロールまたはフォーム フィールドに移動します。また、B キーを押すと次のボタン、K キーを押すと次のリンク、H キーを押すと次の見出しに移動します。Shift キーを押しながらこれらのキーを押すと、前に戻ります。\n\n上下の矢印キーで行単位、左右の矢印キーで文字単位、Ctrl キーを押しながら左右の矢印キーで単語単位で移動することもできます。\n\nAction+右矢印キーを押して、練習エリアに入りましょう。練習エリアでは、リンク、フォーム フィールド、ボタンは機能しません。</string>
   <string name="keyboard_tutorial_heading_levels_page_title">見出しのレベル</string>
   <string name="keyboard_tutorial_heading_levels_page_text">ウェブサイトやウェブアプリでは、多くの場合、さまざまなレベルの見出しを使用してコンテンツが構造化されています。ブラウズモードが ON の場合、見出しレベルに移動するには、1～6 のキーを押します。Shift キーを押しながらこれらのキーを押すと、前に戻ります。\n\nAction+右矢印キーを押して、練習エリアに入りましょう。</string>
