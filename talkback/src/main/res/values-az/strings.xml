@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Fokus göstəricisini dəyişin</string>
   <string name="title_pref_category_manage_gestures">Jestlər</string>
   <string name="title_pref_manage_labels">Fərdi etiketlər</string>
-  <string name="title_pref_manage_customize_menus">Menyulara düzəliş edin</string>
+  
   <string name="title_pref_category_context_menu">Talkback menyusunu fərdiləşdirin</string>
   <string name="title_pref_category_selector_menu">Oxuma nizamlayıcılarını fərdiləşdirin</string>
   <string name="title_pref_category_navigation_menu">Naviqasiya seçimlərini redaktə edin</string>
@@ -365,27 +365,27 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="title_pref_talkback_gesture_detection">TalkBack\'də jestləri idarə edin</string>
   <string name="toast_pref_talkback_gesture_detection">Ayarı aktivləşdirmək üçün TalkBack\'i deaktiv edin, sonra yenidən aktiv edin.</string>
   <string name="title_pref_auto_image_captioning">Avtomatik təsvirlər</string>
-  <string name="title_pref_gemini_settings">Gemini ayarları</string>
-  <string name="title_pref_gemini_enabled">Gemini səsli əmri</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">TalkBack menyusundan \\"Şəkli təsvir edin\\" seçərək Sİ tərəfindən yaradılmış detallı şəkil təsvirləri əldə edin.\n\nHəmçinin şəkil və ya ikonanı fokusladıqda avtomatik təsvirlər əldə edə bilərsiniz. Avtomatik təsvirlər internet bağlantısı olmadan işləyir.</string>
   <string name="title_pref_icon_detection">Avtomatik ikona təsvirləri</string>
   <string name="title_pref_image_description">Avtomatik şəkil təsvirləri</string>
   <string name="title_pref_text_recognition">Şəkillərdə mətn üçün avtomatik təsvirlər</string>
-  <string name="dialog_title_turn_on_image_description">Ayarlarda şəkil təsvirlərini yandırın</string>
-  <string name="dialog_message_turn_on_image_description">Avtomatik və ya ətraflı şəkil təsvirlərini yandırdıqdan sonra yenidən cəhd edə bilərsiniz</string>
-  <string name="title_pref_detailed_image_description">Şəklin detallı təsvirləri</string>
+  
+  
+  
   <string name="summary_pref_ai_description">TalkBack menyusunda \"%1$s\" seçərək daha uzun təsvirlər dinləyin</string>
-  <string name="dialog_message_on_device_ai_description">Dəstəklənən tətbiqlərdə şəklə fokuslandıqda qısa təsvir eşidəcəksiniz.\n\nŞəkillər cihazda emal edilir və Google-a göndərilmir. \n\nYaradan Sİ təcrübi olduğu üçün səhvlər ola bilər. Davam edərək Google-un <a href="https://policies.google.com/terms/generative-ai">Xidmət Şərtləri</a> ilə razılaşırsınız.</string>
-  <string name="enable_gemini">Aktiv edin</string>
-  <string name="powered_by_gemini">Yaradan Sİ tərəfindən dəstəklənir</string>
-  <string name="detailed_image_description_ongoing_hint">Təsvir əldə edilir</string>
-  <string name="detailed_image_description_result_prefix">Aşkarlandı: Şəkil. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Avtomatik şəkil təsvirləri üçün endirmə tələb edilir</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Şəkillər cihazınızda emal edilir və Google-a göndərilmir.\n\nYaradan Sİ təcrübi olduğu üçün səhvlər ola bilər. Davam etməklə %1$s ilə razılaşırsınız.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google Xidmət Şərtləri</string>
-  <string name="message_aifeature_downloading">Sİ modeli endirilir. Bir qədər vaxt apara bilər. Tamamlandıqda bildiriş alacaqsınız.</string>
-  <string name="message_aifeature_downloading_with_progress">Endirmə davam edir. %1$d/%2$d MB endirildi.</string>
-  <string name="message_aifeature_download_complete">Sİ modeli endirildi. TalkBack şəkil təsvirləri yarada bilər.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">İkona, şəkil və şəkillərdəki mətn üçün</string>
   <string name="summary_pref_auto_image_captioning_text_only">Şəkillərdəki mətn üçün</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Şəkillər və şəkillərdəki mətn üçün</string>
@@ -398,18 +398,18 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Yalnız etiketsiz ikonalar üçün aktivdir</string>
   <string name="summary_pref_auto_icon_detection_disabled">Deaktiv</string>
   <string name="title_pref_enable_auto_image_caption">Bütün şəkillər</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Bütün şəkillər\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Batareya istifadəsini xeyli artırır</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Yalnız etiketsiz şəkillər</string>
   <string name="title_pref_disable_auto_image_caption">Şəkilləri təsvir etməyin</string>
   <string name="title_pref_enable_auto_icon_detection">Bütün ikonalar</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Yalnız etiketsiz ikonalar</string>
   <string name="title_pref_disable_auto_icon_detection">İkonaları təsvir etməyin</string>
-  <string name="dialog_message_on_device_ai_model_download">Dəstəklənən tətbiqlərdə şəklə fokuslandıqda qısa təsvir eşidəcəksiniz.\n\nŞəkillər cihazda emal edilir və Google-a göndərilmir.\n\nYaradan Sİ təcrübi olduğu üçün səhvlər ola bilər. Davam etməklə %1$s ilə razılaşırsınız.</string>
-  <string name="title_pref_enable_gemini_support">Aktiv</string>
-  <string name="title_pref_disable_gemini_support">Deaktiv</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini aktivləşdirilib</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini deaktiv edilib</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Ekran gizlədilib</string>
   <string name="screen_brightness_restored">Ekran göstərilir</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack əlçatımlılıq xidməti ekranı gizlədib</string>
@@ -620,7 +620,7 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="summary_support_change_a11y_volume">Xüsusi imkanlar səsini artırın və ya azaldın</string>
   <string name="summary_support_change_touch_explore_latency">Yazı fokusunun gecikməsini artırın və ya azaldın</string>
   <string name="summary_support_change_touch_focus_latency">Fokus gecikməsini artırın və ya azaldın</string>
-  <string name="summary_screen_overview">Əməliyyat düymələri ilə ekranı icmallaşdırın</string>
+  
   <string name="summary_screen_overview_no_actions">Ekrandakı kontentin xülasəsini eşidin</string>
   <string name="summary_image_caption">Seçilmiş şəkil daxilində mətn və nişanları səsləndirin</string>
   <string name="summary_summarize_view">Görünüşün icmalını danışın</string>
@@ -961,8 +961,8 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="update_welcome_text_content_with_link">TalkBack ilə brayl displeyindən necə istifadə edəcəyinizi öyrənin.</string>
   <string name="update_welcome_talkback_16.1">Bu TalkBack güncəllənməsi daha çox dildə \"Ekranı təsvir et\" funksiyasına dəstək verən və TalkBack-dən istifadəni asanlaşdıran digər keyfiyyət təkmilləşdirmələrini təqdim edir.\n\nBu dəyişikliklər haqqında növbəti ekranlarda daha ətraflı məlumat alacaqsınız.\n\nSonra bu məlumatı TalkBack ayarları &gt; TalkBack-də yeni funksiyalar bölməsində yenidən nəzərdən keçirə bilərsiniz.</string>
   <string name="update_welcome_talkback_16.1_tts">Bu TalkBack güncəllənməsi daha çox dildə \"Ekranı təsvir et\" funksiyasına dəstək verən və TalkBack-dən istifadəni asanlaşdıran digər keyfiyyət təkmilləşdirmələrini təqdim edir.\n\nBu dəyişikliklər haqqında növbəti ekranlarda daha ətraflı məlumat alacaqsınız.\n\nSonra bu məlumatı TalkBack ayarları, TalkBack-də yeni funksiyalar bölməsində yenidən nəzərdən keçirə bilərsiniz.</string>
-  <string name="describe_screen_and_qna_title">\"Ekranı təsvir et\" və \"Gemini-dan soruşun\" funksiyaları üçün yeni dillər</string>
-  <string name="describe_screen_and_qna_content">\"Ekranı təsvir et\" və \"Gemini-dan soruşun\" funksiyaları artıq əlavə dillərdə əlçatandır. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Yardım mərkəzində ətraflı məlumat əldə edin&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Səslə yazma üçün qısayol</string>
   <string name="shortcut_for_dictation_content">Gboard-dan istifadə edərkən artıq iki barmaqla iki dəfə toxunmaqla səslə yazmağı başlada və ya dayandıra bilərsiniz.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="watch_remote_intent_success_confirmation_text">Telefonda açıldı</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Bağlantını yoxlayın</string>
   <string name="watch_remote_intent_error_confirmation_text">Telefonun qoşulub-qoşulmadığını yoxlayın.</string>
-  <string name="image_qna_voice_input_empty">Nitq tanınmadı.</string>
-  <string name="image_qna_answer_unavailable">Əlçatan cavab yoxdur.</string>
+  
+  
   <string name="title_pref_thick_border">Qalın sərhədlər</string>
   <string name="title_pref_category_border_color">Rəng</string>
   <string name="title_pref_default_color">Defolt</string>
@@ -1242,76 +1242,44 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="title_decrease_touch_focus_latency">Fokus gecikməsini azaldın</string>
   <string name="detected_result">Aşkarlandı: %1$s</string>
   <string name="title_image_caption">Şəkli təsvir edin</string>
-  <string name="image_caption_with_gemini_prefix">Bu şəkli təsvir edin. Cavabda qeyd istifadə etməyin.</string>
-  <string name="image_qna_with_history">Bu, istifadəçi ilə Sİ assistenti arasında şəkil haqqında söhbətdir. Son İSTİFADƏÇİ mesajına cavab verərək aşağıdakı tarixçəyə əsasən söhbətə davam edin. Bu təlimatlara əməl edin:
-**Təlimatlar:**
-* Cavabınıza suala bir cümləlik cavabla başlayın
-* Daha sonra faydalı olacağını düşünürsünüzsə, daha ətraflı izah verə bilərsiniz
-* Yalnız istifadəçinin məqsədi rəy almaq olduqda fikirlərinizi bildirin. Əks halda yalnız faktlara əsaslanın
-* İstifadəçi ekrandakı nəyinsə yerini soruşursa, onun mövqeyini ekranın ümumi quruluşuna əsasən təsvir edin (məsələn, \"yuxarı sağ küncdəki tab panelində\"), digər görünən elementlərə nisbətən yox. Sol və sağı qarışdırmamaq üçün diqqətlə düşünün
-* İstifadəçi sizdən ekranla interaksiya yaratmağı (məsələn, toxunmaq, sürüşdürmək, axtarmaq və s.) istəyərsə, belə cavab verməlisiniz: \"Bağışlayın, hazırda yalnız ekranla bağlı suallara cavab verə bilərəm\"
-* İstifadəçi skrinşotda görünməyən məlumat haqqında soruşarsa, məlumatın ekranda göstərilmədiyini dəqiqləşdirin və sonra ümumi biliklərinizə əsaslanaraq suala cavab verin
-* Cavabınızda heç bir işarələmədən istifadə etməyin.
-**Söhbət tarixçəsi:**</string>
-  <string name="screen_qna_with_history">Bu, istifadəçi və Sİ assistenti arasında ekran haqqında söhbətdir. Son İSTİFADƏÇİ mesajına cavab verərək aşağıdakı tarixçəyə əsasən söhbətə davam edin. Bu təlimatlara əməl edin:
-**Təlimatlar:**
-* Cavabınıza suala bir cümləlik cavabla başlayın
-* Daha sonra faydalı olacağını düşünürsünüzsə, daha ətraflı izah verə bilərsiniz
-* Yalnız istifadəçinin məqsədi rəy almaq olduqda fikirlərinizi bildirin. Əks halda yalnız faktlara əsaslanın
-* İstifadəçi ekrandakı nəyinsə yerini soruşursa, onun mövqeyini digər görünən elementlərə nisbətən yox, ekranın ümumi quruluşuna əsasən təsvir edin (məsələn, \"yuxarı sağ küncdəki tab panelində\"). Sol və sağı qarışdırmamaq üçün diqqətlə düşünün
-* İstifadəçi sizdən ekranla interaksiya yaratmağı (məsələn, toxunmaq, sürüşdürmək, axtarmaq və s.) istəyərsə, belə cavab verməlisiniz: \"Bağışlayın, hazırda yalnız ekranla bağlı suallara cavab verə bilərəm\"
-* İstifadəçi skrinşotda görünməyən məlumat haqqında soruşarsa, məlumatın ekranda göstərilmədiyini bildirin və sonra ümumi biliklərinizə əsaslanaraq suala cavab verin
-* Cavabınızda heç bir işarələmədən istifadə etməyin.
-**Söhbət tarixçəsi:**</string>
-  <string name="image_qna_question_prefix">İSTİFADƏÇİ: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [İSTİFADƏÇİ və MODEL növbələrini dəyişməyə davam edin] ...</string>
-  <string name="screen_overview_with_screenshot">İşiniz telefonunu görə bilməyən birinə ekrandakı məlumatları izah etməkdir. Bu skrinşotu bir neçə cümlə ilə təsvir edin.
-
-Təlimatlar
-Cavabınızı \"Ekranda göstərilir\" ilə başlayın
-Cavabın başlanğıcı ekrandakı ən vacib, diqqət çəkən kontenti təsvir etməlidir. Burada təsvir edilməli olan ən vacib, diqqət çəkən kontentin nə ola biləcəyinə dair bəzi nümunələr verilib
-* Söhbət tətbiqində: ən son mesajı göndərən və mətn
-* Sosial media tətbiqində: ilk post, onu kimin yerləşdirdiyi, mətn və şəklin təsviri
-* Xəbər tətbiqində: məqalənin başlığı və əsas şəklin təsviri
-* Alış-veriş tətbiqində: göstərilən məhsulun təsviri və qiyməti
-* Təqvim tətbiqində: növbəti tədbir və daha sonra göstərilən digər tədbirlərin sayı
-* Mesajlar siyahısında: ilk mesajın adı və önizləməsi, sonra isə yalnız siyahıdakı növbəti bir neçə mesajın adları və neçə mesajın oxunmadığı
-
-Bundan sonra cavab naviqasiya panellərinin və əsas düymələrin yerini və məqsədini təsvir edə bilər.
-Yuxarıdakı status panelinin kontentini qeyd etməyin (məsələn, vaxt, şəbəkə statusu, batareya).
-Cavabınızda heç bir işarələmədən istifadə etməyin.</string>
-  <string name="title_gemini_opt_in_dialog">Detallı şəkil təsvirləri əldə etmək istəyirsiniz?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Şəkil təsvirləri əldə edilsin?</string>
-  <string name="title_gemini_result_dialog">Aşkarlandı: şəkil</string>
-  <string name="title_gemini_result_bottom_sheet">Şəkil təsviri</string>
-  <string name="title_gemini_screen_overview_result_dialog">Ekranın təsviri</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Xülasə</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Əməliyyatlar</string>
-  <string name="positive_button_gemini_opt_in_dialog">Yandırın</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Razıyam</string>
-  <string name="negative_button_gemini_opt_in_dialog">Xeyr, təşəkkürlər</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ayarlara keçin</string>
-  <string name="positive_button_gemini_download_dialog">Endirin və yandırın</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Mətn, \"%1$s\".</string>
   <string name="detected_icon_label">İkona, \"%1$s\".</string>
   <string name="detected_image_description">Şəkil, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Təsvir dəqiqliyi: orta.</string>
   <string name="low_confidence_image_description">%1$s Təsvir dəqiqliyi: aşağı.</string>
   <string name="action_activate">Aktivləşdirin</string>
-  <string name="action_jump_focus">Elementə fokuslanın</string>
-  <string name="screen_overview_top_images_header">Əsas şəkillər:</string>
-  <string name="screen_overview_heres_the_elements">Tətbiqdə tapdığım elementlər:</string>
-  <string name="screen_overview_no_result">Ekranı icmallaşdırmaq olmur</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Şəkli təsvir etmək mümkün deyil</string>
   <string name="image_caption_with_hide_screen">Ekran gizli olduqda şəkil təsvirləri əlçatan olmur. Ekranı göstərin və yenidən cəhd edin.</string>
   <string name="feedback_button_state_set">seçilib</string>
   <string name="feedback_button_state_unset">seçilməyib</string>
-  <string name="action_text_like_button">Yaxşı cavab olaraq işarələyin</string>
-  <string name="action_text_dislike_button">Pis cavab olaraq işarələyin</string>
-  <string name="action_text_clear_like_button">Yaxşı cavabı silin</string>
-  <string name="action_text_clear_dislike_button">Pis cavabı silin</string>
+  
+  
+  
+  
   <string name="action_not_supported">Əməliyyat dəstəklənmir.</string>
   <string name="hint_select_action">Dəstəklənən əməliyyat seçin.</string>
   <string name="no_action_available">Əməliyyat yoxdur.</string>
@@ -1360,36 +1328,36 @@ Cavabınızda heç bir işarələmədən istifadə etməyin.</string>
   <string name="delete_icon_description_hint">Avtomatik ikona təsvirləri silindi</string>
   <string name="delete_image_description_hint">Avtomatik şəkil təsvirləri silindi</string>
   <string name="delete_all_image_captioning_hint">Avtomatik şəkil və ikona təsvirləri silindi</string>
-  <string name="gemini_enable_dialog_title">TalkBack-də Gemini istifadə edin</string>
-  <string name="gemini_disable_dialog_message">Gemini ilə ekrandakıları anlamaq</string>
-  <string name="disable_gemini_dialog_subtext">Yandıraraq Gemini ilə ekrandakıları anlamağı aktivləşdirin</string>
-  <string name="ai_services_update_dialog_title">Şəkilləri təsvir etmək üçün %1$s tətbiqini güncəlləyin</string>
-  <string name="ai_services_update_dialog_message">Şəkil təsvirlərini eşitmək üçün Google Play-dən %1$s tətbiqinin ən son versiyasını əldə edin.\n\nEndirmə tamamlandıqdan sonra TalkBack ayarlarına qayıdın və avtomatik şəkil təsvirlərini yenidən yandırın.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play-ə keçin</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Məxfi Hesablama Xidmətləri</string>
-  <string name="gemini_error_message">Xəta oldu. Yenidən cəhd edin.</string>
-  <string name="gemini_block_message">Bu şəkli emal etmək mümkün deyil</string>
-  <string name="gemini_network_error">İnternet bağlantısı yoxdur. Wi-Fi və ya mobil şəbəkəni yoxlayın və təkrar cəhd edin.</string>
-  <string name="gemini_screenshot_unavailable">Ekran çəkimi əlçatan deyil</string>
-  <string name="gemini_error_parsing_result">Gemini cavabının emalətmə xətası</string>
-  <string name="detailed_image_description_icon_result">İkona: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Təsvirdəki mətn: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Daha ətraflı təsvir açıqlaması əldə etmək mümkün deyil.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Daha ətraflı təsvir açıqlaması üçün internetə qoşulun.</string>
-  <string name="image_qna_button_text">Gemini-dən soruşun</string>
-  <string name="image_qna_voice_input_listening">Dinlənilir</string>
-  <string name="image_qna_voice_input_description">Təsvir haqqında soruşun</string>
-  <string name="image_qna_typing_button_text">Gemini üçün sual yazın</string>
-  <string name="image_qna_send_button_text">Soruşun</string>
-  <string name="image_qna_speak_question_description">Sual səsləndirin</string>
-  <string name="overviews_summary_intro">Bu tətbiq ekranının xülasəsi: %1$s</string>
-  <string name="overviews_node_not_found">Təəssüf, ekranın həmin hissəsini artıq tapa bilmirəm.</string>
-  <string name="overviews_images_in_app">Tapılan əsas şəkillər</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Tətbiqdəki əməliyyatlar</string>
-  <string name="overviews_actions_in_app_description">Bu tətbiq ekranından edə biləcəyiniz əsas əməliyyatlar bunlardır:</string>
-  <string name="overviews_parent_type">Tətbiqdəki əməliyyatlar</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Mətn əvəzləndi</string>
   <string name="switch_gesture_set">Jest dəstini dəyişin</string>
   <string name="switch_gesture_set_to">%1$d jest dəstinə dəyişin</string>
