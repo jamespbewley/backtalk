@@ -4831,8 +4831,15 @@ public class TalkBackService extends AccessibilityServiceCompat
       // keeps passthrough ON regardless of preset — see
       // twoFingerPassthroughEnabledForRecordedPreset(). Re-applied live on
       // every recorded-preset change; see applyTwoFingerPassthroughForRecordedPreset().
-      touchInteractionMonitor.setTwoFingerPassthroughEnabled(
-          twoFingerPassthroughEnabledForRecordedPreset());
+      // The FeatureSupport gate is the same one this whole registration runs under (every
+      // caller reaches here only via shouldUseTalkbackGestureDetection()) and the same guard
+      // idiom as the setDirectClick call below; on API 33+ it is always true, so the call
+      // executes exactly as before. Lint honors the gate via @ChecksSdkIntAtLeast(api = 33)
+      // on FeatureSupport.supportGestureDetection().
+      if (FeatureSupport.supportGestureDetection()) {
+        touchInteractionMonitor.setTwoFingerPassthroughEnabled(
+            twoFingerPassthroughEnabledForRecordedPreset());
+      }
       touchInteractionMonitor.setServiceHandlesDoubleTap(true);
       if (FeatureSupport.supportGestureDetection()
           && display.getDisplayId() == Display.DEFAULT_DISPLAY) {
@@ -4920,6 +4927,12 @@ public class TalkBackService extends AccessibilityServiceCompat
    * has no {@code .values()} — iteration is by {@code size()} / {@code valueAt(i)}.
    */
   private void applyTwoFingerPassthroughForRecordedPreset() {
+    if (!FeatureSupport.supportGestureDetection()) {
+      // Before API 33 there can be no monitors to push to: they are only created in
+      // registerGestureDetection(), which itself runs only under this same gate, so the
+      // map below is always empty there and the loop would do nothing.
+      return;
+    }
     boolean enabled = twoFingerPassthroughEnabledForRecordedPreset();
     for (int i = 0; i < displayIdToTouchInteractionMonitors.size(); i++) {
       displayIdToTouchInteractionMonitors.valueAt(i).setTwoFingerPassthroughEnabled(enabled);
