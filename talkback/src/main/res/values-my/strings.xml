@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">အထူးပြသသည့်အညွှန်းကို ပြောင်းရန်</string>
   <string name="title_pref_category_manage_gestures">လက်ဟန်များ</string>
   <string name="title_pref_manage_labels">စိတ်ကြိုက် အမည်များ</string>
-  
   <string name="title_pref_category_context_menu">TalkBack မီနူးကို စိတ်ကြိုက်လုပ်ရန်</string>
   <string name="title_pref_category_selector_menu">စာဖတ်ခြင်းထိန်းချုပ်မှု စိတ်ကြိုက်လုပ်ရန်</string>
   <string name="title_pref_category_navigation_menu">လမ်းညွှန်မှု နည်းလမ်းများကို တည်းဖြတ်ရန်</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack ရှိ လက်ဟန်များ စီမံရန်</string>
   <string name="toast_pref_talkback_gesture_detection">ဆက်တင်စတင်ရန် TalkBack ပိတ်၍ ပြန်ဖွင့်နိုင်သည်။</string>
   <string name="title_pref_auto_image_captioning">အလိုအလျောက် ရှင်းလင်းချက်များ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack မီနူးမှ \“ပုံကို ရှင်းပြရန်\” ရွေးသည့်အခါ အသေးစိတ် AI ပုံရှင်းလင်းချက်များကို ရယူနိုင်သည်။\n\nပုံ (သို့) သင်္ကေတပေါ်ရွှေ့သည့်အခါ အလိုအလျောက် ရှင်းလင်းချက်များကိုလည်း ရနိုင်သည်။ အလိုအလျောက် ရှင်းလင်းချက်များသည် အင်တာနက်ချိတ်ဆက်မှုမရှိဘဲ အလုပ်လုပ်သည်။</string>
   <string name="title_pref_icon_detection">အလိုအလျောက် သင်္ကေတရှင်းလင်းချက်များ</string>
   <string name="title_pref_image_description">အလိုအလျောက် ပုံရှင်းလင်းချက်များ</string>
   <string name="title_pref_text_recognition">ပုံများရှိ စာသားအတွက် အလိုအလျောက်ရှင်းလင်းချက်များ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack မီနူးမှ “%1$s” ကို ရွေးသောအခါ ပိုရှည်သော ရှင်းလင်းချက်များ ကြားရပါမည်</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">ပုံများကို သင်၏စက်တွင်သာ စီမံဆောင်ရွက်ပြီး Google သို့ ဘယ်တော့မှမပို့ပါ။\n\nထုတ်လုပ်မှု AI သည် စမ်းသပ်ဆဲဖြစ်သဖြင့် အမှားများရှိပါမည်။ ရှေ့ဆက်ခြင်းဖြင့် သင်သည် %1$s ကို သဘောတူပါသည်။</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">ပုံများရှိ သင်္ကေတ၊ ပုံနှင့် စာသားများအတွက်</string>
   <string name="summary_pref_auto_image_captioning_text_only">ပုံများရှိ စာသားအတွက်</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ပုံများရှိ ပုံနှင့် စာသားများအတွက်</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">အညွှန်းတပ်မထားသော သင်္ကေတများအတွက်သာ ဖွင့်ထားသည်</string>
   <string name="summary_pref_auto_icon_detection_disabled">ပိတ်</string>
   <string name="title_pref_enable_auto_image_caption">ပုံအားလုံး</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">အညွှန်းမပါသော ပုံများသာ</string>
   <string name="title_pref_disable_auto_image_caption">ပုံအကြောင်း ရှင်းမပြပါနှင့်</string>
   <string name="title_pref_enable_auto_icon_detection">သင်္ကေတအားလုံး</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">အညွှန်းမပါသော သင်္ကေတများသာ</string>
   <string name="title_pref_disable_auto_icon_detection">သင်္ကေတအကြောင်း ရှင်းမပြပါနှင့်</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">ဖန်သားပြင်ကို မှိန်ထားသည်</string>
   <string name="screen_brightness_restored">ဖန်သားပြင်ကို အလင်းပေးထားသည်</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack အများသုံးစွဲနိုင်ခြင်း ဝန်ဆောင်မှုက ဖန်သားပြင်ကို မှိန်ထားသည်</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">အများသုံးနိုင်မှုအသံကို ချဲ့သည် (သို့) တိုးသည်</string>
   <string name="summary_support_change_touch_explore_latency">စာရိုက်သွင်းမှု ကြန့်ကြာချိန်ကို တိုးရန် (သို့) လျှော့ရန်</string>
   <string name="summary_support_change_touch_focus_latency">ပြရန်စောင့်ရချိန်ကို တိုးရန် (သို့) လျှော့ရန်</string>
-  
   <string name="summary_screen_overview_no_actions">စခရင်ပေါ်ရှိ အကြောင်းအရာ၏ အနှစ်ချုပ်ကို နားဆင်နိုင်သည်</string>
   <string name="summary_image_caption">ရွေးထားသောပုံအတွင်း စာသားနှင့် သင်္ကေတများ အသံထွက်ဖတ်ပြရန်</string>
   <string name="summary_summarize_view">မြင်ကွင်း၏ စကားပြောအနှစ်ချုပ်</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack ဖြင့် မျက်မမြင်စာဖတ်ကိရိယာ သုံးနည်းကို လေ့လာနိုင်သည်။</string>
   <string name="update_welcome_talkback_16.1">ဤ TalkBack အပ်ဒိတ်တွင် Describe စခရင်အတွက် အကူအညီကို ဘာသာစကားများစွာဖြင့် မိတ်ဆက်ထားပြီး Talkback အသုံးပြုရ ပိုလွယ်ကူစေရန် အခြားသော အရည်အသွေးမွမ်းမံမှုများလည်း ပါဝင်သည်။\n\nဤအပြောင်းအလဲများအကြောင်းကို နောက်စခရင်အချို့တွင် ပိုမိုလေ့လာနိုင်မည်။\n\nဤအချက်အလက်ကို နောင်တွင် TalkBack ဆက်တင်များ &gt; TalkBack ရှိ တူးလ်အသစ်များ၌ ကြည့်နိုင်သည်။</string>
   <string name="update_welcome_talkback_16.1_tts">ဤ TalkBack အပ်ဒိတ်တွင် Describe စခရင်အတွက် အကူအညီကို ဘာသာစကားများစွာဖြင့် မိတ်ဆက်ထားပြီး Talkback အသုံးပြုရ ပိုလွယ်ကူစေရန် အခြားသော အရည်အသွေးမွမ်းမံမှုများလည်း ပါဝင်သည်။\n\nဤအပြောင်းအလဲများအကြောင်းကို နောက်စခရင်အချို့တွင် ပိုမိုလေ့လာနိုင်မည်။\n\nဤအချက်အလက်ကို နောင်တွင် TalkBack ဆက်တင်များ၊ ထို့နောက် TalkBack ရှိ တူးလ်အသစ်များ၌ ကြည့်နိုင်သည်။</string>
-  
-  
   <string name="shortcut_for_dictation_title">အသံဖြင့်စာရိုက်ခြင်းအတွက် ဖြတ်လမ်း</string>
   <string name="shortcut_for_dictation_content">Gboard သုံးနေစဉ် အသံဖြင့်စာရိုက်ခြင်းကို စတင်ရန် (သို့) ရပ်ရန် လက်နှစ်ချောင်းဖြင့် နှစ်ချက်တို့ခြင်းကို သုံးနိုင်ပါပြီ။
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">သင့်ဖုန်းတွင် ဖွင့်ထားသည်</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ချိတ်ဆက်မှုကို စစ်ဆေးပါ</string>
   <string name="watch_remote_intent_error_confirmation_text">ဖုန်းနှင့်ချိတ်ဆက်ထားခြင်း ရှိ၊ မရှိ စစ်ဆေးပါ။</string>
-  
-  
   <string name="title_pref_thick_border">ထူသော ဘောင်များ</string>
   <string name="title_pref_category_border_color">အရောင်</string>
   <string name="title_pref_default_color">မူရင်း</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ပြရန်စောင့်ရချိန်ကို လျှော့ရန်</string>
   <string name="detected_result">တွေ့ထားသည်- %1$s</string>
   <string name="title_image_caption">ပုံကို ရှင်းပြရန်</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ဆက်တင်များသို့ သွားရန်</string>
-  
-  
   <string name="detected_recognized_text">စာသား၊ “%1$s”။</string>
   <string name="detected_icon_label">သင်္ကေတ၊ “%1$s”။</string>
   <string name="detected_image_description">ပုံ၊ “%1$s”။</string>
   <string name="medium_confidence_image_description">%1$s ရှင်းလင်းချက် မှန်ကန်တိကျမှု- အလယ်အလတ်။</string>
   <string name="low_confidence_image_description">%1$s ရှင်းလင်းချက် မှန်ကန်တိကျမှု- နည်းပါး။</string>
   <string name="action_activate">စသုံးရန်</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ပုံကို ရှင်းပြ၍မရပါ</string>
   <string name="image_caption_with_hide_screen">စခရင်ကို ဖျောက်ထားချိန်တွင် ပုံရှင်းလင်းချက်များကို မရနိုင်ပါ။ စခရင်ကို ပြ၍ ထပ်စမ်းကြည့်ပါ။</string>
   <string name="feedback_button_state_set">ရွေးထားသည်</string>
   <string name="feedback_button_state_unset">ရွေးမထားပါ</string>
-  
-  
-  
-  
   <string name="action_not_supported">လုပ်ဆောင်ချက် ပံ့ပိုးမထားပါ။</string>
   <string name="hint_select_action">ပံ့ပိုးထားသော လုပ်ဆောင်ချက်တစ်ခု ရွေးပါ။</string>
   <string name="no_action_available">လုပ်ဆောင်ချက်များ မရှိပါ။</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">အလိုအလျောက် သင်္ကေတရှင်းလင်းချက်များကို ဖျက်ပြီးပါပြီ</string>
   <string name="delete_image_description_hint">အလိုအလျောက် ပုံရှင်းလင်းချက်များကို ဖျက်ပြီးပါပြီ</string>
   <string name="delete_all_image_captioning_hint">အလိုအလျောက် ပုံနှင့် သင်္ကေတ ရှင်းလင်းချက်များကို ဖျက်ပြီးပါပြီ</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">စာသား အစားထိုးထားသည်</string>
   <string name="switch_gesture_set">လက်ဟန်အုပ်စု ပြောင်းရန်</string>
   <string name="switch_gesture_set_to">လက်ဟန်အုပ်စု %1$d သို့ ပြောင်းရန်</string>
