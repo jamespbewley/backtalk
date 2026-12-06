@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Promjena pokazivača fokusa</string>
   <string name="title_pref_category_manage_gestures">Pokreti</string>
   <string name="title_pref_manage_labels">Prilagođene oznake</string>
-  
   <string name="title_pref_category_context_menu">Prilagodite TalkBackov izbornik</string>
   <string name="title_pref_category_selector_menu">Prilagodba kontrola za čitanje</string>
   <string name="title_pref_category_navigation_menu">Uredite opcije kretanja</string>
@@ -365,27 +364,12 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="title_pref_talkback_gesture_detection">Upravljanje pokretima u TalkBacku</string>
   <string name="toast_pref_talkback_gesture_detection">Isključite TalkBack, a zatim ga ponovo uključite da biste uključili postavku.</string>
   <string name="title_pref_auto_image_captioning">Automatski opisi</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Primajte detaljne opise AI slika kad odaberete opciju \\"Opiši sliku\\" s TalkBackovog izbornika.\n\nMožete dobiti i automatske opise kad fokusirate sliku ili ikonu. Automatski opisi funkcioniraju bez internetske veze.</string>
   <string name="title_pref_icon_detection">Automatski opisi ikona</string>
   <string name="title_pref_image_description">Automatski opisi slika</string>
   <string name="title_pref_text_recognition">Automatski opisi za tekst na slikama</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Kada s izbornika TalkBack odaberete \"%1$s\", čut ćete duže opise.</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Slike se obrađuju na vašem uređaju i nikad se ne šalju Googleu.\n\nGenerativni AI je eksperimentalna značajka, pa može pogriješiti. Nastavkom upotrebe prihvaćate odredbe koje sadrži dokument %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Za ikone, slike i tekst na slikama</string>
   <string name="summary_pref_auto_image_captioning_text_only">Za tekst na slikama</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Za slike i tekst na slikama</string>
@@ -398,18 +382,11 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Uključeno samo za neoznačene ikone</string>
   <string name="summary_pref_auto_icon_detection_disabled">Isključeno</string>
   <string name="title_pref_enable_auto_image_caption">Sve slike</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Samo neoznačene slike</string>
   <string name="title_pref_disable_auto_image_caption">Nemoj opisivati slike</string>
   <string name="title_pref_enable_auto_icon_detection">Sve ikone</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Samo neoznačene ikone</string>
   <string name="title_pref_disable_auto_icon_detection">Nemoj opisivati ikone</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Zaslon je skriven</string>
   <string name="screen_brightness_restored">Zaslon se prikazuje</string>
   <string name="screen_dimming_exit_instruction_line1">Usluga pristupačnosti TalkBack sakrila je zaslon</string>
@@ -620,7 +597,6 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="summary_support_change_a11y_volume">Pojačavanje ili stišavanje glasnoće pristupačnosti</string>
   <string name="summary_support_change_touch_explore_latency">Skratite ili produljite odgodu fokusa za unos</string>
   <string name="summary_support_change_touch_focus_latency">Povećajte ili smanjite odgodu fokusa</string>
-  
   <string name="summary_screen_overview_no_actions">Poslušajte sažetak sadržaja na zaslonu</string>
   <string name="summary_image_caption">Govorite tekst i ikone unutar odabrane slike</string>
   <string name="summary_summarize_view">Čitanje sažetka prikaza</string>
@@ -961,8 +937,6 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="update_welcome_text_content_with_link">Saznajte kako upotrebljavati brajev redak s TalkBackom.</string>
   <string name="update_welcome_talkback_16.1">Ovo ažuriranje TalkBacka uvodi podršku za opis zaslona na više jezika i druga poboljšanja kvalitete koja olakšavaju upotrebu TalkBacka.\n\nViše o tim promjenama saznat ćete na sljedećih nekoliko zaslona.\n\nTe informacije možete pregledati kasnije u odjeljku Postavke TalkBacka &gt; Nove značajke u TalkBacku.</string>
   <string name="update_welcome_talkback_16.1_tts">Ovo ažuriranje TalkBacka uvodi podršku za opis zaslona na više jezika i druga poboljšanja kvalitete koja olakšavaju upotrebu TalkBacka.\n\nViše o tim promjenama saznat ćete na sljedećih nekoliko zaslona.\n\nTe informacije možete pregledati kasnije tako da otvorite postavke TalkBacka, a zatim odaberete Nove značajke u TalkBacku.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Prečac za unos teksta govorom</string>
   <string name="shortcut_for_dictation_content">Dok upotrebljavate Gboard, sada možete dvaput dodirnuti dvama prstima da biste pokrenuli ili zaustavili unos teksta govorom.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="watch_remote_intent_success_confirmation_text">Otvoreno na telefonu</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Provjerite vezu</string>
   <string name="watch_remote_intent_error_confirmation_text">Provjerite je li telefon povezan.</string>
-  
-  
   <string name="title_pref_thick_border">Debeli obrubi</string>
   <string name="title_pref_category_border_color">Boja</string>
   <string name="title_pref_default_color">Zadano</string>
@@ -1242,44 +1214,17 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="title_decrease_touch_focus_latency">Smanjite odgodu fokusa</string>
   <string name="detected_result">Otkriveno: %1$s</string>
   <string name="title_image_caption">Opisivanje slike</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Otvori postavke</string>
-  
-  
   <string name="detected_recognized_text">Tekst, \"%1$s\".</string>
   <string name="detected_icon_label">Ikona, \"%1$s\".</string>
   <string name="detected_image_description">Slika, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Preciznost opisa: srednja.</string>
   <string name="low_confidence_image_description">%1$s Preciznost opisa: niska.</string>
   <string name="action_activate">Aktiviraj</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Opisivanje slike nije uspjelo</string>
   <string name="image_caption_with_hide_screen">Opisi slika nisu dostupni kad je zaslon skriven. Prikažite zaslon i pokušajte ponovno.</string>
   <string name="feedback_button_state_set">odabrano</string>
   <string name="feedback_button_state_unset">nije odabrano</string>
-  
-  
-  
-  
   <string name="action_not_supported">Radnja nije podržana.</string>
   <string name="hint_select_action">Odaberite podržanu radnju.</string>
   <string name="no_action_available">Nema radnji.</string>
@@ -1328,36 +1273,6 @@ Odgode kraće od 0,3 sekunde promijenit će dvostruki dodir za aktivaciju u dod
   <string name="delete_icon_description_hint">Izbrisani su automatski opisi ikona</string>
   <string name="delete_image_description_hint">Izbrisani su automatski opisi slika</string>
   <string name="delete_all_image_captioning_hint">Izbrisani su automatski opisi slika i ikona</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Tekst je zamijenjen</string>
   <string name="switch_gesture_set">Promjena skupa pokreta</string>
   <string name="switch_gesture_set_to">Prijeđite na skup pokreta %1$d</string>
