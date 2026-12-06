@@ -17,10 +17,13 @@ package com.google.android.accessibility.talkback.compositor.rule;
 
 import static com.google.android.accessibility.talkback.compositor.Compositor.EVENT_TYPE_VIEW_LONG_CLICKED;
 
+import android.content.Context;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.compositor.Compositor.HandleEventOptions;
 import com.google.android.accessibility.talkback.compositor.EventFeedback;
 import com.google.android.accessibility.talkback.compositor.TalkBackFeedbackProvider;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import java.util.Map;
 import java.util.function.Function;
 
@@ -36,14 +39,20 @@ public class EventTypeViewLongClickedFeedbackRule {
    * TalkBackFeedbackProvider} can provide the event feedback by the rules.
    *
    * @param eventFeedbackRules the event feedback rules
+   * @param context the context for resolving the active style's sound set (HAROLD VO-3)
    */
   public static void addFeedbackRule(
-      Map<Integer, Function<HandleEventOptions, EventFeedback>> eventFeedbackRules) {
+      Map<Integer, Function<HandleEventOptions, EventFeedback>> eventFeedbackRules,
+      Context context) {
     eventFeedbackRules.put(
         EVENT_TYPE_VIEW_LONG_CLICKED,
         (eventOptions) ->
             EventFeedback.builder()
-                .setEarcon(R.raw.long_clicked)
+                // HAROLD (Decisions 20/24, VO-3): the long-press sound is the active
+                // style's LONG_PRESS sound — under VoiceOver Familiar, the activate
+                // asset (VoiceOver has no separate long-press earcon).
+                .setEarcon(
+                    HaroldSoundSets.soundFor(context, SoundEvent.LONG_PRESS, R.raw.long_clicked))
                 .setHaptic(R.array.view_long_clicked_pattern)
                 .build());
   }

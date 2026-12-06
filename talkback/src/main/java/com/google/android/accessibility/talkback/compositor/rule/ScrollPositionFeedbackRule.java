@@ -19,7 +19,6 @@ import static com.google.android.accessibility.talkback.compositor.Compositor.EV
 import static com.google.android.accessibility.utils.output.SpeechController.QUEUE_MODE_QUEUE;
 
 import android.content.Context;
-import android.text.TextUtils;
 import android.view.accessibility.AccessibilityEvent;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.compositor.AccessibilityEventFeedbackUtils;
@@ -27,6 +26,8 @@ import com.google.android.accessibility.talkback.compositor.Compositor.HandleEve
 import com.google.android.accessibility.talkback.compositor.EventFeedback;
 import com.google.android.accessibility.talkback.compositor.GlobalVariables;
 import com.google.android.accessibility.talkback.compositor.TalkBackFeedbackProvider;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.utils.Role;
 import com.google.android.accessibility.utils.StringBuilderUtils;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
@@ -61,24 +62,22 @@ public class ScrollPositionFeedbackRule {
           CharSequence ttsOutput =
               getScrollPositionText(eventOptions.eventObject, context, globalVariables);
           LogUtils.v(TAG, " ttsOutputRule= scrollPositionText ");
-          EventFeedback.Builder feedbackBuilder =
-              EventFeedback.builder()
-                  .setTtsOutput(Optional.of(ttsOutput))
-                  .setQueueMode(QUEUE_MODE_QUEUE)
-                  .setForceFeedbackEvenIfAudioPlaybackActive(true)
-                  .setForceFeedbackEvenIfMicrophoneActive(true)
-                  .setForceFeedbackEvenIfSsbActive(false)
-                  .setTtsPitch(1.2d);
-          if (!TextUtils.isEmpty(ttsOutput)) {
-            // HAROLD (layer 4, Batch H): the scroll earcon hook seam — the sound rides
-            // the position announcement. FLAG H-2: R.raw.harold_scroll staged here is
-            // the old placeholder asset; the real sound is Stage K's problem (James
-            // approves/replaces/kills it at the gates). The announcement WORDING
-            // (range form, "Rows %1$d to %2$d of %3$d") is Stage J's — this stage
-            // leaves the baseline's template branch untouched.
-            feedbackBuilder.setEarcon(R.raw.harold_scroll);
-          }
-          return feedbackBuilder.build();
+          return EventFeedback.builder()
+              // HAROLD (VO-3, Decisions 20/24): the scroll earcon is the active
+              // style's SCROLL sound via HaroldSoundSets; R.raw.harold_scroll
+              // (Stage F Batch H asset) is the Hybrid fallback literal. The
+              // baseline rule carried no earcon here — the 1.8 seam sat in the
+              // Batch H branch the old fork added; on this base the
+              // interposition is placed on the builder itself.
+              .setEarcon(
+                  HaroldSoundSets.soundFor(context, SoundEvent.SCROLL, R.raw.harold_scroll))
+              .setTtsOutput(Optional.of(ttsOutput))
+              .setQueueMode(QUEUE_MODE_QUEUE)
+              .setForceFeedbackEvenIfAudioPlaybackActive(true)
+              .setForceFeedbackEvenIfMicrophoneActive(true)
+              .setForceFeedbackEvenIfSsbActive(false)
+              .setTtsPitch(1.2d)
+              .build();
         });
   }
 
@@ -105,12 +104,19 @@ public class ScrollPositionFeedbackRule {
             StringBuilderUtils.optionalInt("toIndex", toIndex, -1),
             StringBuilderUtils.optionalInt("itemCount", itemCount, -1)));
     if (fromIndex >= 0 && itemCount > 0) {
-      if (fromIndex == toIndex || toIndex < 0 || (toIndex + 1) > itemCount) {
-        return context.getString(R.string.template_scroll_from_count, fromIndex + 1, itemCount);
-      } else {
+      // Harold (1.8 batch 5, AUDIT-SCROLL-RANGE): the announcement names the
+      // visible range — "Rows 1 to 3 of 5" — via template_scroll_from_to_count.
+      // The range branch is guarded exactly as the 1.8 final form guards it:
+      // the range is announced only when the event's own indices describe a
+      // real multi-row window (toIndex > fromIndex && toIndex + 1 <=
+      // itemCount); anything else falls back to the single-position form.
+      int firstRow = fromIndex + 1;
+      int lastRow = toIndex + 1;
+      if (toIndex > fromIndex && lastRow <= itemCount) {
         return context.getString(
-            R.string.template_scroll_from_to_count, fromIndex + 1, toIndex + 1, itemCount);
+            R.string.template_scroll_from_to_count, firstRow, lastRow, itemCount);
       }
+      return context.getString(R.string.template_scroll_from_count, firstRow, itemCount);
     }
     return "";
   }
