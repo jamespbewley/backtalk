@@ -1626,7 +1626,10 @@
     <string name="pref_touch_focus_time_out_default">@string/touch_focus_time_out_default</string>
     <bool name="pref_phonetic_letters_default">true</bool>
     <bool name="pref_a11y_hints_default">true</bool>
-    <bool name="pref_speak_container_element_positions_default">true</bool>
+    <!-- HAROLD LAYER 4, BATCH K: photographed Verbosity default for List Position
+         is "Do Nothing" (plan section 4.6 #139), so Harold's default suppresses
+         routine list-position speech; Where Am I still answers on demand. -->
+    <bool name="pref_speak_container_element_positions_default">false</bool>
     <bool name="pref_table_speak_row_column_numbers_default">true</bool>
     <bool name="pref_tell_time_default">true</bool>
     <bool name="pref_speak_roles_default">true</bool>

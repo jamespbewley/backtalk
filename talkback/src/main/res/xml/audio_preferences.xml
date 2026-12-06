@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH K: Harold's Audio settings page, built to decision
+  17 — the photographed VoiceOver Audio page (reference photo 17; plan
+  section 4.7), with Harold's name and wording.
+
+  Top to bottom, as photographed: the "Harold Sounds & Haptics" row into
+  the base Sound and Vibration page; the Audio Ducking list (photographed
+  default "When Speaking"); and the Auto-select Speaker in Call switch
+  (photographed ON). "Send to HDMI" and "Always Use Siri Sounds" are
+  omitted per section 4.7 (no base preference; iOS-only).
+
+  Audio Ducking is a list on a stored Harold key whose value
+  AudioSettingsFragment keeps in step with the base audio-focus preference
+  (pref_use_audio_focus) — the base's only ducking engine, whose behavior
+  is exactly the photographed default: other audio is lowered while Harold
+  speaks. The list's value set is Harold's two-value collapse of that
+  on/off engine ("When Speaking" / "Never"); an "Always" value is not
+  offered, because the base has no duck-when-not-speaking behavior for it
+  to select. Auto-select Speaker in Call is a stored switch at the
+  photographed default: the base has no in-call speaker-routing preference
+  for it to bind (section 4.7 #149 — stored, no engine claimed).
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+  <!-- Harold Sounds & Haptics: the base Sound and Vibration page. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_sound_and_vibration_key"
+      android:title="@string/title_harold_sounds_and_haptics"
+      android:fragment="com.google.android.accessibility.talkback.preference.base.SoundAndVibrationFragment" />
+
+  <!-- Audio Ducking: bound to the base audio-focus preference by
+       AudioSettingsFragment (see header comment). -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteListPreference
+      android:defaultValue="@string/pref_harold_audio_ducking_default"
+      android:entries="@array/pref_harold_audio_ducking_entries"
+      android:entryValues="@array/pref_harold_audio_ducking_values"
+      android:key="@string/pref_harold_audio_ducking_key"
+      android:summary="%s"
+      android:title="@string/title_harold_audio_ducking" />
+
+  <!-- Auto-select Speaker in Call: stored switch, photographed default ON. -->
+  <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+      android:defaultValue="true"
+      android:key="@string/pref_harold_audio_auto_select_speaker_key"
+      android:summary="@string/summary_harold_audio_auto_select_speaker"
+      android:title="@string/title_harold_audio_auto_select_speaker" />
+</PreferenceScreen>

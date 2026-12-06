@@ -128,11 +128,14 @@ import com.google.android.accessibility.utils.output.SpeechController.SpeakOptio
 import com.google.android.accessibility.utils.output.VoiceProfiles;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
 import com.google.common.base.Ascii;
+import com.google.android.accessibility.talkback.rotor.RotorItem;
 import com.google.common.collect.ImmutableList;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
 /** Class to handle changes to selector and calls from {@link GestureController}. */
@@ -707,7 +710,22 @@ public class SelectorController implements UserInputEventListener {
         // Clears selector gestures but doesn't update them now because GestureShortcutMapping
         // hasn't finished reloading yet.
         cachedAdjustSelectedSettingGestureNames = null;
+        // HAROLD (layer 4, Batch E): Rotor Items edits apply live — drop the cached
+        // configuration so the next cycle rebuild reads the new order/enabled set.
+        if (TextUtils.equals(key, context.getString(R.string.pref_harold_rotor_items_key))) {
+          cachedRotorConfiguration = null;
+        }
       };
+
+  /** HAROLD (layer 4, Batch E): cached Rotor Items configuration; see {@link #getRotorConfiguration()}. */
+  private RotorItem.@Nullable Configuration cachedRotorConfiguration;
+
+  /**
+   * HAROLD (layer 4, Batch N): the setting that was current before an Edit rotor
+   * auto-selection landed focus in an editable text field, or null when no
+   * auto-selection is outstanding.
+   */
+  private @Nullable Setting haroldEditRotorSettingToRestore;
 
   private Setting settingToRestore;
 
@@ -1318,7 +1336,121 @@ public class SelectorController implements UserInputEventListener {
     return false;
   }
 
+  /**
+   * HAROLD (layer 4, Batch E): returns whether the rotor follows the focused item — the
+   * Rotor page's Change Rotor with Item switch (plan §4.2 #31), whose photographed default
+   * is ON. When the switch is OFF, focus movement never changes the current setting: no
+   * contextual auto-switch and no restore.
+   */
+  private boolean isChangeRotorWithItemEnabled() {
+    return prefs.getBoolean(
+        context.getString(R.string.pref_harold_change_rotor_with_item_key), /* defValue= */ true);
+  }
+
+  /**
+   * HAROLD (layer 4, Batch N): returns whether the Edit rotor auto-selection is enabled —
+   * the Rotor page's Use Edit Rotor in Text Fields switch (plan §4.2 #32, Batch D), whose
+   * photographed default is OFF. Read live per focus change, so toggling the switch takes
+   * effect on the next focus landing without a restart.
+   */
+  private boolean isUseEditRotorEnabled() {
+    return prefs.getBoolean(
+        context.getString(R.string.pref_harold_use_edit_rotor_key), /* defValue= */ false);
+  }
+
+  /**
+   * HAROLD (layer 4, Batch N): the Edit rotor auto-switch (decision 19b). When accessibility
+   * focus lands on an editable text field and the Use Edit Rotor switch is ON, the current
+   * setting becomes {@link Setting#GRANULARITY_CHARACTERS} — the setting the base itself
+   * selects for edit contexts (see {@link #editTextOrSelectableTextSelected}) and the entry
+   * point of the edit family (characters / words / lines movement by swipe, with selection
+   * and the editing actions left to the base's selection mode and editing menu, untouched
+   * per plan §4.2 #32). The setting that was current before the landing is remembered in
+   * {@link #haroldEditRotorSettingToRestore} and restored when focus leaves editable text,
+   * but only if the user has not moved the rotor themselves in the meantime. Moving from
+   * one editable field to another keeps the original restore target. With the switch OFF
+   * this method changes nothing, except that an already-outstanding auto-selection is
+   * still unwound when focus leaves editable text, so toggling the switch off mid-field
+   * never strands the rotor on Characters.
+   *
+   * <p>A node counts as editable when the base's own editing-actions predicate does —
+   * {@link AccessibilityFocusMonitor#getNodeForEditingActions}, the same test {@link
+   * TypoGranularity} uses — which covers the edit text itself and the keyboard-focused
+   * case where the editing node is the input-focused field behind the IME.
+   */
+  private void applyHaroldEditRotorOnFocusChange(AccessibilityNodeInfoCompat node) {
+    if (accessibilityFocusMonitor.getNodeForEditingActions(node) == null) {
+      restoreHaroldEditRotorSettingIfNeeded();
+      return;
+    }
+    if (!isUseEditRotorEnabled()) {
+      return;
+    }
+    Setting currentSetting = getCurrentSetting(context, prefs);
+    if (haroldEditRotorSettingToRestore != null || currentSetting == GRANULARITY_CHARACTERS) {
+      // Either an auto-selection is already outstanding (keep its original restore
+      // target), or the user is already on Characters by their own choice (nothing to
+      // select, and nothing of ours to restore later).
+      return;
+    }
+    haroldEditRotorSettingToRestore = currentSetting;
+    setCurrentSetting(
+        EVENT_ID_UNTRACKED,
+        GRANULARITY_CHARACTERS,
+        /* announceType= */ AnnounceType.SILENCE,
+        /* showOverlay= */ false);
+  }
+
+  /**
+   * HAROLD (layer 4, Batch N): unwinds an outstanding Edit rotor auto-selection when focus
+   * leaves editable text, mirroring {@link #restoreSetting()}: the remembered setting is
+   * restored if it is still allowed, otherwise the first available setting is selected.
+   * If the user changed the setting while in the field, their choice stands and only the
+   * remembered target is discarded.
+   */
+  private void restoreHaroldEditRotorSettingIfNeeded() {
+    Setting settingToRestore = haroldEditRotorSettingToRestore;
+    if (settingToRestore == null) {
+      return;
+    }
+    haroldEditRotorSettingToRestore = null;
+    if (getCurrentSetting(context, prefs) != GRANULARITY_CHARACTERS) {
+      return;
+    }
+    if (allowedSetting(settingToRestore)) {
+      setCurrentSetting(
+          EVENT_ID_UNTRACKED,
+          settingToRestore,
+          /* announceType= */ AnnounceType.SILENCE,
+          /* showOverlay= */ false);
+    } else {
+      selectFirstAvailableSetting();
+    }
+  }
+
   private void switchCurrentSetting(AccessibilityNodeInfo nodeInfo) {
+    // HAROLD (layer 4, Batch N): the Edit rotor is governed by its own switch (Use Edit
+    // Rotor in Text Fields, default OFF), so it is handled before — and independently
+    // of — the Change Rotor with Item gate below; that gate's behavior is unchanged.
+    // Fail-open: any failure here leaves the current setting untouched, and the base
+    // contextual handling below runs exactly as before.
+    // NOTE (Backtalk adaptation): the old base tracked a deferred switch through a
+    // lastFocusedNode field; the Backtalk base defers through LateSettingSwitch, so
+    // there is no lastFocusedNode to clear here — nothing else in this method changes.
+    if (nodeInfo != null) {
+      try {
+        applyHaroldEditRotorOnFocusChange(AccessibilityNodeInfoCompat.wrap(nodeInfo));
+      } catch (Exception e) {
+        LogUtils.e(
+            TAG, e, "Harold Edit rotor auto-switch failed; the rotor setting is unchanged.");
+      }
+    }
+    // HAROLD (layer 4, Batch E): the Change Rotor with Item gate wraps the whole contextual
+    // path, not just the Actions setting — with the switch OFF, return before any switch or
+    // restore can happen.
+    if (!isChangeRotorWithItemEnabled()) {
+      return;
+    }
     Setting currentSetting = getCurrentSetting(context, prefs);
     if (nodeInfo == null) {
       return;
@@ -1342,10 +1474,17 @@ public class SelectorController implements UserInputEventListener {
                   WebInterfaceUtils.hasNavigableWebContent(
                       AccessibilityNodeInfoCompat.wrap(nodeInfo))))) {
         settingToRestore = currentSetting;
+        // HAROLD (layer 4, Batch E): a contextual switch that lands on ACTIONS is announced
+        // ("Actions", plan section 3 C4 / decision 9) instead of the base's silence; every
+        // other contextual switch stays silent, as in the base. (Backtalk adaptation: the
+        // announcement sits inside the base's shouldPreserveWebReadingControl guard, which
+        // the old base did not have — the switch only announces when it actually happens.)
         setCurrentSetting(
             EVENT_ID_UNTRACKED,
             newSetting,
-            /* announceType= */ AnnounceType.SILENCE,
+            /* announceType= */ newSetting == ACTIONS
+                ? AnnounceType.DESCRIPTION
+                : AnnounceType.SILENCE,
             /* showOverlay= */ false);
         return;
       }
@@ -1595,14 +1734,44 @@ public class SelectorController implements UserInputEventListener {
 
   /** Returns whether the {@link Setting} is available or not. */
   private boolean allowedSetting(Setting setting, @Nullable AccessibilityNodeInfoCompat node) {
-    String preferenceKey = context.getString(setting.prefKeyResId);
-
     // Check if the SwitchPreference is on for this setting.
-    if (!prefs.getBoolean(
-        preferenceKey, context.getResources().getBoolean(setting.defaultValueResId))) {
+    if (!isSettingTurnedOnInSelectorPreferences(setting)) {
       return false;
     }
 
+    return isSettingSupportedInCurrentContext(setting, node);
+  }
+
+  /**
+   * Returns whether the SwitchPreference is on for this setting in the base selector
+   * preferences.
+   *
+   * <p>HAROLD (layer 4, Batch E): the rotor cycle no longer consults this — the Rotor Items
+   * configuration is the cycle's membership authority (see {@link #getFilteredSettings()}).
+   * Direct selection and restore keep the base behavior through {@link
+   * #allowedSetting(Setting, AccessibilityNodeInfoCompat)}.
+   */
+  private boolean isSettingTurnedOnInSelectorPreferences(Setting setting) {
+    String preferenceKey = context.getString(setting.prefKeyResId);
+    return prefs.getBoolean(
+        preferenceKey, context.getResources().getBoolean(setting.defaultValueResId));
+  }
+
+  /**
+   * Returns whether the {@link Setting} is supported by the currently focused node and the
+   * device, independent of any enable preference: web granularities need web content,
+   * ACTIONS needs a node with custom actions, table granularities need table content, and
+   * so on.
+   *
+   * <p>This is the support half of the base's {@link #allowedSetting(Setting,
+   * AccessibilityNodeInfoCompat)} check, split out unchanged so the HAROLD rotor cycle
+   * (layer 4, Batch E) can reuse the base's own support predicates with the Rotor Items
+   * configuration as its membership source. The switch below is the Backtalk base's own,
+   * verbatim — it carries cases the old base did not have (EMOJI, CHANGE_BRIGHTNESS,
+   * MEDIA_CONTROLS, the links/controls web-only check, and others), all preserved.
+   */
+  private boolean isSettingSupportedInCurrentContext(
+      Setting setting, @Nullable AccessibilityNodeInfoCompat node) {
     switch (setting) {
       case LANGUAGE -> {
         return actorState.getLanguageState().allowSelectLanguage();
@@ -1734,8 +1903,20 @@ public class SelectorController implements UserInputEventListener {
   }
 
   /**
-   * Filter settings based on device and the focused node. Filter out the settings turned off by
-   * users in selector preferences.
+   * Returns the settings the cycle offers, filtered by device and by the focused node.
+   *
+   * <p>HAROLD (layer 4, Batch E): the cycle is the rotor. It offers the settings bound to
+   * the user's Rotor Items, in the user's Rotor Items order, keeping only items that are
+   * enabled there and supported in the current context (support = {@link
+   * #isSettingSupportedInCurrentContext(Setting, AccessibilityNodeInfoCompat)}, the base's
+   * own predicates). The base selector preferences no longer gate the cycle: the Rotor
+   * Items page is the membership authority, and several photographed defaults (Containers,
+   * the web granularities) are off in the legacy preferences, so consulting them here
+   * would silently drop items the user has enabled. ACTIONS is not a Rotor Item; it heads
+   * the cycle whenever the focused node supports it, matching its role as the contextual
+   * landing setting (decision 9). Settings with no Rotor Item binding (for example
+   * VERBOSITY or GRANULARITY_PARAGRAPHS) no longer appear in the cycle; they remain
+   * reachable through {@link #selectSetting} where the base offers them.
    */
   @VisibleForTesting
   ImmutableList<Setting> getFilteredSettings() {
@@ -1743,15 +1924,74 @@ public class SelectorController implements UserInputEventListener {
     @Nullable AccessibilityNodeInfoCompat node =
         accessibilityFocusMonitor.getAccessibilityFocus(false);
 
-    for (Setting setting : SELECTOR_SETTINGS) {
+    if (!hiddenSettings.contains(ACTIONS) && isSettingSupportedInCurrentContext(ACTIONS, node)) {
+      filteredSettingsBuilder.add(ACTIONS);
+    }
+
+    Set<Setting> addedSettings = new HashSet<>();
+    RotorItem.Configuration rotorConfiguration = getRotorConfiguration();
+    for (RotorItem item : rotorConfiguration.orderedItems) {
+      if (!rotorConfiguration.enabledItems.contains(item)) {
+        continue;
+      }
+      Setting setting = settingForRotorItem(item);
+      if (setting == null || !addedSettings.add(setting)) {
+        continue;
+      }
       if (hiddenSettings.contains(setting)) {
         continue;
       }
-      if (allowedSetting(setting, node)) {
+      if (isSettingSupportedInCurrentContext(setting, node)) {
         filteredSettingsBuilder.add(setting);
       }
     }
     return filteredSettingsBuilder.build();
+  }
+
+  /** Returns the cached Rotor Items configuration, loading it on first use. */
+  private RotorItem.Configuration getRotorConfiguration() {
+    RotorItem.Configuration configuration = cachedRotorConfiguration;
+    if (configuration == null) {
+      configuration = RotorItem.loadConfiguration(context);
+      cachedRotorConfiguration = configuration;
+    }
+    return configuration;
+  }
+
+  /**
+   * Returns the {@link Setting} that performs the given Rotor Item's step, or null when the
+   * item has no engine binding in 1.0 — STORE items and unbound PARTIAL items never enter
+   * the cycle (plan §4.3).
+   */
+  private static @Nullable Setting settingForRotorItem(RotorItem item) {
+    return switch (item.binding) {
+      case GRANULARITY_CHARACTERS -> Setting.GRANULARITY_CHARACTERS;
+      case GRANULARITY_WORDS -> Setting.GRANULARITY_WORDS;
+      case GRANULARITY_LINES -> Setting.GRANULARITY_LINES;
+      case SPEECH_RATE -> Setting.SPEECH_RATE;
+      case CHANGE_ACCESSIBILITY_VOLUME -> Setting.CHANGE_ACCESSIBILITY_VOLUME;
+      case AUDIO_FOCUS -> Setting.AUDIO_FOCUS;
+      case PUNCTUATION -> Setting.PUNCTUATION;
+      case LANGUAGE -> Setting.LANGUAGE;
+      case GRANULARITY_CONTAINERS -> Setting.GRANULARITY_CONTAINERS;
+      case GRANULARITY_HEADINGS -> Setting.GRANULARITY_HEADINGS;
+      case GRANULARITY_LINKS -> Setting.GRANULARITY_LINKS;
+      case GRANULARITY_CONTROLS -> Setting.GRANULARITY_CONTROLS;
+      case GRANULARITY_WEB_RADIOS -> Setting.GRANULARITY_WEB_RADIOS;
+      case GRANULARITY_WEB_TABLES -> Setting.GRANULARITY_WEB_TABLES;
+      case GRANULARITY_WEB_LISTS -> Setting.GRANULARITY_WEB_LISTS;
+      case GRANULARITY_WEB_LANDMARKS -> Setting.GRANULARITY_WEB_LANDMARKS;
+      case GRANULARITY_WEB_LISTITEMS -> Setting.GRANULARITY_WEB_LISTITEMS;
+      case GRANULARITY_SEARCH -> Setting.GRANULARITY_SEARCH;
+      case GRANULARITY_WEB_VISITED_LINKS -> Setting.GRANULARITY_WEB_VISITED_LINKS;
+      case GRANULARITY_WEB_UNVISITED_LINKS -> Setting.GRANULARITY_WEB_UNVISITED_LINKS;
+      case GRANULARITY_WEB_BUTTONS -> Setting.GRANULARITY_WEB_BUTTONS;
+      case GRANULARITY_WEB_EDITFIELDS -> Setting.GRANULARITY_WEB_EDITFIELDS;
+      case GRANULARITY_WEB_CHECKBOXES -> Setting.GRANULARITY_WEB_CHECKBOXES;
+      case GRANULARITY_WEB_GRAPHICS -> Setting.GRANULARITY_WEB_GRAPHICS;
+      case GRANULARITY_TYPO -> Setting.GRANULARITY_TYPO;
+      case NONE -> null;
+    };
   }
 
   /** Announces the quick menu item or action, and the usage hint. */
@@ -1920,7 +2160,7 @@ public class SelectorController implements UserInputEventListener {
         return;
       }
       case PUNCTUATION -> {
-        cycleSpeakPunctuationVerbosity(eventId, TalkBackAnalytics.TYPE_SELECTOR);
+        cycleSpeakPunctuationVerbosity(eventId, TalkBackAnalytics.TYPE_SELECTOR, isNext);
         return;
       }
       case EMOJI -> {
@@ -2405,6 +2645,23 @@ public class SelectorController implements UserInputEventListener {
 
   /** Cycle the punctuation verbosity to the next value */
   public void cycleSpeakPunctuationVerbosity(EventId eventId, int triggerAction) {
+    cycleSpeakPunctuationVerbosity(eventId, triggerAction, /* isNext= */ true);
+  }
+
+  /**
+   * Cycles the punctuation verbosity one step.
+   *
+   * <p>HAROLD (layer 4, Batch E): the rotor's adjust is directional, following the value
+   * convention of this class's other value settings (speech rate, accessibility volume):
+   * the next action steps the amount of punctuation spoken down (All → Most → Some), the
+   * previous action steps it up. The two-argument form keeps the base's forward cycle for
+   * its other callers (keyboard shortcuts). (Backtalk adaptation: the body below is the
+   * Backtalk base's own — including its getAdjustSelectedSettingGestures() hint — with
+   * only the stepping changed; the values array's length replaces the old base's
+   * literal 3.)
+   */
+  private void cycleSpeakPunctuationVerbosity(
+      EventId eventId, int triggerAction, boolean isNext) {
     Resources res = context.getResources();
     int punctuationLevel =
         Integer.parseInt(
@@ -2415,12 +2672,12 @@ public class SelectorController implements UserInputEventListener {
                 R.string.pref_punctuation_verbosity_default));
     analytics.onManuallyChangeSetting(
         res.getString(R.string.pref_punctuation_verbosity), triggerAction);
-    punctuationLevel++;
-    punctuationLevel %= 3;
     String[] punctuationValues =
         context.getResources().getStringArray(R.array.pref_punctuation_values);
     String[] punctuationEntries =
         context.getResources().getStringArray(R.array.pref_punctuation_entries);
+    punctuationLevel += isNext ? 1 : punctuationValues.length - 1;
+    punctuationLevel %= punctuationValues.length;
     SharedPreferencesUtils.putStringPref(
         prefs, res, R.string.pref_punctuation_verbosity, punctuationValues[punctuationLevel]);
     announceSetting(

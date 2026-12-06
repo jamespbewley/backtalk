@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  HAROLD LAYER 4, BATCH L: Harold's Braille settings page, built to decision 15 —
+  the photographed VoiceOver Braille page (reference photos 12-13; plan section
+  4.5), with Harold's name and wording. The photographed cards are untitled, so
+  the categories below carry keys and no titles (the Batch K precedent).
+
+  Storage: BrailleSettingsFragment points this page at the braille stack's own
+  preference file (BrailleUserPreferences.BRAILLE_SHARED_PREFS_FILENAME) before
+  inflating it — exactly as the module's own settings fragments do — so every
+  bound row writes the module's own storage; nothing here duplicates a module
+  preference. Bound rows: Output and Input (the module's code lists, wired by
+  the fragment through the module's own setup helper), Word Wrap (the module's
+  braille_word_wrap preference), Braille Alert Messages (the module's
+  timed-message-duration list). Rows opening module surfaces: Braille Screen
+  Input (the braille keyboard's settings — decision 11's name for it), Braille
+  Tables (the module's tables screen; the fragment shows the live
+  preferred-table count as its summary, the value the photographed row
+  displays), Braille Access (the braille display's settings), Auto Advance
+  Duration (the module's auto-scroll screen; the fragment shows the live
+  module value as its summary). Rows with no module preference are stored
+  Harold preferences at their photographed defaults. Photographed rows with
+  no base analog at all — Item Overview, Status Cells, Text Field Labels,
+  Sound Curtain, Touch Curtain — are omitted; the inventory behind every one
+  of these calls is recorded in BATCH-L-NOTES.md.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+  <!-- Card 1 (photo 12): Match Input and Output Tables, Output, Input,
+       Braille Screen Input. -->
+  <PreferenceCategory android:key="@string/pref_harold_braille_category_input_output_key">
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="false"
+        android:key="@string/pref_harold_braille_match_tables_key"
+        android:title="@string/title_harold_braille_match_tables" />
+
+    <!-- The module's output code list. Entries, values and the current value
+         are populated at runtime by BrailleSettingsFragment through
+         BraillePreferenceUtils.setupLanguageListPreference — the same wiring
+         (and the same empty-entries XML form) as the module's own
+         bd_preferences.xml. -->
+    <ListPreference
+        android:key="@string/pref_bd_output_code"
+        android:summary="%s"
+        android:title="@string/title_harold_braille_output" />
+
+    <ListPreference
+        android:key="@string/pref_brailleime_translator_code"
+        android:summary="%s"
+        android:title="@string/title_harold_braille_input" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_harold_braille_screen_input_key"
+        android:title="@string/title_harold_braille_screen_input">
+      <intent
+          android:targetPackage="@string/app_id"
+          android:targetClass="com.google.android.accessibility.brailleime.settings.BrailleImePreferencesActivity" />
+    </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  </PreferenceCategory>
+
+  <!-- Card 2 (photo 12): Braille Tables. The key is the module's own
+       preferred-codes row key; the row itself stores nothing (the fragment
+       runs the module's preferred-codes setup for its seeding behavior and
+       then shows the live count). -->
+  <PreferenceCategory android:key="@string/pref_harold_braille_category_tables_key">
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_brailleime_translator_codes_preferred"
+        android:title="@string/title_harold_braille_tables">
+      <intent
+          android:targetPackage="@string/app_id"
+          android:targetClass="com.google.android.accessibility.braille.common.settings.BrailleLanguagesActivity" />
+    </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  </PreferenceCategory>
+
+  <!-- Card 3 (photos 12-13): Braille Access. Item Overview is omitted — no
+       base analog (BATCH-L-NOTES.md). -->
+  <PreferenceCategory android:key="@string/pref_harold_braille_category_access_key">
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_harold_braille_access_key"
+        android:title="@string/title_harold_braille_access">
+      <intent
+          android:targetPackage="@string/app_id"
+          android:targetClass="com.google.android.accessibility.braille.brailledisplay.settings.BrailleDisplaySettingsActivity" />
+    </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  </PreferenceCategory>
+
+  <!-- Card 4 (photos 12-13): the display options card. Status Cells and Text
+       Field Labels are omitted — no base analog (BATCH-L-NOTES.md). -->
+  <PreferenceCategory android:key="@string/pref_harold_braille_category_display_key">
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_harold_braille_translate_delay_key"
+        android:title="@string/title_harold_braille_translate_delay" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_harold_braille_nemeth_key"
+        android:title="@string/title_harold_braille_nemeth" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="false"
+        android:key="@string/pref_harold_braille_onscreen_keyboard_key"
+        android:title="@string/title_harold_braille_onscreen_keyboard" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_harold_braille_turn_pages_key"
+        android:title="@string/title_harold_braille_turn_pages" />
+
+    <!-- The module's word-wrap preference (key braille_word_wrap; the
+         module's own default is ON, as photographed). -->
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="true"
+        android:key="@string/pref_braille_word_wrap_key"
+        android:title="@string/title_harold_braille_word_wrap" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="false"
+        android:key="@string/pref_harold_braille_text_formatting_key"
+        android:title="@string/title_harold_braille_text_formatting" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuiteSwitchPreference
+        android:defaultValue="false"
+        android:key="@string/pref_harold_braille_underline_cursor_key"
+        android:title="@string/title_harold_braille_underline_cursor" />
+
+    <ListPreference
+        android:defaultValue="@string/pref_harold_braille_cursor_routing_default"
+        android:entries="@array/pref_harold_braille_cursor_routing_entries"
+        android:entryValues="@array/pref_harold_braille_cursor_routing_values"
+        android:key="@string/pref_harold_braille_cursor_routing_key"
+        android:summary="%s"
+        android:title="@string/title_harold_braille_cursor_routing" />
+
+    <!-- The module's timed-message-duration list, with the module's own
+         entries and values — the same row the module's Advanced settings
+         page carries (bd_advanced_settings_preferences.xml). -->
+    <ListPreference
+        android:entries="@array/timed_message_duration_fraction_entries"
+        android:entryValues="@array/timed_message_duration_fraction_entry_values"
+        android:key="@string/pref_bd_timed_message_duration_fraction_key"
+        android:summary="%s"
+        android:title="@string/title_harold_braille_alert_messages" />
+
+    <ListPreference
+        android:defaultValue="@string/pref_harold_braille_ignore_chord_default"
+        android:entries="@array/pref_harold_braille_ignore_chord_entries"
+        android:entryValues="@array/pref_harold_braille_ignore_chord_values"
+        android:key="@string/pref_harold_braille_ignore_chord_key"
+        android:summary="%s"
+        android:title="@string/title_harold_braille_ignore_chord" />
+
+    <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+        android:key="@string/pref_harold_braille_auto_advance_key"
+        android:title="@string/title_harold_braille_auto_advance">
+      <intent
+          android:targetPackage="@string/app_id"
+          android:targetClass="com.google.android.accessibility.braille.brailledisplay.settings.AutoScrollActivity" />
+    </com.google.android.accessibility.material.preference.AccessibilitySuitePreference>
+  </PreferenceCategory>
+
+  <!-- The photographed page ends with the Sound Curtain and Touch Curtain
+       cards; both are omitted — no base analog (BATCH-L-NOTES.md). -->
+
+</PreferenceScreen>
