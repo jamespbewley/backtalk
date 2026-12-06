@@ -194,7 +194,6 @@
   <string name="title_pref_category_manage_focus_indicator">تغيير مؤشر التركيز</string>
   <string name="title_pref_category_manage_gestures">الإيماءات</string>
   <string name="title_pref_manage_labels">التصنيفات المخصصة</string>
-  
   <string name="title_pref_category_context_menu">‏تخصيص قائمة TalkBack</string>
   <string name="title_pref_category_selector_menu">تخصيص عناصر التحكّم في القراءة</string>
   <string name="title_pref_category_navigation_menu">تعديل خيارات التنقل</string>
@@ -477,28 +476,12 @@
   <string name="title_pref_talkback_gesture_detection">‏التعامل مع الإيماءات في ميزة TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">‏أَلْغِ تفعيل ميزة TalkBack، ثم فعّلها مجددًا لتنشيط الإعداد.</string>
   <string name="title_pref_auto_image_captioning">الأوصاف التلقائية</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">‏يمكنك الحصول على أوصاف تفصيلية للصور من إنشاء الذكاء الاصطناعي عند اختيار ”وصف الصورة“ من قائمة TalkBack.\n\nويمكنك أيضًا الحصول على أوصاف تلقائية عند التركيز على صورة أو رمز. تعمل الأوصاف التلقائية بدون اتصال بالإنترنت.</string>
   <string name="title_pref_icon_detection">الأوصاف التلقائية للرموز</string>
   <string name="title_pref_image_description">الأوصاف التلقائية للصور</string>
   <string name="title_pref_text_recognition">الأوصاف التلقائية للنصوص في الصور</string>
-  
-  
-  
   <string name="summary_pref_ai_description">‏الاستماع إلى أوصاف أكثر تفصيلاً عند اختيار \"%1$s\" من قائمة TalkBack</string>
-  
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">‏تتم معالجة الصور على جهازك ولا يتم إرسالها إلى Google مطلقًا.\n\nالذكاء الاصطناعي التوليدي هو تكنولوجيا تجريبية، لذا قد يقدِّم معلومات غير دقيقة. تشير المتابعة إلى موافقتك على %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">وصف الرموز والصور والنصوص في الصور</string>
   <string name="summary_pref_auto_image_captioning_text_only">الإعداد المخصّص للنص في الصور</string>
   <string name="summary_pref_auto_image_captioning_no_icon">الإعداد المخصّص للصور والنص في الصور</string>
@@ -511,20 +494,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">مفعَّلة للرموز غير المصنَّفة فقط</string>
   <string name="summary_pref_auto_icon_detection_disabled">غير مفعَّلة</string>
   <string name="title_pref_enable_auto_image_caption">كل الصور</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">الصور غير المصنَّفة فقط</string>
   <string name="title_pref_disable_auto_image_caption">عدم وصف الصور</string>
   <string name="title_pref_enable_auto_icon_detection">كل الرموز</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">الرموز غير المصنَّفة فقط</string>
   <string name="title_pref_disable_auto_icon_detection">عدم وصف الرموز</string>
-  
-  
-  
-  
-  
-  
-  
   <string name="screen_dimmed">تم تعتيم الشاشة</string>
   <string name="screen_brightness_restored">إلغاء تعتيم الشاشة</string>
   <string name="screen_dimming_exit_instruction_line1">‏أدت خدمة \"سهولة الاستخدام\" في TalkBack إلى تعتيم الشاشة.</string>
@@ -737,7 +711,6 @@
   <string name="summary_support_change_brightness">زيادة سطوع الشاشة أو خفضه، حتى عند إخفاء الشاشة</string>
   <string name="summary_support_change_touch_explore_latency">يمكنك زيادة مهلة الاستجابة أثناء الكتابة أو تقليلها</string>
   <string name="summary_support_change_touch_focus_latency">زيادة وقت الاستجابة للتركيز أو تقليله</string>
-  
   <string name="summary_screen_overview_no_actions">سماع ملخص للمحتوى المعروض على الشاشة</string>
   <string name="summary_image_caption">يوفّر وصفًا شفهيًا للنص والرموز داخل صورة محدّدة.</string>
   <string name="summary_summarize_view">تلخيص صوتي لمحتوى الشاشة</string>
@@ -1130,8 +1103,6 @@
   <string name="update_welcome_text_content_with_link">‏إليك كيفية استخدام جهاز العرض بلغة برايل مع TalkBack.</string>
   <string name="update_welcome_talkback_16.1">‏يتضمّن تحديث TalkBack الأخير إضافة لغات جديدة إلى ميزة \"وصف محتوى الشاشة\"، وتحسينات أخرى على الجودة لتسهيل استخدامه.\n\nتعرض الصفحات القليلة التالية المزيد من التفاصيل حول هذه التغييرات.\n\nلمراجعة هذه المعلومات لاحقًا، يُرجى الانتقال إلى \"إعدادات TalkBack\" &gt; \"الميزات الجديدة في TalkBack\".</string>
   <string name="update_welcome_talkback_16.1_tts">‏يتضمّن تحديث TalkBack الأخير إضافة لغات جديدة إلى ميزة \"وصف محتوى الشاشة\"، وتحسينات أخرى على الجودة لتسهيل الاستخدام.\n\nتعرض الصفحات القليلة التالية المزيد من التفاصيل حول هذه التغييرات.\n\nلمراجعة هذه المعلومات لاحقًا، يُرجى الانتقال إلى \"إعدادات TalkBack\" ثم \"الميزات الجديدة في TalkBack\".</string>
-  
-  
   <string name="shortcut_for_dictation_title">اختصار لميزة \"الكتابة بالصوت\"</string>
   <string name="shortcut_for_dictation_content">‏عند استخدام لوحة مفاتيح Gboard، يمكنك الآن النقر مرّتين بإصبعين لتفعيل الكتابة بالصوت أو إيقافها.
 &lt;br&gt;
@@ -1393,8 +1364,6 @@
   <string name="watch_remote_intent_success_confirmation_text">تم الفتح على هاتفك.</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">تأكَّد من اتصالك بالإنترنت</string>
   <string name="watch_remote_intent_error_confirmation_text">يُرجى التحقق ممّا إذا كان هاتفك متصلاً.</string>
-  
-  
   <string name="title_pref_thick_border">حدود سميكة</string>
   <string name="title_pref_category_border_color">اللون</string>
   <string name="title_pref_default_color">تلقائي</string>
@@ -1411,44 +1380,17 @@
   <string name="title_decrease_touch_focus_latency">تقليل وقت الاستجابة للتركيز</string>
   <string name="detected_result">تم رصد: %1$s</string>
   <string name="title_image_caption">وصف الصورة</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">الانتقال إلى الإعدادات</string>
-  
-  
   <string name="detected_recognized_text">النص من \"%1$s\"</string>
   <string name="detected_icon_label">الرمز \"%1$s\"</string>
   <string name="detected_image_description">الصورة \"%1$s\"</string>
   <string name="medium_confidence_image_description">مستوى دقة الوصف %1$s: متوسط</string>
   <string name="low_confidence_image_description">مستوى دقة الوصف %1$s: منخفض</string>
   <string name="action_activate">تفعيل</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">يتعذّر وصف الصورة.</string>
   <string name="image_caption_with_hide_screen">لا تتوفّر أوصاف الصور عندما تكون الشاشة مخفية، لذا عليك إظهارها ثم إعادة المحاولة.</string>
   <string name="feedback_button_state_set">تم اختياره</string>
   <string name="feedback_button_state_unset">لم يتم اختياره</string>
-  
-  
-  
-  
   <string name="action_not_supported">الإجراء غير متوافق.</string>
   <string name="hint_select_action">يُرجى اختيار إجراء متوافق.</string>
   <string name="no_action_available">ما من إجراءات</string>
@@ -1497,43 +1439,6 @@
   <string name="delete_icon_description_hint">تم حذف الأوصاف التلقائية للرموز</string>
   <string name="delete_image_description_hint">تم حذف الأوصاف التلقائية للصور</string>
   <string name="delete_all_image_captioning_hint">تم حذف الأوصاف التلقائية للصور والرموز</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">تم استبدال النص.</string>
   <string name="switch_gesture_set">تبديل مجموعة الإيماءات</string>
   <string name="switch_gesture_set_to">التبديل إلى مجموعة الإيماءات %1$d</string>
