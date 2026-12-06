@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Shintsha isikhombi sokugxilwe kukho</string>
   <string name="title_pref_category_manage_gestures">Okwenziwayo</string>
   <string name="title_pref_manage_labels">Amalebula angokwezifiso</string>
-  
   <string name="title_pref_category_context_menu">Yenza imenyu ye-TalkBack ngendlela oyifisayo</string>
   <string name="title_pref_category_selector_menu">Enza ngendlela oyifisayo izilawuli zokufunda</string>
   <string name="title_pref_category_navigation_menu">Hlela izinketho zokuzulazula</string>
@@ -365,27 +364,12 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="title_pref_talkback_gesture_detection">Singatha ukunyakazisa umzimba ku-TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Vala i-TalkBack off bese uphinde uyivule ukuze usebenzise isethingi.</string>
   <string name="title_pref_auto_image_captioning">Izincazelo ezizenzekelayo</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Thola izincazelo zesithombe se-AI eziningiliziwe uma ukhetha okuthi \“Chaza isithombe\” kumenyu yeTalkBack.\n\nUngathola nezincazelo ezizenzakalelayo uma ugxila esithombeni noma isithonjana. Izincazelo ezizenzakalelayo zisebenza ngaphandle koxhumano lwe-inthanethi.</string>
   <string name="title_pref_icon_detection">Izincazelo zesithonjana ezizenzekelayo</string>
   <string name="title_pref_image_description">Izincazelo zomfanekiso ezizenzekelayo</string>
   <string name="title_pref_text_recognition">Izincazelo ezizenzekelayo zombhalo osezithombeni</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Yizwa izincazelo ezinde uma ukhetha okuthi \"%1$s\" kumenyu ye-TalkBack`</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Izithombe zicutshungulwa kudivayisi yakho futhi azilokothi zithunyelwe kuGoogle.\n\nI-AI Ekhiqizayo iyahlolwa, ngakho izowenza amaphutha. Ngokuqhubeka, uvumelana ne-%1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Okwezithonjana, izithombe nombhalo emifanekisweni</string>
   <string name="summary_pref_auto_image_captioning_text_only">Okombhalo osezithombeni</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Okwezithombe nombhalo ezithombeni</string>
@@ -398,18 +382,11 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Ivulelwe izithonjana ezinganalebula kuphela</string>
   <string name="summary_pref_auto_icon_detection_disabled">Kuvaliwe</string>
   <string name="title_pref_enable_auto_image_caption">Zonke izithombe</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Izithombe ezingenalebula kuphela</string>
   <string name="title_pref_disable_auto_image_caption">Ungazichazi izithombe</string>
   <string name="title_pref_enable_auto_icon_detection">Zonke izithonjana</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Izithonjana ezingenalebula kuphela</string>
   <string name="title_pref_disable_auto_icon_detection">Ungazichazi izithonjana</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Isikrini sifihliwe</string>
   <string name="screen_brightness_restored">Ibonisa isikrini</string>
   <string name="screen_dimming_exit_instruction_line1">Isevisi yokufinyelela kwe-TalkBack ifihle isikrini</string>
@@ -620,7 +597,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="summary_support_change_a11y_volume">Khuphula noma nciphisa ivolumu yokufinyeleleka</string>
   <string name="summary_support_change_touch_explore_latency">Khulisa noma unciphise ukubambezeleka okugxilwe kukho kokuthayipha</string>
   <string name="summary_support_change_touch_focus_latency">Khulisa noma unciphise ukubambezeleka kokugxilisa</string>
-  
   <string name="summary_screen_overview_no_actions">Yizwa isifinyezo sekhontenti esikrinini</string>
   <string name="summary_image_caption">Khuluma umbhalo nezithonjana ngaphakathi komfanekiso okhethiwe</string>
   <string name="summary_summarize_view">Khuluma isifinyezo sokubuka</string>
@@ -961,8 +937,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="update_welcome_text_content_with_link">Funda ukusebenzisa isibonisi sakho sebraille ngeTalkBack.</string>
   <string name="update_welcome_talkback_16.1">Lesi sibuyekezo seTalkBack sethula usekelo lwesikrini esithi Chaza ngezilimi ezengeziwe nokunye ukuthuthukiswa kwekhwalithi okwenza kube lula nakakhulu ukusebenzisa iTalkBack.\n\nUzofunda kabanzi ngalolu shintsho ezikrinini ezimbalwa ezilandelayo.\n\nUngabuyekeza lolu lwazi ngesinye isikhathi kumaSethingi eTalkBack &gt; Izakhi ezintsha kuTalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Lesi sibuyekezo seTalkBack sethula usekelo lwesikrini esithi Chaza ngezilimi ezengeziwe nokunye ukuthuthukiswa kwekhwalithi okwenza kube lula nakakhulu ukusebenzisa iTalkBack.\n\nUzofunda kabanzi ngalolu shintsho ezikrinini ezimbalwa ezilandelayo.\n\nUngabuyekeza lolu lwazi ngesinye isikhathi kumasethingi eTalkBack bese uya kokuthi Izakhi ezintsha kuTalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Isinqamuleli sokuthayipha ngezwi</string>
   <string name="shortcut_for_dictation_content">Ngenkathi usebenzisa iGboard, manje ungasebenzisa ukuthepha kabili kweminwe emibili ukuze uqale noma umise ukuthayipha ngezwi.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="watch_remote_intent_success_confirmation_text">Ivulwe kufoni yakho</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Hlola ukuxhumana</string>
   <string name="watch_remote_intent_error_confirmation_text">Sicela uhlole uma ifoni yakho ixhunyiwe.</string>
-  
-  
   <string name="title_pref_thick_border">Imingcele emikhulu</string>
   <string name="title_pref_category_border_color">Umbala</string>
   <string name="title_pref_default_color">Zenzekela</string>
@@ -1242,44 +1214,17 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="title_decrease_touch_focus_latency">Nciphisa ukubambezeleka kokugxilisa</string>
   <string name="detected_result">Itholiwe: %1$s</string>
   <string name="title_image_caption">Chaza isithombe</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Iya Kumasethingi</string>
-  
-  
   <string name="detected_recognized_text">Umbhalo, \"%1$s\".</string>
   <string name="detected_icon_label">Isithonjana, \"%1$s\".</string>
   <string name="detected_image_description">Isithombe, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Ukunemba kwencazelo: imaphakathi.</string>
   <string name="low_confidence_image_description">%1$s Ukunemba kwencazelo: iphansi.</string>
   <string name="action_activate">Yenza kusebenze</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Ayikwazi ukuchaza umfanekiso</string>
   <string name="image_caption_with_hide_screen">Izincazelo zesithombe azitholakali uma isikrini sifihliwe. Bonisa isikrini sakho bese uyazama futhi.</string>
   <string name="feedback_button_state_set">okukhethiwe</string>
   <string name="feedback_button_state_unset">akukhethiwe</string>
-  
-  
-  
-  
   <string name="action_not_supported">Isenzo asisekelwe.</string>
   <string name="hint_select_action">Sicela ukhethe isenzo esisekelwayo.</string>
   <string name="no_action_available">Azikho izenzo.</string>
@@ -1328,36 +1273,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="delete_icon_description_hint">Izincazelo zezithonjana ezizenzekelayo zisuliwe</string>
   <string name="delete_image_description_hint">Izincazelo zezithombe ezizenzekelayo zisuliwe</string>
   <string name="delete_all_image_captioning_hint">Izincazelo zesithombe nezithonjana ezizenzekelayo zisuliwe</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Umbhalo ushintshiwe</string>
   <string name="switch_gesture_set">Shintsha Isethi Yokunyakazisa Umzimba</string>
   <string name="switch_gesture_set_to">Shintshela kusethi Yokunyakazisa Umzimba %1$d</string>
