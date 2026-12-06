@@ -21,7 +21,6 @@ import android.content.SharedPreferences;
 import android.view.KeyEvent;
 import androidx.annotation.Nullable;
 import com.google.android.accessibility.talkback.R;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.utils.TalkbackFeatureSupport;
 import com.google.android.accessibility.utils.FeatureSupport;
@@ -1093,24 +1092,6 @@ public class NewKeyComboModel implements KeyComboModel {
         }
       }
 
-      if (isScreenOverviewFeatureEnabled()) {
-        if (key.equals(context.getString(R.string.keycombo_shortcut_global_screen_overview))) {
-          return new KeyCombo(
-              KeyComboModel.NO_MODIFIER,
-              KeyEvent.KEYCODE_R,
-              KeyEvent.KEYCODE_S,
-              /* triggerModifierUsed= */ true);
-        }
-      }
-      if (isDescribeImageFeatureEnabled()) {
-        if (key.equals(context.getString(R.string.keycombo_shortcut_global_describe_image))) {
-          return new KeyCombo(
-              KeyComboModel.NO_MODIFIER,
-              KeyEvent.KEYCODE_R,
-              KeyEvent.KEYCODE_I,
-              /* triggerModifierUsed= */ true);
-        }
-      }
       if (FeatureFlagReader.enableRefocusCurrentNodeKeyboard(context)) {
         if (key.equals(context.getString(R.string.keycombo_shortcut_global_refocus_current_node))) {
           return new KeyCombo(
@@ -1395,12 +1376,6 @@ public class NewKeyComboModel implements KeyComboModel {
       addKeyCombo(context.getString(R.string.keycombo_shortcut_navigate_next_container));
       addKeyCombo(context.getString(R.string.keycombo_shortcut_navigate_previous_container));
     }
-    if (isScreenOverviewFeatureEnabled()) {
-      addKeyCombo(context.getString(R.string.keycombo_shortcut_global_screen_overview));
-    }
-    if (isDescribeImageFeatureEnabled()) {
-      addKeyCombo(context.getString(R.string.keycombo_shortcut_global_describe_image));
-    }
     if (FeatureFlagReader.enableSpeechRateKeyboard(context)) {
       addKeyCombo(context.getString(R.string.keycombo_shortcut_global_speech_rate_increase));
       addKeyCombo(context.getString(R.string.keycombo_shortcut_global_speech_rate_decrease));
@@ -1497,15 +1472,4 @@ public class NewKeyComboModel implements KeyComboModel {
     keyComboMap.put(key, keyCombo);
   }
 
-  private boolean isScreenOverviewFeatureEnabled() {
-    return GeminiConfiguration.screenOverviewEnabled(context)
-        && FeatureFlagReader.enableScreenOverview(context)
-        && FeatureSupport.supportTakeScreenshotByWindow();
-  }
-
-  private boolean isDescribeImageFeatureEnabled() {
-    return GeminiConfiguration.isServerSideGeminiImageCaptioningEnabled(context)
-        && FeatureFlagReader.enableDescribeImage(context)
-        && FeatureSupport.supportTakeScreenshotByWindow();
-  }
 }
