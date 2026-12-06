@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Focusindicator wijzigen</string>
   <string name="title_pref_category_manage_gestures">Gebaren</string>
   <string name="title_pref_manage_labels">Aangepaste labels</string>
-  
   <string name="title_pref_category_context_menu">TalkBack-menu aanpassen</string>
   <string name="title_pref_category_selector_menu">Leesopties aanpassen</string>
   <string name="title_pref_category_navigation_menu">Navigatie-opties bewerken</string>
@@ -365,27 +364,12 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="title_pref_talkback_gesture_detection">Gebaren verwerken in TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Zet TalkBack uit en weer aan om de instelling te activeren.</string>
   <string name="title_pref_auto_image_captioning">Automatische beschrijvingen</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Krijg gedetailleerde AI-afbeeldingsbeschrijvingen als je Afbeelding beschrijven selecteert in het TalkBack-menu.\n\nJe kunt ook automatische beschrijvingen krijgen als je de focus op een afbeelding of icoon plaatst. Automatische beschrijvingen werken zonder internetverbinding.</string>
   <string name="title_pref_icon_detection">Automatische icoonbeschrijvingen</string>
   <string name="title_pref_image_description">Automatische afbeeldingsbeschrijvingen</string>
   <string name="title_pref_text_recognition">Automatische beschrijvingen voor tekst in afbeeldingen</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Luister naar langere beschrijvingen als je %1$s selecteert in het TalkBack-menu</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Afbeeldingen worden op je apparaat verwerkt en nooit naar Google gestuurd.\n\nGeneratieve AI is experimenteel, dus het maakt fouten. Als je doorgaat, ga je akkoord met de %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Voor iconen, afbeeldingen en tekst in afbeeldingen</string>
   <string name="summary_pref_auto_image_captioning_text_only">Voor tekst in afbeeldingen</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Voor afbeeldingen en tekst in afbeeldingen</string>
@@ -398,18 +382,11 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Alleen aan voor niet-gelabelde iconen</string>
   <string name="summary_pref_auto_icon_detection_disabled">Uit</string>
   <string name="title_pref_enable_auto_image_caption">Alle afbeeldingen</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Alleen niet-gelabelde afbeeldingen</string>
   <string name="title_pref_disable_auto_image_caption">Afbeeldingen niet beschrijven</string>
   <string name="title_pref_enable_auto_icon_detection">Alle iconen</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Alleen niet-gelabelde iconen</string>
   <string name="title_pref_disable_auto_icon_detection">Iconen niet beschrijven</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Scherm is verborgen</string>
   <string name="screen_brightness_restored">Scherm wordt getoond</string>
   <string name="screen_dimming_exit_instruction_line1">De TalkBack-toegankelijkheidsservice heeft het scherm verborgen</string>
@@ -620,7 +597,6 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="summary_support_change_a11y_volume">Toegankelijkheidsvolume verhogen of verlagen</string>
   <string name="summary_support_change_touch_explore_latency">Focusvertraging voor typen vergroten of verkleinen</string>
   <string name="summary_support_change_touch_focus_latency">Focusvertraging vergroten of verkleinen</string>
-  
   <string name="summary_screen_overview_no_actions">Luister naar een samenvatting van de content op het scherm</string>
   <string name="summary_image_caption">Tekst en iconen binnen een geselecteerde afbeelding uitspreken</string>
   <string name="summary_summarize_view">Samenvatting van weergave hardop voorlezen</string>
@@ -961,8 +937,6 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="update_welcome_text_content_with_link">Ontdek hoe je je brailleleesregel gebruikt met TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Deze TalkBack-update introduceert ondersteuning voor Scherm beschrijven in meer talen en andere kwaliteitsverbeteringen die TalkBack gebruiksvriendelijker maken.\n\nJe krijgt meer informatie over deze wijzigingen in de volgende schermen.\n\nJe kunt deze informatie later doornemen via Instellingen voor TalkBack &gt; Nieuwe functies in TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Deze TalkBack-update introduceert ondersteuning voor Scherm beschrijven in meer talen en andere kwaliteitsverbeteringen die TalkBack gebruiksvriendelijker maken.\n\nJe krijgt meer informatie over deze wijzigingen in de volgende schermen.\n\nJe kunt deze informatie later doornemen via Instellingen voor TalkBack en dan Nieuwe functies in TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Snelkoppeling voor spraakgestuurd typen</string>
   <string name="shortcut_for_dictation_content">Terwijl je Gboard gebruikt, kun je nu dubbeltikken met 2 vingers om spraakgestuurd typen te starten of te stoppen.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="watch_remote_intent_success_confirmation_text">Geopend op je telefoon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verbinding checken</string>
   <string name="watch_remote_intent_error_confirmation_text">Check of de telefoon is verbonden.</string>
-  
-  
   <string name="title_pref_thick_border">Dikke randen</string>
   <string name="title_pref_category_border_color">Kleur</string>
   <string name="title_pref_default_color">Standaard</string>
@@ -1242,44 +1214,17 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="title_decrease_touch_focus_latency">Focusvertraging verkleinen</string>
   <string name="detected_result">Waargenomen: %1$s</string>
   <string name="title_image_caption">Afbeelding beschrijven</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Naar Instellingen</string>
-  
-  
   <string name="detected_recognized_text">Tekst, \'%1$s\'.</string>
   <string name="detected_icon_label">Icoon, \'%1$s\'.</string>
   <string name="detected_image_description">Afbeelding, \'%1$s\'.</string>
   <string name="medium_confidence_image_description">%1$s Nauwkeurigheid van beschrijving: gemiddeld.</string>
   <string name="low_confidence_image_description">%1$s Nauwkeurigheid van beschrijving: laag.</string>
   <string name="action_activate">Activeren</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Kan afbeelding niet beschrijven</string>
   <string name="image_caption_with_hide_screen">Afbeeldingsbeschrijvingen zijn niet beschikbaar als het scherm verborgen is. Toon je scherm en probeer het opnieuw.</string>
   <string name="feedback_button_state_set">geselecteerd</string>
   <string name="feedback_button_state_unset">niet geselecteerd</string>
-  
-  
-  
-  
   <string name="action_not_supported">Actie niet ondersteund.</string>
   <string name="hint_select_action">Selecteer een ondersteunde actie.</string>
   <string name="no_action_available">Geen acties.</string>
@@ -1328,36 +1273,6 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="delete_icon_description_hint">Automatische icoonbeschrijvingen verwijderd</string>
   <string name="delete_image_description_hint">Automatische afbeeldingsbeschrijvingen verwijderd</string>
   <string name="delete_all_image_captioning_hint">Automatische afbeeldings- en icoonbeschrijvingen verwijderd</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Tekst vervangen</string>
   <string name="switch_gesture_set">Schakelen naar gebarenreeks</string>
   <string name="switch_gesture_set_to">Schakelen naar gebarenreeks %1$d</string>
