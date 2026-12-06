@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Промени индикатор фокуса</string>
   <string name="title_pref_category_manage_gestures">Покрети</string>
   <string name="title_pref_manage_labels">Прилагођене ознаке</string>
-  
   <string name="title_pref_category_context_menu">Прилагодите TalkBack мени</string>
   <string name="title_pref_category_selector_menu">Прилагодите контроле за читање</string>
   <string name="title_pref_category_navigation_menu">Измените опције навигације</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">Управљање покретима у TalkBack-у</string>
   <string name="toast_pref_talkback_gesture_detection">Искључите, па поново укључите TalkBack да бисте активирали ово подешавање.</string>
   <string name="title_pref_auto_image_captioning">Аутоматски описи</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">У TalkBack менију изаберите Опис слике да бисте добијали детаљне описе слика које пружа вештачка интелигенција.\n\nАутоматске описе можете да добијате и када фокусирате слику или икону. Аутоматски описи раде без интернет везе.</string>
   <string name="title_pref_icon_detection">Аутоматски описи икона</string>
   <string name="title_pref_image_description">Аутоматски описи слика</string>
   <string name="title_pref_text_recognition">Аутоматски описи текста на сликама</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Чућете дуже описе када изаберете „%1$s“ у TalkBack менију</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Слике се обрађују на вашем уређају и никада се не шаљу Google-у.\n\nГенеративна вештачка интелигенција је експериментална, па ће правити грешке. Ако наставите, прихватате: %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">За иконе, слике и текст на сликама</string>
   <string name="summary_pref_auto_image_captioning_text_only">За текст на сликама</string>
   <string name="summary_pref_auto_image_captioning_no_icon">За слике и текст на сликама</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Укључено само за неозначене иконе</string>
   <string name="summary_pref_auto_icon_detection_disabled">Искључено</string>
   <string name="title_pref_enable_auto_image_caption">Све слике</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Само неозначене слике</string>
   <string name="title_pref_disable_auto_image_caption">Не описуј слике</string>
   <string name="title_pref_enable_auto_icon_detection">Све иконе</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Само неозначене иконе</string>
   <string name="title_pref_disable_auto_icon_detection">Не описуј иконе</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Екран је сакривен</string>
   <string name="screen_brightness_restored">Екран се приказује</string>
   <string name="screen_dimming_exit_instruction_line1">Услуга приступачности TalkBack је сакрила екран</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Повећајте или смањите јачину звука за приступачност</string>
   <string name="summary_support_change_touch_explore_latency">Повећајте или смањите кашњење фокуса при куцању</string>
   <string name="summary_support_change_touch_focus_latency">Повећајте или смањите кашњење фокуса</string>
-  
   <string name="summary_screen_overview_no_actions">Послушајте резиме садржаја на екрану</string>
   <string name="summary_image_caption">Изговарање текста и икона на изабраној слици</string>
   <string name="summary_summarize_view">Говорни резиме приказа</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Сазнајте како да користите Брајев екран са TalkBack-ом.</string>
   <string name="update_welcome_talkback_16.1">Ово ажурирање TalkBack-а доноси подршку на више језика за Опис екрана и друга побољшања квалитета која олакшавају коришћење TalkBack-а.\n\nВише о овим променама можете да сазнате на следећих неколико екрана.\n\nОве информације можете касније да прегледате ако отворите Подешавања TalkBack-а &gt; Нове функције у TalkBack-у.</string>
   <string name="update_welcome_talkback_16.1_tts">Ово ажурирање TalkBack-а доноси подршку на више језика за Опис екрана и друга побољшања квалитета која олакшавају коришћење TalkBack-а.\n\nВише о овим променама можете да сазнате на следећих неколико екрана.\n\nОве информације можете касније да прегледате ако отворите Подешавања TalkBack-а, па Нове функције у TalkBack-у.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Пречица за унос текста гласом</string>
   <string name="shortcut_for_dictation_content">Док користите Gboard, сада можете да покренете или зауставите унос текста гласом помоћу двоструког додира са два прста.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Отворено је на телефону</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Проверите везу</string>
   <string name="watch_remote_intent_error_confirmation_text">Проверите да ли је телефон повезан.</string>
-  
-  
   <string name="title_pref_thick_border">Дебеле ивице</string>
   <string name="title_pref_category_border_color">Боја</string>
   <string name="title_pref_default_color">Подразумевано</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Смањите кашњење фокуса</string>
   <string name="detected_result">Откривено: %1$s</string>
   <string name="title_image_caption">Опиши слику</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Иди у Подешавања</string>
-  
-  
   <string name="detected_recognized_text">Текст, „%1$s“.</string>
   <string name="detected_icon_label">Икона, „%1$s“.</string>
   <string name="detected_image_description">Слика, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Тачност описа: средња.</string>
   <string name="low_confidence_image_description">%1$s Тачност описа: мала.</string>
   <string name="action_activate">Активирај</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Слика не може да се опише</string>
   <string name="image_caption_with_hide_screen">Описи слика нису доступни када је екран скривен. Омогућите приказ екрана и пробајте поново.</string>
   <string name="feedback_button_state_set">изабрано</string>
   <string name="feedback_button_state_unset">није изабрано</string>
-  
-  
-  
-  
   <string name="action_not_supported">Радња није подржана.</string>
   <string name="hint_select_action">Изаберите подржану радњу.</string>
   <string name="no_action_available">Нема радњи.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">Аутоматски описи икона су избрисани</string>
   <string name="delete_image_description_hint">Аутоматски описи слика су избрисани</string>
   <string name="delete_all_image_captioning_hint">Аутоматски описи слика и икона су избрисани</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Текст је замењен</string>
   <string name="switch_gesture_set">Замени скуп покрета</string>
   <string name="switch_gesture_set_to">Пређи на скуп покрета %1$d</string>
