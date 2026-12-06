@@ -46,6 +46,15 @@ object DirectTouchSettings {
   const val PREF_MASTER = "pref_direct_touch_master"
   const val PREF_SPEECH = "pref_direct_touch_speech"
   const val PREF_HAPTICS = "pref_direct_touch_haptics"
+
+  // HAROLD Stage G (D-45 / Batch O Q2): inactivity timeout for a Direct Touch
+  // passthrough, in minutes. 0 means Never, which is the default and the
+  // approved value. The timeout suspends passthrough only; it never removes
+  // the per-app assignment (see DirectTouchController).
+  const val PREF_TIMEOUT_MINUTES = "pref_direct_touch_timeout_minutes"
+
+  /** The timeout choices the settings page cycles through, in minutes. */
+  val TIMEOUT_OPTIONS_MINUTES = intArrayOf(0, 1, 5, 15)
   /** Whether a tap on a navigation bar button that takes touches directly says the button. */
   const val PREF_NAV_BAR_SPEECH = "pref_speak_nav_bar_buttons"
   private const val PREF_APPS = "pref_direct_touch_apps"
@@ -96,6 +105,14 @@ object DirectTouchSettings {
   fun setAppEnabled(prefs: SharedPreferences, pkg: String, enabled: Boolean) {
     val apps = stringSet(prefs, PREF_APPS)
     prefs.edit().putStringSet(PREF_APPS, if (enabled) apps + pkg else apps - pkg).apply()
+  }
+
+  /** The inactivity timeout in minutes; 0 (the default) means it never fires. */
+  fun getTimeoutMinutes(prefs: SharedPreferences): Int =
+    prefs.getInt(PREF_TIMEOUT_MINUTES, 0).takeIf { it in TIMEOUT_OPTIONS_MINUTES } ?: 0
+
+  fun setTimeoutMinutes(prefs: SharedPreferences, minutes: Int) {
+    prefs.edit().putInt(PREF_TIMEOUT_MINUTES, minutes).apply()
   }
 
   fun isDirectTyping(prefs: SharedPreferences, pkg: String): Boolean =

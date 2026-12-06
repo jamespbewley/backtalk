@@ -38,12 +38,6 @@ data class DirectTouchInput(
    * are cut out of the region instead of turning direct touch off.
    */
   val regionMode: Boolean = false,
-  /**
-   * The app shows items of its own that the screen reader can use, such as buttons, over a game's
-   * drawing surface, so it is not asking for the whole screen right now. Not looked at in region
-   * mode.
-   */
-  val nativeItemsShowing: () -> Boolean = { false },
 )
 
 object DirectTouchPolicy {
@@ -76,6 +70,17 @@ object DirectTouchPolicy {
    * Whether touches should go straight to the app in front. In region mode, they then go straight
    * only to the views it marks, and only while some are on screen.
    */
+  // HAROLD Stage G (D-45): the baseline's nativeItemsShowing condition is
+  // REMOVED. It suspended passthrough from inside the assigned app whenever
+  // the app drew labelled items over its surface — an automatic off inside
+  // the app, which James's D-45 ruling forbids: an assignment is never
+  // auto-off inside its app. The remaining conditions are not offs of the
+  // assignment either: each one only suspends the passthrough region while a
+  // surface the screen reader is needed for (a dialog, a text field, another
+  // app's window, the shade) is in front, and DirectTouchController restores
+  // the region automatically when that surface goes. The isNativeItem /
+  // isDrawingSurface helpers above stay: the node-poor probe's rule is the
+  // mirror image of them, and the baseline tests exercise them.
   fun shouldBeActive(input: DirectTouchInput): Boolean =
     input.masterEnabled &&
       input.appEnabled &&
@@ -83,6 +88,5 @@ object DirectTouchPolicy {
       (input.regionMode || !input.dialogShowing) &&
       !input.textFieldFocused &&
       !input.foreignAppWindow() &&
-      !input.systemUiCoversHalf() &&
-      (input.regionMode || !input.nativeItemsShowing())
+      !input.systemUiCoversHalf()
 }
