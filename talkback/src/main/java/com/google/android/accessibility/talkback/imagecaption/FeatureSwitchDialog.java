@@ -107,6 +107,7 @@ public class FeatureSwitchDialog extends BaseDialog {
       enableAlways.setText(R.string.title_pref_enable_auto_icon_detection);
       enableUnlabelledOnly.setText(R.string.title_pref_enable_auto_icon_detection_unlabelled_only);
       disable.setText(R.string.title_pref_disable_auto_icon_detection);
+    }
 
     switch (ImageCaptionUtils.getAutomaticImageCaptioningState(context, prefs, resources)) {
       case ON_ALL_IMAGES -> enableAlways.setChecked(true);
