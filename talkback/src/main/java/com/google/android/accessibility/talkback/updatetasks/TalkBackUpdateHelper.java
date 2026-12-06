@@ -46,6 +46,8 @@ import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.TalkBackService;
 import com.google.android.accessibility.talkback.actor.FullScreenReadDialog;
 import com.google.android.accessibility.talkback.eventprocessor.PhoneticLetterMode;
+import com.google.android.accessibility.talkback.focusmanagement.FocusProcessorForTapAndTouchExploration;
+import com.google.android.accessibility.talkback.gesture.GesturePresetManager;
 import com.google.android.accessibility.talkback.keyboard.KeyComboManager;
 import com.google.android.accessibility.talkback.preference.GestureChangeNotificationActivity;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
@@ -75,6 +77,46 @@ public class TalkBackUpdateHelper {
 
   /** Whether {@link #moveToFasterDefaults} has run. */
   private static final String PREF_FASTER_DEFAULTS_DONE = "faster_defaults_done";
+
+  /**
+   * Harold one-shot flag for the 1.7 typing migration (D-25): stamped true in the same editor
+   * commit as any rewrite, so the question is never revisited.
+   */
+  private static final String PREF_HAROLD_TYPING_STANDARD_MIGRATION_DONE =
+      "pref_harold_typing_standard_migration_done";
+
+  /**
+   * Harold one-shot flag for the typing migration v2 (D-41 v2, per D-46: the migration only —
+   * the 1.8 live assertion {@code assertTypingMethodMatchesStoredPreference} is DROPPED and
+   * exists nowhere in this build).
+   */
+  private static final String PREF_HAROLD_TYPING_STANDARD_MIGRATION_V2_DONE =
+      "pref_harold_typing_standard_migration_v2_done";
+
+  /** Harold one-shot flag for the selector-clobber repair (D-40). */
+  private static final String PREF_HAROLD_SELECTOR_CLOBBER_REPAIR_DONE =
+      "pref_harold_selector_clobber_repair_done";
+
+  /** Harold one-shot flag for the VoiceOver gesture-table migration (VO-1). */
+  private static final String PREF_HAROLD_VOICEOVER_TABLE_MIGRATION_DONE =
+      "pref_harold_voiceover_table_migration_done";
+
+  /**
+   * Harold rebuild gate bound (E-4): the Harold blocks below fire for any recorded previous
+   * version below this value. The old fork's gates were {@code < 8} (the 1.7 migration; 1.7
+   * shipped as versionCode 8) and {@code < 9} (the 1.8 blocks; 1.8 shipped as versionCode 9) —
+   * those constants encode old-fork lineage semantics and are preserved in the block comments
+   * below. On THIS repo's lineage they could never fire: the only previous versions that can
+   * actually occur are {@link #VERSION_CODE_UNKNOWN} (a fresh install — old-fork installs
+   * cannot cross repos; an Obtainium source switch arrives as a fresh install of this repo's
+   * build, and fresh installs must take the UNKNOWN path so no migration runs) and 10 (Harold
+   * 2.0, this repo's first release; the 2.1 build carrying these blocks is versionCode 11). The
+   * bound is therefore the current lineage's next code, 11: it subsumes the old {@code < 9}
+   * semantics for any hypothetical 1-9 value while actually firing for the 2.0 -\u003e 2.1
+   * upgrade, which is the only upgrade that exists. Each block's own one-shot flag bounds it to
+   * exactly one run regardless.
+   */
+  private static final int HAROLD_REPAIR_PREVIOUS_VERSION_MAX_EXCLUSIVE = 11;
 
   /** The undefined previous version indicating that a user haven't upgraded TalkBack yet. */
   public static final int VERSION_CODE_UNKNOWN = -1;
@@ -132,6 +174,32 @@ public class TalkBackUpdateHelper {
     final Editor editor = sharedPreferences.edit();
     editor.putInt(PREF_APP_VERSION, currentVersion);
     editor.putString(PREF_APP_PREV_VERSION_NAME, packageInfo.versionName);
+
+    // HAROLD (Stage J) — the four Harold one-shot blocks run HERE, ahead of the Backtalk
+    // early return below, and that placement is load-bearing on this base: the early return
+    // fires for every previousVersion below BACKTALK_VERSION_CODE_MIN that is not UNKNOWN,
+    // which includes Harold's own 10, so any Harold block placed in the ladder body below
+    // would never execute for the only upgraders who exist (2.0 -> 2.1). The blocks queue
+    // into this same shared editor: on the early-return path its apply() commits them, and
+    // on the UNKNOWN path the ladder's final apply() does. Block order is the merged 1.8
+    // final form's order: (1) 1.7 typing migration, (2) D-41 v2, (3) D-40 selector-clobber
+    // repair, (4) VO-1 migration. Fresh installs (VERSION_CODE_UNKNOWN) skip all four.
+    if ((previousVersion != VERSION_CODE_UNKNOWN)
+        && (previousVersion < HAROLD_REPAIR_PREVIOUS_VERSION_MAX_EXCLUSIVE)) {
+      // (1) Harold 1.7 typing migration (D-25). Old-fork gate was previousVersion < 8.
+      migrateTypingConfirmationToStandard(editor);
+      // (2) Harold typing migration v2 (D-41 v2). Old-fork gate was previousVersion < 9.
+      // Migration only — D-46 drops the live assertion entirely.
+      migrateTypingConfirmationToStandardV2(editor);
+      // (3) Harold selector-clobber repair (D-40; batches 6+8 are a unit — this repair
+      // covers all four clobbered rows; the VO-1 migration below recognizes only the
+      // up/down pair and must never be separated from this block). Old-fork gate < 9.
+      repairSelectorClobberedGestures(editor);
+      // (4) Harold VoiceOver gesture-table migration (VO-1): keyed on the recorded
+      // preset, preserves deliberate overrides, never preserves the ladder clobber.
+      // Old-fork gate < 9.
+      migrateVoiceOverGestureTable(editor);
+    }
 
     // Earlier Backtalk builds used small version codes, which look like very old TalkBack versions.
     // Their settings are already current, so the upgrade steps below must not run for them.
@@ -362,6 +430,123 @@ public class TalkBackUpdateHelper {
     notificationRunnablePendingList.forEach(
         runnable -> handler.postDelayed(runnable, NOTIFICATION_DELAY));
     notificationRunnablePendingList.clear();
+  }
+
+  /**
+   * Harold 1.7 one-time typing migration (D-25): rewrites the stored typing confirmation only
+   * when it holds the exact old Touch Typing value "1" ({@code typing_type_lift_to_type}),
+   * replacing it with Standard Typing "0". A stored "2" is left untouched by this block (v2
+   * below is the block that covers it), as is an absent key. The one-shot flag is stamped into
+   * the same editor commit whether or not a rewrite was needed. Note, this method does not
+   * commit the Editor.
+   *
+   * <p>Adaptation to this base: the baseline has no {@code typing_type_double_tap} string
+   * resource; the canonical values are the literal items of {@code
+   * pref_typing_types_talkback_values} ("0", "1", "2", "3", in order), so the standard value
+   * is read from that array's first item rather than from a named resource.
+   */
+  private void migrateTypingConfirmationToStandard(Editor editor) {
+    if (sharedPreferences.getBoolean(PREF_HAROLD_TYPING_STANDARD_MIGRATION_DONE, false)) {
+      return;
+    }
+    final String typingKey = service.getString(R.string.pref_typing_confirmation_key);
+    if (service
+        .getString(R.string.typing_type_lift_to_type)
+        .equals(sharedPreferences.getString(typingKey, /* defValue= */ null))) {
+      editor.putString(typingKey, typingValueAt(0));
+    }
+    editor.putBoolean(PREF_HAROLD_TYPING_STANDARD_MIGRATION_DONE, true);
+  }
+
+  /**
+   * Harold typing migration v2 (D-41 v2, D-46 form): rewrites the stored typing confirmation
+   * when it holds either lift value — "1" ({@code typing_type_lift_to_type}, Touch Typing) or
+   * "2" ({@link FocusProcessorForTapAndTouchExploration#FORCE_LIFT_TO_TYPE_ON_IME}, Direct
+   * Touch Typing) — replacing it with Standard Typing "0". Standard Typing is Harold's
+   * required mode, and the 1.7 migration's narrower scope is the gap this closes. The v2
+   * one-shot flag is stamped into the same editor commit whether or not a rewrite was needed.
+   * Note, this method does not commit the Editor. There is deliberately NO live assertion
+   * anywhere in the service (D-46): the migration alone is the fix.
+   */
+  private void migrateTypingConfirmationToStandardV2(Editor editor) {
+    if (sharedPreferences.getBoolean(PREF_HAROLD_TYPING_STANDARD_MIGRATION_V2_DONE, false)) {
+      return;
+    }
+    final String typingKey = service.getString(R.string.pref_typing_confirmation_key);
+    final String storedValue = sharedPreferences.getString(typingKey, /* defValue= */ null);
+    if (service.getString(R.string.typing_type_lift_to_type).equals(storedValue)
+        || String.valueOf(FocusProcessorForTapAndTouchExploration.FORCE_LIFT_TO_TYPE_ON_IME)
+            .equals(storedValue)) {
+      editor.putString(typingKey, typingValueAt(0));
+    }
+    editor.putBoolean(PREF_HAROLD_TYPING_STANDARD_MIGRATION_V2_DONE, true);
+  }
+
+  /** Returns item {@code index} of the baseline's canonical typing-values array. */
+  private String typingValueAt(int index) {
+    return service.getResources().getStringArray(R.array.pref_typing_types_talkback_values)[
+        index];
+  }
+
+  /**
+   * Harold one-time selector-clobber repair (D-40): restores the gesture-assignment rows the
+   * upstream selector step ({@code SelectorController.assignSelectorShortcuts}) rewrote with
+   * the TalkBack meanings. The repair is driven by the selector step's own arrays, so it
+   * covers exactly the keys that step writes — all FOUR divergent rows on this base
+   * (three-finger swipe down/up/right/left; see the Stage J re-proof): for each, if the stored
+   * gesture-set-0 value still equals the selector-written value AND the recorded preset's
+   * table assigns that key a different action, the preset's action is restored. Only the
+   * exact selector-written value is treated as damage; any other stored value is the user's
+   * own assignment and is left untouched. Gesture set 1 is never read: the selector step
+   * writes only the raw (set-0) keys. The one-shot flag is stamped into the same editor
+   * commit whether or not a restore was needed. Note, this method does not commit the Editor.
+   */
+  private void repairSelectorClobberedGestures(Editor editor) {
+    if (sharedPreferences.getBoolean(PREF_HAROLD_SELECTOR_CLOBBER_REPAIR_DONE, false)) {
+      return;
+    }
+    final String recordedPreset =
+        sharedPreferences.getString(
+            service.getString(R.string.pref_harold_gesture_preset_key),
+            service.getString(R.string.pref_harold_gesture_preset_default));
+    final String[] selectorGestures =
+        service.getResources().getStringArray(R.array.initial_selector_gestures);
+    final String[] selectorValues =
+        service.getResources().getStringArray(R.array.selector_shortcut_values);
+    if (selectorGestures.length == selectorValues.length) {
+      for (int i = 0; i < selectorGestures.length; i++) {
+        final String presetAction =
+            GesturePresetManager.getPresetActionForPrefKey(
+                service, recordedPreset, selectorGestures[i]);
+        if (presetAction != null
+            && !presetAction.equals(selectorValues[i])
+            && selectorValues[i].equals(
+                sharedPreferences.getString(selectorGestures[i], /* defValue= */ null))) {
+          editor.putString(selectorGestures[i], presetAction);
+        }
+      }
+    }
+    editor.putBoolean(PREF_HAROLD_SELECTOR_CLOBBER_REPAIR_DONE, true);
+  }
+
+  /**
+   * Harold one-time VoiceOver gesture-table migration (VO-1, Decision 24, as amended by D-40
+   * item 5): if the recorded gesture preset is VoiceOver Familiar, queues the genuine
+   * VoiceOver column into the stored assignments row by row — see {@link
+   * GesturePresetManager#migrateVoiceOverAssignments} for the row rule (old shared-table
+   * values move; deliberate overrides are preserved; the ladder's own selector writes are
+   * never mistaken for overrides — and for the left/right rows, which that migration does
+   * not recognize as clobber, the repair block above is the covering mechanism: the two
+   * blocks are a unit and must never be separated). The one-shot flag is stamped into the
+   * same editor commit whether or not the recorded preset is VoiceOver. Note, this method
+   * does not commit the Editor.
+   */
+  private void migrateVoiceOverGestureTable(Editor editor) {
+    if (sharedPreferences.getBoolean(PREF_HAROLD_VOICEOVER_TABLE_MIGRATION_DONE, false)) {
+      return;
+    }
+    GesturePresetManager.migrateVoiceOverAssignments(service, sharedPreferences, editor);
+    editor.putBoolean(PREF_HAROLD_VOICEOVER_TABLE_MIGRATION_DONE, true);
   }
 
   /**

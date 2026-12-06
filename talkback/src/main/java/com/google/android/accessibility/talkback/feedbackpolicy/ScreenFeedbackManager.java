@@ -42,13 +42,13 @@ import com.google.android.accessibility.talkback.eventprocessor.EventState;
 import com.google.android.accessibility.talkback.eventprocessor.ProcessorAccessibilityHints;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.monitor.ScreenOnSpeechSuppression;
-import com.google.android.accessibility.talkback.gesture.GestureHints;
 import com.google.android.accessibility.talkback.gesture.GestureShortcutMapping;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.utils.AccessibilityEventListener;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
 import com.google.android.accessibility.utils.AccessibilityServiceCompatUtils;
 import com.google.android.accessibility.utils.AccessibilityWindowInfoUtils;
-import com.google.android.accessibility.utils.FeatureSupport;
 import com.google.android.accessibility.utils.Filter;
 import com.google.android.accessibility.utils.FocusFinder;
 import com.google.android.accessibility.utils.FormFactorUtils;
@@ -222,7 +222,16 @@ public class ScreenFeedbackManager
     pipeline.returnFeedback(
         eventId,
         com.google.android.accessibility.talkback.Feedback.speech(utterance, speakOptions)
-            .sound(com.google.android.accessibility.utils.R.raw.window_state)
+            // HAROLD (Decisions 20/24, VO-3): the window-change sound is the active
+            // style's PAGE_CHANGE sound. This is the talkback-module site; the
+            // utils-module FeedbackController also plays window_state internally
+            // for its own feedback and cannot be reached from here — the named
+            // leak, unchanged in every style.
+            .sound(
+                HaroldSoundSets.soundFor(
+                    service,
+                    SoundEvent.PAGE_CHANGE,
+                    com.google.android.accessibility.utils.R.raw.window_state))
             .vibration(com.google.android.accessibility.utils.R.array.window_state_pattern));
   }
 
@@ -584,25 +593,21 @@ public class ScreenFeedbackManager
         if (focus == null) {
           return feedback;
         }
-        final String gesture;
-        if ((Role.getRole(focus) == Role.ROLE_EDIT_TEXT
-            && AccessibilityWindowInfoUtils.getAnchoredWindow(focus) != null)) {
-          gesture =
-              gestureShortcutMapping.getGestureFromActionKey(
-                  context.getString(R.string.shortcut_value_next));
-        } else if (focus.getWindow().getType() == AccessibilityWindowInfo.TYPE_INPUT_METHOD) {
-          gesture =
-              gestureShortcutMapping.getGestureFromActionKey(
-                  context.getString(R.string.shortcut_value_previous_window));
-        } else {
+        // HAROLD (D-39(b)): the announcement is always the plain availability
+        // line. The gesture-instruction tail is removed by James's ruling, so
+        // the gesture lookups that fed it are gone; the two focus branches
+        // below now only decide whether the suggestions window is reachable
+        // from the current focus at all, preserving the original early return
+        // for any other focus.
+        boolean anchoredToEditText =
+            Role.getRole(focus) == Role.ROLE_EDIT_TEXT
+                && AccessibilityWindowInfoUtils.getAnchoredWindow(focus) != null;
+        boolean focusInImeWindow =
+            focus.getWindow().getType() == AccessibilityWindowInfo.TYPE_INPUT_METHOD;
+        if (!anchoredToEditText && !focusInImeWindow) {
           return feedback;
         }
-        String utterance =
-            (FeatureSupport.isMultiFingerGestureSupported() && gesture != null)
-                ? context.getString(
-                    R.string.suggestions_window_available_with_gesture,
-                    GestureHints.lowerCaseFirst(context, gesture))
-                : context.getString(R.string.suggestions_window_available);
+        String utterance = context.getString(R.string.suggestions_window_available);
         feedback.addPart(
             new FeedbackPart(utterance)
                 .forceFeedbackEvenIfAudioPlaybackActive(true)

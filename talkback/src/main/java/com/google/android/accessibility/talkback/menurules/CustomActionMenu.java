@@ -33,6 +33,7 @@ import com.google.android.accessibility.talkback.Feedback;
 import com.google.android.accessibility.talkback.Pipeline;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics;
+import com.google.android.accessibility.talkback.compositor.NotificationRowGate;
 import com.google.android.accessibility.talkback.contextmenu.AbstractOnContextMenuItemClickListener;
 import com.google.android.accessibility.talkback.contextmenu.ContextMenu;
 import com.google.android.accessibility.talkback.contextmenu.ContextMenuItem;
@@ -137,7 +138,18 @@ public class CustomActionMenu implements NodeMenu {
       if (AccessibilityNodeInfoUtils.isCustomAction(action)) {
         label = action.getLabel();
       } else if (id == AccessibilityNodeInfoCompat.ACTION_DISMISS) {
-        label = context.getString(R.string.title_action_dismiss);
+        // HAROLD (D-37): on a notification row — wherever notifications appear: the
+        // Notification Center, heads-up banners, the lock screen (James's ruling,
+        // 2026-12-04) — this action clears the notification, so it is labelled "Clear".
+        // Every other element keeps the general "Dismiss". The node tested is the one
+        // that owns this action list (each ancestor-recursion frame tests its own
+        // node), and the choice is display-only: the click still performs this same
+        // action id. A gate miss falls back to "Dismiss", today's behavior.
+        label =
+            context.getString(
+                NotificationRowGate.isNotificationRowAnywhere(node)
+                    ? R.string.title_action_clear
+                    : R.string.title_action_dismiss);
         deferToWindowsSrable = true;
       } else if (id == AccessibilityNodeInfoCompat.ACTION_EXPAND) {
         label = context.getString(R.string.title_action_expand);

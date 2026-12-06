@@ -104,6 +104,8 @@ import com.google.android.accessibility.talkback.focusmanagement.action.Navigati
 import com.google.android.accessibility.talkback.focusmanagement.record.FocusActionInfo;
 import com.google.android.accessibility.talkback.gesture.GestureHints;
 import com.google.android.accessibility.talkback.gesture.GestureShortcutMapping;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.talkback.menurules.NodeMenuRuleCreator;
 import com.google.android.accessibility.talkback.monitor.VolumeMonitor;
 import com.google.android.accessibility.talkback.monitor.VolumeMonitor.VolumeChangedListener;
@@ -1602,6 +1604,15 @@ public class SelectorController implements UserInputEventListener {
     selectPreviousOrNext(eventId, announceType, isNext, false);
   }
 
+  /** HAROLD (VO-3): emits the active style's ROTOR_TICK sound for one selector step. */
+  private void emitRotorTick(EventId eventId) {
+    int rotorTick =
+        HaroldSoundSets.soundFor(context, SoundEvent.ROTOR_TICK, /* fallbackRes= */ 0);
+    if (rotorTick != 0) {
+      pipeline.returnFeedback(eventId, Feedback.sound(rotorTick));
+    }
+  }
+
   private boolean selectPreviousOrNext(
       EventId eventId, AnnounceType announceType, boolean isNext, boolean showOverlay) {
     lateSettingSwitch.runNow();
@@ -1612,6 +1623,15 @@ public class SelectorController implements UserInputEventListener {
     if (settingsSize == 0) {
       return false;
     }
+    // HAROLD (Decisions 20/24, VO-3): one rotor tick per deliberate user step of
+    // the selector, additive to the spoken setting name — the VoiceOver rotor's
+    // ratchet. The 1.8 form ticked at the two public step doors; on this base
+    // both doors (selectPreviousOrNextSetting / ...WithoutOverlay) funnel into
+    // this single private method, so the tick sits here, after the empty
+    // guard — it fires only when a step actually happens, and no other caller
+    // reaches this method. The resolver returns the fallback 0 under TalkBack
+    // Familiar and Hybrid — no tick, exactly the base's silence.
+    emitRotorTick(eventId);
 
     // Get the index of the selected setting.
     @Nullable ScriptReadingControl currentControl = currentScriptControl(controls);
@@ -3424,10 +3444,21 @@ public class SelectorController implements UserInputEventListener {
       return;
     }
 
-    Editor editor = SharedPreferencesUtils.getSharedPreferences(context).edit();
+    SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(context);
+    Editor editor = prefs.edit();
     for (int i = 0; i < initialSelectorGestures.length; i++) {
-      // Assigns selector shortcuts to gestures.
-      editor.putString(initialSelectorGestures[i], selectorShortcutValues[i]);
+      // HAROLD (D-40): every key in initial_selector_gestures is a gesture-assignment
+      // key (pref_shortcut_*) owned by the gesture preset system
+      // (GesturePresetManager) or by the user's own per-gesture edits. Seed the
+      // upstream default only where no assignment has ever been stored. An
+      // unconditional write here silently rewrites an applied preset's rows with
+      // the TalkBack meanings — and the update ladder reaches this method on every
+      // Harold update, Harold's version codes sitting below the TalkBack 9.1 gate
+      // it was written for. The rest of the selector reset is untouched.
+      if (!prefs.contains(initialSelectorGestures[i])) {
+        // Assigns selector shortcuts to gestures.
+        editor.putString(initialSelectorGestures[i], selectorShortcutValues[i]);
+      }
     }
     editor.apply();
   }

@@ -49,6 +49,8 @@ import com.google.android.accessibility.talkback.Interpretation.UiChange.UiChang
 import com.google.android.accessibility.talkback.Interpretation.VoiceCommand;
 import com.google.android.accessibility.talkback.actor.voicecommands.VoiceCommandMapper;
 import com.google.android.accessibility.talkback.compositor.Compositor;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.talkback.compositor.EventInterpretation;
 import com.google.android.accessibility.talkback.eventprocessor.ProcessorAccessibilityHints;
 import com.google.android.accessibility.talkback.focusmanagement.FocusFeedbackMapper;
@@ -412,7 +414,16 @@ public final class Mappers {
               Feedback.part()
                   .setSound(
                       Feedback.Sound.create(
-                          R.raw.scroll_tone,
+                          // HAROLD (Decisions 20/24, VO-3): the active style's scroll
+                          // sound, chosen by the same resolver the
+                          // ScrollPositionFeedbackRule earcon uses, so this parallel
+                          // path can never disagree with the set — under VoiceOver
+                          // Familiar this is harold_vo_scroll, never the TalkBack
+                          // tone. (Flag H-5 stands: whether both paths fire per
+                          // scroll is an on-device check; if they do, the user now
+                          // hears the one set sound twice.)
+                          HaroldSoundSets.soundFor(
+                              context, SoundEvent.SCROLL, R.raw.scroll_tone),
                           rate,
                           volume,
                           /* ignoreVolumeAdjustment= */ false,

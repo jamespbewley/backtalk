@@ -324,29 +324,17 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
           SpeakOptions.create()
               .setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH)
               .setFlags(FeedbackItem.FLAG_NO_HISTORY);
-      final float volume;
-      if (ringerMode == AudioManager.RINGER_MODE_NORMAL) {
-        // Gets the volume of Backtalk's sounds, which use the speech volume.
-        final float talkbackVolume =
-            getStreamVolume(FailoverTextToSpeech.getSpeechAudioStream(service));
-        if ((talkbackVolume > 0)
-            && (audioManager.isWiredHeadsetOn() || audioManager.isBluetoothA2dpOn())) {
-          // TODO: refactor the following lines.
-          // Play the ringer beep on the default (music) stream to avoid
-          // issues with ringer audio (e.g. no speech on ICS and
-          // interruption of music on JB). Adjust playback volume to
-          // compensate for music volume.
-          final float ringVolume = getStreamVolume(AudioManager.STREAM_RING);
-          volume = Math.min(1.0f, (ringVolume / talkbackVolume));
-        } else {
-          volume = 1.0f;
-        }
-        // Normally we'll play the volume beep on the ring stream.
-        feedback = Feedback.part().setSound(Feedback.Sound.create(R.raw.screen_off, 1.0f, volume));
-        if (ttsText.length() > 0) {
-          feedback.speech(ttsText, speakOptions);
-        }
-      } else if (ttsText.length() > 0) {
+      // HAROLD (Decisions 20/24, VO-3 — adapted to this base): the screen-off
+      // earcon that used to ride this feedback (R.raw.screen_off here; the old
+      // fork's volume_beep) is RETIRED into KeyguardLockMonitor's single lock
+      // choice — that monitor alone emits lock feedback (the active style's
+      // lock sound, or "Screen locked."), so a locking screen-off can never
+      // produce earcon + set sound + speech. Only the ringer/screen-off speech
+      // remains, exactly as composed above. The screen-ON sound in
+      // handleScreenOn and the watch unlock chime in handleDeviceUnlocked are
+      // different feedback, not lock sounds, and are untouched; getStreamVolume
+      // therefore keeps its screen-on caller and is NOT removed on this base.
+      if (ttsText.length() > 0) {
         feedback = Feedback.speech(ttsText, speakOptions);
       }
     }

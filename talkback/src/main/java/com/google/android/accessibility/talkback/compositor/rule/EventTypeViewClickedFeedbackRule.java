@@ -26,6 +26,8 @@ import com.google.android.accessibility.talkback.compositor.AccessibilityNodeFee
 import com.google.android.accessibility.talkback.compositor.Compositor.HandleEventOptions;
 import com.google.android.accessibility.talkback.compositor.EventFeedback;
 import com.google.android.accessibility.talkback.compositor.GlobalVariables;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.talkback.compositor.TalkBackFeedbackProvider;
 import com.google.android.accessibility.utils.Role;
 import com.google.android.accessibility.utils.StringBuilderUtils;
@@ -67,7 +69,9 @@ public final class EventTypeViewClickedFeedbackRule {
                 .setForceFeedbackEvenIfMicrophoneActive(true)
                 .setForceFeedbackEvenIfSsbActive(true)
                 .setTtsSkipDuplicate(true)
-                .setEarcon(R.raw.tick)
+                // HAROLD (Decisions 20/24, VO-3): the activation sound is the active
+                // style's ACTIVATE sound.
+                .setEarcon(HaroldSoundSets.soundFor(context, SoundEvent.ACTIVATE, R.raw.tick))
                 .setHaptic(R.array.view_clicked_pattern)
                 .build());
   }

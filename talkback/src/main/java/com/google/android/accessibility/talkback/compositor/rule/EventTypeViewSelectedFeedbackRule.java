@@ -23,6 +23,7 @@ import static com.google.android.accessibility.utils.output.SpeechController.QUE
 import static com.google.android.accessibility.utils.output.SpeechController.QUEUE_MODE_INTERRUPT_AND_UNINTERRUPTIBLE_BY_NEW_SPEECH;
 import static com.google.android.accessibility.utils.output.SpeechController.QUEUE_MODE_UNINTERRUPTIBLE_BY_NEW_SPEECH;
 
+import android.content.Context;
 import android.text.TextUtils;
 import android.view.accessibility.AccessibilityEvent;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
@@ -34,6 +35,8 @@ import com.google.android.accessibility.talkback.compositor.EventFeedback;
 import com.google.android.accessibility.talkback.compositor.GlobalVariables;
 import com.google.android.accessibility.talkback.compositor.TalkBackFeedbackProvider;
 import com.google.android.accessibility.talkback.compositor.roledescription.RoleDescriptionExtractor;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.utils.Role;
 import com.google.android.accessibility.utils.output.SpeechController;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
@@ -58,11 +61,13 @@ public final class EventTypeViewSelectedFeedbackRule {
    * @param eventFeedbackRules the event feedback rules
    * @param globalVariables the global compositor variables
    * @param roleDescriptionExtractor the node role description extractor
+   * @param context the context for resolving the active style's sound set (HAROLD VO-3)
    */
   public static void addFeedbackRule(
       Map<Integer, Function<HandleEventOptions, EventFeedback>> eventFeedbackRules,
       GlobalVariables globalVariables,
-      RoleDescriptionExtractor roleDescriptionExtractor) {
+      RoleDescriptionExtractor roleDescriptionExtractor,
+      Context context) {
     eventFeedbackRules.put(
         EVENT_TYPE_VIEW_SELECTED,
         (eventOptions) ->
@@ -70,14 +75,16 @@ public final class EventTypeViewSelectedFeedbackRule {
                 eventOptions.eventObject,
                 eventOptions.sourceNode,
                 globalVariables,
-                roleDescriptionExtractor));
+                roleDescriptionExtractor,
+                context));
   }
 
   private static EventFeedback viewSelected(
       AccessibilityEvent event,
       AccessibilityNodeInfoCompat node,
       GlobalVariables globalVariables,
-      RoleDescriptionExtractor roleDescriptionExtractor) {
+      RoleDescriptionExtractor roleDescriptionExtractor,
+      Context context) {
     if (node == null) {
       LogUtils.e(TAG, "viewSelected() error: node is null.");
       return EMPTY_FEEDBACK;
@@ -95,7 +102,7 @@ public final class EventTypeViewSelectedFeedbackRule {
         .setTtsClearQueueGroup(ttsClearQueueGroup(role))
         .setTtsSkipDuplicate((role == Role.ROLE_PROGRESS_BAR || role == Role.ROLE_SEEK_CONTROL))
         .setHaptic(haptic(role, event, preferredLocale))
-        .setEarcon(earcon(role, event, node, preferredLocale))
+        .setEarcon(earcon(context, role, event, node, preferredLocale))
         .setEarconRate(EarconFeedbackUtils.getProgressBarChangeEarconRate(event, node))
         .setEarconVolume(EarconFeedbackUtils.getProgressBarChangeEarconVolume(event, node))
         // Progress bars get a quiet tone and, as in TalkBack, no vibration.
@@ -169,6 +176,7 @@ public final class EventTypeViewSelectedFeedbackRule {
   }
 
   private static int earcon(
+      Context context,
       int role,
       AccessibilityEvent event,
       AccessibilityNodeInfoCompat node,
@@ -179,11 +187,14 @@ public final class EventTypeViewSelectedFeedbackRule {
     if (role == Role.ROLE_SEEK_CONTROL) {
       return -1;
     }
+    // HAROLD (Decisions 20/24, VO-3): the selection focus tick is the active style's
+    // FOCUS sound. The progress-bar earcon above is value feedback, not a focus
+    // event, and keeps its base behavior in every style.
     return TextUtils.isEmpty(
             AccessibilityEventFeedbackUtils.getEventContentDescriptionOrEventAggregateText(
                 event, preferredLocale))
         ? -1
-        : R.raw.focus_actionable;
+        : HaroldSoundSets.soundFor(context, SoundEvent.FOCUS, R.raw.focus_actionable);
   }
 
   private static int haptic(int role, AccessibilityEvent event, Locale preferredLocale) {

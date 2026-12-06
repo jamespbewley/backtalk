@@ -33,6 +33,11 @@
       android:id="@+id/harold_direct_touch"
       android:orderInCategory="14"
       android:title="@string/title_harold_rotor_item_direct_touch" />
+  <!-- HAROLD: Speech on/off (layer 4, Batch B2) — sits with the other feedback toggles. -->
+  <item
+      android:id="@+id/harold_toggle_speech"
+      android:orderInCategory="15"
+      android:title="@string/shortcut_toggle_speech" />
   <item
       android:id="@+id/audio_ducking"
       android:orderInCategory="16"

@@ -29,6 +29,8 @@ import com.google.android.accessibility.talkback.compositor.Compositor.HandleEve
 import com.google.android.accessibility.talkback.compositor.CompositorUtils;
 import com.google.android.accessibility.talkback.compositor.EventFeedback;
 import com.google.android.accessibility.talkback.compositor.GlobalVariables;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets;
+import com.google.android.accessibility.talkback.gesture.HaroldSoundSets.SoundEvent;
 import com.google.android.accessibility.talkback.compositor.TalkBackFeedbackProvider;
 import com.google.android.accessibility.talkback.compositor.roledescription.TreeNodesDescription;
 import com.google.android.accessibility.talkback.eventprocessor.ProcessorPhoneticLetters;
@@ -76,7 +78,12 @@ public class EventTypeHoverEnterFeedbackRule {
                   treeNodesDescription,
                   globalVariables);
           boolean sourceNodeIsNull = (eventOptions.sourceNode == null);
-          int earcon = sourceNodeIsNull ? R.raw.focus : -1;
+          // HAROLD (Decisions 20/24, VO-3): the hover focus tick is the active
+          // style's FOCUS sound.
+          int earcon =
+              sourceNodeIsNull
+                  ? HaroldSoundSets.soundFor(context, SoundEvent.FOCUS, R.raw.focus)
+                  : -1;
           int haptic = sourceNodeIsNull ? R.array.view_hovered_pattern : -1;
 
           LogUtils.v(

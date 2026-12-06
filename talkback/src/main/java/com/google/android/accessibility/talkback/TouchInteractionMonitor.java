@@ -48,6 +48,7 @@ import android.accessibilityservice.AccessibilityService;
 import android.accessibilityservice.TouchInteractionController;
 import android.app.KeyguardManager;
 import android.content.ComponentCallbacks;
+import android.app.KeyguardManager;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.content.SharedPreferences.OnSharedPreferenceChangeListener;
@@ -732,7 +733,24 @@ public class TouchInteractionMonitor
             }
             break;
           case 3:
-            if (allPointersDownOnBottomEdge(event)) {
+            if (allPointersDownOnBottomEdge(event)
+                || (isKeyguardLocked()
+                    && isVoiceOverPresetRecorded()
+                    && !isImeWindowActive()
+                    && isUpwardSwipeInProgress(event))) {
+              // HAROLD (Decision 24, VO-UNLOCK): the second disjunct is the
+              // VoiceOver Familiar lock-screen unlock — under that preset the
+              // unlock gesture is the THREE-finger swipe up. Delegating hands
+              // the stream to SystemUI, whose keyguard performs the unlock.
+              // Only an upward swipe qualifies (every pointer travelled up
+              // past the passthrough slop), so three-finger scrolls in other
+              // directions on the lock screen still reach their matchers.
+              // Off the keyguard, or under any other recorded preset, only
+              // the base bottom-edge rule applies, exactly as shipped.
+              // D-46 verification: the disjunct requires the keyguard locked
+              // AND no IME window active (isImeWindowActive, the
+              // InputMethodMonitor seam) — an IME window can therefore never
+              // satisfy it, and voice typing is unreachable from this belt.
               requestDelegating("handleMotionEventStateTouchInteracting-3-points");
             }
             break;
@@ -856,6 +874,60 @@ public class TouchInteractionMonitor
       Performance.getInstance().onGestureDetectionStopped(eventId);
       eventId = null;
     }
+  }
+
+  /**
+   * HAROLD (Decision 24): whether the gesture preset of record is VoiceOver Familiar.
+   * Read live from the recorded preset key on every call — the same key {@code
+   * GesturePresetManager.applyPreset} writes and the D-40 fix makes authoritative — so
+   * keyguard gesture routing follows the preset the user actually holds, across restarts
+   * and preset switches, with no cached copy to go stale.
+   */
+  private boolean isVoiceOverPresetRecorded() {
+    String preset =
+        SharedPreferencesUtils.getStringPref(
+            sharedPreferences,
+            context.getResources(),
+            R.string.pref_harold_gesture_preset_key,
+            R.string.pref_harold_gesture_preset_default);
+    return context
+        .getString(R.string.pref_harold_gesture_preset_value_voiceover)
+        .equals(preset);
+  }
+
+  /**
+   * HAROLD (D-46): whether an input-method (IME) window is currently on screen, via the
+   * same seam {@code InputMethodMonitor.getActiveInputWindow()} uses ({@link
+   * AccessibilityServiceCompatUtils#getOnscreenInputWindowInfo}). The VO-UNLOCK belt
+   * consults it so no belt condition can fire while an IME window is active.
+   */
+  private boolean isImeWindowActive() {
+    return AccessibilityServiceCompatUtils.getOnscreenInputWindowInfo(service) != null;
+  }
+
+  /**
+   * HAROLD (Decision 24, VO-UNLOCK): whether a multi-pointer stream is an upward swipe
+   * in progress — every received pointer has travelled up from its down position by
+   * more than the passthrough slop, using the same per-pointer travel computation the
+   * two-pointer case of the touch-interacting handler uses.
+   */
+  private boolean isUpwardSwipeInProgress(MotionEvent event) {
+    int pointerCount = event.getPointerCount();
+    if (pointerCount == 0) {
+      return false;
+    }
+    for (int index = 0; index < pointerCount; ++index) {
+      int id = event.getPointerId(index);
+      if (!receivedPointerTracker.isReceivedPointerDown(id)) {
+        return false;
+      }
+      final float upTravel =
+          receivedPointerTracker.getReceivedPointerDownY(id) - event.getY(index);
+      if (upTravel < passthroughTotalSlop) {
+        return false;
+      }
+    }
+    return true;
   }
 
   private boolean allPointersDownOnBottomEdge(MotionEvent event) {

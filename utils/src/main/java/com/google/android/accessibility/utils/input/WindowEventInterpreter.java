@@ -1075,6 +1075,15 @@ public class WindowEventInterpreter implements WindowsDelegate, DisplayStateChan
               Window newWindow = (oldWindow == null) ? new Window() : oldWindow;
               newWindow.title = title;
               newWindow.setTitleFromWindowChange(title);
+              // HAROLD (D-34): record the owning package — taken from the window's
+              // root node — so the shade phrase-family gate in
+              // remapSystemShadePaneTitle (Stage I, D-18) can engage for records
+              // created on this path too; the window-state-change path already
+              // sets it, and without it the gate is silently inert here.
+              AccessibilityNodeInfo rootNode = AccessibilityWindowInfoUtils.getRoot(window);
+              if (rootNode != null && rootNode.getPackageName() != null) {
+                newWindow.eventPackageName = rootNode.getPackageName();
+              }
               windowIdToData.put(windowId, newWindow);
               LogDepth.log(TAG, depth, "windowId=%s %s", windowId, newWindow);
             }
@@ -1157,6 +1166,13 @@ public class WindowEventInterpreter implements WindowsDelegate, DisplayStateChan
     // Only updates title value for pane events.
     Window newWindow = (oldWindow == null) ? new Window() : oldWindow;
     newWindow.title = title;
+    // HAROLD (D-34): record the owning package (already in hand on the event), so
+    // the shade phrase-family gate in remapSystemShadePaneTitle can engage for
+    // pane-created records too; without it the gate is silently inert for records
+    // born on this path.
+    if (event.getPackageName() != null) {
+      newWindow.eventPackageName = event.getPackageName();
+    }
     newWindow.setHasAccessibilityPane(!isPaneDisappeared);
     if (!sourceAncestorHasPane(event)) {
       // Keep outer-most pane-title for window.
