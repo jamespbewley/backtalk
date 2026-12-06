@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">फ़ोकस इंडिकेटर बदलें</string>
   <string name="title_pref_category_manage_gestures">हाथ के जेस्चर</string>
   <string name="title_pref_manage_labels">पसंद से बनाए गए लेबल</string>
-  
   <string name="title_pref_category_context_menu">TalkBack मेन्यू को पसंद के मुताबिक बनाएं</string>
   <string name="title_pref_category_selector_menu">टेक्स्ट पढ़ने से जुड़े कंट्रोल को पसंद के मुताबिक सेट करें</string>
   <string name="title_pref_category_navigation_menu">नेविगेशन के विकल्पों में बदलाव करें</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack में हाथ के जेस्चर हैंडल करें</string>
   <string name="toast_pref_talkback_gesture_detection">सेटिंग को चालू करने के लिए, TalkBack को बंद करें और फिर से चालू करें.</string>
   <string name="title_pref_auto_image_captioning">अपने-आप मिलने वाली जानकारी</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack मेन्यू से \“इमेज के बारे में जानकारी सुनें\” को चुनकर, एआई से तैयार होने वाली इमेज के बारे में ज़्यादा जानकारी पाएं.\n\nआपके पास किसी इमेज या आइकॉन पर फ़ोकस करके, अपने-आप मिलने वाली जानकारी की सुविधा इस्तेमाल करने का विकल्प भी होता है. अपने-आप मिलने वाली जानकारी की सुविधा, किसी इंटरनेट कनेक्शन के बिना भी काम करती है.</string>
   <string name="title_pref_icon_detection">आइकॉन के बारे में अपने-आप मिलने वाली जानकारी</string>
   <string name="title_pref_image_description">इमेज के बारे में अपने-आप मिलने वाली जानकारी</string>
   <string name="title_pref_text_recognition">इमेज में मौजूद टेक्स्ट के बारे में अपने-आप मिलने वाली जानकारी</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack मेन्यू में से \"%1$s\" विकल्प चुनकर, ज़्यादा जानकारी सुनें</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">इमेज आपके डिवाइस में ही प्रोसेस होती हैं. इन्हें Google के पास प्रोसेस करने के लिए नहीं भेजा जाता.\n\nफ़िलहाल, जनरेटिव एआई की सुविधा एक्सपेरिमेंट के तौर पर उपलब्ध है. इसलिए, इससे गलतियां होंगी. जारी रखने का मतलब है कि आप %1$s से सहमत हैं.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">यह सुविधा आइकॉन, इमेज, और इमेज में मौजूद टेक्स्ट के लिए उपलब्ध है</string>
   <string name="summary_pref_auto_image_captioning_text_only">इमेज में मौजूद टेक्स्ट के लिए</string>
   <string name="summary_pref_auto_image_captioning_no_icon">इमेज में मौजूद इमेज और टेक्स्ट के लिए</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">यह सुविधा सिर्फ़ बिना लेबल वाले आइकॉन के लिए चालू है</string>
   <string name="summary_pref_auto_icon_detection_disabled">यह सुविधा बंद है</string>
   <string name="title_pref_enable_auto_image_caption">सभी इमेज के लिए</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">सिर्फ़ बिना लेबल वाली इमेज के लिए</string>
   <string name="title_pref_disable_auto_image_caption">इमेज के बारे में जानकारी नहीं सुननी है</string>
   <string name="title_pref_enable_auto_icon_detection">सभी आइकॉन के लिए</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">सिर्फ़ बिना लेबल वाले आइकॉन के लिए</string>
   <string name="title_pref_disable_auto_icon_detection">आइकॉन के बारे में जानकारी नहीं सुननी है</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">स्क्रीन की रोशनी कम कर दी गई है</string>
   <string name="screen_brightness_restored">स्क्रीन की रोशनी बढ़ा दी गई है</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack की सुलभता सेवा ने स्क्रीन की रोशनी कम कर दी है</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">सुलभता सुविधाओं के लिए आवाज़ बढ़ाएं या घटाएं</string>
   <string name="summary_support_change_touch_explore_latency">टाइपिंग के दौरान फ़ोकस में देरी का समय बढ़ाएं या घटाएं</string>
   <string name="summary_support_change_touch_focus_latency">फ़ोकस में देरी का समय बढ़ाएं या घटाएं</string>
-  
   <string name="summary_screen_overview_no_actions">स्क्रीन पर मौजूद कॉन्टेंट की खास जानकारी सुनें</string>
   <string name="summary_image_caption">चुनी हुई इमेज में मौजूद टेक्स्ट पढ़कर सुनाने और आइकॉन के बारे में बोलकर बताने की सुविधा</string>
   <string name="summary_summarize_view">व्यू की खास जानकारी बोलें</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack की मदद से, ब्रेल डिसप्ले का इस्तेमाल करने का तरीका जानें.</string>
   <string name="update_welcome_talkback_16.1">TalkBack के इस अपडेट में, स्क्रीन पर मौजूद जानकारी पाने की सुविधा को ज़्यादा भाषाओं में उपलब्ध कराया गया है. साथ ही, क्वालिटी से जुड़े अन्य सुधार किए गए हैं. इन सुधारों की वजह से, TalkBack को इस्तेमाल करना और भी आसान हो गया है.\n\nअगली कुछ स्क्रीन पर, आपको इन बदलावों के बारे में ज़्यादा जानकारी मिलेगी.\n\nइस जानकारी को बाद में, TalkBack की सेटिंग &gt; TalkBack में जोड़ी गई नई सुविधाएं पर जाकर देखा जा सकता है.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack के इस अपडेट में, स्क्रीन पर मौजूद जानकारी पाने की सुविधा को ज़्यादा भाषाओं में उपलब्ध कराया गया है. साथ ही, क्वालिटी से जुड़े अन्य सुधार किए गए हैं. इन सुधारों की वजह से, TalkBack को इस्तेमाल करना और भी आसान हो गया है.\n\nअगली कुछ स्क्रीन पर, आपको इन बदलावों के बारे में ज़्यादा जानकारी मिलेगी.\n\nइस जानकारी को बाद में, TalkBack की सेटिंग और फिर \'TalkBack में जोड़ी गई नई सुविधाएं\' पर जाकर देखा जा सकता है.</string>
-  
-  
   <string name="shortcut_for_dictation_title">बोली को लिखाई में बदलने की सुविधा के लिए शॉर्टकट</string>
   <string name="shortcut_for_dictation_content">अब Gboard इस्तेमाल करते समय, बोली को लिखाई में बदलने की सुविधा को चालू या बंद करने के लिए, दो उंगलियों से दो बार टैप किया जा सकता है.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">आपके फ़ोन पर खोला गया</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">इंटरनेट कनेक्शन की जांच करें</string>
   <string name="watch_remote_intent_error_confirmation_text">कृपया देख लें कि फ़ोन इंटरनेट से कनेक्ट है या नहीं</string>
-  
-  
   <string name="title_pref_thick_border">बॉर्डर की मोटाई</string>
   <string name="title_pref_category_border_color">रंग</string>
   <string name="title_pref_default_color">डिफ़ॉल्ट</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">फ़ोकस में देरी का समय कम करें</string>
   <string name="detected_result">इसका पता चला: %1$s</string>
   <string name="title_image_caption">इमेज के बारे में जानकारी सुनें</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">सेटिंग पर जाएं</string>
-  
-  
   <string name="detected_recognized_text">टेक्स्ट, \"%1$s\".</string>
   <string name="detected_icon_label">आइकॉन, \"%1$s\".</string>
   <string name="detected_image_description">इमेज, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s इमेज से मिलने वाली जानकारी थोड़ी-बहुत सटीक है.</string>
   <string name="low_confidence_image_description">%1$s इमेज से मिलने वाली जानकारी कम सटीक है.</string>
   <string name="action_activate">चालू करें</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">इमेज के बारे में जानकारी नहीं दी जा सकती</string>
   <string name="image_caption_with_hide_screen">स्क्रीन पर मौजूद कॉन्टेंट छिपा होने पर, इमेज की जानकारी देने की सुविधा काम नहीं करती. स्क्रीन पर मौजूद कॉन्टेंट दिखाएं और फिर से कोशिश करें.</string>
   <string name="feedback_button_state_set">चुना गया</string>
   <string name="feedback_button_state_unset">नहीं चुना गया</string>
-  
-  
-  
-  
   <string name="action_not_supported">यह कार्रवाई नहीं की जा सकती.</string>
   <string name="hint_select_action">कोई ऐसी कार्रवाई चुनें जिसे करने की सुविधा उपलब्ध हो.</string>
   <string name="no_action_available">कोई भी कार्रवाई उपलब्ध नहीं है.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">आइकॉन के बारे में अपने-आप मिली जानकारी मिटा दी गई</string>
   <string name="delete_image_description_hint">इमेज के बारे में अपने-आप मिली जानकारी मिटा दी गई</string>
   <string name="delete_all_image_captioning_hint">इमेज और आइकॉन के बारे में अपने-आप मिली जानकारी मिटा दी गई</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">स्पेलिंग बदल दी गई है</string>
   <string name="switch_gesture_set">हाथ के जेस्चर का सेट स्विच करें</string>
   <string name="switch_gesture_set_to">हाथ के जेस्चर के सेट %1$d पर स्विच करें</string>
