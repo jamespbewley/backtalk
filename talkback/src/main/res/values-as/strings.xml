@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ফ’কাছৰ সূচক সলনি কৰক</string>
   <string name="title_pref_category_manage_gestures">আঙুলিৰ স্পৰ্শৰে নিৰ্দেশসমূহ</string>
   <string name="title_pref_manage_labels">উপযোগিতা অনুসৰি সৃষ্টি কৰা লেবেলসমূহ</string>
-  
   <string name="title_pref_category_context_menu">TalkBackৰ মেনু কাষ্টমাইজ কৰক</string>
   <string name="title_pref_category_selector_menu">পঢ়াৰ নিয়ন্ত্ৰণ কাষ্টমাইজ কৰক</string>
   <string name="title_pref_category_navigation_menu">নেভিগেশ্বনৰ বিকল্পসমূহ সম্পাদনা কৰক</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBackত নিৰ্দেশনাসমূহ নিয়ন্ত্ৰণ কৰক</string>
   <string name="toast_pref_talkback_gesture_detection">ছেটিংটো সক্ৰিয় কৰিবলৈ প্ৰথমে TalkBack অফ কৰক আৰু তাৰ পাছত অন কৰক।</string>
   <string name="title_pref_auto_image_captioning">স্বয়ংক্ৰিয় বিৱৰণ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">আপুনি TalkBackৰ মেনুৰ পৰা \“প্ৰতিচ্ছবি বৰ্ণনা কৰক\” বাছনি কৰিলে সবিশেষপূৰ্ণ AI প্ৰতিচ্ছবিৰ বিৱৰণ লাভ কৰিব।\n\nআপুনি কোনো প্ৰতিচ্ছবি বা চিহ্নত ফ’কাছ কৰিলে স্বয়ংক্ৰিয় বিৱৰণো পাব পাৰে। স্বয়ংক্ৰিয় বিৱৰণে ইণ্টাৰনেট সংযোগৰ অবিহনে কাম কৰে।</string>
   <string name="title_pref_icon_detection">স্বয়ংক্ৰিয় চিহ্নৰ বিৱৰণ</string>
   <string name="title_pref_image_description">স্বয়ংক্ৰিয় প্ৰতিচ্ছবিৰ বিৱৰণ</string>
   <string name="title_pref_text_recognition">প্ৰতিচ্ছবিত থকা পাঠৰ বাবে স্বয়ংক্ৰিয় বিৱৰণ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">আপুনি TalkBack মেনুৰ পৰা \"%1$s\" বাছনি কৰিলে দীঘলীয়া বিৱৰণ শুনিবলৈ পাব</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">প্ৰতিচ্ছবিবোৰ আপোনাৰ ডিভাইচত প্ৰক্ৰিয়াকৰণ কৰা হয় আৰু সেয়া কেতিয়াও Googleলৈ পঠিওৱা নহয়।\n\nGenerative AI হৈছে পৰীক্ষামূলক, সেয়ে ই ভুল কৰিব। অব্যাহত ৰাখি, আপুনি %1$sত সন্মতি দিয়ে।</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">প্ৰতিচ্ছবিত থকা চিহ্ন, প্ৰতিচ্ছবি আৰু পাঠৰ বাবে</string>
   <string name="summary_pref_auto_image_captioning_text_only">প্ৰতিচ্ছবিত থকা পাঠৰ বাবে</string>
   <string name="summary_pref_auto_image_captioning_no_icon">প্ৰতিচ্ছবিত থকা প্ৰতিচ্ছবি আৰু পাঠৰ বাবে</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">কেৱল লেবেল নথকা চিহ্নৰ বাবে অন কৰা আছে</string>
   <string name="summary_pref_auto_icon_detection_disabled">অফ আছে</string>
   <string name="title_pref_enable_auto_image_caption">আটাইবোৰ প্ৰতিচ্ছবি</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">কেৱল লেবেল নথকা প্ৰতিচ্ছবি</string>
   <string name="title_pref_disable_auto_image_caption">প্ৰতিচ্ছবিৰ বৰ্ণনা নকৰিব</string>
   <string name="title_pref_enable_auto_icon_detection">আটাইবোৰ চিহ্ন</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">কেৱল লেবেল নথকা চিহ্ন</string>
   <string name="title_pref_disable_auto_icon_detection">চিহ্নৰ বৰ্ণনা নকৰিব</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">স্ক্ৰীনখন লুকুওৱা হৈছে</string>
   <string name="screen_brightness_restored">স্ক্ৰীনখন দেখুৱাই থকা হৈছে</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBackৰ সাধ্য-সুবিধাৰ সেৱাই স্ক্ৰীনখন লুকুৱাইছে</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">সাধ্য সুবিধাৰ ভলিউম বঢ়াওক অথবা কমাওক</string>
   <string name="summary_support_change_touch_explore_latency">টাইপিং ফ’কাছ বিলম্ব বৃদ্ধি বা হ্ৰাস কৰক</string>
   <string name="summary_support_change_touch_focus_latency">ফ’কাছ বিলম্ব বৃদ্ধি বা হ্ৰাস কৰক</string>
-  
   <string name="summary_screen_overview_no_actions">স্ক্ৰীনৰ সমলৰ এটা সাৰাংশ শুনক</string>
   <string name="summary_image_caption">এখন বাছনি কৰা প্ৰতিচ্ছবিৰ ভিতৰত থকা পাঠ আৰু চিহ্নসমূহ কওক</string>
   <string name="summary_summarize_view">ভিউৰ সাৰাংশ কওক</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBackৰ সৈতে ব্ৰেইল ডিছপ্লে’ কেনেকৈ ব্যৱহাৰ কৰিব লাগে জানক।</string>
   <string name="update_welcome_talkback_16.1">TalkBackৰ এই আপডে’টটোৱে অধিক ভাষাত স্ক্ৰীনৰ বৰ্ণনা দিয়া সুবিধাৰ সমৰ্থন আৰু ইয়াক ব্যৱহাৰ কৰিবলৈ সহজ কৰি তোলা আন গুণগত মানৰ উন্নীতকৰণ আগবঢ়ায়।\n\nএই সালসলনিসমূহৰ বিষয়ে আপুনি পৰৱৰ্তী কেইখনমান স্ক্ৰীনত অধিক জানিবলৈ পাব।\n\nআপুনি পাছত TalkBackৰ ছেটিং &gt; TalkBackৰ নতুন সুবিধালৈ গৈ এই তথ্য পৰ্যালোচনা কৰিব পাৰে।</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBackৰ এই আপডে’টটোৱে অধিক ভাষাত স্ক্ৰীনৰ বৰ্ণনা দিয়া সুবিধাৰ সমৰ্থন আৰু ইয়াক ব্যৱহাৰ কৰিবলৈ সহজ কৰি তোলা আন গুণগত মানৰ উন্নীতকৰণ আগবঢ়ায়।\n\nএই সালসলনিসমূহৰ বিষয়ে আপুনি পৰৱৰ্তী কেইখনমান স্ক্ৰীনত অধিক জানিবলৈ পাব।\n\nআপুনি পাছত TalkBackৰ ছেটিং আৰু তাৰ পাছত TalkBackৰ নতুন সুবিধালৈ গৈ এই তথ্য পৰ্যালোচনা কৰিব পাৰে।</string>
-  
-  
   <string name="shortcut_for_dictation_title">ভইচ টাইপিঙৰ বাবে শ্বৰ্টকাট</string>
   <string name="shortcut_for_dictation_content">Gboard ব্যৱহাৰ কৰাৰ সময়ত, আপুনি এতিয়া ভইচ টাইপিং আৰম্ভ বা বন্ধ কৰিবলৈ দুটা আঙুলিৰে দুবাৰ টিপাৰ সুবিধা ব্যৱহাৰ কৰিব পাৰে।
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">আপোনাৰ ফ’নত খোলা হৈছে</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">সংযোগ পৰীক্ষা কৰক</string>
   <string name="watch_remote_intent_error_confirmation_text">অনুগ্ৰহ কৰি, ফ\'নটো সংযোগ কৰি থোৱা আছেনে নাই সেয়া পৰীক্ষা কৰক।</string>
-  
-  
   <string name="title_pref_thick_border">মোটা সীমা</string>
   <string name="title_pref_category_border_color">ৰং</string>
   <string name="title_pref_default_color">ডিফ’ল্ট</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ফ’কাছ বিলম্ব হ্ৰাস কৰক</string>
   <string name="detected_result">চিনাক্ত কৰা হৈছে: %1$s</string>
   <string name="title_image_caption">প্ৰতিচ্ছবিখনৰ বিৱৰণ দিয়ক</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ছেটিঙলৈ যাওক</string>
-  
-  
   <string name="detected_recognized_text">পাঠ, \"%1$s\"।</string>
   <string name="detected_icon_label">চিহ্ন, \"%1$s\"।</string>
   <string name="detected_image_description">প্ৰতিচ্ছবি, \"%1$s\"।</string>
   <string name="medium_confidence_image_description">%1$sৰ বিৱৰণৰ সঠিকতা: মধ্যমীয়া।</string>
   <string name="low_confidence_image_description">%1$sৰ বিৱৰণৰ সঠিকতা: কম।</string>
   <string name="action_activate">সক্ৰিয় কৰক</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">প্ৰতিচ্ছবি বৰ্ণনা কৰিব নোৱাৰি</string>
   <string name="image_caption_with_hide_screen">স্ক্ৰীনখন লুকুৱাই ৰখা অৱস্থাত প্ৰতিচ্ছবিৰ বিৱৰণ উপলব্ধ। আপোনাৰ স্ক্ৰীনখন দেখুৱাওক আৰু পুনৰ চেষ্টা কৰক।</string>
   <string name="feedback_button_state_set">বাছনি কৰা হৈছে</string>
   <string name="feedback_button_state_unset">বাছনি কৰা হোৱা নাই</string>
-  
-  
-  
-  
   <string name="action_not_supported">কাৰ্যটো সমৰ্থিত নহয়।</string>
   <string name="hint_select_action">অনুগ্ৰহ কৰি এটা সমৰ্থিত কাৰ্য বাছনি কৰক।</string>
   <string name="no_action_available">কোনো কাৰ্য নাই।</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">চিহ্নৰ স্বয়ংক্ৰিয় বিৱৰণ মচা হৈছে</string>
   <string name="delete_image_description_hint">প্ৰতিচ্ছবিৰ স্বয়ংক্ৰিয় বিৱৰণ মচা হৈছে</string>
   <string name="delete_all_image_captioning_hint">প্ৰতিচ্ছবি আৰু চিহ্নৰ স্বয়ংক্ৰিয় বিৱৰণ মচা হৈছে</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">পাঠ সলনি কৰা হৈছে</string>
   <string name="switch_gesture_set">নিৰ্দেশৰ ছেট সলনি কৰক</string>
   <string name="switch_gesture_set_to">নিৰ্দেশৰ ছেট %1$dলৈ সলনি কৰক</string>
