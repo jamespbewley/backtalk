@@ -155,7 +155,7 @@ public final class PronunciationDictionary implements SpeechTextTransformer {
   // SharedPreferences keeps only a weak reference to listeners, so the listener must be held
   // strongly for as long as this dictionary lives. TalkBackService holds the dictionary in a
   // field for the life of the service, which keeps the whole chain alive.
-  private final @Nullable SharedPreferences.OnSharedPreferenceChangeListener
+  private final SharedPreferences.@Nullable OnSharedPreferenceChangeListener
       preferenceChangeListener;
 
   private volatile Snapshot snapshot;
