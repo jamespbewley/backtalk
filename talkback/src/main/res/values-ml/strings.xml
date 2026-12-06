@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">ഫോക്കസ് ഇൻഡിക്കേറ്റർ മാറ്റുക</string>
   <string name="title_pref_category_manage_gestures">ജെസ്‌റ്ററുകൾ</string>
   <string name="title_pref_manage_labels">ഇഷ്ടാനുസൃത ലേബലുകൾ</string>
-  <string name="title_pref_manage_customize_menus">എഡിറ്റ് മെനുകൾ</string>
+  
   <string name="title_pref_category_context_menu">TalkBack മെനു ഇഷ്‌ടാനുസൃതമാക്കുക</string>
   <string name="title_pref_category_selector_menu">വായനാ നിയന്ത്രണങ്ങൾ ഇഷ്‌ടാനുസൃതമാക്കുക</string>
   <string name="title_pref_category_navigation_menu">നാവിഗേഷൻ ഓപ്ഷനുകൾ എഡിറ്റ് ചെയ്യുക</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack-ൽ ജെസ്‌ച്ചറുകൾ കെെകാര്യം ചെയ്യുക</string>
   <string name="toast_pref_talkback_gesture_detection">ക്രമീകരണം സജീവമാക്കാൻ TalkBack ഓഫാക്കി വീണ്ടും ഓണാക്കുക.</string>
   <string name="title_pref_auto_image_captioning">സ്വയമേവയുള്ള വിവരണങ്ങൾ</string>
-  <string name="title_pref_gemini_settings">Gemini ക്രമീകരണം</string>
-  <string name="title_pref_gemini_enabled">Gemini ശബ്ദ കമാൻഡ്</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">TalkBack മെനുവിൽ നിന്ന് നിങ്ങൾ \“ചിത്രം വിവരിക്കുക\” തിരഞ്ഞെടുക്കുമ്പോൾ, AI ചിത്രത്തിന്റെ വിശദമായ വിവരണങ്ങൾ നേടുക.\n\nനിങ്ങൾ ഒരു ചിത്രം അല്ലെങ്കിൽ ഐക്കൺ ഫോക്കസ് ചെയ്യുമ്പോൾ സ്വയമേവയുള്ള വിവരണങ്ങളും നിങ്ങൾക്ക് നേടാം. ഇന്റർനെറ്റ് കണക്ഷനില്ലാതെ തന്നെ സ്വയമേവയുള്ള വിവരണങ്ങൾ പ്രവർത്തിക്കും.</string>
   <string name="title_pref_icon_detection">സ്വയമേവയുള്ള ഐക്കൺ വിവരണങ്ങൾ</string>
   <string name="title_pref_image_description">സ്വയമേവയുള്ള ചിത്ര വിവരണങ്ങൾ</string>
   <string name="title_pref_text_recognition">ചിത്രങ്ങളിലെ ടെക്സ്റ്റിനുള്ള സ്വയമേവയുള്ള വിവരണങ്ങൾ</string>
-  <string name="dialog_title_turn_on_image_description">ക്രമീകരണത്തിൽ ചിത്ര വിവരണങ്ങൾ ഓണാക്കുക</string>
-  <string name="dialog_message_turn_on_image_description">സ്വയമേവയുള്ള അല്ലെങ്കിൽ വിശദമായ ചിത്ര വിവരണങ്ങൾ ഓണാക്കിയതിന് ശേഷം നിങ്ങൾക്ക് വീണ്ടും ശ്രമിക്കാം</string>
-  <string name="title_pref_detailed_image_description">ചിത്രത്തിന്റെ വിശദമായ വിവരങ്ങൾ</string>
+  
+  
+  
   <string name="summary_pref_ai_description">TalkBack മെനുവിൽ നിന്ന് \"%1$s\" നിങ്ങൾ തിരഞ്ഞെടുക്കുമ്പോൾ ദൈർഘ്യമേറിയ വിവരണങ്ങൾ കേൾക്കുക</string>
-  <string name="dialog_message_on_device_ai_description">പിന്തുണയുള്ള ആപ്പുകളിലെ ചിത്രത്തിൽ ഫോക്കസ് ചെയ്യുമ്പോൾ നിങ്ങളൊരു ഹ്രസ്വ വിവരണം കേൾക്കും.\n\nചിത്രങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിലാണ് പ്രോസസ് ചെയ്യുന്നത്, അവ ഒരിക്കലും Google-ലേക്ക് അയയ്ക്കില്ല. \n\nജനറേറ്റീവ് AI പരീക്ഷണാത്മകമാണ്, അതിനാൽ ഇത് തെറ്റുകൾ വരുത്തും. തുടരുന്നതിലൂടെ, <a href="https://policies.google.com/terms/generative-ai">Google-ന്റെ സേവന നിബന്ധനകൾ</a> നിങ്ങൾ അംഗീകരിക്കുകയാണ്.</string>
-  <string name="enable_gemini">ഓണാക്കുക</string>
-  <string name="powered_by_gemini">ജനറേറ്റീവ് AI നൽകുന്നത്</string>
-  <string name="detailed_image_description_ongoing_hint">വിവരണം ലഭ്യമാക്കുന്നു</string>
-  <string name="detailed_image_description_result_prefix">കണ്ടെത്തി: ചിത്രം. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">സ്വയമേവയുള്ള ചിത്ര വിവരണങ്ങൾക്ക് ഡൗൺലോഡ് ആവശ്യമാണ്</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">ചിത്രങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിലാണ് പ്രോസസ് ചെയ്യുന്നത്, അവ ഒരിക്കലും Google-ലേക്ക് അയയ്‌ക്കില്ല.\n\nജനറേറ്റീവ് AI പരീക്ഷണാത്മകമാണ്, അത് തെറ്റുകൾ വരുത്തും. തുടരുന്നതിലൂടെ, നിങ്ങൾ %1$s അംഗീകരിക്കുന്നു.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-ന്റെ സേവന നിബന്ധനകൾ</string>
-  <string name="message_aifeature_downloading">AI മോഡൽ ഡൗൺലോഡ് ചെയ്യുന്നു. ഇതിന് കുറച്ച് സമയമെടുക്കാം. ഇത് പൂർത്തിയാകുമ്പോൾ നിങ്ങൾക്ക് അറിയിപ്പ് ലഭിക്കും.</string>
-  <string name="message_aifeature_downloading_with_progress">ഡൗൺലോഡ് ചെയ്യൽ പുരോഗമിക്കുന്നു. %2$dMB-യിൽ %1$d ഡൗൺലോഡ് ചെയ്തു.</string>
-  <string name="message_aifeature_download_complete">AI മോഡൽ ഡൗൺലോഡ് ചെയ്തു. TalkBack-ന് ഇപ്പോൾ ചിത്ര വിവരണങ്ങൾ സൃഷ്ടിക്കാം.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">ഐക്കണുകൾ, ചിത്രങ്ങൾ, ചിത്രങ്ങളിലെ ടെക്സ്റ്റ് എന്നിവയ്ക്ക്</string>
   <string name="summary_pref_auto_image_captioning_text_only">ചിത്രങ്ങളിലെ ടെക്സ്റ്റിനായി</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ചിത്രങ്ങൾക്കും ചിത്രങ്ങളിലെ ടെക്സ്റ്റിനും</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ലേബൽ ചെയ്യാത്ത ഐക്കണുകൾക്ക് മാത്രം ഓണാണ്</string>
   <string name="summary_pref_auto_icon_detection_disabled">ഓഫാണ്</string>
   <string name="title_pref_enable_auto_image_caption">എല്ലാ ചിത്രങ്ങൾക്കും</string>
-  <string name="title_pref_enable_auto_image_caption_arg">എല്ലാ ചിത്രങ്ങളും\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">ബാറ്ററിയുടെ ഉപയോഗം വളരെ കൂടുതൽ വർദ്ധിപ്പിക്കുന്നു</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ലേബൽ ചെയ്യാത്ത ചിത്രങ്ങൾക്ക് മാത്രം</string>
   <string name="title_pref_disable_auto_image_caption">ചിത്രങ്ങൾ വിവരിക്കരുത്</string>
   <string name="title_pref_enable_auto_icon_detection">എല്ലാ ഐക്കണുകളും</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ലേബൽ ചെയ്യാത്ത ഐക്കണുകൾക്ക് മാത്രം</string>
   <string name="title_pref_disable_auto_icon_detection">ഐക്കണുകൾ വിവരിക്കരുത്</string>
-  <string name="dialog_message_on_device_ai_model_download">പിന്തുണയുള്ള ആപ്പുകളിലെ ചിത്രത്തിൽ ഫോക്കസ് ചെയ്യുമ്പോൾ നിങ്ങളൊരു ഹ്രസ്വ വിവരണം കേൾക്കും.\n\nചിത്രങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിലാണ് പ്രോസസ് ചെയ്യുന്നത്, അവ ഒരിക്കലും Google-ലേക്ക് അയയ്ക്കില്ല.\n\nജനറേറ്റീവ് AI പരീക്ഷണാത്മകമാണ്, അത് തെറ്റുകൾ വരുത്തും. തുടരുന്നതിലൂടെ, നിങ്ങൾ %1$s അംഗീകരിക്കുന്നു.</string>
-  <string name="title_pref_enable_gemini_support">ഓണാണ്</string>
-  <string name="title_pref_disable_gemini_support">ഓഫാണ്</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini പ്രവർത്തനക്ഷമമാണ്</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini പ്രവർത്തനരഹിതമാണ്</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">സ്ക്രീൻ മറച്ചിരിക്കുന്നു</string>
   <string name="screen_brightness_restored">സ്ക്രീൻ കാണിക്കുന്നു</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack ഉപയോഗസഹായി സേവനം സ്‌ക്രീൻ മറച്ചിരിക്കുന്നു</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">ഉപയോഗസഹായി വോളിയം കൂട്ടുക അല്ലെങ്കിൽ കുറയ്ക്കുക</string>
   <string name="summary_support_change_touch_explore_latency">ടൈപ്പിംഗ് ഫോക്കസ് ഡിലേ കൂട്ടുകയോ കുറയ്ക്കുകയോ ചെയ്യുക</string>
   <string name="summary_support_change_touch_focus_latency">ഫോക്കസ് ഡിലേ കൂട്ടുകയോ കുറയ്ക്കുകയോ ചെയ്യുക</string>
-  <string name="summary_screen_overview">പ്രവർത്തന ബട്ടണുകൾ ഉപയോഗിച്ച് സ്ക്രീൻ സംഗ്രഹിക്കുക</string>
+  
   <string name="summary_screen_overview_no_actions">സ്ക്രീനിലെ ഉള്ളടക്കത്തിന്റെ സംഗ്രഹം കേൾക്കുക</string>
   <string name="summary_image_caption">തിരഞ്ഞെടുത്ത ഒരു ചിത്രത്തിനകത്തെ ടെക്സ്റ്റും ഐക്കണുകളും പറയുക</string>
   <string name="summary_summarize_view">കാഴ്ചയുടെ സംഗ്രഹം പറയുക</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">TalkBack-ന്റെ സഹായത്തോടെ, നിങ്ങളുടെ ബ്രെയ്‌ലി ഡിസ്പ്ലേ ഉപയോഗിക്കുന്നത് എങ്ങനെയെന്ന് അറിയുക.</string>
   <string name="update_welcome_talkback_16.1">ഈ TalkBack അപ്‌ഡേറ്റ്, കൂടുതൽ ഭാഷകളിൽ \'സ്‌ക്രീൻ വിവരിക്കുക\' എന്നതിനുള്ള പിന്തുണയും TalkBack ഉപയോഗിക്കാൻ എളുപ്പമാക്കുന്ന മറ്റ് നിലവാര മെച്ചപ്പെടുത്തലുകളും അവതരിപ്പിക്കുന്നു.\n\nഅടുത്ത ഏതാനും സ്‌ക്രീനുകളിൽ നിങ്ങൾക്ക് ഈ മാറ്റങ്ങളെ കുറിച്ച് കൂടുതൽ അറിയാനാകും.\n\nTalkBack ക്രമീകരണം &gt; TalkBack-ലെ പുതിയ ഫീച്ചറുകൾ എന്നതിൽ നിങ്ങൾക്ക് ഈ വിവരങ്ങൾ പിന്നീട് അവലോകനം ചെയ്യാം.</string>
   <string name="update_welcome_talkback_16.1_tts">ഈ TalkBack അപ്‌ഡേറ്റ്, കൂടുതൽ ഭാഷകളിൽ \'സ്‌ക്രീൻ വിവരിക്കുക\' എന്നതിനുള്ള പിന്തുണയും TalkBack ഉപയോഗിക്കാൻ എളുപ്പമാക്കുന്ന മറ്റ് നിലവാര മെച്ചപ്പെടുത്തലുകളും അവതരിപ്പിക്കുന്നു.\n\nഅടുത്ത ഏതാനും സ്‌ക്രീനുകളിൽ നിങ്ങൾക്ക് ഈ മാറ്റങ്ങളെ കുറിച്ച് കൂടുതൽ അറിയാനാകും.\n\nTalkBack ക്രമീകരണം, തുടർന്ന് TalkBack-ലെ പുതിയ ഫീച്ചറുകൾ എന്നതിൽ നിങ്ങൾക്ക് ഈ വിവരങ്ങൾ പിന്നീട് അവലോകനം ചെയ്യാം.</string>
-  <string name="describe_screen_and_qna_title">സ്‌‌ക്രീൻ വിവരിക്കുക, Gemini-യോട് ചോദിക്കുക എന്നിവയ്ക്കുള്ള പുതിയ ഭാഷകൾ</string>
-  <string name="describe_screen_and_qna_content">സ്‌‌ക്രീൻ വിവരിക്കുക, Gemini-യോട് ചോദിക്കുക എന്നിവ ഇപ്പോൾ കൂടുതൽ ഭാഷകളിൽ ലഭ്യമാണ്. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;സഹായകേന്ദ്രത്തിൽ കൂടുതലറിയുക&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">വോയ്‌സ് ടൈപ്പിംഗിനുള്ള കുറുക്കുവഴി</string>
   <string name="shortcut_for_dictation_content">Gboard ഉപയോഗിക്കുമ്പോൾ, വോയ്‌സ് ടൈപ്പിംഗ് ആരംഭിക്കാനോ നിർത്താനോ നിങ്ങൾക്ക് ഇപ്പോൾ രണ്ട് വിരലുകൾ കൊണ്ടുള്ള ഡബിൾ ടാപ്പ് ഉപയോഗിക്കാം.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">നിങ്ങളുടെ ഫോണിൽ തുറന്നു</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">കണക്ഷൻ പരിശോധിക്കുക</string>
   <string name="watch_remote_intent_error_confirmation_text">ഫോൺ കണക്‌റ്റ് ചെയ്‌തിട്ടുണ്ടെന്ന് പരിശോധിക്കുക.</string>
-  <string name="image_qna_voice_input_empty">സംഭാഷണമൊന്നും തിരിച്ചറിഞ്ഞില്ല.</string>
-  <string name="image_qna_answer_unavailable">ഉത്തരമൊന്നും ലഭ്യമല്ല.</string>
+  
+  
   <string name="title_pref_thick_border">കനമുള്ള ബോർഡറുകൾ</string>
   <string name="title_pref_category_border_color">നിറം</string>
   <string name="title_pref_default_color">ഡിഫോൾട്ട്</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">ഫോക്കസ് ഡിലേ കുറയ്ക്കുക</string>
   <string name="detected_result">കണ്ടെത്തി: %1$s</string>
   <string name="title_image_caption">ചിത്രം വിവരിക്കുക</string>
-  <string name="image_caption_with_gemini_prefix">ഈ ചിത്രം വിവരിക്കൂ. പ്രതികരണത്തിൽ മാർക്കപ്പ് ഉപയോഗിക്കരുത്.</string>
-  <string name="image_qna_with_history">ഇത് ചിത്രത്തെ കുറിച്ച് ഒരു ഉപയോക്താവും AI അസിസ്‌റ്റന്റും തമ്മിലുള്ള സംഭാഷണമാണ്. അന്തിമ USER സന്ദേശത്തോട് പ്രതികരിച്ചുകൊണ്ട്, ചുവടെ നൽകിയിട്ടുള്ള ചരിത്രം അടിസ്ഥാനമാക്കി സംഭാഷണം തുടരുക. ഈ നിർദ്ദേശങ്ങൾ പിന്തുടരുക:
-**നിർദ്ദേശങ്ങൾ:**
-* ചോദ്യത്തിന് ഒറ്റ വാചകത്തിൽ ഉത്തരം നൽകി നിങ്ങളുടെ പ്രതികരണം ആരംഭിക്കുക
-* അതിന് ശേഷം, സഹായകരമെന്ന് തോന്നുന്നെങ്കിൽ കൂടുതൽ വിശദാംശങ്ങൾ നൽകി നിങ്ങൾക്ക് വിശദീകരിക്കാം
-* അഭിപ്രായം നേടുകയെന്നതാണ് ഉപയോക്താവിന്റെ ഉദ്ദേശ്യമെങ്കിൽ മാത്രം അഭിപ്രായങ്ങൾ നൽകുക. അല്ലെങ്കിൽ വസ്തുതകളിൽ ഉറച്ചുനിൽക്കുക
-* സ്ക്രീനിലെ ഏതെങ്കിലും വസ്തുവിന്റെ സ്ഥാനത്തെ കുറിച്ച് ഉപയോക്താവ് ചോദിച്ചാൽ, സ്‌ക്രീനിൽ ദൃശ്യമാകുന്ന മറ്റ് ഘടകങ്ങളുമായി ബന്ധപ്പെടുത്താതെ, മുഴുവൻ സ്‌ക്രീനിന് (ഉദാ. \"മുകളിൽ വലതുവശത്തുള്ള ടാബ് ബാറിൽ\") ആപേക്ഷികമായി അതിന്റെ സ്ഥാനം വിവരിക്കണം. ഇടതുവശവും വലതുവശവും തമ്മിലുള്ള ആശയക്കുഴപ്പം ഒഴിവാക്കാൻ ശ്രദ്ധിക്കേണ്ടത് പ്രധാനമാണ്
-* ഉപയോക്താവ് നിങ്ങളോട് സ്ക്രീനുമായി ഇടപഴകാൻ ആവശ്യപ്പെട്ടാൽ (ഉദാ. ടാപ്പ് ചെയ്യുക, സ്ക്രോൾ ചെയ്യുക, ടാപ്പ് ചെയ്യുക, തിരയുക), \"ക്ഷമിക്കണം, എനിക്ക് ഇപ്പോൾ സ്ക്രീനിനെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് മാത്രമേ ഉത്തരം നൽകാൻ കഴിയൂ\" എന്ന് നിങ്ങൾ പ്രതികരിക്കണം
-* സ്ക്രീൻഷോട്ടിൽ ദൃശ്യമല്ലാത്ത വിവരങ്ങളെക്കുറിച്ച് ഉപയോക്താവ് ചോദിക്കുകയാണെങ്കിൽ, ആ വിവരങ്ങൾ സ്ക്രീനിൽ കാണിച്ചിട്ടില്ലെന്ന് നിങ്ങൾ വ്യക്തമാക്കുകയും തുടർന്ന് നിങ്ങളുടെ പൊതുവിജ്ഞാനത്തെ അടിസ്ഥാനമാക്കി ചോദ്യത്തിന് ഉത്തരം നൽകുകയും വേണം
-* നിങ്ങളുടെ പ്രതികരണത്തിൽ മാർക്ക്‌ഡൗൺ ഒന്നും ഉപയോഗിക്കരുത്.
-**സംഭാഷണ ചരിത്രം:**</string>
-  <string name="screen_qna_with_history">ഇത് സ്‌ക്രീനിനെ കുറിച്ച് ഒരു ഉപയോക്താവും AI അസിസ്‌റ്റന്റും തമ്മിലുള്ള സംഭാഷണമാണ്. അന്തിമ USER സന്ദേശത്തോട് പ്രതികരിച്ചുകൊണ്ട്, ചുവടെ നൽകിയിട്ടുള്ള ചരിത്രം അടിസ്ഥാനമാക്കി സംഭാഷണം തുടരുക. ഈ നിർദ്ദേശങ്ങൾ പിന്തുടരുക:
-**നിർദ്ദേശങ്ങൾ:**
-* ചോദ്യത്തിന് ഒറ്റ വാചകത്തിൽ ഉത്തരം നൽകി നിങ്ങളുടെ പ്രതികരണം ആരംഭിക്കുക
-* അതിന് ശേഷം, സഹായകരമെന്ന് തോന്നുന്നെങ്കിൽ കൂടുതൽ വിശദാംശങ്ങൾ നൽകി നിങ്ങൾക്ക് വിശദീകരിക്കാം
-* അഭിപ്രായം നേടുകയെന്നതാണ് ഉപയോക്താവിന്റെ ഉദ്ദേശ്യമെങ്കിൽ മാത്രം അഭിപ്രായങ്ങൾ നൽകുക. അല്ലെങ്കിൽ വസ്തുതകളിൽ ഉറച്ചുനിൽക്കുക
-* സ്ക്രീനിലെ ഏതെങ്കിലും വസ്തുവിന്റെ സ്ഥാനത്തെ കുറിച്ച് ഉപയോക്താവ് ചോദിച്ചാൽ, സ്‌ക്രീനിൽ ദൃശ്യമാകുന്ന മറ്റ് ഘടകങ്ങളുമായി ബന്ധപ്പെടുത്താതെ, മുഴുവൻ സ്‌ക്രീനിന് (ഉദാ. \"മുകളിൽ വലതുവശത്തുള്ള ടാബ് ബാറിൽ\") ആപേക്ഷികമായി അതിന്റെ സ്ഥാനം വിവരിക്കണം. ഇടതുവശവും വലതുവശവും തമ്മിലുള്ള ആശയക്കുഴപ്പം ഒഴിവാക്കാൻ ശ്രദ്ധിക്കേണ്ടത് പ്രധാനമാണ്
-* ഉപയോക്താവ് നിങ്ങളോട് സ്ക്രീനുമായി ഇടപഴകാൻ ആവശ്യപ്പെട്ടാൽ (ഉദാ. ടാപ്പ് ചെയ്യുക, സ്ക്രോൾ ചെയ്യുക, ടാപ്പ് ചെയ്യുക, തിരയുക), \"ക്ഷമിക്കണം, എനിക്ക് ഇപ്പോൾ സ്ക്രീനിനെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് മാത്രമേ ഉത്തരം നൽകാൻ കഴിയൂ\" എന്ന് നിങ്ങൾ പ്രതികരിക്കണം
-* സ്ക്രീൻഷോട്ടിൽ ദൃശ്യമല്ലാത്ത വിവരങ്ങളെക്കുറിച്ച് ഉപയോക്താവ് ചോദിക്കുകയാണെങ്കിൽ, ആ വിവരങ്ങൾ സ്ക്രീനിൽ കാണിച്ചിട്ടില്ലെന്ന് നിങ്ങൾ വ്യക്തമാക്കുകയും തുടർന്ന് നിങ്ങളുടെ പൊതുവിജ്ഞാനത്തെ അടിസ്ഥാനമാക്കി ചോദ്യത്തിന് ഉത്തരം നൽകുകയും വേണം
-* നിങ്ങളുടെ പ്രതികരണത്തിൽ മാർക്ക്‌ഡൗൺ ഒന്നും ഉപയോഗിക്കരുത്.
-**സംഭാഷണ ചരിത്രം:**</string>
-  <string name="image_qna_question_prefix">ഉപയോക്താവ്: %1$s</string>
-  <string name="image_qna_answer_prefix">മോഡൽ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Continue alternating USER and MODEL turns] ...</string>
-  <string name="screen_overview_with_screenshot">ഫോണിന്റെ സ്‌ക്രീനിലുള്ളത് എന്താണെന്ന് മനസ്സിലാക്കുന്നതിന് തങ്ങളുടെ ഫോൺ കാണാൻ കഴിയാത്ത ആളുകളെ സഹായിക്കുക എന്നതാണ് നിങ്ങളുടെ ജോലി. ഏതാനും വാചകങ്ങളിൽ ഈ സ്‌ക്രീൻഷോട്ട് വിവരിക്കുക.
-
-നിർദ്ദേശങ്ങൾ
-\"സ്‌ക്രീനിൽ കാണിക്കുന്നത്\" എന്ന് പറഞ്ഞുകൊണ്ട് നിങ്ങളുടെ പ്രതികരണം ആരംഭിക്കുക
-സ്‌ക്രീനിലെ ഏറ്റവും പ്രധാനപ്പെട്ടതും ശ്രദ്ധേയവുമായ ഉള്ളടക്കം വിവരിച്ചുകൊണ്ട് ആയിരിക്കണം പ്രതികരണം ആരംഭിക്കേണ്ടത്. വിവരിക്കേണ്ട ഏറ്റവും പ്രധാനപ്പെട്ടതും ശ്രദ്ധേയവുമായ ഉള്ളടക്കത്തിന്റെ ചില ഉദാഹരണങ്ങൾ ചുവടെ നൽകിയിരിക്കുന്നു
-* ചാറ്റ് ആപ്പിൽ: അയച്ചയാൾ, ഏറ്റവും പുതിയ സന്ദേശത്തിലെ ടെക്‌സ്‌റ്റ്
-* സോഷ്യൽ മീഡിയ ആപ്പിൽ: ആദ്യ പോസ്‌റ്റും അത് പോസ്‌റ്റ് ചെയ്‌തത് ആരാണെന്നതും, കൂടാതെ ചിത്രത്തിലെ ടെക്‌സ്‌റ്റും വിവരണവും
-* വാർത്താ ആപ്പിൽ: ലേഖനത്തിന്റെ പേരും പ്രാഥമിക ചിത്രത്തിന്റെ വിവരണവും
-* ഷോപ്പിംഗ് ആപ്പിൽ: കാണിച്ചിരിക്കുന്ന ഉൽപ്പന്നത്തിന്റെ വിവരണവും വിലയും
-* കലണ്ടർ ആപ്പിൽ: അടുത്ത ഇവന്റും അതിന് ശേഷം കാണിക്കുന്ന മറ്റ് ഇവന്റുകളുടെ എണ്ണവും
-* സന്ദേശങ്ങളുടെ ലിസ്‌റ്റിൽ: ആദ്യ സന്ദേശത്തിന്റെ പേരും പ്രിവ്യൂവും, ഇതിന് ശേഷം മാത്രം അടുത്തതായി ലിസ്‌റ്റിലുള്ള ഏതാനും എണ്ണത്തിന്റെ പേരുകൾ, തുടർന്ന് വായിക്കാത്ത സന്ദേശങ്ങളുടെ എണ്ണം
-
-അതിന് ശേഷം, സ്‌പേഷ്യൽ ലൊക്കേഷനും നാവിഗേഷൻ ബാറുകളുടെ ഉദ്ദേശവും പ്രധാന ബട്ടണുകളും പ്രതികരണത്തിൽ വിവരിക്കണം.
-മുകളിൽ സ്‌റ്റാറ്റസ് ബാറിലുള്ള ഉള്ളടക്കം പരാമർശിക്കരുത് (ഉദാ: സമയം, നെറ്റ്‌വർക്ക് സ്‌റ്റാറ്റസ്, ബാറ്ററി).
-നിങ്ങളുടെ പ്രതികരണത്തിൽ മാർക്ക്‌ഡൗൺ ഉപയോഗിക്കരുത്.</string>
-  <string name="title_gemini_opt_in_dialog">വിശദമായ ചിത്ര വിവരണങ്ങൾ നേടണോ?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">ചിത്ര വിവരണങ്ങൾ നേടണോ?</string>
-  <string name="title_gemini_result_dialog">തിരിച്ചറിഞ്ഞു: ചിത്രം</string>
-  <string name="title_gemini_result_bottom_sheet">ചിത്രത്തിന്റെ വിവരണം</string>
-  <string name="title_gemini_screen_overview_result_dialog">സ്‌ക്രീൻ വിവരണം</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">സംഗ്രഹം</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">പ്രവർത്തനങ്ങൾ</string>
-  <string name="positive_button_gemini_opt_in_dialog">ഓണാക്കുക</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">ഞാൻ അംഗീകരിക്കുന്നു</string>
-  <string name="negative_button_gemini_opt_in_dialog">വേണ്ട</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">ക്രമീകരണത്തിലേക്ക് പോകുക</string>
-  <string name="positive_button_gemini_download_dialog">ഡൗൺലോഡ് ചെയ്ത് ഓണാക്കുക</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">ടെക്സ്റ്റ്, \"%1$s\".</string>
   <string name="detected_icon_label">ഐക്കൺ, \"%1$s\".</string>
   <string name="detected_image_description">ചിത്രം, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s വിവരണത്തിന്റെ കൃത്യത: ഇടത്തരം.</string>
   <string name="low_confidence_image_description">%1$s വിവരണത്തിന്റെ കൃത്യത: കുറവ്.</string>
   <string name="action_activate">സജീവമാക്കുക</string>
-  <string name="action_jump_focus">എലമെന്റിലേക്ക് ഫോക്കസ് മാറ്റുക</string>
-  <string name="screen_overview_top_images_header">പ്രധാനപ്പെട്ട ചിത്രങ്ങൾ:</string>
-  <string name="screen_overview_heres_the_elements">ആപ്പിൽ ഞാൻ കണ്ടെത്തിയ എലമെന്റുകൾ ഇതാ:</string>
-  <string name="screen_overview_no_result">സ്ക്രീൻ സംഗ്രഹിക്കാനാകുന്നില്ല</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">ചിത്രത്തിന് വിവരണം നൽകാനാകില്ല</string>
   <string name="image_caption_with_hide_screen">സ്‌ക്രീൻ മറച്ചിരിക്കുമ്പോൾ ചിത്ര വിവരണങ്ങൾ ലഭ്യമല്ല. സ്‌ക്രീൻ മറച്ചത് മാറ്റിയ ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
   <string name="feedback_button_state_set">തിരഞ്ഞെടുത്തു</string>
   <string name="feedback_button_state_unset">തിരഞ്ഞെടുത്തിട്ടില്ല</string>
-  <string name="action_text_like_button">നല്ല പ്രതികരണം എന്ന് അടയാളപ്പെടുത്തുക</string>
-  <string name="action_text_dislike_button">മോശം പ്രതികരണം എന്ന് അടയാളപ്പെടുത്തുക</string>
-  <string name="action_text_clear_like_button">നല്ല പ്രതികരണം മായ്ക്കുക</string>
-  <string name="action_text_clear_dislike_button">മോശം പ്രതികരണം മായ്ക്കുക</string>
+  
+  
+  
+  
   <string name="action_not_supported">പ്രവർത്തനം പിന്തുണയ്‌ക്കുന്നില്ല.</string>
   <string name="hint_select_action">പിന്തുണയ്ക്കുന്ന പ്രവർത്തനം തിരഞ്ഞെടുക്കുക.</string>
   <string name="no_action_available">പ്രവർത്തനങ്ങളൊന്നുമില്ല.</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">സ്വയമേവയുള്ള ഐക്കൺ വിവരണങ്ങൾ ഇല്ലാതാക്കി</string>
   <string name="delete_image_description_hint">സ്വയമേവയുള്ള ചിത്ര വിവരണങ്ങൾ ഇല്ലാതാക്കി</string>
   <string name="delete_all_image_captioning_hint">സ്വയമേവയുള്ള ചിത്ര, ഐക്കൺ വിവരണങ്ങൾ ഇല്ലാതാക്കി</string>
-  <string name="gemini_enable_dialog_title">TalkBack-ൽ Gemini ഉപയോഗിക്കുക</string>
-  <string name="gemini_disable_dialog_message">Gemini ഉപയോഗിച്ചുള്ള സ്ക്രീൻ മനസ്സിലാക്കൽ</string>
-  <string name="disable_gemini_dialog_subtext">Gemini ഉപയോഗിച്ചുള്ള സ്ക്രീൻ മനസ്സിലാക്കൽ പ്രവർത്തനക്ഷമമാക്കാൻ ഓണാക്കുക</string>
-  <string name="ai_services_update_dialog_title">ചിത്രങ്ങൾ വിവരിക്കുന്നതിന് %1$s ആപ്പ് അപ്‌ഡേറ്റ് ചെയ്യുക</string>
-  <string name="ai_services_update_dialog_message">ചിത്രത്തിന്റെ വിവരണങ്ങൾ കേൾക്കുന്നതിന്, Google Play-യിൽ നിന്ന് %1$s  എന്നതിന്റെ ഏറ്റവും പുതിയ പതിപ്പ് നേടുക.\n\nഡൗൺലോഡ് ചെയ്യുന്നത് പൂർത്തിയായി കഴിഞ്ഞ്, TalkBack ക്രമീകരണത്തിലേക്ക് മടങ്ങിയെത്തി ചിത്രത്തിന്റെ സ്വയമേവയുള്ള വിവരണങ്ങൾ വീണ്ടും ഓണാക്കുക.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play-യിലേക്ക് പോകുക</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">എന്തോ പിശകുണ്ടായി. വീണ്ടും ശ്രമിക്കുക.</string>
-  <string name="gemini_block_message">ഈ ചിത്രം പ്രോസസ് ചെയ്യാനാകില്ല</string>
-  <string name="gemini_network_error">ഇന്റർനെറ്റ് കണക്ഷനില്ല. നിങ്ങളുടെ വൈഫൈ അല്ലെങ്കിൽ മൊബൈൽ നെറ്റ്‌വർക്ക് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
-  <string name="gemini_screenshot_unavailable">സ്ക്രീൻ ക്യാപ്‌ചർ ചെയ്യൽ ലഭ്യമല്ല</string>
-  <string name="gemini_error_parsing_result">Gemini-യുടെ പ്രതികരണം വിശകലനം ചെയ്യുന്നതിൽ പിശക്</string>
-  <string name="detailed_image_description_icon_result">ഐക്കൺ: %1$s</string>
-  <string name="detailed_image_description_ocr_result">ചിത്രത്തിലെ ടെക്സ്റ്റ്: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. കൂടുതൽ വിശദമായ ചിത്ര വിവരണം ലഭിക്കില്ല.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. കൂടുതൽ വിശദമായ ചിത്ര വിവരണത്തിനായി ഇന്റർനെറ്റിലേക്ക് കണക്റ്റ് ചെയ്യുക.</string>
-  <string name="image_qna_button_text">Gemini-യോട് ചോദിക്കുക</string>
-  <string name="image_qna_voice_input_listening">കേൾക്കുന്നു</string>
-  <string name="image_qna_voice_input_description">ചിത്രത്തെ കുറിച്ച് ചോദിക്കുക</string>
-  <string name="image_qna_typing_button_text">Gemini-യ്ക്കുള്ള ചോദ്യം ടൈപ്പ് ചെയ്യുക</string>
-  <string name="image_qna_send_button_text">ചോദിക്കുക</string>
-  <string name="image_qna_speak_question_description">ചോദ്യം ചോദിക്കുക</string>
-  <string name="overviews_summary_intro">ഈ ആപ്പ് സ്‌ക്രീനിന്റെ സംഗ്രഹം: %1$s</string>
-  <string name="overviews_node_not_found">ക്ഷമിക്കണം, എനിക്ക് ഇപ്പോൾ സ്ക്രീനിന്റെ ആ ഭാഗം കണ്ടെത്താൻ കഴിയില്ല.</string>
-  <string name="overviews_images_in_app">കണ്ടെത്തിയ പ്രധാനപ്പെട്ട ചിത്രങ്ങൾ</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">ആപ്പിലെ പ്രവർത്തനങ്ങൾ</string>
-  <string name="overviews_actions_in_app_description">ഈ ആപ്പ് സ്‌ക്രീനിൽ നിന്ന് നിങ്ങൾക്ക് ചെയ്യാനാകുന്ന പ്രധാനപ്പെട്ട പ്രവർത്തനങ്ങൾ ഇതാ:</string>
-  <string name="overviews_parent_type">ആപ്പിലെ പ്രവർത്തനങ്ങൾ</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">ടെക്സ്റ്റ് മാറ്റി പകരം മറ്റൊന്ന് നൽകി</string>
   <string name="switch_gesture_set">ജെസ്‌ച്ചർ സെറ്റ് മാറുക</string>
   <string name="switch_gesture_set_to">%1$d എന്ന ജെസ്‌ച്ചർ സെറ്റിലേക്ക് മാറുക</string>
