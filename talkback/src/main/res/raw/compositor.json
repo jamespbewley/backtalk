@@ -427,7 +427,6 @@
     },
     "description_for_tree_status": {
       "join": [
-        "$node.notifyCollapsedOrExpanded",
         {
           // If we have have stateDescription, it will be in the description_for
           // tree_nodes and therefore the checked-value would be redundant.
