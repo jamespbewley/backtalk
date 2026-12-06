@@ -64,7 +64,7 @@ class DelayedManualScrollFocusTest {
     ReflectionHelpers.setField(screen,"stableScreenState",ScreenState(null,null,0,false))
     interpreter=AccessibilityFocusInterpreter(service,monitor,screen.state,null)
     interpreter.setActorState(ActorState(ActorStateWritable(null,null,null,null,history.reader,
-      null,null,null,null,null,null,null,null,null)))
+      null,null,null,null,null,null,null,null)))
     interpreter.setPipeline(Pipeline.InterpretationReceiver {_,_,interpretation,_ ->
       if(interpretation is Interpretation.ManualScroll) recoveries++
       true
