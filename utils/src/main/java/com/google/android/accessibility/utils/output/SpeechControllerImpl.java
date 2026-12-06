@@ -2370,7 +2370,7 @@ public class SpeechControllerImpl implements SpeechController {
     if (!recordConfigurations.isEmpty()) {
       useAudioFocus = false;
     }
-    // An assistant such as Gemini stops its answer for good when it loses focus, even when it
+    // An assistant stops its answer for good when it loses focus, even when it
     // could duck, so speech plays alongside it instead.
     if (useAudioFocus && isAssistantPlaying()) {
       useAudioFocus = false;
@@ -2393,7 +2393,7 @@ public class SpeechControllerImpl implements SpeechController {
     mIsSpeaking = true;
   }
 
-  /** Returns whether an app is playing assistant audio, such as Gemini speaking an answer. */
+  /** Returns whether an app is playing assistant audio, such as a voice assistant speaking. */
   private boolean isAssistantPlaying() {
     for (AudioPlaybackConfiguration config : audioManager.getActivePlaybackConfigurations()) {
       if (config.getAudioAttributes().getUsage() == AudioAttributes.USAGE_ASSISTANT) {
