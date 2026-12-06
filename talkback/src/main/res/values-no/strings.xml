@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Endre fokusindikatoren</string>
   <string name="title_pref_category_manage_gestures">Bevegelser</string>
   <string name="title_pref_manage_labels">Tilpassede etiketter</string>
-  
   <string name="title_pref_category_context_menu">Tilpass TalkBack-menyen</string>
   <string name="title_pref_category_selector_menu">Tilpass lesekontrollene</string>
   <string name="title_pref_category_navigation_menu">Endre navigasjonsalternativer</string>
@@ -365,27 +364,12 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="title_pref_talkback_gesture_detection">Håndter bevegelser i TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Slå TalkBack av og så på igjen for å aktivere innstillingen.</string>
   <string name="title_pref_auto_image_captioning">Automatiske beskrivelser</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Få detaljerte AI-baserte bildebeskrivelser når du velger \«Beskriv bildet\» fra TalkBack-menyen.\n\nDu kan også få automatiske beskrivelser når du uthever et bilde eller ikon. Automatiske beskrivelser fungerer uten internettilkobling.</string>
   <string name="title_pref_icon_detection">Automatiske ikonbeskrivelser</string>
   <string name="title_pref_image_description">Automatiske bildebeskrivelser</string>
   <string name="title_pref_text_recognition">Automatiske beskrivelser for tekst i bilder</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Hør lengre beskrivelser når du velger «%1$s» fra TalkBack-menyen</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Bilder behandles på enheten din og sendes aldri til Google.\n\nGenerativ AI er på forsøksstadiet og gjør feil. Ved å fortsette godtar du %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">For ikoner, bilder og tekst i bilder</string>
   <string name="summary_pref_auto_image_captioning_text_only">For tekst i bilder</string>
   <string name="summary_pref_auto_image_captioning_no_icon">For bilder og tekst i bilder</string>
@@ -398,18 +382,11 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Bare på for ikoner uten etikett</string>
   <string name="summary_pref_auto_icon_detection_disabled">Av</string>
   <string name="title_pref_enable_auto_image_caption">Alle bilder</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Bare bilder uten etikett</string>
   <string name="title_pref_disable_auto_image_caption">Ikke beskriv bilder</string>
   <string name="title_pref_enable_auto_icon_detection">Alle ikoner</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Bare ikoner uten etikett</string>
   <string name="title_pref_disable_auto_icon_detection">Ikke beskriv ikoner</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Skjermen er skjult</string>
   <string name="screen_brightness_restored">Skjermen vises</string>
   <string name="screen_dimming_exit_instruction_line1">Skjermen er skjult av tilgjengelighetstjenesten for TalkBack</string>
@@ -620,7 +597,6 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="summary_support_change_a11y_volume">Øk eller reduser tilgjengelighetsvolum</string>
   <string name="summary_support_change_touch_explore_latency">Øk eller reduser forsinkelsen for skrivefokus</string>
   <string name="summary_support_change_touch_focus_latency">Øk eller reduser fokusforsinkelsen</string>
-  
   <string name="summary_screen_overview_no_actions">Hør et sammendrag av innholdet på skjermen</string>
   <string name="summary_image_caption">Les opp tekst og ikoner i et valgt bilde</string>
   <string name="summary_summarize_view">Les opp visningssammendraget</string>
@@ -961,8 +937,6 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="update_welcome_text_content_with_link">Finn ut hvordan du bruker leselisten med TalkBack.</string>
   <string name="update_welcome_talkback_16.1">I denne TalkBack-oppdateringen introduseres støtte for Beskriv skjermen på flere språk og andre kvalitetsforbedringer som gjør det enklere å bruke TalkBack.\n\nDu finner ut mer om disse endringene på de neste skjermene.\n\nDu kan lese gjennom denne informasjonen senere i TalkBack-innstillinger &gt; Nye funksjoner i TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">I denne TalkBack-oppdateringen introduseres støtte for Beskriv skjermen på flere språk og andre kvalitetsforbedringer som gjør det enklere å bruke TalkBack.\n\nDu finner ut mer om disse endringene på de neste skjermene.\n\nDu kan lese gjennom denne informasjonen senere i TalkBack-innstillinger og så Nye funksjoner i TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Snarvei for stemmestyrt skriving</string>
   <string name="shortcut_for_dictation_content">Når du bruker Gboard, kan du dobbelttrykke med to fingre for å starte eller stoppe stemmestyrt skriving.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="watch_remote_intent_success_confirmation_text">Åpnet på telefonen</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Sjekk tilkoblingen</string>
   <string name="watch_remote_intent_error_confirmation_text">Sjekk om telefonen er tilkoblet.</string>
-  
-  
   <string name="title_pref_thick_border">Tykke kantlinjer</string>
   <string name="title_pref_category_border_color">Farge</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,44 +1214,17 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="title_decrease_touch_focus_latency">Reduser fokusforsinkelsen</string>
   <string name="detected_result">Registrert: %1$s</string>
   <string name="title_image_caption">Beskriv bildet</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Gå til Innstillinger</string>
-  
-  
   <string name="detected_recognized_text">Tekst: «%1$s».</string>
   <string name="detected_icon_label">Ikon: «%1$s».</string>
   <string name="detected_image_description">Bilde: «%1$s».</string>
   <string name="medium_confidence_image_description">%1$s Beskrivelsesnøyaktighet: middels.</string>
   <string name="low_confidence_image_description">%1$s Beskrivelsesnøyaktighet: lav.</string>
   <string name="action_activate">Aktivér</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Kan ikke beskrive bildet</string>
   <string name="image_caption_with_hide_screen">Bildebeskrivelser er ikke tilgjengelige når skjermen er skjult. Vis skjermen og prøv igjen.</string>
   <string name="feedback_button_state_set">valgt</string>
   <string name="feedback_button_state_unset">ikke valgt</string>
-  
-  
-  
-  
   <string name="action_not_supported">Handlingen støttes ikke.</string>
   <string name="hint_select_action">Velg en handling som støttes.</string>
   <string name="no_action_available">Ingen handlinger.</string>
@@ -1328,36 +1273,6 @@ Hvis forsinkelsen er under 0,3 sekunder, endres dobbelttrykk for å aktivere ti
   <string name="delete_icon_description_hint">De automatiske ikonbeskrivelsene er slettet</string>
   <string name="delete_image_description_hint">De automatiske bildebeskrivelsene er slettet</string>
   <string name="delete_all_image_captioning_hint">De automatiske bilde- og ikonbeskrivelsene er slettet</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Teksten er byttet ut</string>
   <string name="switch_gesture_set">Bytt bevegelsessett</string>
   <string name="switch_gesture_set_to">Bytt til bevegelsessett %1$d</string>
