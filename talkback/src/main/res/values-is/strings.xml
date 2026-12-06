@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Breyta fókusvísi</string>
   <string name="title_pref_category_manage_gestures">Bendingar</string>
   <string name="title_pref_manage_labels">Sérsniðnir flokkar</string>
-  <string name="title_pref_manage_customize_menus">Breyta valmyndum</string>
+  
   <string name="title_pref_category_context_menu">Sérsníða TalkBack-valmynd</string>
   <string name="title_pref_category_selector_menu">Sérsníða lesstýringar</string>
   <string name="title_pref_category_navigation_menu">Breyta flettivalkostum</string>
@@ -365,27 +365,27 @@ Tafir undir 0,3 sekúndum munu breyta „Ýta tvisvar til að virkja“ í „Ý
   <string name="title_pref_talkback_gesture_detection">Meðhöndla bendingar í TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Slökktu á TalkBack og kveiktu svo aftur til að virkja stillinguna.</string>
   <string name="title_pref_auto_image_captioning">Sjálfvirkar lýsingar</string>
-  <string name="title_pref_gemini_settings">Gemini-stillingar</string>
-  <string name="title_pref_gemini_enabled">Gemini-raddskipun</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Fáðu ítarlegar lýsingar á gervigreindarmyndum þegar þú velur \„Lýsa mynd\“ í valmynd TalkBack.\n\nÞú getur einnig fengið sjálfvirkar lýsingar þegar þú setur mynd eða tákn í fókus. Sjálfvirkar lýsingar virka án nettengingar.</string>
   <string name="title_pref_icon_detection">Sjálfvirkar lýsingar á táknum</string>
   <string name="title_pref_image_description">Sjálfvirkar lýsingar á myndum</string>
   <string name="title_pref_text_recognition">Sjálfvirkar lýsingar á texta á myndum</string>
-  <string name="dialog_title_turn_on_image_description">Kveiktu á lýsingum á myndum í stillingunum</string>
-  <string name="dialog_message_turn_on_image_description">Þú getur reynt aftur eftir að hafa kveikt á annaðhvort sjálfvirkum eða ítarlegum lýsingum á myndum</string>
-  <string name="title_pref_detailed_image_description">Ítarlegar myndalýsingar</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Heyrðu lengri lýsingar þegar þú velur „%1$s“ úr TalkBack-valmyndinni</string>
-  <string name="dialog_message_on_device_ai_description">Þú munt heyra stutta lýsingu þegar þú setur mynd í fókus í studdum forritum.\n\nUnnið er úr myndunum í tækinu þínu og þær eru aldrei sendar til Google. \n\nSkapandi gervigreind er á tilraunastigi og getur því gert mistök. Með því að halda áfram samþykkirðu <a href="https://policies.google.com/terms/generative-ai">þjónustuskilmála Google</a>.</string>
-  <string name="enable_gemini">Kveikja á</string>
-  <string name="powered_by_gemini">Knúið af skapandi gervigreind</string>
-  <string name="detailed_image_description_ongoing_hint">Sækir lýsingu</string>
-  <string name="detailed_image_description_result_prefix">Greindist: Mynd. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Niðurhals er krafist fyrir sjálfvirkar lýsingar á myndum</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Unnið er úr myndum í tækinu þínu og þær eru aldrei sendar til Google.\n\nSkapandi gervigreind er á tilraunastigi og getur því gert mistök. Með því að halda áfram samþykkirðu %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">þjónustuskilmála Google</string>
-  <string name="message_aifeature_downloading">Sækir gervigreindarlíkan. Þetta gæti tekið smástund. Við látum þig vita þegar líkanið hefur verið sótt.</string>
-  <string name="message_aifeature_downloading_with_progress">Niðurhal er enn í gangi. %1$d af %2$d MB hafa verið sótt.</string>
-  <string name="message_aifeature_download_complete">Gervigreindarlíkanið hefur verið sótt. TalkBack getur nú búið til lýsingar á myndum.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Fyrir tákn, myndir og texta á myndum</string>
   <string name="summary_pref_auto_image_captioning_text_only">Fyrir texta á myndum</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Fyrir myndir og texta á myndum</string>
@@ -398,18 +398,18 @@ Tafir undir 0,3 sekúndum munu breyta „Ýta tvisvar til að virkja“ í „Ý
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Aðeins kveikt fyrir ómerkt tákn</string>
   <string name="summary_pref_auto_icon_detection_disabled">Slökkt</string>
   <string name="title_pref_enable_auto_image_caption">Allar myndir</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Allar myndir\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Eykur rafhlöðunotkun umtalsvert</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Aðeins ómerktar myndir</string>
   <string name="title_pref_disable_auto_image_caption">Ekki lýsa myndum</string>
   <string name="title_pref_enable_auto_icon_detection">Öll tákn</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Aðeins ómerkt tákn</string>
   <string name="title_pref_disable_auto_icon_detection">Ekki lýsa táknum</string>
-  <string name="dialog_message_on_device_ai_model_download">Þú munt heyra stutta lýsingu þegar þú setur mynd í fókus í studdum forritum.\n\nUnnið er úr myndunum í tækinu þínu og þær eru aldrei sendar til Google.\n\nSkapandi gervigreind er á tilraunastigi og getur því gert mistök. Með því að halda áfram samþykkirðu %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Kveikt</string>
-  <string name="title_pref_disable_gemini_support">Slökkt</string>
-  <string name="summary_pref_gemini_support_enabled">Kveikt er á Gemini</string>
-  <string name="summary_pref_gemini_support_disabled">Slökkt er á Gemini</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Skjár falinn</string>
   <string name="screen_brightness_restored">Sýnir skjá</string>
   <string name="screen_dimming_exit_instruction_line1">Aðgengisþjónusta TalkBack hefur falið skjáinn</string>
@@ -620,7 +620,7 @@ Tafir undir 0,3 sekúndum munu breyta „Ýta tvisvar til að virkja“ í „Ý
   <string name="summary_support_change_a11y_volume">Hækkaðu eða lækkaðu hljóðstyrk aðgengis</string>
   <string name="summary_support_change_touch_explore_latency">Lengja eða stytta fókustöf við innslátt</string>
   <string name="summary_support_change_touch_focus_latency">Lengja eða stytta fókustöf</string>
-  <string name="summary_screen_overview">Taka skjá saman með aðgerðarhnöppum</string>
+  
   <string name="summary_screen_overview_no_actions">Hlustaðu á samantekt á efninu á skjánum</string>
   <string name="summary_image_caption">Lesa texta og tákn á valinni mynd</string>
   <string name="summary_summarize_view">Segðu „Taka yfirlit saman“</string>
@@ -961,8 +961,8 @@ Tafir undir 0,3 sekúndum munu breyta „Ýta tvisvar til að virkja“ í „Ý
   <string name="update_welcome_text_content_with_link">Kynntu þér hvernig þú notar blindraletursskjáinn þinn með TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Þessi TalkBack-uppfærsla kynnir til sögunnar stuðning við „Lýstu skjánum“ á fleiri tungumálum og aðrar gæðaumbætur sem auðvelda notkun eiginleikans.\n\nÁ næstu síðum er að finna frekari upplýsingar um þessar breytingar.\n\nÞú getur nálgast þessar upplýsingar síðar með því að fara í „Stillingar TalkBack &gt; Nýir eiginleikar í TalkBack“.</string>
   <string name="update_welcome_talkback_16.1_tts">Þessi TalkBack-uppfærsla kynnir til sögunnar stuðning við „Lýstu skjánum“ á fleiri tungumálum og aðrar gæðaumbætur sem auðvelda notkun TalkBack.\n\nÁ næstu síðum er að finna frekari upplýsingar um þessar breytingar.\n\nÞú getur nálgast þessar upplýsingar síðar með því að fara í „Nýir eiginleikar í TalkBack“ í stillingum TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Ný tungumál í „Lýstu skjánum“ og „Spyrðu Gemini“</string>
-  <string name="describe_screen_and_qna_content">„Lýstu skjánum“ og „Spyrðu Gemini“ eru nú í boði á fleiri tungumálum. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Frekari upplýsingar má finna í hjálparmiðstöðinni&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Flýtileið raddinnsláttar</string>
   <string name="shortcut_for_dictation_content">Nú þegar þú notar Gboard geturðu ýtt tvisvar með tveimur fingrum til að hefja eða stöðva raddinnslátt.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Tafir undir 0,3 sekúndum munu breyta „Ýta tvisvar til að virkja“ í „Ý
   <string name="watch_remote_intent_success_confirmation_text">Opnað í símanum þínum</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Athugaðu tenginguna</string>
   <string name="watch_remote_intent_error_confirmation_text">Athugaðu hvort að síminn sé tengdur.</string>
-  <string name="image_qna_voice_input_empty">Engin rödd greindist.</string>
-  <string name="image_qna_answer_unavailable">Ekkert svar tiltækt.</string>
+  
+  
   <string name="title_pref_thick_border">Þykkir rammar</string>
   <string name="title_pref_category_border_color">Litur</string>
   <string name="title_pref_default_color">Sjálfgefið</string>
@@ -1242,76 +1242,44 @@ Tafir undir 0,3 sekúndum munu breyta „Ýta tvisvar til að virkja“ í „Ý
   <string name="title_decrease_touch_focus_latency">Stytta fókustöf</string>
   <string name="detected_result">Greint: %1$s</string>
   <string name="title_image_caption">Lýsa mynd</string>
-  <string name="image_caption_with_gemini_prefix">Lýstu þessari mynd. Ekki senda svar með neinum merkingum.</string>
-  <string name="image_qna_with_history">Þetta er samtal á milli notanda og gervigreindarhjálpara um myndina. Haltu samtalinu áfram út frá ferlinum sem sýndur er hér fyrir neðan og svaraðu síðustu skilaboðum NOTANDANS. Fylgdu þessum leiðbeiningum:
-**Leiðbeiningar:**
-* Svaraðu spurningunni með einni setningu í upphafi svarsins
-* Eftir það geturðu deilt nánari upplýsingum ef það gæti gagnast
-* Gefðu aðeins þitt álit ef notandinn er að leita að áliti. Haltu þig að öðru leyti við staðreyndir
-* Ef notandinn spyr um staðsetningu atriðis á skjánum skaltu lýsa staðsetningu þess í samhengi við allan skjáinn (t.d. „hægra megin og mjög ofarlega á flipastikunni) en ekki í samhengi við önnur sýnileg atriði á skjánum. Hugsaðu þig vandlega um í tengslum við vinstri og hægri
-* Ef notandinn biður þig um virkni gagnvart skjánum (t.d. að ýta, fletta, smella, leita) verður þú að svara: „Sem stendur get ég aðeins svarað spurningum um skjáinn“
-* Ef notandinn spyr um upplýsingar sem eru ekki sýnilegar á skjámyndinni skaltu ítreka að upplýsingarnar séu ekki sýnilegar á skjánum og svara síðan út frá almennri þekkingu þinni
-* Ekki nota neinar áherslumerkingar í svarinu.
-**Samtalsferill:**</string>
-  <string name="screen_qna_with_history">Þetta er samtal á milli notanda og gervigreindarhjálpara um skjáinn. Haltu samtalinu áfram út frá ferlinum sem sýndur er hér fyrir neðan og svaraðu síðustu skilaboðum NOTANDANS. Fylgdu þessum leiðbeiningum:
-**Leiðbeiningar:**
-* Svaraðu spurningunni með einni setningu í upphafi svarsins
-* Eftir það geturðu deilt nánari upplýsingum ef það gæti gagnast
-* Gefðu aðeins þitt álit ef notandinn er að leita að áliti. Haltu þig að öðru leyti við staðreyndir
-* Ef notandinn spyr um staðsetningu atriðis á skjánum skaltu lýsa staðsetningu þess í samhengi við allan skjáinn (t.d. „hægra megin og mjög ofarlega á flipastikunni) en ekki í samhengi við önnur sýnileg atriði á skjánum. Hugsaðu þig vandlega um í tengslum við vinstri og hægri
-* Ef notandinn biður þig um virkni gagnvart skjánum (t.d. að ýta, fletta, smella, leita) verður þú að svara: „Sem stendur get ég aðeins svarað spurningum um skjáinn“
-* Ef notandinn spyr um upplýsingar sem eru ekki sýnilegar á skjámyndinni skaltu ítreka að upplýsingarnar séu ekki sýnilegar á skjánum og svara síðan út frá almennri þekkingu þinni
-* Ekki nota neinar áherslumerkingar í svarinu.
-**Samtalsferill:**</string>
-  <string name="image_qna_question_prefix">NOTANDI: %1$s</string>
-  <string name="image_qna_answer_prefix">GERÐ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Halda áfram að skipta á milli NOTANDI og GERÐ] ...</string>
-  <string name="screen_overview_with_screenshot">Þitt hlutverk er að hjálpa einhverjum sem sér ekki símann sinn að skilja hvað er á skjá símans. Lýstu þessari skjámynd með nokkrum setningum.
-
-Leiðbeiningar
-Byrjaðu svarið á „Skjárinn sýnir“
-Upphaf svarsins ætti að lýsa mikilvægasta og mest áberandi efninu á skjánum. Hér eru nokkur dæmi um hvað mikilvægasta og mest áberandi efnið til að lýsa gæti verið
-* Í spjallforriti: sendandinn og texti nýjustu skilaboðanna
-* Í samfélagsmiðlaforriti: fyrsta færslan, þar með talið hver birti hana, textinn og lýsing á myndinni
-* Í fréttaforriti: heiti greinarinnar og lýsing á aðalmyndinni
-* Í verslunarforriti: lýsing á vörunni sem er sýnd og verðið
-* Í dagatalsforriti: næsti viðburður og fjöldi annarra viðburða sem eru sýndir þar á eftir
-* Í skilaboðalista: nafn og forskoðun á fyrstu skilaboðunum og svo aðeins nöfn nokkurra næstu skilaboðanna á listanum, og hve mörg skilaboð eru ólesin
-
-Eftir það getur svarið lýst staðsetningu og tilgangi flettistika og áberandi hnappa.
-Ekki nefna innihald stöðustikunnar efst (t.d. tími, netkerfisstaða, rafhlaða).
-Ekki nota neitt Markdown í svarinu.</string>
-  <string name="title_gemini_opt_in_dialog">Fá ítarlegar lýsingar á myndum?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Fá lýsingar á myndum?</string>
-  <string name="title_gemini_result_dialog">Greindist: mynd</string>
-  <string name="title_gemini_result_bottom_sheet">Lýsing myndar</string>
-  <string name="title_gemini_screen_overview_result_dialog">Lýsing á skjá</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Samantekt</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Aðgerðir</string>
-  <string name="positive_button_gemini_opt_in_dialog">Kveikja á</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ég samþykki</string>
-  <string name="negative_button_gemini_opt_in_dialog">Nei takk</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Opna stillingar</string>
-  <string name="positive_button_gemini_download_dialog">Sækja og kveikja</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Texti, „%1$s“.</string>
   <string name="detected_icon_label">Tákn, „%1$s“.</string>
   <string name="detected_image_description">Mynd, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Nákvæmni lýsingar: Miðlungs.</string>
   <string name="low_confidence_image_description">%1$s Nákvæmni lýsingar: Lítil.</string>
   <string name="action_activate">Virkja</string>
-  <string name="action_jump_focus">Færa fókus á atriði</string>
-  <string name="screen_overview_top_images_header">Helstu myndir:</string>
-  <string name="screen_overview_heres_the_elements">Hér eru atriðin sem ég fann í forritinu:</string>
-  <string name="screen_overview_no_result">Ekki er hægt að taka saman skjáinn</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Ekki er hægt að lýsa mynd</string>
   <string name="image_caption_with_hide_screen">Lýsingar á myndum eru ekki í boði þegar skjárinn er falinn. Gerðu skjáinn sýnilegan og reyndu aftur.</string>
   <string name="feedback_button_state_set">valið</string>
   <string name="feedback_button_state_unset">ekki valið</string>
-  <string name="action_text_like_button">Merkja sem rétt svar</string>
-  <string name="action_text_dislike_button">Merkja sem rangt svar</string>
-  <string name="action_text_clear_like_button">Hreinsa rétt svar</string>
-  <string name="action_text_clear_dislike_button">Hreinsa rangt svar</string>
+  
+  
+  
+  
   <string name="action_not_supported">Aðgerðin er ekki studd.</string>
   <string name="hint_select_action">Veldu studdu aðgerðina.</string>
   <string name="no_action_available">Engar aðgerðir.</string>
@@ -1360,36 +1328,36 @@ Ekki nota neitt Markdown í svarinu.</string>
   <string name="delete_icon_description_hint">Sjálfvirkum lýsingum á táknum eytt</string>
   <string name="delete_image_description_hint">Sjálfvirkum lýsingum á myndum eytt</string>
   <string name="delete_all_image_captioning_hint">Sjálfvirkum lýsingum á myndum og táknum eytt</string>
-  <string name="gemini_enable_dialog_title">Nota Gemini í TalkBack</string>
-  <string name="gemini_disable_dialog_message">Skjáskilningur með Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Kveiktu á þessu til að virkja skjáskilning með Gemini</string>
-  <string name="ai_services_update_dialog_title">Uppfærðu %1$s-forritið til að lýsa myndum</string>
-  <string name="ai_services_update_dialog_message">Sæktu nýjustu útgáfuna af %1$s í Google Play til að heyra lýsingar á myndum.\n\nÞegar þú hefur sótt nýjustu útgáfuna skaltu opna stillingar TalkBack og kveikja aftur á sjálfvirkum lýsingum á myndum.</string>
-  <string name="ai_services_update_dialog_button_text">Opna Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Eitthvað fór úrskeiðis. Reyndu aftur.</string>
-  <string name="gemini_block_message">Ekki tókst að vinna úr þessari mynd</string>
-  <string name="gemini_network_error">Engin nettenging til staðar. Athugaðu WiFi-tenginguna eða farsímakerfið og reyndu aftur.</string>
-  <string name="gemini_screenshot_unavailable">Skjáupptaka ekki í boði</string>
-  <string name="gemini_error_parsing_result">Þáttunarvilla í svari Gemini</string>
-  <string name="detailed_image_description_icon_result">Tákn: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Texti á mynd: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Ekki tókst að sækja ítarlegri lýsingu á mynd.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Tengstu netinu til að fá ítarlegri lýsingu á mynd.</string>
-  <string name="image_qna_button_text">Spyrja Gemini</string>
-  <string name="image_qna_voice_input_listening">Hlustar</string>
-  <string name="image_qna_voice_input_description">Spyrðu um þessa mynd</string>
-  <string name="image_qna_typing_button_text">Sláðu inn spurningu til Gemini</string>
-  <string name="image_qna_send_button_text">Spyrja</string>
-  <string name="image_qna_speak_question_description">Segja spurningu</string>
-  <string name="overviews_summary_intro">Samantekt á þessum skjá forritsins: %1$s</string>
-  <string name="overviews_node_not_found">Því miður get ég ekki lengur fundið þennan hluta skjásins.</string>
-  <string name="overviews_images_in_app">Helstu myndir sem fundust</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Aðgerðir í forriti</string>
-  <string name="overviews_actions_in_app_description">Hér eru helstu aðgerðirnar sem þú getur framkvæmt á þessari síðu forritsins:</string>
-  <string name="overviews_parent_type">Aðgerðir í forriti</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Texta skipt út</string>
   <string name="switch_gesture_set">Skipta um bendingasett</string>
   <string name="switch_gesture_set_to">Skipta yfir í bendingasettið %1$d</string>
