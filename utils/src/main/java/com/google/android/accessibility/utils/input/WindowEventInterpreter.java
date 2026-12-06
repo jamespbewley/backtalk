@@ -1079,10 +1079,19 @@ public class WindowEventInterpreter implements WindowsDelegate, DisplayStateChan
               // root node — so the shade phrase-family gate in
               // remapSystemShadePaneTitle (Stage I, D-18) can engage for records
               // created on this path too; the window-state-change path already
-              // sets it, and without it the gate is silently inert here.
-              AccessibilityNodeInfo rootNode = AccessibilityWindowInfoUtils.getRoot(window);
-              if (rootNode != null && rootNode.getPackageName() != null) {
-                newWindow.eventPackageName = rootNode.getPackageName();
+              // sets it, and without it the gate is silently inert here. The root
+              // is asked for ONLY when the title carries the shade vocabulary:
+              // the phrase-family gate can engage only on such titles, and asking
+              // a window's app for its root waits for that app, so a titled window
+              // outside the gate's reach is never asked — upstream's design asks
+              // for a root only when a window must be named, and then only once.
+              // The cached getRootPackageName seam keeps this ask to once per
+              // window as well.
+              if (titleMayEngageShadePhraseGate(title)) {
+                CharSequence rootPackage = getRootPackageName(window);
+                if (rootPackage != null) {
+                  newWindow.eventPackageName = rootPackage;
+                }
               }
               windowIdToData.put(windowId, newWindow);
               LogDepth.log(TAG, depth, "windowId=%s %s", windowId, newWindow);
@@ -1486,6 +1495,17 @@ public class WindowEventInterpreter implements WindowsDelegate, DisplayStateChan
    * unchanged. Feedback-only: the cached raw titles used for internal bookkeeping are
    * never passed through here.
    */
+  /**
+   * HAROLD (D-34): whether a window title carries the vocabulary the shade phrase-family
+   * gate in {@link #remapSystemShadePaneTitle} can engage on. The gate's families match on
+   * "quick" and "notification" vocabulary only, so a title containing neither can never be
+   * remapped by the gated branch and never needs its owning package recorded for the gate.
+   */
+  private static boolean titleMayEngageShadePhraseGate(CharSequence title) {
+    String lower = title.toString().toLowerCase(Locale.ROOT);
+    return lower.contains("quick") || lower.contains("notification");
+  }
+
   private static @Nullable CharSequence remapSystemShadePaneTitle(
       @Nullable CharSequence title, @Nullable CharSequence windowPackageName) {
     try {
