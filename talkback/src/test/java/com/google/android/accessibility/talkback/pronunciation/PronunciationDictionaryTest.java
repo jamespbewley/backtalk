@@ -16,8 +16,9 @@
 
 package com.google.android.accessibility.talkback.pronunciation;
 
-import static com.google.common.truth.Truth.assertThat;
+import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertSame;
+import static org.junit.Assert.assertTrue;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -67,31 +68,30 @@ public class PronunciationDictionaryTest {
 
   @Test
   public void seedEntry_bataIsPronouncedBeta() {
-    assertThat(speak(newDictionary(), "Take the Bata Link bus"))
-        .isEqualTo("Take the beta Link bus");
+    assertEquals("Take the beta Link bus", speak(newDictionary(), "Take the Bata Link bus"));
   }
 
   @Test
   public void wholeWordOnly_noFireInsideLongerToken() {
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "BataLink")).isEqualTo("BataLink");
-    assertThat(speak(dictionary, "my_Bata")).isEqualTo("my_Bata");
-    assertThat(speak(dictionary, "Bata2")).isEqualTo("Bata2");
+    assertEquals("BataLink", speak(dictionary, "BataLink"));
+    assertEquals("my_Bata", speak(dictionary, "my_Bata"));
+    assertEquals("Bata2", speak(dictionary, "Bata2"));
   }
 
   @Test
   public void wholeWord_firesBeforeApostropheAndPunctuation() {
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "Bata's bus")).isEqualTo("beta's bus");
-    assertThat(speak(dictionary, "the Bata, again")).isEqualTo("the beta, again");
+    assertEquals("beta's bus", speak(dictionary, "Bata's bus"));
+    assertEquals("the beta, again", speak(dictionary, "the Bata, again"));
   }
 
   @Test
   public void caseInsensitive_allCasingsFire() {
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "bata")).isEqualTo("beta");
-    assertThat(speak(dictionary, "BATA")).isEqualTo("beta");
-    assertThat(speak(dictionary, "BaTa")).isEqualTo("beta");
+    assertEquals("beta", speak(dictionary, "bata"));
+    assertEquals("beta", speak(dictionary, "BATA"));
+    assertEquals("beta", speak(dictionary, "BaTa"));
   }
 
   @Test
@@ -102,13 +102,13 @@ public class PronunciationDictionaryTest {
 
   @Test
   public void emptyText_passesThrough() {
-    assertThat(speak(newDictionary(), "")).isEqualTo("");
+    assertEquals("", speak(newDictionary(), ""));
   }
 
   @Test
   public void disabled_dictionaryDoesNotFire() {
     prefs.edit().putBoolean(enabledKey, false).commit();
-    assertThat(speak(newDictionary(), "Bata")).isEqualTo("Bata");
+    assertEquals("Bata", speak(newDictionary(), "Bata"));
   }
 
   @Test
@@ -116,41 +116,41 @@ public class PronunciationDictionaryTest {
     PronunciationDictionary.saveEntries(
         context, Arrays.asList(new Entry("Katie", "Kaytee")));
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "Katie and Bata")).isEqualTo("Kaytee and Bata");
+    assertEquals("Kaytee and Bata", speak(dictionary, "Katie and Bata"));
   }
 
   @Test
   public void deletingTheSeed_persistsAcrossInstances() {
     PronunciationDictionary.saveEntries(context, new ArrayList<>());
-    assertThat(speak(newDictionary(), "Bata")).isEqualTo("Bata");
-    assertThat(PronunciationDictionary.loadEntries(context)).isEmpty();
+    assertEquals("Bata", speak(newDictionary(), "Bata"));
+    assertTrue(PronunciationDictionary.loadEntries(context).isEmpty());
   }
 
   @Test
   public void replacementIsNotRescanned_noChaining() {
     PronunciationDictionary.saveEntries(
         context, Arrays.asList(new Entry("Alpha", "Beta"), new Entry("Beta", "Gamma")));
-    assertThat(speak(newDictionary(), "Alpha")).isEqualTo("Beta");
+    assertEquals("Beta", speak(newDictionary(), "Alpha"));
   }
 
   @Test
   public void multipleMatches_allReplacedWithCorrectOffsets() {
-    assertThat(speak(newDictionary(), "Bata and Bata")).isEqualTo("beta and beta");
+    assertEquals("beta and beta", speak(newDictionary(), "Bata and Bata"));
   }
 
   @Test
   public void multiWordEntry_isDroppedAtSave() {
     PronunciationDictionary.saveEntries(
         context, Arrays.asList(new Entry("Bata Link", "beta link")));
-    assertThat(PronunciationDictionary.loadEntries(context)).isEmpty();
+    assertTrue(PronunciationDictionary.loadEntries(context).isEmpty());
   }
 
   @Test
   public void corruptJson_doesNotThrow_andSpeaksStock() {
     prefs.edit().putString(entriesKey, "not json{{{").commit();
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "Bata")).isEqualTo("Bata");
-    assertThat(PronunciationDictionary.loadEntries(context)).isEmpty();
+    assertEquals("Bata", speak(dictionary, "Bata"));
+    assertTrue(PronunciationDictionary.loadEntries(context).isEmpty());
   }
 
   @Test
@@ -160,22 +160,22 @@ public class PronunciationDictionaryTest {
     prefs.edit().putBoolean(entriesKey, true).commit();
     prefs.edit().putString(enabledKey, "yes").commit();
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "Bata")).isEqualTo("Bata");
-    assertThat(PronunciationDictionary.isEnabled(context)).isTrue();
+    assertEquals("Bata", speak(dictionary, "Bata"));
+    assertTrue(PronunciationDictionary.isEnabled(context));
   }
 
   @Test
   public void liveEdit_appliesWithoutRecreatingTheDictionary() {
     PronunciationDictionary dictionary = newDictionary();
-    assertThat(speak(dictionary, "Bata")).isEqualTo("beta");
+    assertEquals("beta", speak(dictionary, "Bata"));
     PronunciationDictionary.saveEntries(
         context, Arrays.asList(new Entry("Harold", "Hair-old")));
-    assertThat(speak(dictionary, "Harold and Bata")).isEqualTo("Hair-old and Bata");
+    assertEquals("Hair-old and Bata", speak(dictionary, "Harold and Bata"));
   }
 
   @Test
   public void loadEntries_seedByDefault() {
     List<Entry> entries = PronunciationDictionary.loadEntries(context);
-    assertThat(entries).containsExactly(new Entry("Bata", "beta"));
+    assertEquals(Arrays.asList(new Entry("Bata", "beta")), entries);
   }
 }
