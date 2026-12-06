@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Ändra fokusindikator</string>
   <string name="title_pref_category_manage_gestures">Rörelser</string>
   <string name="title_pref_manage_labels">Anpassade etiketter</string>
-  <string name="title_pref_manage_customize_menus">Redigera menyer</string>
+  
   <string name="title_pref_category_context_menu">Anpassa TalkBack-menyn</string>
   <string name="title_pref_category_selector_menu">Anpassa läsinställningarna</string>
   <string name="title_pref_category_navigation_menu">Redigera navigerings­alternativ</string>
@@ -365,27 +365,27 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="title_pref_talkback_gesture_detection">Hantera rörelser i TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Inaktivera och återaktivera TalkBack för att aktivera den här inställningen.</string>
   <string name="title_pref_auto_image_captioning">Automatiska beskrivningar</string>
-  <string name="title_pref_gemini_settings">Gemini-inställningar</string>
-  <string name="title_pref_gemini_enabled">Röstkommandon för Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Få detaljerade bildbeskrivningar med hjälp av AI när du väljer ”Beskriv bild” i TalkBack-menyn.\n\nDu kan även få automatiska beskrivningar när du fokuserar på bilder eller ikoner. Automatiska beskrivningar fungerar utan internetanslutning.</string>
   <string name="title_pref_icon_detection">Automatiska ikonbeskrivningar</string>
   <string name="title_pref_image_description">Automatiska bildbeskrivningar</string>
   <string name="title_pref_text_recognition">Automatiska beskrivningar av text i bilder</string>
-  <string name="dialog_title_turn_on_image_description">Aktivera bildbeskrivningar i Inställningar</string>
-  <string name="dialog_message_turn_on_image_description">Du kan testa igen när du har aktiverat antingen automatiska eller detaljerade bildbeskrivningar</string>
-  <string name="title_pref_detailed_image_description">Detaljerade bildbeskrivningar</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Få längre beskrivningar upplästa när du väljer %1$s i TalkBack-menyn</string>
-  <string name="dialog_message_on_device_ai_description">En kort beskrivning läses upp när du fokuserar på en bild i appar som stöds.\n\nBilder bearbetas på enheten och skickas aldrig till Google. \n\nGenerativ AI är experimentell, så den kommer att göra fel. Genom att fortsätta godkänner du <a href="https://policies.google.com/terms/generative-ai">Googles användarvillkor</a>.</string>
-  <string name="enable_gemini">Aktivera</string>
-  <string name="powered_by_gemini">Drivs av generativ AI</string>
-  <string name="detailed_image_description_ongoing_hint">Beskrivningen hämtas</string>
-  <string name="detailed_image_description_result_prefix">En bild har identifierats. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Nedladdning krävs för automatiska bildbeskrivningar</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Bilder behandlas på din enhet och skickas aldrig till Google.\n\nGenerativ AI är experimentell, så den kommer att göra fel. Genom att fortsätta godkänner du %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Googles användarvillkor</string>
-  <string name="message_aifeature_downloading">Laddar ned AI-modell. Det kan ta en liten stund. Du meddelas när den är klar.</string>
-  <string name="message_aifeature_downloading_with_progress">Nedladdningen pågår fortfarande. %1$d av %2$d MB har laddats ned.</string>
-  <string name="message_aifeature_download_complete">AI-modellen har laddats ned. TalkBack kan nu generera bildbeskrivningar.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">För ikoner, bilder och text i bilder</string>
   <string name="summary_pref_auto_image_captioning_text_only">För text i bilder</string>
   <string name="summary_pref_auto_image_captioning_no_icon">För bilder och text i bilder</string>
@@ -398,18 +398,18 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Endast på för ikoner utan etikett</string>
   <string name="summary_pref_auto_icon_detection_disabled">Av</string>
   <string name="title_pref_enable_auto_image_caption">Alla bilder</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Alla bilder\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Höjer batteriförbrukningen markant</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Endast bilder utan etikett</string>
   <string name="title_pref_disable_auto_image_caption">Beskriv inte bilder</string>
   <string name="title_pref_enable_auto_icon_detection">Alla ikoner</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Endast ikoner utan etikett</string>
   <string name="title_pref_disable_auto_icon_detection">Beskriv inte ikoner</string>
-  <string name="dialog_message_on_device_ai_model_download">En kort beskrivning läses upp när du fokuserar på en bild i appar som stöds.\n\nBilder bearbetas på enheten och skickas aldrig till Google.\n\nGenerativ AI är experimentell, så den kommer att göra fel. Genom att fortsätta godkänner du %1$s.</string>
-  <string name="title_pref_enable_gemini_support">På</string>
-  <string name="title_pref_disable_gemini_support">Av</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini är aktiverad</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini är inaktiverad</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Skärmen har dolts</string>
   <string name="screen_brightness_restored">Skärmen visas</string>
   <string name="screen_dimming_exit_instruction_line1">Skärmen har dolts via tillgänglighetstjänsten TalkBack</string>
@@ -620,7 +620,7 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="summary_support_change_a11y_volume">Höja eller sänka volym för tillgänglighetsfunktionerna</string>
   <string name="summary_support_change_touch_explore_latency">Öka eller minska fokusfördröjningen för att skriva</string>
   <string name="summary_support_change_touch_focus_latency">Öka eller minska fokusfördröjningen</string>
-  <string name="summary_screen_overview">Sammanfatta skärmen med åtgärdsknappar</string>
+  
   <string name="summary_screen_overview_no_actions">Hör en sammanfattning av innehållet på skärmen</string>
   <string name="summary_image_caption">Läs upp text och ikoner på en markerad bild</string>
   <string name="summary_summarize_view">Läs upp en sammanfattning av vyn</string>
@@ -961,8 +961,8 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="update_welcome_text_content_with_link">Läs mer om hur du använder punktskriftsskärmen med TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Den här TalkBack-uppdateringen introducerar stöd för Beskriv skärmen på fler språk och andra kvalitetsförbättringar som förenklar användningen av TalkBack.\n\nDu får mer information om dessa ändringar på skärmarna som följer.\n\nDu kan granska den här informationen senare i TalkBack-inställningarna &gt; Nya funktioner i TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Den här TalkBack-uppdateringen introducerar stöd för Beskriv skärmen på fler språk och andra kvalitetsförbättringar som förenklar användningen av TalkBack.\n\nDu får mer information om dessa ändringar på skärmarna som följer.\n\nDu kan granska den här informationen senare i TalkBack-inställningarna följt av Nya funktioner i TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Nya språk för Beskriv skärmen och Fråga Gemini</string>
-  <string name="describe_screen_and_qna_content">Beskriv skärmen och Fråga Gemini är nu tillgängliga på ytterligare språk. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Läs mer i hjälpcentret&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Kortkommando för röstinmatning</string>
   <string name="shortcut_for_dictation_content">När du använder Gboard kan du nu starta eller stoppa röstinmatning genom att dubbeltrycka med två fingrar.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="watch_remote_intent_success_confirmation_text">Öppnades på telefonen</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kontrollera anslutningen</string>
   <string name="watch_remote_intent_error_confirmation_text">Kontrollera att telefonen är ansluten.</string>
-  <string name="image_qna_voice_input_empty">Inget tal identifierades.</string>
-  <string name="image_qna_answer_unavailable">Inget svar tillgängligt.</string>
+  
+  
   <string name="title_pref_thick_border">Tjocka kanter</string>
   <string name="title_pref_category_border_color">Färg</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,76 +1242,44 @@ Om fördröjningen är kortare än 0,3 sekunder ändras Aktivera genom att dubbe
   <string name="title_decrease_touch_focus_latency">Minska fokusfördröjningen</string>
   <string name="detected_result">Identifierades: %1$s</string>
   <string name="title_image_caption">Beskriv bild</string>
-  <string name="image_caption_with_gemini_prefix">Beskriv den här bilden. Använd ingen uppmärkning i svaret.</string>
-  <string name="image_qna_with_history">Det här är en konversation mellan en användare och en AI-assistent om bilden. Fortsätt konversationen utifrån historiken nedan och svara på det sista användarmeddelandet. Följ dessa anvisningar:
-**Anvisningar:**
-* Börja ditt svar med en mening som svarar på frågan
-* Därefter kan du utveckla svaret med mer information om det verkar vara till hjälp
-* Ge endast åsikter om användarens avsikt är att få en åsikt. Håll dig till fakta
-* Om användaren frågar om var något finns på skärmen beskriver du dess position i förhållande till hela skärmen (t.ex. ”i flikfältet nästan högst upp till höger”) och inte i förhållande till andra synliga element på skärmen. Var noga med att inte blanda ihop vänster och höger
-* Om användaren ber dig att interagera med skärmen (t.ex. trycka, scrolla, trycka, söka) måste du svara ”Tyvärr kan jag bara svara på frågor om skärmen för närvarande”
-* Om användaren frågar om information som inte visas på skärmbilden ska du förtydliga att informationen inte visas på skärmen och sedan svara på frågan utifrån din allmänna kunskap
-* Använd ingen formatering i ditt svar.
-**Konversationshistorik:**</string>
-  <string name="screen_qna_with_history">Detta är en konversation mellan en användare och en AI-assistent om skärmen. Fortsätt konversationen utifrån historiken nedan och svara på det sista användarmeddelandet. Följ dessa anvisningar:
-**Anvisningar:**
-* Börja ditt svar med en mening som svarar på frågan
-* Därefter kan du utveckla svaret med mer information om det verkar vara till hjälp
-* Ge endast åsikter om användarens avsikt är att få en åsikt. Håll dig till fakta
-* Om användaren frågar om var något finns på skärmen beskriver du dess position i förhållande till hela skärmen (t.ex. ”i flikfältet nästan högst upp till höger”) och inte i förhållande till andra synliga element på skärmen. Var noga med att inte blanda ihop vänster och höger
-* Om användaren ber dig att interagera med skärmen (t.ex. trycka, scrolla, trycka, söka) måste du svara ”Tyvärr kan jag bara svara på frågor om skärmen för närvarande”
-* Om användaren frågar om information som inte visas på skärmbilden ska du förtydliga att informationen inte visas på skärmen och sedan svara på frågan utifrån din allmänna kunskap
-* Använd ingen formatering i ditt svar.
-**Konversationshistorik:**</string>
-  <string name="image_qna_question_prefix">ANVÄNDARE: %1$s</string>
-  <string name="image_qna_answer_prefix">MODELL: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Fortsätt växla mellan ANVÄNDARE och MODELL] …</string>
-  <string name="screen_overview_with_screenshot">Din uppgift är att hjälpa någon som inte kan se sin telefon att förstå vad som visas på telefonens skärm. Beskriv skärmbilden med några få meningar.
-
-Anvisningar
-Börja svaret med ”Skärmen visar”
-I början av svaret ska du beskriva det viktigaste och mest framträdande innehållet på skärmen. Här är några exempel på vad det viktigaste innehållet att beskriva kan vara:
-* i en chattapp: avsändaren och texten i det senaste meddelandet
-* i en app för sociala medier: det första inlägget, inklusive vem som har lagt upp det, texten och en beskrivning av bilden
-* i en nyhetsapp: artikelns titel och en beskrivning av huvudbilden
-* i en shoppingapp: en beskrivning av produkten som visas och priset
-* i en kalenderapp: nästa händelse och antalet andra händelser som visas efteråt
-* i en lista över meddelanden: namnet och förhandsgranskningen av det första meddelandet och sedan bara namnen på de närmaste i listan och hur många meddelanden som är olästa.
-
-Därefter kan svaret beskriva den rumsliga platsen och syftet med navigeringsfält och framträdande knappar.
-Nämn inte innehållet i statusfältet längst upp (t.ex. tid, nätverksstatus, batteri).
-Använd ingen formatering i svaret.</string>
-  <string name="title_gemini_opt_in_dialog">Vill du få detaljerade bildbeskrivningar?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Vill du få bildbeskrivningar?</string>
-  <string name="title_gemini_result_dialog">En bild har identifierats</string>
-  <string name="title_gemini_result_bottom_sheet">Bildbeskrivning</string>
-  <string name="title_gemini_screen_overview_result_dialog">Skärmbeskrivning</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Översikt</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Åtgärder</string>
-  <string name="positive_button_gemini_opt_in_dialog">Aktivera</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Jag godkänner</string>
-  <string name="negative_button_gemini_opt_in_dialog">Nej tack</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Öppna Inställningar</string>
-  <string name="positive_button_gemini_download_dialog">Ladda ned och aktivera</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Text, ”%1$s”.</string>
   <string name="detected_icon_label">Ikon, ”%1$s”.</string>
   <string name="detected_image_description">Bild, ”%1$s”.</string>
   <string name="medium_confidence_image_description">%1$s Beskrivningens exakthet: medelhög.</string>
   <string name="low_confidence_image_description">%1$s Beskrivningens exakthet: låg.</string>
   <string name="action_activate">Aktivera</string>
-  <string name="action_jump_focus">Flytta fokus till element</string>
-  <string name="screen_overview_top_images_header">Viktiga bilder:</string>
-  <string name="screen_overview_heres_the_elements">Här är de element jag hittade i appen:</string>
-  <string name="screen_overview_no_result">Det går inte att sammanfatta skärmen</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Det gick inte att beskriva bilden</string>
   <string name="image_caption_with_hide_screen">Bildbeskrivningar är inte tillgängliga när skärmen är dold. Visa skärmen och försök igen.</string>
   <string name="feedback_button_state_set">markerad</string>
   <string name="feedback_button_state_unset">avmarkerad</string>
-  <string name="action_text_like_button">Markera som ett bra svar</string>
-  <string name="action_text_dislike_button">Markera som ett dåligt svar</string>
-  <string name="action_text_clear_like_button">Rensa bra svar</string>
-  <string name="action_text_clear_dislike_button">Rensa dåligt svar</string>
+  
+  
+  
+  
   <string name="action_not_supported">Åtgärden stöds inte.</string>
   <string name="hint_select_action">Välj en åtgärd som stöds.</string>
   <string name="no_action_available">Inga åtgärder.</string>
@@ -1360,36 +1328,36 @@ Använd ingen formatering i svaret.</string>
   <string name="delete_icon_description_hint">Automatiska ikonbeskrivningar har raderats</string>
   <string name="delete_image_description_hint">Automatiska bildbeskrivningar har raderats</string>
   <string name="delete_all_image_captioning_hint">Automatiska bild- och ikonbeskrivningar har raderats</string>
-  <string name="gemini_enable_dialog_title">Använd Gemini i TalkBack</string>
-  <string name="gemini_disable_dialog_message">Skärmtolkning med Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Sätt på detta för att aktivera skärmtolkning med Gemini</string>
-  <string name="ai_services_update_dialog_title">Uppdatera %1$s-appen om du vill beskriva bilder</string>
-  <string name="ai_services_update_dialog_message">Skaffa den senaste versionen av %1$s på Google Play för att höra bildbeskrivningar.\n\nNär nedladdningen är klar återgår du till TalkBack-inställningarna och aktiverar automatiska bildbeskrivningar igen.</string>
-  <string name="ai_services_update_dialog_button_text">Besök Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Något gick fel. Försök igen.</string>
-  <string name="gemini_block_message">Det går inte att bearbeta den här bilden</string>
-  <string name="gemini_network_error">Ingen internetanslutning. Kontrollera wifi- eller mobilnätverket och försök igen.</string>
-  <string name="gemini_screenshot_unavailable">Skärmbild/skärminspelning är inte tillgänglig</string>
-  <string name="gemini_error_parsing_result">Analysfel i Gemini-svaret</string>
-  <string name="detailed_image_description_icon_result">Ikon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text i bild: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Det går inte att få en mer detaljerad bildbeskrivning.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Anslut till internet för en mer detaljerad bildbeskrivning.</string>
-  <string name="image_qna_button_text">Fråga Gemini</string>
-  <string name="image_qna_voice_input_listening">Lyssnar</string>
-  <string name="image_qna_voice_input_description">Fråga om bilden</string>
-  <string name="image_qna_typing_button_text">Skriv en fråga till Gemini</string>
-  <string name="image_qna_send_button_text">Fråga</string>
-  <string name="image_qna_speak_question_description">Ställ en fråga med rösten</string>
-  <string name="overviews_summary_intro">Sammanfattning av den här appskärmen: %1$s</string>
-  <string name="overviews_node_not_found">Jag hittar tyvärr inte den delen av skärmen längre.</string>
-  <string name="overviews_images_in_app">Viktiga bilder hittades</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Åtgärder i appen</string>
-  <string name="overviews_actions_in_app_description">Här är de viktigaste åtgärderna som du kan utföra från den här appskärmen:</string>
-  <string name="overviews_parent_type">Åtgärder i appen</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Texten har ersatts</string>
   <string name="switch_gesture_set">Byt rörelseuppsättning</string>
   <string name="switch_gesture_set_to">Byt till rörelseuppsättningen %1$d</string>
