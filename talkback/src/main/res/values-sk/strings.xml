@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Zmeniť indikátor označenia</string>
   <string name="title_pref_category_manage_gestures">Gestá</string>
   <string name="title_pref_manage_labels">Vlastné štítky</string>
-  
   <string name="title_pref_category_context_menu">Prispôsobiť ponuku Talkback</string>
   <string name="title_pref_category_selector_menu">Prispôsobiť ovládanie čítania</string>
   <string name="title_pref_category_navigation_menu">Upraviť možnosti navigácie</string>
@@ -365,27 +364,12 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="title_pref_talkback_gesture_detection">Správa gest v aplikácii TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Ak chcete dané nastavenie aktivovať, vypnite a znova zapnite TalkBack.</string>
   <string name="title_pref_auto_image_captioning">Automatické opisy</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Keď v ponuke čítačky TalkBack vyberiete Opísať obrázok, získate podrobné opisy obrázkov pomocou umelej inteligencie.\n\nAutomatické opisy môžete získať aj tak, že označíte obrázok alebo ikonu. Automatické opisy fungujú aj bez internetového pripojenia.</string>
   <string name="title_pref_icon_detection">Automatické opisy ikon</string>
   <string name="title_pref_image_description">Automatické opisy obrázkov</string>
   <string name="title_pref_text_recognition">Automatické opisy textu na obrázkoch</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Vypočujte si dlhší opis, keď vyberiete %1$s z ponuky aplikácie TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Obrázky sú spracúvané vo vašom zariadení a nikdy sa neodosielajú Googlu.\n\nGeneratívna umelá inteligencia je experiment, takže bude robiť chyby. Pokračovaním vyjadrujete súhlas s dokumentom %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Pre ikony, obrázky a text na obrázkoch</string>
   <string name="summary_pref_auto_image_captioning_text_only">Pre text v obrázkoch</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Pre obrázky a text v obrázkoch</string>
@@ -398,18 +382,11 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Zapnuté iba pre neoznačené ikony</string>
   <string name="summary_pref_auto_icon_detection_disabled">Vypnuté</string>
   <string name="title_pref_enable_auto_image_caption">Všetky obrázky</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Iba obrázky bez štítkov</string>
   <string name="title_pref_disable_auto_image_caption">Neopisovať obrázky</string>
   <string name="title_pref_enable_auto_icon_detection">Všetky ikony</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Iba neoznačené ikony</string>
   <string name="title_pref_disable_auto_icon_detection">Neopisovať ikony</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Obrazovka je skrytá</string>
   <string name="screen_brightness_restored">Obrazovka je zobrazená</string>
   <string name="screen_dimming_exit_instruction_line1">Služba dostupnosti TalkBack skryla obrazovku</string>
@@ -620,7 +597,6 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="summary_support_change_a11y_volume">Zníženie alebo zvýšenie hlasitosti dostupnosti</string>
   <string name="summary_support_change_touch_explore_latency">Zvýšenie alebo zníženie oneskorenia označovania pri písaní</string>
   <string name="summary_support_change_touch_focus_latency">Zvýšenie alebo zníženie oneskorenia označovania</string>
-  
   <string name="summary_screen_overview_no_actions">Vypočujte si súhrn obsahu na obrazovke</string>
   <string name="summary_image_caption">Vyslovovanie textu a ikon na vybranom obrázku</string>
   <string name="summary_summarize_view">Prečítať zhrnutie zobrazeného obsahu</string>
@@ -961,8 +937,6 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="update_welcome_text_content_with_link">Ako používať braillovský displej s aplikáciou TalkBack</string>
   <string name="update_welcome_talkback_16.1">V rámci tejto aktualizácie aplikácie TalkBack je teraz k dispozícii podpora funkcie Opísať obrazovku vo viacerých jazykoch a ďalšie zlepšenia kvality uľahčujúce používanie aplikácie TalkBack.\n\nViac o týchto zmenách sa dozviete na nasledujúcich obrazovkách.\n\nTieto informácie si môžete neskôr pozrieť v sekcii Nastavenia aplikácie TalkBack &gt; Nové funkcie v aplikácii TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">V rámci tejto aktualizácie aplikácie TalkBack je teraz k dispozícii podpora funkcie Opísať obrazovku vo viacerých jazykoch a ďalšie zlepšenia kvality uľahčujúce používanie aplikácie TalkBack.\n\nViac o týchto zmenách sa dozviete na nasledujúcich obrazovkách.\n\nAk si budete chcieť tieto informácie pozrieť neskôr, prejdite do sekcie Nastavenia aplikácie TalkBack a vyberte Nové funkcie v aplikácii TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Skratka pre hlasové zadávanie</string>
   <string name="shortcut_for_dictation_content">Keď používate klávesnicu Gboard, môžete teraz dvojitým klepnutím dvoma prstami spustiť alebo zastaviť hlasové zadávanie.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="watch_remote_intent_success_confirmation_text">Otvorené v telefóne</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Skontrolujte pripojenie</string>
   <string name="watch_remote_intent_error_confirmation_text">Skontrolujte, či je telefón pripojený.</string>
-  
-  
   <string name="title_pref_thick_border">Hrubé okraje</string>
   <string name="title_pref_category_border_color">Farba</string>
   <string name="title_pref_default_color">Predvolené</string>
@@ -1242,44 +1214,17 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="title_decrease_touch_focus_latency">Znížiť oneskorenie označovania</string>
   <string name="detected_result">Rozpoznané: %1$s</string>
   <string name="title_image_caption">Opísať obrázok</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Prejsť do Nastavení</string>
-  
-  
   <string name="detected_recognized_text">Text, „%1$s“.</string>
   <string name="detected_icon_label">Ikona, „%1$s“.</string>
   <string name="detected_image_description">Obrázok, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Presnosť opisu: stredná.</string>
   <string name="low_confidence_image_description">%1$s Presnosť opisu: nízka.</string>
   <string name="action_activate">Aktivovať</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Obrázok sa nedá opísať</string>
   <string name="image_caption_with_hide_screen">Opisy obrázkov nie sú k dispozícii, keď je obrazovka skrytá. Zobrazte ju a skúste to znova.</string>
   <string name="feedback_button_state_set">vybrané</string>
   <string name="feedback_button_state_unset">nevybrané</string>
-  
-  
-  
-  
   <string name="action_not_supported">Akcia nie je podporovaná.</string>
   <string name="hint_select_action">Vyberte podporovanú akciu.</string>
   <string name="no_action_available">Žiadne akcie.</string>
@@ -1328,36 +1273,6 @@ Ak budú oneskorenia kratšie ako 0,3 sekundy, dvojité klepnutie spúšťajúc
   <string name="delete_icon_description_hint">Automatické opisy ikon boli odstránené</string>
   <string name="delete_image_description_hint">Automatické opisy obrázkov boli odstránené</string>
   <string name="delete_all_image_captioning_hint">Automatické opisy obrázkov a ikon boli odstránené</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Text bol nahradený</string>
   <string name="switch_gesture_set">Prepnúť skupinu gest</string>
   <string name="switch_gesture_set_to">Prepnúť na skupinu gest %1$d</string>
