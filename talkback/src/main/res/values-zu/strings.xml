@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Shintsha isikhombi sokugxilwe kukho</string>
   <string name="title_pref_category_manage_gestures">Okwenziwayo</string>
   <string name="title_pref_manage_labels">Amalebula angokwezifiso</string>
-  <string name="title_pref_manage_customize_menus">Hlela amamenyu</string>
   <string name="title_pref_category_context_menu">Yenza imenyu ye-TalkBack ngendlela oyifisayo</string>
   <string name="title_pref_category_selector_menu">Enza ngendlela oyifisayo izilawuli zokufunda</string>
   <string name="title_pref_category_navigation_menu">Hlela izinketho zokuzulazula</string>
@@ -365,27 +364,12 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="title_pref_talkback_gesture_detection">Singatha ukunyakazisa umzimba ku-TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Vala i-TalkBack off bese uphinde uyivule ukuze usebenzise isethingi.</string>
   <string name="title_pref_auto_image_captioning">Izincazelo ezizenzekelayo</string>
-  <string name="title_pref_gemini_settings">Amasethingi e-Gemini</string>
-  <string name="title_pref_gemini_enabled">Umyalo Wezwi we-Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Thola izincazelo zesithombe se-AI eziningiliziwe uma ukhetha okuthi \“Chaza isithombe\” kumenyu yeTalkBack.\n\nUngathola nezincazelo ezizenzakalelayo uma ugxila esithombeni noma isithonjana. Izincazelo ezizenzakalelayo zisebenza ngaphandle koxhumano lwe-inthanethi.</string>
   <string name="title_pref_icon_detection">Izincazelo zesithonjana ezizenzekelayo</string>
   <string name="title_pref_image_description">Izincazelo zomfanekiso ezizenzekelayo</string>
   <string name="title_pref_text_recognition">Izincazelo ezizenzekelayo zombhalo osezithombeni</string>
-  <string name="dialog_title_turn_on_image_description">Vula izincazelo zomfanekiso Kumasethingi</string>
-  <string name="dialog_message_turn_on_image_description">Ungazama futhi ngemva kokuvula izincazelo zesithombe ezizenzekelayo noma ezinemininingwane</string>
-  <string name="title_pref_detailed_image_description">Izincazelo zesithombe esinemininingwane</string>
   <string name="summary_pref_ai_description">Yizwa izincazelo ezinde uma ukhetha okuthi \"%1$s\" kumenyu ye-TalkBack`</string>
-  <string name="dialog_message_on_device_ai_description">Uzozwa incazelo emfushane uma ugxila esithombeni kuma-app asekelwayo.\n\nIzithombe zicutshungulwa kudivayisi yakho futhi azithunyelwa kuGoogle. \n\nI-AI Ekhiqizayo iyahlolwa, ngakho izowenza amaphutha. Uma uqhubeka, wamukela <a href="https://policies.google.com/terms/generative-ai">Imigomo Yesevisi yeGoogle</a>.</string>
-  <string name="enable_gemini">Vula</string>
-  <string name="powered_by_gemini">Kunikwe amandla i-AI ekhiqizayo</string>
-  <string name="detailed_image_description_ongoing_hint">Ithola incazelo</string>
-  <string name="detailed_image_description_result_prefix">Thola: Umfanekiso. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Ukudawuniloda kuyadingeka ezincazelweni ezizenzekelayo zomfanekiso</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Izithombe zicutshungulwa kudivayisi yakho futhi azilokothi zithunyelwe kuGoogle.\n\nI-AI Ekhiqizayo iyahlolwa, ngakho izowenza amaphutha. Ngokuqhubeka, uvumelana ne-%1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Imigomo Yesevisi yeGoogle</string>
-  <string name="message_aifeature_downloading">Idawuniloda imodeli ye-AI. Lokhu kungathatha isikhathi. Uzokwaziswa uma isiqedile.</string>
-  <string name="message_aifeature_downloading_with_progress">Ukudawuniloda kusaqhubeka. U-%1$d ku-%2$dMB udawunilodiwe.</string>
-  <string name="message_aifeature_download_complete">Imodeli ye-AI idawunilodiwe. ITalkBack manje ingakwazi ukukhiqiza izincazelo zesithombe.</string>
   <string name="summary_pref_auto_image_captioning">Okwezithonjana, izithombe nombhalo emifanekisweni</string>
   <string name="summary_pref_auto_image_captioning_text_only">Okombhalo osezithombeni</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Okwezithombe nombhalo ezithombeni</string>
@@ -398,18 +382,11 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Ivulelwe izithonjana ezinganalebula kuphela</string>
   <string name="summary_pref_auto_icon_detection_disabled">Kuvaliwe</string>
   <string name="title_pref_enable_auto_image_caption">Zonke izithombe</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Zonke izithombe\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Kukhuphula kakhulu ukusetshenziswa kwebhethri</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Izithombe ezingenalebula kuphela</string>
   <string name="title_pref_disable_auto_image_caption">Ungazichazi izithombe</string>
   <string name="title_pref_enable_auto_icon_detection">Zonke izithonjana</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Izithonjana ezingenalebula kuphela</string>
   <string name="title_pref_disable_auto_icon_detection">Ungazichazi izithonjana</string>
-  <string name="dialog_message_on_device_ai_model_download">Uzozwa incazelo emfushane uma ugxila esithombeni kuma-app asekelwayo.\n\nIzithombe zicutshungulwa kudivayisi yakho futhi azithunyelwa kuGoogle.\n\nI-AI Ekhiqizayo iyahlolwa, ngakho izowenza amaphutha. Uma uqhubeka, wamukela %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Kuvuliwe</string>
-  <string name="title_pref_disable_gemini_support">Kuvaliwe</string>
-  <string name="summary_pref_gemini_support_enabled">I-Gemini inikwe amandla</string>
-  <string name="summary_pref_gemini_support_disabled">I-Gemini ikhutshaziwe</string>
   <string name="screen_dimmed">Isikrini sifihliwe</string>
   <string name="screen_brightness_restored">Ibonisa isikrini</string>
   <string name="screen_dimming_exit_instruction_line1">Isevisi yokufinyelela kwe-TalkBack ifihle isikrini</string>
@@ -620,7 +597,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="summary_support_change_a11y_volume">Khuphula noma nciphisa ivolumu yokufinyeleleka</string>
   <string name="summary_support_change_touch_explore_latency">Khulisa noma unciphise ukubambezeleka okugxilwe kukho kokuthayipha</string>
   <string name="summary_support_change_touch_focus_latency">Khulisa noma unciphise ukubambezeleka kokugxilisa</string>
-  <string name="summary_screen_overview">Fingqa isikrini ngezinkinobho zesenzo</string>
   <string name="summary_screen_overview_no_actions">Yizwa isifinyezo sekhontenti esikrinini</string>
   <string name="summary_image_caption">Khuluma umbhalo nezithonjana ngaphakathi komfanekiso okhethiwe</string>
   <string name="summary_summarize_view">Khuluma isifinyezo sokubuka</string>
@@ -961,8 +937,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="update_welcome_text_content_with_link">Funda ukusebenzisa isibonisi sakho sebraille ngeTalkBack.</string>
   <string name="update_welcome_talkback_16.1">Lesi sibuyekezo seTalkBack sethula usekelo lwesikrini esithi Chaza ngezilimi ezengeziwe nokunye ukuthuthukiswa kwekhwalithi okwenza kube lula nakakhulu ukusebenzisa iTalkBack.\n\nUzofunda kabanzi ngalolu shintsho ezikrinini ezimbalwa ezilandelayo.\n\nUngabuyekeza lolu lwazi ngesinye isikhathi kumaSethingi eTalkBack &gt; Izakhi ezintsha kuTalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Lesi sibuyekezo seTalkBack sethula usekelo lwesikrini esithi Chaza ngezilimi ezengeziwe nokunye ukuthuthukiswa kwekhwalithi okwenza kube lula nakakhulu ukusebenzisa iTalkBack.\n\nUzofunda kabanzi ngalolu shintsho ezikrinini ezimbalwa ezilandelayo.\n\nUngabuyekeza lolu lwazi ngesinye isikhathi kumasethingi eTalkBack bese uya kokuthi Izakhi ezintsha kuTalkBack.</string>
-  <string name="describe_screen_and_qna_title">Izilimi ezintsha zokuchaza isikrini kanye nokuthi Buza iGemini</string>
-  <string name="describe_screen_and_qna_content">Okuthi Chaza isikrini nokuthi Buza iGemini manje sekuyatholakala ngezilimi ezengeziwe. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Funda kabanzi esikhungweni sosizo&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Isinqamuleli sokuthayipha ngezwi</string>
   <string name="shortcut_for_dictation_content">Ngenkathi usebenzisa iGboard, manje ungasebenzisa ukuthepha kabili kweminwe emibili ukuze uqale noma umise ukuthayipha ngezwi.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="watch_remote_intent_success_confirmation_text">Ivulwe kufoni yakho</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Hlola ukuxhumana</string>
   <string name="watch_remote_intent_error_confirmation_text">Sicela uhlole uma ifoni yakho ixhunyiwe.</string>
-  <string name="image_qna_voice_input_empty">Ayikho inkulumo eyaziwayo.</string>
-  <string name="image_qna_answer_unavailable">Ayikho impendulo etholakalayo.</string>
   <string name="title_pref_thick_border">Imingcele emikhulu</string>
   <string name="title_pref_category_border_color">Umbala</string>
   <string name="title_pref_default_color">Zenzekela</string>
@@ -1242,76 +1214,17 @@ Ukubambezeleka okungaphansi kwemizuzwana engu-0.3 kuzoshintsha ukuthepha kabili 
   <string name="title_decrease_touch_focus_latency">Nciphisa ukubambezeleka kokugxilisa</string>
   <string name="detected_result">Itholiwe: %1$s</string>
   <string name="title_image_caption">Chaza isithombe</string>
-  <string name="image_caption_with_gemini_prefix">Chaza lesi sithombe. Ungasebenzisi noma iyiphi imakhaphu empendulweni.</string>
-  <string name="image_qna_with_history">Lena yingxoxo ephakathi komsebenzisi nomsizi we-AI emayelana nesithombe. Sicela uqhubeke nengxoxo esekelwe emlandweni onikezwe ngezansi, uphendule umyalezo wokugcina WOMSEBENZISI. Landela le miyalelo:
-**Imiyalelo:**
-* Qala impendulo yakho ngempendulo ewumusho owodwa ophendula umbuzo
-* Ngemva kwalokho, ungenaba uchaze imininingwane eyengeziwe uma izoba usizo
-* Nikeza imibono kuphela uma inhloso yomsebenzisi iwukuthola umbono. Uma kungenjalo namathela emaqinisweni
-* Uma umsebenzisi ubuza ngendawo yento ethile esikrinini, chaza ukuthi ikuphi esikrinini (isibonelo, \"kubha yethebhu eduze kwendawo ephezulu kwesokudla\") ungayichazi ngokuyiqhathanisa nezinye izinto ezibonakala esikrinini. Cabanga ngokucophelela ukuze ugweme ukuphambanisa esokunxele nesokudla
-* Uma umsebenzisi ekucela ukuba uxhumane nesikrini (ngokwesibonelo, ukuthepha, ukuskrola, ukuthepha, ukusesha), kumelwe uphendule ngokuthi \"Ngiyaxolisa, ngikwazi ukuphendula kuphela imibuzo emayelana nesikrini okwamanje\"
-* Uma umsebenzisi ebuza ngemininingwane engaveli kusithombe-skrini, cacisa ukuthi imininingwane ayivezwa esikrinini bese uphendula umbuzo usebenzisa ulwazi lwakho oluvamile
-* Ungayisebenzisi noma iyiphi i-markdown empendulweni yakho.
-**Umlando Wengxoxo:**</string>
-  <string name="screen_qna_with_history">Lena yingxoxo ephakathi komsebenzisi nomsizi we-AI emayelana nesikrini. Sicela uqhubeke nengxoxo esekelwe emlandweni onikezwe ngezansi, uphendule umyalezo wokugcina WOMSEBENZISI. Landela le miyalelo:
-**Imiyalelo:**
-* Qala impendulo yakho ngempendulo ewumusho owodwa ophendula umbuzo
-* Ngemva kwalokho, ungenaba uchaze imininingwane eyengeziwe uma izoba usizo
-* Nikeza imibono kuphela uma inhloso yomsebenzisi iwukuthola umbono. Uma kungenjalo namathela emaqinisweni
-* Uma umsebenzisi ubuza ngendawo yento ethile esikrinini, chaza ukuthi ikuphi esikrinini (isibonelo, \"kubha yethebhu eduze kwendawo ephezulu kwesokudla\") ungayichazi ngokuyiqhathanisa nezinye izinto ezibonakala esikrinini. Cabanga ngokucophelela ukuze ugweme ukuphambanisa esokunxele nesokudla
-* Uma umsebenzisi ekucela ukuba uxhumane nesikrini (ngokwesibonelo, ukuthepha, ukuskrola, ukuthepha, ukusesha), kumelwe uphendule ngokuthi \"Ngiyaxolisa, ngikwazi ukuphendula kuphela imibuzo emayelana nesikrini okwamanje\"
-* Uma umsebenzisi ebuza ngemininingwane engaveli kusithombe-skrini, cacisa ukuthi imininingwane ayivezwa esikrinini bese uphendula umbuzo usebenzisa ulwazi lwakho oluvamile
-* Ungayisebenzisi noma iyiphi i-markdown empendulweni yakho.
-**Umlando Wengxoxo:**</string>
-  <string name="image_qna_question_prefix">UMSEBENZISI: %1$s</string>
-  <string name="image_qna_answer_prefix">IMODELI: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Qhubeka nokushintshanisa UMSEBENZISI kanye NEMODELI] ...</string>
-  <string name="screen_overview_with_screenshot">Umsebenzi wakho ukusiza othile ongakwazi ukubona ifoni yakhe ukuba aqonde ukuthi yini esesikrinini sefoni yakho. Chaza le screenshot ngemisho emibalwa.
-
-Imiyalelo
-Qala impendulo yakho \"Ngokubonakala esikrinini\"
-Ekuqaleni kwempendulo kufanele kuchazwe into ebaluleke kakhulu, ikhontenti eqapheleka kakhulu esikrinini. Nazi ezinye zezibonelo zezinto ezibaluleke kakhulu, ikhontenti eqapheleka kakhulu ozoyichaza ingase
-* Ibe ku-app yokuxoxa: umuntu othumele umyalezo nomyalezo wokugcina othunyelwe
-* Ibe ku-app yezinkundla zokuxhumana: iphosti yokuqala eyathunyelwa, okuhlanganisa umuntu owayithumela, umbhalo, nencazelo yesithombe
-* Ibe ku-app yezindaba: isihloko sendaba nencazelo yesithombe esiyinhloko
-* Ibe ku-app yokuthenga: incazelo yomkhiqizo obonisiwe nenani lawo
-* Ibe ku-app yekhalenda: umcimbi olandelayo nenani leminye imicimbi kuboniswe kamuva
-* Ibe sohlwini lwemiyalezo: igama nokubuyekezwa komyalezo wokuqala bese kuba amagama kuphela emiyalezo emibalwa elandelayo ohlwini, nokuthi mingaki imiyalezo engakafundwa
-
-Ngemva kwalokho, impendulo ingachaza indawo eqondile nenjongo yebha yokufuna nezinkinobho ezimqoka.
-Ungayigaguli ikhontenti yebha yesimo maphezulu (isb. isikhathi, isimo senethiwekhi, ibhethri).
-Ungawasebenzisi ama-markdown empendulweni yakho.</string>
-  <string name="title_gemini_opt_in_dialog">Thola izincazelo ezinemininingwane yomfanekiso?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Thola incazelo yesithombe?</string>
-  <string name="title_gemini_result_dialog">Kutholwe: umfanekiso</string>
-  <string name="title_gemini_result_bottom_sheet">Incazelo yesithombe</string>
-  <string name="title_gemini_screen_overview_result_dialog">Incazelo yesikrini</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Isifinyezo</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Izenzo</string>
-  <string name="positive_button_gemini_opt_in_dialog">Vula</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ngiyavuma</string>
-  <string name="negative_button_gemini_opt_in_dialog">Cha ngiyabonga</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Iya Kumasethingi</string>
-  <string name="positive_button_gemini_download_dialog">Dawuniloda uphinde uvule</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Umbhalo, \"%1$s\".</string>
   <string name="detected_icon_label">Isithonjana, \"%1$s\".</string>
   <string name="detected_image_description">Isithombe, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Ukunemba kwencazelo: imaphakathi.</string>
   <string name="low_confidence_image_description">%1$s Ukunemba kwencazelo: iphansi.</string>
   <string name="action_activate">Yenza kusebenze</string>
-  <string name="action_jump_focus">Gxumela kusakhi ugxilile</string>
-  <string name="screen_overview_top_images_header">Izithombe ezinkulu:</string>
-  <string name="screen_overview_heres_the_elements">Nazi izakhi engizithole ku-app:</string>
-  <string name="screen_overview_no_result">Ayikwazi ukufinyeza isikrini</string>
   <string name="image_caption_no_result">Ayikwazi ukuchaza umfanekiso</string>
   <string name="image_caption_with_hide_screen">Izincazelo zesithombe azitholakali uma isikrini sifihliwe. Bonisa isikrini sakho bese uyazama futhi.</string>
   <string name="feedback_button_state_set">okukhethiwe</string>
   <string name="feedback_button_state_unset">akukhethiwe</string>
-  <string name="action_text_like_button">Maka njengempendulo enhle</string>
-  <string name="action_text_dislike_button">Maka njengempendulo embi</string>
-  <string name="action_text_clear_like_button">Sula impendulo enhle</string>
-  <string name="action_text_clear_dislike_button">Sula impendulo embi</string>
   <string name="action_not_supported">Isenzo asisekelwe.</string>
   <string name="hint_select_action">Sicela ukhethe isenzo esisekelwayo.</string>
   <string name="no_action_available">Azikho izenzo.</string>
@@ -1360,36 +1273,6 @@ Ungawasebenzisi ama-markdown empendulweni yakho.</string>
   <string name="delete_icon_description_hint">Izincazelo zezithonjana ezizenzekelayo zisuliwe</string>
   <string name="delete_image_description_hint">Izincazelo zezithombe ezizenzekelayo zisuliwe</string>
   <string name="delete_all_image_captioning_hint">Izincazelo zesithombe nezithonjana ezizenzekelayo zisuliwe</string>
-  <string name="gemini_enable_dialog_title">Sebenzisa i-Gemini ku-TalkBack</string>
-  <string name="gemini_disable_dialog_message">Ukuqonda isikrini nge-Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Vula ukunika amandla ukuqonda isikrini nge-Gemini</string>
-  <string name="ai_services_update_dialog_title">Buyekeza i-app ye-%1$s ukuchaza izithombe</string>
-  <string name="ai_services_update_dialog_message">Ukuze uzwe izincazelo zesithombe, thola uhlobo lwakamuva lwe-%1$s kuGoogle Play.\n\nUma ukudawuniloda kuqedile, buyela kumasethingi eTalkBack futhi uvule izincazelo zesithombe ezizenzekelayo futhi.</string>
-  <string name="ai_services_update_dialog_button_text">Iya kuGoogle Play</string>
-  <string name="aicore_app_name">I-AICore</string>
-  <string name="astrea_app_name">IPrivate Compute Services</string>
-  <string name="gemini_error_message">Kukhona okungahambanga kahle. Zama futhi.</string>
-  <string name="gemini_block_message">Ayikwazi ukucubungula lo mfanekiso</string>
-  <string name="gemini_network_error">Akukho ukuxhumana kwe-inthanethi. Hlola i-Wi-Fi yakho noma inethiwekhi yeselula bese uyazama futhi.</string>
-  <string name="gemini_screenshot_unavailable">Ukuthwebula isikrini akutholakali</string>
-  <string name="gemini_error_parsing_result">Iphutha lokuhlaziya impendulo ye-Gemini</string>
-  <string name="detailed_image_description_icon_result">Isithonjana: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Umbhalo osesithombeni: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Ayikwazi ukuthola incazelo yesithombe enemininingwane eminingi.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Xhuma ku-inthanethi ukuze uthole incazelo yesithombe enemininingwane eminingi.</string>
-  <string name="image_qna_button_text">Buza iGemini</string>
-  <string name="image_qna_voice_input_listening">Ukulalela</string>
-  <string name="image_qna_voice_input_description">Buza mayelana nesithombe</string>
-  <string name="image_qna_typing_button_text">Thayipha umbuzo weGemini</string>
-  <string name="image_qna_send_button_text">Buza</string>
-  <string name="image_qna_speak_question_description">Khuluma umbuzo</string>
-  <string name="overviews_summary_intro">Isifinyezo salesi sikrini se-app: %1$s</string>
-  <string name="overviews_node_not_found">Uxolo, angisayitholi leyo ngxenye yesikrini.</string>
-  <string name="overviews_images_in_app">Kutholakele Izithombe Ezinkulu</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Izenzo ku-app</string>
-  <string name="overviews_actions_in_app_description">Nazi izenzo ezinkulu ongazithatha kulesi sikrini se-app:</string>
-  <string name="overviews_parent_type">Izenzo ku-app</string>
   <string name="text_replaced_feedback">Umbhalo ushintshiwe</string>
   <string name="switch_gesture_set">Shintsha Isethi Yokunyakazisa Umzimba</string>
   <string name="switch_gesture_set_to">Shintshela kusethi Yokunyakazisa Umzimba %1$d</string>

@@ -11,7 +11,6 @@
   <string name="image_descriptions_link_subtext">嘗試取得圖片描述</string>
   <string name="keyboard_shortcuts_link_text">練習使用鍵盤快速鍵</string>
   <string name="keyboard_shortcuts_link_subtext">按下按鍵和按鍵組合瞭解其功能</string>
-  <string name="keyboard_tutorial_welcome_to_talkback_page_text">TalkBack 提供朗讀功能，讓你無需查看螢幕亦可使用裝置。Talkback 可讓無法看清楚螢幕的使用者瞭解螢幕內容。TalkBack 開啟後，系統會朗讀螢幕上的焦點項目。\n\n首先，我們來熟習鍵盤。找出位於左 Shift 鍵上方的快捷操作鍵。現在，找出鍵盤右下方的箭咀鍵。按下快捷操作鍵 + 向右箭咀，即可移至下一個項目。</string>
   <string name="keyboard_tutorial_welcome_to_talkback_next_item_text">這是下一個項目。如要移至上一個項目，請按下快捷操作鍵 + 向左箭咀。\n\n移至按鈕等互動項目時，按下快捷操作鍵 + 空白鍵即可啟用該項目。找出 [繼續] 按鈕，並繼續教學課程。</string>
   <string name="keyboard_tutorial_chars_words_paragraphs_page_title">逐個字元、字詞或段落朗讀</string>
   <string name="keyboard_tutorial_chars_words_paragraphs_page_text">有時，你可能想系統逐個字元朗讀。\n\n如要這樣做，你可以使用朗讀控制項導覽。請按下快捷操作鍵 + Shift 鍵 + 向右箭咀或向左箭咀，直至聽到「字元」。\n\n然後，按下快捷操作鍵 + 向上箭咀，即可逐個字元向後移動瀏覽焦點。按下快捷操作鍵 + 向下箭咀，即可逐個字元向前移動瀏覽焦點。\n\n立即試試。你亦可使用快捷操作鍵 + Shift 鍵 + 向右箭咀或向左箭咀，選擇逐個字詞、逐行或逐個段落朗讀。</string>
@@ -23,7 +22,6 @@
   <string name="keyboard_tutorial_more_keyboard_shortcuts_page_text">TalkBack 選單包含你可能經常用到的設定和控制項。\n\n如要開啟 TalkBack 選單，請按下快捷操作鍵 + Ctrl 鍵 + M 鍵。你可稍後在 TalkBack 設定中自訂 TalkBack 選單和朗讀控制項。\n\nTalkBack 鍵盤快速鍵選單包含所有可用的鍵盤快速鍵。\n\n如要開啟鍵盤快速鍵選單，請按下快捷操作鍵 + Shift 鍵 + / 鍵。\n\n如要進一步瞭解鍵盤並練習使用鍵盤快速鍵，請按下快捷操作鍵 + 0 鍵開啟練習畫面。</string>
   <string name="keyboard_tutorial_finished_page_title">完成！</string>
   <string name="keyboard_tutorial_finished_page_text">你可以開始使用 TalkBack 了。\n\n你現在可繼續瞭解其他主題，也可隨時到 TalkBack 設定查看這些資訊。\n\n隨時按下快捷操作鍵 + Alt 鍵 + T 鍵，即可開啟或關閉 TalkBack。</string>
-  <string name="keyboard_tutorial_browse_mode_page_title">使用瀏覽模式，可更快速導覽網絡內容</string>
   <string name="keyboard_tutorial_browse_mode_page_text">使用瀏覽器和網絡應用程式時，你可以開啟瀏覽模式，只需按下一個鍵，即可切換不同類型的朗讀精細度和控制項。此模式讓你以類似導覽文字編輯框的方式導覽頁面，例如使用向左箭咀和向右箭咀逐個字元移動，以及使用向上箭咀和向下箭咀逐行移動。\n\n如要開啟或關閉瀏覽模式，請按兩下快捷操作鍵。\n\n開啟瀏覽模式後，按下 D 鍵即可跳到下一個標籤，按下 F 鍵即可跳到下一個控制項或表格欄位，按下 B 鍵即可跳到下一個按鈕，按下 K 鍵即可跳到下一個連結，按下 H 鍵即可跳到下一個標題。按住 Shift 鍵並按下這些按鍵，即可向後移動。\n\n你亦可使用向上箭咀和向下箭咀逐行跳讀、使用向左箭咀和向右箭咀逐個字母跳讀，以及使用 Ctrl 鍵 + 向左箭咀和向右箭咀逐個字詞跳讀。\n\n按下快捷操作鍵 + 向右箭咀，即可進入練習區。在練習區中，按下連結、表格欄位和按鈕不會觸發任何動作。</string>
   <string name="keyboard_tutorial_heading_levels_page_title">標題層級</string>
   <string name="keyboard_tutorial_heading_levels_page_text">網站和網絡應用程式通常使用不同層級的標題來整理內容。開啟瀏覽模式後，按下 1 鍵至 6 鍵即可跳讀標題層級。按住 Shift 鍵並按下這些按鍵，即可向後移動。\n\n按下快捷操作鍵 + 向右箭咀，即可進入練習區。</string>

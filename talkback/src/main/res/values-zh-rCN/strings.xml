@@ -103,7 +103,6 @@
   <string name="title_pref_category_manage_focus_indicator">更改焦点指示器</string>
   <string name="title_pref_category_manage_gestures">手势</string>
   <string name="title_pref_manage_labels">自定义标签</string>
-  <string name="title_pref_manage_customize_menus">修改菜单</string>
   <string name="title_pref_category_context_menu">自定义 Backtalk 菜单</string>
   <string name="title_pref_category_selector_menu">自定义朗读控件</string>
   <string name="title_pref_category_navigation_menu">修改导航选项</string>
@@ -421,27 +420,12 @@
   <string name="title_pref_talkback_gesture_detection">在 Backtalk 中处理手势</string>
   <string name="toast_pref_talkback_gesture_detection">请关闭 Backtalk，然后再次开启，即可激活此设置。</string>
   <string name="title_pref_auto_image_captioning">自动描述</string>
-  <string name="title_pref_gemini_settings">Gemini 设置</string>
-  <string name="title_pref_gemini_enabled">Gemini 语音指令</string>
   <string name="title_pref_category_automatic_description_summary">从 Backtalk 菜单中选择“描述图片”，即可获取由 AI 生成的详细图片描述。\n\n您还可以在焦点移到图片或图标上时自动获取描述。自动描述功能在未联网时也可正常运行。</string>
   <string name="title_pref_icon_detection">自动图标描述</string>
   <string name="title_pref_image_description">自动图片描述</string>
   <string name="title_pref_text_recognition">自动描述图片中的文字</string>
-  <string name="dialog_title_turn_on_image_description">在“设置”中开启图片描述功能</string>
-  <string name="dialog_message_turn_on_image_description">您可以开启自动或详细图片描述功能，然后再试一次</string>
-  <string name="title_pref_detailed_image_description">详细图片描述</string>
   <string name="summary_pref_ai_description">选择 Backtalk 菜单中的“%1$s”后，可听到更详细的描述</string>
-  <string name="dialog_message_on_device_ai_description">在支持的应用中，当焦点位于图片上时，您会听到简短的描述。\n\n图片会在您的设备上进行处理，绝不会发送给 Google。\n\n由于生成式 AI 尚处于实验阶段，因此难免会犯错。继续操作即表示您同意<a href="https://policies.google.com/terms/generative-ai">《Google 服务条款》</a>。</string>
-  <string name="enable_gemini">开启</string>
-  <string name="powered_by_gemini">由生成式 AI 提供支持</string>
-  <string name="detailed_image_description_ongoing_hint">正在获取图片说明</string>
-  <string name="detailed_image_description_result_prefix">检测到图片。%1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">需要下载才能使用自动图片描述功能</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">图片会在您的设备上进行处理，绝不会发送给 Google。\n\n由于生成式 AI 尚处于实验阶段，因此难免会犯错。继续操作即表示您同意《%1$s》。</string>
-  <string name="dialog_message_gen_ai_tos_link">Google 服务条款</string>
-  <string name="message_aifeature_downloading">正在下载 AI 模型。这可能需要一段时间。下载完毕后，您会收到通知。</string>
-  <string name="message_aifeature_downloading_with_progress">仍在下载中。已下载 %1$dMB，共 %2$dMB。</string>
-  <string name="message_aifeature_download_complete">AI 模型已下载。Backtalk 现在可以生成图片描述了。</string>
   <string name="summary_pref_auto_image_captioning">适用于图标、图片和图片中的文字</string>
   <string name="summary_pref_auto_image_captioning_text_only">图片中的文字</string>
   <string name="summary_pref_auto_image_captioning_no_icon">图片和图片中的文字</string>
@@ -454,18 +438,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">已开启，仅限无标签的图标</string>
   <string name="summary_pref_auto_icon_detection_disabled">已关闭</string>
   <string name="title_pref_enable_auto_image_caption">所有图片</string>
-  <string name="title_pref_enable_auto_image_caption_arg">所有图片\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">大幅增加电池用量</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">仅限无标签的图片</string>
   <string name="title_pref_disable_auto_image_caption">不描述图片</string>
   <string name="title_pref_enable_auto_icon_detection">所有图标</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">仅限无标签的图标</string>
   <string name="title_pref_disable_auto_icon_detection">不描述图标</string>
-  <string name="dialog_message_on_device_ai_model_download">在支持的应用中，当焦点位于图片上时，您会听到简短的描述。\n\n图片会在您的设备上进行处理，绝不会发送给 Google。\n\n由于生成式 AI 尚处于实验阶段，因此难免会犯错。继续操作即表示您同意《%1$s》。</string>
-  <string name="title_pref_enable_gemini_support">开启</string>
-  <string name="title_pref_disable_gemini_support">关闭</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini 已启用</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini 已停用</string>
   <string name="screen_dimmed">已隐藏屏幕画面</string>
   <string name="screen_brightness_restored">已显示屏幕画面</string>
   <string name="screen_dimming_exit_instruction_line1">Backtalk 无障碍服务已将屏幕画面隐藏</string>
@@ -700,7 +677,6 @@
   <string name="summary_support_change_media_volume">增减媒体音量</string>
   <string name="summary_support_change_touch_explore_latency">延长或缩短输入焦点延迟时间</string>
   <string name="summary_support_change_touch_focus_latency">延长或缩短焦点延迟时间</string>
-  <string name="summary_screen_overview">使用操作按钮总结屏幕上的内容</string>
   <string name="summary_screen_overview_no_actions">听取屏幕上内容的摘要</string>
   <string name="summary_image_caption">读出所选图片中的文字和图标</string>
   <string name="summary_summarize_view">读出对视图内容的总结</string>
@@ -1091,8 +1067,6 @@
   <string name="update_welcome_text_content_with_link">了解如何将盲文显示屏与 Backtalk 搭配使用。</string>
   <string name="update_welcome_talkback_16.1">此 Backtalk 更新引入了以下改进：将“描述屏幕内容”功能扩展到更多语言；进行了其他质量优化，让 Backtalk 用起来更简单。\n\n接下来的几个界面将为您详细介绍这些更改。\n\n之后，您可以在 Backtalk 中依次前往“Backtalk 设置”&gt;“新功能”，查看这些信息。</string>
   <string name="update_welcome_talkback_16.1_tts">此 Backtalk 更新引入了以下改进：将“描述屏幕内容”功能扩展到更多语言；进行了其他质量优化，让 Backtalk 用起来更简单。\n\n接下来的几个界面将为您详细介绍这些更改。\n\n之后，您可以在 Backtalk 中依次前往“Backtalk 设置”和“新功能”，查看这些信息。</string>
-  <string name="describe_screen_and_qna_title">“描述屏幕内容”和“问问 Gemini”功能支持新的语言</string>
-  <string name="describe_screen_and_qna_content">“描述屏幕内容”和“问问 Gemini”功能现在可以支持更多语言。&lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;前往帮助中心了解详情&lt;/a&gt;。</string>
   <string name="shortcut_for_dictation_title">“语音输入”快捷方式</string>
   <string name="shortcut_for_dictation_content">使用 Gboard 时，您现在只需用双指点按两次，即可开始或停止语音输入。
 &lt;br&gt;
@@ -1354,8 +1328,6 @@
   <string name="watch_remote_intent_success_confirmation_text">已在手机上打开</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">检查连接状态</string>
   <string name="watch_remote_intent_error_confirmation_text">请检查手机是否已连接。</string>
-  <string name="image_qna_voice_input_empty">未识别到语音。</string>
-  <string name="image_qna_answer_unavailable">无法给出答案。</string>
   <string name="title_pref_thick_border">粗边框</string>
   <string name="title_pref_category_border_color">颜色</string>
   <string name="title_pref_default_color">默认</string>
@@ -1372,76 +1344,17 @@
   <string name="title_decrease_touch_focus_latency">缩短焦点延迟时间</string>
   <string name="detected_result">检测到的项目：%1$s</string>
   <string name="title_image_caption">描述图片</string>
-  <string name="image_caption_with_gemini_prefix">描述此图片。请勿在回答中使用任何标记。</string>
-  <string name="image_qna_with_history">这是一名用户与 AI 助理围绕图片展开的对话。请根据下方提供的记录继续对话，回答用户的最后一条消息。务必遵循这些指示：
-**指示：**
-* 首先，用 1 句话回答问题
-* 之后，如果觉得会有帮助，您可进一步详述
-* 仅当用户意在征求看法时，您才应表明看法；否则，您应仅陈述事实
-* 如果用户询问屏幕上某项内容的位置，请描述这项内容相对于整个屏幕而言的位置（例如“位于屏幕右上角附近的标签页栏中”），而不是相对于屏幕上其他可见元素而言的位置。认真思考，以免搞混左右两侧
-* 如果用户要求您与屏幕互动（例如点按、滚动、搜索），您必须回答“抱歉，目前我只能回答与屏幕内容有关的问题”
-* 如果在屏幕截图中看不到用户询问的信息，请说明屏幕上未显示相应信息，然后基于您所具备的常识回答问题
-* 不要在回答中使用任何 Markdown 元素。
-**对话记录：**</string>
-  <string name="screen_qna_with_history">这是一名用户与 AI 助理围绕屏幕内容展开的对话。请根据下方提供的记录继续对话，回答用户的最后一条消息。务必遵循这些指示：
-**指示：**
-* 首先，用 1 句话回答问题
-* 之后，如果觉得会有帮助，您可进一步详述
-* 仅当用户意在征求看法时，您才应表明看法；否则，您应仅陈述事实
-* 如果用户询问屏幕上某项内容的位置，请描述这项内容相对于整个屏幕而言的位置（例如“位于屏幕右上角附近的标签页栏中”），而不是相对于屏幕上其他可见元素而言的位置。认真思考，以免搞混左右两侧
-* 如果用户要求您与屏幕互动（例如点按、滚动、搜索），您必须回答“抱歉，目前我只能回答与屏幕内容有关的问题”
-* 如果在屏幕截图中看不到用户询问的信息，请说明屏幕上未显示相应信息，然后基于您所具备的常识回答问题
-* 不要在回答中使用任何 Markdown 元素。
-**对话记录：**</string>
-  <string name="image_qna_question_prefix">用户：%1$s</string>
-  <string name="image_qna_answer_prefix">模型：%1$s</string>
-  <string name="image_qna_with_history_postfix">… [对话持续进行，用户和模型轮流发言]…</string>
-  <string name="screen_overview_with_screenshot">您的工作是帮助看不见手机的用户了解其手机屏幕上的内容。请用几句话描述此屏幕截图。
-
-说明
-回答时请以“屏幕显示”开头
-回答开头应描述屏幕上最重要且醒目的内容。以下是一些描述最重要且醒目内容的示例：
-* 聊天应用：最新消息的发送者和文本内容
-* 社交媒体应用：第一条帖子，包括发布者、文本内容和图片说明
-* 新闻应用：报道标题和主要图片说明
-* 购物应用：所示产品的说明和价格
-* 日历应用：下一个事件及其后显示的其他事件的数量
-* 消息列表：第一条消息的名称和预览、后续几条消息的名称，以及未读消息的数量
-
-在上述内容之后，可以在回答中接着描述导航栏和醒目按钮在屏幕上的空间位置和用途。
-请勿提及顶部的状态栏内容（例如时间、网络状态、电池电量）。
-请勿在回答中使用任何标记。</string>
-  <string name="title_gemini_opt_in_dialog">要获取详细图片说明吗？</string>
-  <string name="title_on_device_gemini_opt_in_dialog">要获取图片说明吗？</string>
-  <string name="title_gemini_result_dialog">检测到：图片</string>
-  <string name="title_gemini_result_bottom_sheet">图片描述</string>
-  <string name="title_gemini_screen_overview_result_dialog">屏幕内容描述</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">总结</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">操作</string>
-  <string name="positive_button_gemini_opt_in_dialog">开启</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">我同意</string>
-  <string name="negative_button_gemini_opt_in_dialog">不用了</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">前往“设置”</string>
-  <string name="positive_button_gemini_download_dialog">下载并开启</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">文字，“%1$s”。</string>
   <string name="detected_icon_label">图标，“%1$s”。</string>
   <string name="detected_image_description">图片，“%1$s”。</string>
   <string name="medium_confidence_image_description">“%1$s”的说明准确度：中。</string>
   <string name="low_confidence_image_description">“%1$s”的说明准确度：低。</string>
   <string name="action_activate">激活</string>
-  <string name="action_jump_focus">将焦点跳转到界面元素</string>
-  <string name="screen_overview_top_images_header">主要图片：</string>
-  <string name="screen_overview_heres_the_elements">我在应用中看到了以下元素：</string>
-  <string name="screen_overview_no_result">无法总结屏幕上的内容</string>
   <string name="image_caption_no_result">无法描述图片</string>
   <string name="image_caption_with_hide_screen">如果屏幕处于隐藏状态，则系统不会提供图片说明。请显示屏幕并重试。</string>
   <string name="feedback_button_state_set">已选择</string>
   <string name="feedback_button_state_unset">未选择</string>
-  <string name="action_text_like_button">标记为“答得好”</string>
-  <string name="action_text_dislike_button">标记为“答得不好”</string>
-  <string name="action_text_clear_like_button">清除“答得好”</string>
-  <string name="action_text_clear_dislike_button">清除“答得不好”</string>
   <string name="action_not_supported">不支持该操作。</string>
   <string name="hint_select_action">请选择支持的操作。</string>
   <string name="no_action_available">没有任何操作。</string>
@@ -1490,36 +1403,6 @@
   <string name="delete_icon_description_hint">已删除自动图标描述</string>
   <string name="delete_image_description_hint">已删除自动图片描述</string>
   <string name="delete_all_image_captioning_hint">已删除自动图片和图标描述</string>
-  <string name="gemini_enable_dialog_title">在 Backtalk 中使用 Gemini</string>
-  <string name="gemini_disable_dialog_message">使用 Gemini 了解屏幕内容</string>
-  <string name="disable_gemini_dialog_subtext">开启即可使用 Gemini 了解屏幕内容</string>
-  <string name="ai_services_update_dialog_title">更新“%1$s”应用即可获得图片描述</string>
-  <string name="ai_services_update_dialog_message">如需系统朗读图片描述内容，请从 Google Play 下载最新版“%1$s”。\n\n下载完成后，请返回 Backtalk 设置，重新打开“自动图片描述”。</string>
-  <string name="ai_services_update_dialog_button_text">前往 Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">私有计算服务</string>
-  <string name="gemini_error_message">出了点问题。请重试。</string>
-  <string name="gemini_block_message">无法处理此图片</string>
-  <string name="gemini_network_error">未连接到网络。请检查 Wi-Fi 或移动网络，然后重试。</string>
-  <string name="gemini_screenshot_unavailable">屏幕截取功能无法使用</string>
-  <string name="gemini_error_parsing_result">Gemini 响应解析错误</string>
-  <string name="detailed_image_description_icon_result">图标：%1$s</string>
-  <string name="detailed_image_description_ocr_result">图片中的文字：%1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s。无法获取更详细的图片说明。</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s。连接到网络即可获得更详细的图片说明。</string>
-  <string name="image_qna_button_text">问问 Gemini</string>
-  <string name="image_qna_voice_input_listening">正在听</string>
-  <string name="image_qna_voice_input_description">询问有关图片的问题</string>
-  <string name="image_qna_typing_button_text">输入需要 Gemini 回答的问题</string>
-  <string name="image_qna_send_button_text">提问</string>
-  <string name="image_qna_speak_question_description">说出问题</string>
-  <string name="overviews_summary_intro">此应用界面的摘要：%1$s</string>
-  <string name="overviews_node_not_found">抱歉，我找不到界面中的这部分内容了。</string>
-  <string name="overviews_images_in_app">看到的主要图片</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">应用内操作</string>
-  <string name="overviews_actions_in_app_description">以下是您可在此应用界面中执行的主要操作：</string>
-  <string name="overviews_parent_type">应用内操作</string>
   <string name="text_replaced_feedback">已替换文字</string>
   <string name="switch_gesture_set">切换手势集合</string>
   <string name="switch_gesture_set_to">切换到手势集合 %1$d</string>
@@ -2122,13 +2005,10 @@
     <string name="pref_reduce_window_delay_summary">关闭动画后 Backtalk 读取新屏幕更快。这会关闭整台手机的动画。</string>
 
     <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-    <string name="dialog_message_detailed_ai_description">所选图片会被发送到 Google 的 Gemini API 进行描述。开启端侧 AI 后，改为在本机上描述，不会上传。\n\n使用免费 API 密钥时，Google 可能会保留其收到的内容、用于改进其产品，并安排人员审阅。生成式 AI 属于实验性功能，因此会出错。适用 <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>。</string>
 
     <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-    <string name="dialog_message_detailed_ai_promotion">详细图像描述由生成式 AI 提供支持。所选图片会被发送到 Google 的 Gemini API 进行描述。开启端侧 AI 后，改为在本机上描述，不会上传。\n\n使用免费 API 密钥时，Google 可能会保留其收到的内容、用于改进其产品，并安排人员审阅。生成式 AI 属于实验性功能，因此会出错。你可以随时在 Backtalk 设置中关闭详细图像描述。\n\n适用 <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>。</string>
 
     <!-- Message for dialog shown when a user wants to enable screen description. [CHAR LIMIT=NONE]  -->
-    <string name="dialog_message_screen_overview_promotion">屏幕截图会被发送到 Google 的 Gemini API 进行描述，这需要几秒钟。开启端侧 AI 后，改为在本机上描述，不会上传。\n\n使用免费 API 密钥时，Google 可能会保留其收到的内容、用于改进其产品，并安排人员审阅。生成式 AI 属于实验性功能，因此会出错。适用 <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g>。</string>
 
 
 
@@ -2330,25 +2210,18 @@
 
 
     <!-- Gemini rejected the API key the user entered in Automatic descriptions settings. [CHAR_LIMIT=NONE]-->
-    <string name="gemini_error_api_key">Gemini 不接受该 API 密钥。请在自动描述设置中检查密钥。</string>
 
     <!-- The usage limit of the user's Gemini API key was reached. [CHAR_LIMIT=NONE]-->
-    <string name="gemini_error_quota">你的 Gemini API 密钥用量已达上限。请稍后再试。</string>
 
     <!-- Gemini's servers are overloaded or had an internal error. [CHAR_LIMIT=NONE]-->
-    <string name="gemini_error_busy">Gemini 当前正忙。请稍后再试。</string>
 
     <!-- Gemini did not answer in time. [CHAR_LIMIT=NONE]-->
-    <string name="gemini_error_timeout">Gemini 回答超时。请重试。</string>
 
     <!-- Gemini answered a request with an HTTP error that has no explanation. [CHAR_LIMIT=NONE]-->
-    <string name="gemini_error_with_code">Gemini 无法回答，错误 <xliff:g id="http_status" example="400">%1$d</xliff:g>。</string>
 
     <!-- Gemini answered a request with an HTTP error and Google's explanation, which is in English. [CHAR_LIMIT=NONE]-->
-    <string name="gemini_error_with_details">Gemini 无法回答，错误 <xliff:g id="http_status" example="400">%1$d</xliff:g>：<xliff:g id="details" example="User location is not supported for the API use.">%2$s</xliff:g></string>
 
     <!-- The result of the detailed image description when Gemini failed, with the reason it failed. [CHAR_LIMIT=NONE]-->
-    <string name="detailed_image_description_fallback_result_with_reason"><xliff:g id="fallback_result" example="Text in image: Hello world!!">%1$s</xliff:g>。无法获取更详细的图像描述：<xliff:g id="reason" example="Gemini is busy right now. Try again in a moment.">%2$s</xliff:g></string>
 
     <!-- Label for the shortcut that scrolls the current list to its start and focuses its first item. [CHAR_LIMIT=40] -->
     <string name="shortcut_scroll_to_top">滚动到顶部</string>

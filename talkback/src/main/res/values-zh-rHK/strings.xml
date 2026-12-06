@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">變更焦點指標</string>
   <string name="title_pref_category_manage_gestures">手勢</string>
   <string name="title_pref_manage_labels">自訂標籤</string>
-  <string name="title_pref_manage_customize_menus">編輯選單</string>
   <string name="title_pref_category_context_menu">自訂 Talkback 選單</string>
   <string name="title_pref_category_selector_menu">自訂朗讀控制項</string>
   <string name="title_pref_category_navigation_menu">編輯導覽選項</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">在 TalkBack 中處理手勢</string>
   <string name="toast_pref_talkback_gesture_detection">關閉 TalkBack，然後重新開啟即可啟動設定。</string>
   <string name="title_pref_auto_image_captioning">自動描述</string>
-  <string name="title_pref_gemini_settings">Gemini 設定</string>
-  <string name="title_pref_gemini_enabled">Gemini 語音指令</string>
   <string name="title_pref_category_automatic_description_summary">在 TalkBack 選單中選取 [描述圖片]，即可取得詳細的 AI 圖片描述。\n\n將焦點移至圖片或圖示時，系統亦會自動提供描述。自動描述功能無需互聯網連線亦能使用。</string>
   <string name="title_pref_icon_detection">自動圖示描述功能</string>
   <string name="title_pref_image_description">自動圖片描述功能</string>
   <string name="title_pref_text_recognition">自動描述圖片中的文字</string>
-  <string name="dialog_title_turn_on_image_description">前往「設定」開啟圖片描述功能</string>
-  <string name="dialog_message_turn_on_image_description">你可開啟自動或詳細圖片描述功能，然後再試一次</string>
-  <string name="title_pref_detailed_image_description">詳細圖片描述</string>
   <string name="summary_pref_ai_description">當你選取 TalkBack 選單中的「%1$s」時，提供更詳細的描述</string>
-  <string name="dialog_message_on_device_ai_description">在支援的應用程式中，系統會在焦點移至圖片時，簡短描述圖片內容。\n\n圖片只會在裝置上處理，絕不會傳送至 Google。\n\n生成式 AI 仍處於實驗階段，因此描述的內容不一定正確。繼續操作即表示你同意 <a href="https://policies.google.com/terms/generative-ai">Google 的《服務條款》</a>。</string>
-  <string name="enable_gemini">開啟</string>
-  <string name="powered_by_gemini">採用生成式 AI 技術</string>
-  <string name="detailed_image_description_ongoing_hint">正在取得描述</string>
-  <string name="detailed_image_description_result_prefix">已偵測：圖片。%1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">需要下載模型，系統才能自動描述圖片</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">圖片會在裝置上處理，絕不會傳送至 Google。\n\n生成式 AI 仍處於實驗階段，因此描述的內容不一定正確。繼續即表示你同意《%1$s》。</string>
-  <string name="dialog_message_gen_ai_tos_link">Google 服務條款</string>
-  <string name="message_aifeature_downloading">正在下載 AI 模型，請稍候片刻，完成之後會通知你。</string>
-  <string name="message_aifeature_downloading_with_progress">目前仍在下載，已下載 %1$d MB (共 %2$d MB)。</string>
-  <string name="message_aifeature_download_complete">已下載 AI 模型。TalkBack 現可生成圖片描述。</string>
   <string name="summary_pref_auto_image_captioning">適用於圖示、圖片和圖片中的文字</string>
   <string name="summary_pref_auto_image_captioning_text_only">圖片中的文字</string>
   <string name="summary_pref_auto_image_captioning_no_icon">圖片中的圖片及文字</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">已開啟，僅限無標籤圖示</string>
   <string name="summary_pref_auto_icon_detection_disabled">關閉</string>
   <string name="title_pref_enable_auto_image_caption">所有圖片</string>
-  <string name="title_pref_enable_auto_image_caption_arg">所有圖片\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">大幅增加電池用量</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">僅限無標籤圖片</string>
   <string name="title_pref_disable_auto_image_caption">不要描述圖片</string>
   <string name="title_pref_enable_auto_icon_detection">所有圖示</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">僅限無標籤圖示</string>
   <string name="title_pref_disable_auto_icon_detection">不要描述圖示</string>
-  <string name="dialog_message_on_device_ai_model_download">在支援的應用程式中，系統會在焦點移至圖片時，簡短描述圖片內容。\n\n圖片只會在裝置上處理，絕不會傳送至 Google。\n\n生成式 AI 仍處於實驗階段，因此描述的內容不一定正確。繼續即表示你同意《%1$s》。</string>
-  <string name="title_pref_enable_gemini_support">開啟</string>
-  <string name="title_pref_disable_gemini_support">關閉</string>
-  <string name="summary_pref_gemini_support_enabled">已啟用 Gemini</string>
-  <string name="summary_pref_gemini_support_disabled">已停用 Gemini</string>
   <string name="screen_dimmed">隱藏咗螢幕</string>
   <string name="screen_brightness_restored">顯示緊螢幕</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack 無障礙服務已隱藏螢幕。</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">調高或調低無障礙功能音量</string>
   <string name="summary_support_change_touch_explore_latency">延長或縮短輸入焦點延遲時間</string>
   <string name="summary_support_change_touch_focus_latency">延長或縮短焦點延遲時間</string>
-  <string name="summary_screen_overview">使用動作按鈕摘要畫面內容</string>
   <string name="summary_screen_overview_no_actions">聆聽畫面內容摘要</string>
   <string name="summary_image_caption">讀出所選圖像內的文字和圖示</string>
   <string name="summary_summarize_view">朗讀檢視模式摘要</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">瞭解如何配搭 TalkBack 使用點字顯示器。</string>
   <string name="update_welcome_talkback_16.1">這次 TalkBack 更新帶來支援更多語言的描述畫面功能，以及其他令 TalkBack 更容易使用的品質改善項目。\n\n在接下來的幾個畫面中，我們將說明有關變更。\n\n你可稍後前往 TalkBack 設定 &gt; [TalkBack 新功能] 查看這些資料。</string>
   <string name="update_welcome_talkback_16.1_tts">今次 TalkBack 更新帶嚟支援更多語言嘅描述畫面功能，同埋其他令 TalkBack 更易用嘅品質改善項目。\n\n喺跟住落嚟幾個畫面入面，我哋將會說明變動內容。\n\n你可以之後去 TalkBack 設定㩒 TalkBack 新功能重溫呢啲資料。</string>
-  <string name="describe_screen_and_qna_title">描述畫面和問 Gemini 功能支援新語言</string>
-  <string name="describe_screen_and_qna_content">描述畫面和問 Gemini 功能現支援其他語言。&lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;前往說明中心瞭解詳情&lt;/a&gt;。</string>
   <string name="shortcut_for_dictation_title">語音輸入快速鍵</string>
   <string name="shortcut_for_dictation_content">現在使用 Gboard 時，用兩指輕按兩下即可開始或停止語音輸入。
 &lt;br&gt;
@@ -1223,8 +1197,6 @@
   <string name="watch_remote_intent_success_confirmation_text">已經喺手機度開咗</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">檢查連線</string>
   <string name="watch_remote_intent_error_confirmation_text">請檢查手機是否已連線。</string>
-  <string name="image_qna_voice_input_empty">無法識別任何語音。</string>
-  <string name="image_qna_answer_unavailable">無法提供答案。</string>
   <string name="title_pref_thick_border">粗邊框</string>
   <string name="title_pref_category_border_color">顏色</string>
   <string name="title_pref_default_color">預設</string>
@@ -1241,75 +1213,17 @@
   <string name="title_decrease_touch_focus_latency">縮短焦點延遲時間</string>
   <string name="detected_result">偵測到嘅項目：%1$s</string>
   <string name="title_image_caption">描述圖片</string>
-  <string name="image_caption_with_gemini_prefix">描述此圖片。請勿在回覆中使用任何標記。</string>
-  <string name="image_qna_with_history">這是使用者和 AI 助理間的圖片問答對話。請根據下方的記錄繼續對話，並回覆使用者最後的訊息。請按照以下指示操作：
-**指示：**
-* 回覆時請以一個句子開頭回答問題。
-* 之後，你可提供更多詳細資料以闡述回覆 (如適用)。
-* 只在使用者明確尋求意見時才提供意見。否則，請純粹以事實回覆
-* 如使用者詢問某螢幕內容的位置，請描述有關內容在整個畫面上的相對位置 (例如「在右上方附近的分頁列」)，而不是有關內容與畫面上其他視覺元素的相對位置。請仔細思考，以免混淆左右
-* 如使用者要求你與畫面內容互動 (例如輕按、捲動、輕按、搜尋)，你必須回覆：「抱歉，我暫時只能回答關於畫面內容的問題」。
-* 如使用者詢問螢幕截圖沒有顯示的資訊，請釐清畫面沒有顯示有關資訊，然後根據一般知識回答問題。
-* 回覆中不要使用任何 Markdown。
-**對話記錄：**</string>
-  <string name="screen_qna_with_history">這是使用者與 AI 助理間的螢幕內容問答對話。請根據下方的記錄繼續對話，並回覆使用者最後的訊息。請按照以下指示操作：
-**指示：**
-* 回覆時請以一個句子開頭回答問題。
-* 之後，你可提供更多詳細資料以闡述回覆 (如適用)。
-* 只在使用者明確尋求意見時才提供意見。否則，請純粹以事實回覆
-* 如使用者詢問某螢幕內容的位置，請描述有關內容在整個畫面上的相對位置 (例如「在右上方附近的分頁列」)，而不是有關內容與畫面上其他視覺元素的相對位置。請仔細思考，以免混淆左右
-* 如使用者要求你與畫面內容互動 (例如輕按、捲動、輕按、搜尋)，你必須回覆：「抱歉，我暫時只能回答關於畫面內容的問題」。
-* 如使用者詢問螢幕截圖沒有顯示的資訊，請釐清畫面沒有顯示有關資訊，然後根據一般知識回答問題。
-* 回覆中不要使用任何 Markdown。
-**對話記錄：**</string>
-  <string name="image_qna_question_prefix">使用者：%1$s</string>
-  <string name="image_qna_answer_prefix">模型：%1$s</string>
-  <string name="image_qna_with_history_postfix">... [對話持續進行，使用者和模型輪流發言] ...</string>
-  <string name="screen_overview_with_screenshot">你的工作是協助無法看見手機螢幕者瞭解畫面內容。請用幾句話簡短描述此螢幕截圖。
-
-指示
-回覆時請以「畫面顯示」開頭
-回覆內容開頭應描述畫面上最顯眼的重要內容。以下例子是可能要描述的最顯眼的重要內容
-* 即時通訊應用程式：最新訊息的傳送者和文字內容
-* 社交媒體應用程式：第一則貼文，包括發佈者、文字內容和圖片描述
-* 新聞應用程式：文章標題和主要圖片的描述
-* 購物應用程式：描述顯示的產品和價格
-* 日曆應用程式：下一個活動和之後顯示的活動數量
-* 訊息清單：第一則訊息的名稱和預覽、之後幾則訊息的名稱，以及未讀訊息的數量
-
-在上述內容之後，可以在回覆中接著描述導覽列與顯眼按鈕在畫面上的空間位置和目的。
-請勿提及頂部狀態列的內容，例如時間、網絡狀態、電池電量。回覆中不要使用任何 Markdown。</string>
-  <string name="title_gemini_opt_in_dialog">要取得詳細圖片描述嗎？</string>
-  <string name="title_on_device_gemini_opt_in_dialog">要取得圖片描述嗎？</string>
-  <string name="title_gemini_result_dialog">已偵測：圖片</string>
-  <string name="title_gemini_result_bottom_sheet">圖片說明</string>
-  <string name="title_gemini_screen_overview_result_dialog">畫面描述</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">摘要</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">操作</string>
-  <string name="positive_button_gemini_opt_in_dialog">開啟</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">我同意</string>
-  <string name="negative_button_gemini_opt_in_dialog">不用了，謝謝</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">前往「設定」</string>
-  <string name="positive_button_gemini_download_dialog">下載並開啟</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">文字，「%1$s」。</string>
   <string name="detected_icon_label">圖示，「%1$s」。</string>
   <string name="detected_image_description">圖片，「%1$s」。</string>
   <string name="medium_confidence_image_description">「%1$s」嘅描述準確度：中。</string>
   <string name="low_confidence_image_description">「%1$s」嘅描述準確度：低。</string>
   <string name="action_activate">啟用</string>
-  <string name="action_jump_focus">焦點跳至元素</string>
-  <string name="screen_overview_top_images_header">主要圖片：</string>
-  <string name="screen_overview_heres_the_elements">以下是我在應用程式中找到的元素：</string>
-  <string name="screen_overview_no_result">無法摘要畫面內容</string>
   <string name="image_caption_no_result">無法說明圖像</string>
   <string name="image_caption_with_hide_screen">因為你隱藏咗畫面，所以用唔到圖片描述功能。請你顯示畫面，然後重試。</string>
   <string name="feedback_button_state_set">揀咗</string>
   <string name="feedback_button_state_unset">未揀</string>
-  <string name="action_text_like_button">標示為答得好的答覆</string>
-  <string name="action_text_dislike_button">標示為答得差的答覆</string>
-  <string name="action_text_clear_like_button">清除答得好的答覆</string>
-  <string name="action_text_clear_dislike_button">清除答得差的答覆</string>
   <string name="action_not_supported">系統不支援此動作。</string>
   <string name="hint_select_action">請揀選支援嘅動作。</string>
   <string name="no_action_available">沒有任何操作。</string>
@@ -1358,36 +1272,6 @@
   <string name="delete_icon_description_hint">已刪除自動圖示描述</string>
   <string name="delete_image_description_hint">已刪除自動圖片描述</string>
   <string name="delete_all_image_captioning_hint">已刪除自動圖片和圖示描述</string>
-  <string name="gemini_enable_dialog_title">在 TalkBack 中使用 Gemini</string>
-  <string name="gemini_disable_dialog_message">透過 Gemini 瞭解螢幕內容</string>
-  <string name="disable_gemini_dialog_subtext">開啟即可使用 Gemini 瞭解螢幕內容</string>
-  <string name="ai_services_update_dialog_title">更新 %1$s 應用程式即可描述圖片</string>
-  <string name="ai_services_update_dialog_message">如要聆聽系統描述圖片，請前往 Google Play 取得最新版本的 %1$s。\n\n下載完成後，請返回 TalkBack 設定，並再次開啟自動描述圖片功能。</string>
-  <string name="ai_services_update_dialog_button_text">前往 Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">發生問題，請再試一次。</string>
-  <string name="gemini_block_message">無法處理此圖片</string>
-  <string name="gemini_network_error">沒有互聯網連線。請檢查 Wi-Fi 或流動網絡，然後再試一次。</string>
-  <string name="gemini_screenshot_unavailable">無法使用螢幕截圖功能</string>
-  <string name="gemini_error_parsing_result">Gemini 回應剖析錯誤</string>
-  <string name="detailed_image_description_icon_result">圖示：%1$s</string>
-  <string name="detailed_image_description_ocr_result">圖片中的文字：%1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s。無法取得更詳細的圖片描述。</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s。請連接互聯網，以取得更詳細的圖片描述。</string>
-  <string name="image_qna_button_text">問 Gemini</string>
-  <string name="image_qna_voice_input_listening">聽緊</string>
-  <string name="image_qna_voice_input_description">提出有關呢張圖片嘅問題</string>
-  <string name="image_qna_typing_button_text">輸入要問 Gemini 的問題</string>
-  <string name="image_qna_send_button_text">提問</string>
-  <string name="image_qna_speak_question_description">朗讀問題</string>
-  <string name="overviews_summary_intro">此應用程式畫面的摘要：%1$s</string>
-  <string name="overviews_node_not_found">很抱歉，畫面上的那個部分似乎消失了。</string>
-  <string name="overviews_images_in_app">找到主要圖片</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">應用程式中的操作</string>
-  <string name="overviews_actions_in_app_description">以下是可在此應用程式畫面中採取的主要操作：</string>
-  <string name="overviews_parent_type">應用程式中的操作</string>
   <string name="text_replaced_feedback">已經替換咗文字</string>
   <string name="switch_gesture_set">切換手勢組合</string>
   <string name="switch_gesture_set_to">轉去手勢組合 %1$d</string>

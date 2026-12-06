@@ -2,7 +2,6 @@
 <resources>
 
   <!-- Talkback service detail intro for Android T and above. [CHAR_LIMIT=NONE] -->
-  <string name="talkback_service_intro">Harold provides spoken feedback so that you can use your device without looking at the screen. Harold can be helpful for people who have difficulty seeing the screen.</string>
 
   <!--
       Source: A html description of Backtalk for Android T and above.

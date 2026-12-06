@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Thay đổi chỉ báo lấy tiêu điểm</string>
   <string name="title_pref_category_manage_gestures">Cử chỉ</string>
   <string name="title_pref_manage_labels">Nhãn tùy chỉnh</string>
-  <string name="title_pref_manage_customize_menus">Chỉnh sửa trình đơn</string>
   <string name="title_pref_category_context_menu">Tuỳ chỉnh trình đơn TalkBack</string>
   <string name="title_pref_category_selector_menu">Tuỳ chỉnh chế độ điều khiển chức năng đọc</string>
   <string name="title_pref_category_navigation_menu">Chỉnh sửa cách di chuyển</string>
@@ -365,27 +364,12 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="title_pref_talkback_gesture_detection">Điều khiển cử chỉ trong TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Tắt TalkBack rồi bật lại để kích hoạt cài đặt.</string>
   <string name="title_pref_auto_image_captioning">Tự động mô tả</string>
-  <string name="title_pref_gemini_settings">Cài đặt Gemini</string>
-  <string name="title_pref_gemini_enabled">Lệnh thoại Gemini</string>
   <string name="title_pref_category_automatic_description_summary">Nhận nội dung mô tả do AI tạo về hình ảnh khi bạn chọn \“Mô tả hình ảnh\” trong trình đơn TalkBack.\n\nBạn cũng có thể nhận được nội dung mô tả tự động khi đặt tiêu điểm vào một hình ảnh hoặc biểu tượng. Tính năng tự động mô tả hoạt động được mà không cần kết nối Internet.</string>
   <string name="title_pref_icon_detection">Tự động mô tả biểu tượng</string>
   <string name="title_pref_image_description">Tự động mô tả hình ảnh</string>
   <string name="title_pref_text_recognition">Tự động mô tả văn bản có trong hình ảnh</string>
-  <string name="dialog_title_turn_on_image_description">Bật tính năng mô tả hình ảnh trong phần Cài đặt</string>
-  <string name="dialog_message_turn_on_image_description">Sau khi bật tính năng tự động mô tả hình ảnh hoặc tính năng mô tả chi tiết về hình ảnh, bạn có thể thử lại</string>
-  <string name="title_pref_detailed_image_description">Mô tả chi tiết về hình ảnh</string>
   <string name="summary_pref_ai_description">Nghe nội dung mô tả dài hơn khi bạn chọn \"%1$s\" trên trình đơn TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Bạn sẽ nghe thấy một đoạn mô tả ngắn khi đặt tiêu điểm vào một hình ảnh trong các ứng dụng được hỗ trợ.\n\nCác hình ảnh được xử lý trên thiết bị của bạn và không bao giờ được gửi cho Google. \n\nAI tạo sinh đang trong quá trình thử nghiệm nên sẽ vẫn mắc lỗi. Bằng việc tiếp tục, bạn đồng ý với <a href="https://policies.google.com/terms/generative-ai">Điều khoản dịch vụ của Google</a>.</string>
-  <string name="enable_gemini">Bật</string>
-  <string name="powered_by_gemini">Sử dụng AI tạo sinh</string>
-  <string name="detailed_image_description_ongoing_hint">Đang tải nội dung mô tả</string>
-  <string name="detailed_image_description_result_prefix">Đã phát hiện: Hình ảnh. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Bạn cần tải mô hình AI xuống để dùng tính năng Tự động mô tả hình ảnh</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Hình ảnh được xử lý trên thiết bị của bạn và không bao giờ được gửi cho Google.\n\nAI tạo sinh đang trong quá trình thử nghiệm nên sẽ vẫn mắc lỗi. Bằng việc tiếp tục, bạn đồng ý với %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Điều khoản dịch vụ của Google</string>
-  <string name="message_aifeature_downloading">Đang tải mô hình AI xuống. Quá trình này có thể mất một chút thời gian. Bạn sẽ được thông báo khi quá trình tải xuống hoàn tất.</string>
-  <string name="message_aifeature_downloading_with_progress">Vẫn đang tải xuống. Đã tải xuống %1$d/%2$d MB.</string>
-  <string name="message_aifeature_download_complete">Đã tải mô hình AI xuống. TalkBack giờ đây có thể mô tả hình ảnh.</string>
   <string name="summary_pref_auto_image_captioning">Biểu tượng, hình ảnh và văn bản trong hình ảnh</string>
   <string name="summary_pref_auto_image_captioning_text_only">Dành cho văn bản trong hình ảnh</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Dành cho hình ảnh và văn bản trong hình ảnh</string>
@@ -398,18 +382,11 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Chỉ bật đối với biểu tượng chưa gắn nhãn</string>
   <string name="summary_pref_auto_icon_detection_disabled">Tắt</string>
   <string name="title_pref_enable_auto_image_caption">Tất cả hình ảnh</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Tất cả hình ảnh\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Tăng đáng kể mức sử dụng pin</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Chỉ những hình ảnh chưa gắn nhãn</string>
   <string name="title_pref_disable_auto_image_caption">Không mô tả hình ảnh</string>
   <string name="title_pref_enable_auto_icon_detection">Tất cả biểu tượng</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Chỉ những biểu tượng chưa gắn nhãn</string>
   <string name="title_pref_disable_auto_icon_detection">Không mô tả biểu tượng</string>
-  <string name="dialog_message_on_device_ai_model_download">Bạn sẽ nghe thấy một đoạn mô tả ngắn khi đặt tiêu điểm vào một hình ảnh trong các ứng dụng được hỗ trợ.\n\nHình ảnh được xử lý trên thiết bị của bạn và không bao giờ được gửi cho Google.\n\nAI tạo sinh đang trong quá trình thử nghiệm nên sẽ vẫn mắc lỗi. Bằng việc tiếp tục, bạn đồng ý với %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Bật</string>
-  <string name="title_pref_disable_gemini_support">Tắt</string>
-  <string name="summary_pref_gemini_support_enabled">Đã bật Gemini</string>
-  <string name="summary_pref_gemini_support_disabled">Đã tắt Gemini</string>
   <string name="screen_dimmed">Đã làm mờ màn hình</string>
   <string name="screen_brightness_restored">Đang hiện rõ màn hình</string>
   <string name="screen_dimming_exit_instruction_line1">Dịch vụ hỗ trợ tiếp cận TalkBack đã làm mờ màn hình</string>
@@ -620,7 +597,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="summary_support_change_a11y_volume">Tăng hoặc giảm âm lượng của dịch vụ hỗ trợ tiếp cận</string>
   <string name="summary_support_change_touch_explore_latency">Tăng hoặc giảm độ trễ tiêu điểm khi nhập</string>
   <string name="summary_support_change_touch_focus_latency">Tăng hoặc giảm độ trễ tiêu điểm</string>
-  <string name="summary_screen_overview">Tóm tắt màn hình bằng các nút hành động</string>
   <string name="summary_screen_overview_no_actions">Nghe bản tóm tắt nội dung trên màn hình</string>
   <string name="summary_image_caption">Nói văn bản và biểu tượng trong một hình ảnh đã chọn</string>
   <string name="summary_summarize_view">Đọc to bản tóm tắt chế độ xem</string>
@@ -961,8 +937,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="update_welcome_text_content_with_link">Tìm hiểu cách dùng màn hình chữ nổi với TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Bản cập nhật TalkBack này hỗ trợ tính năng Mô tả nội dung trên màn hình bằng nhiều ngôn ngữ hơn và các cải tiến khác về chất lượng giúp bạn dễ sử dụng TalkBack hơn.\n\nBạn sẽ tìm hiểu thêm về những thay đổi này ở các màn hình tiếp theo.\n\nBạn có thể vào phần Cài đặt TalkBack &gt; Tính năng mới trong TalkBack để xem thông tin này sau.</string>
   <string name="update_welcome_talkback_16.1_tts">Bản cập nhật TalkBack này hỗ trợ tính năng Mô tả nội dung trên màn hình bằng nhiều ngôn ngữ hơn và các cải tiến khác về chất lượng giúp bạn dễ sử dụng TalkBack hơn.\n\nBạn sẽ tìm hiểu thêm về những thay đổi này ở các màn hình tiếp theo.\n\nBạn có thể vào phần Cài đặt TalkBack rồi chọn Tính năng mới trong TalkBack để xem lại thông tin này sau.</string>
-  <string name="describe_screen_and_qna_title">Ngôn ngữ mới cho tính năng Mô tả nội dung trên màn hình và Hỏi Gemini</string>
-  <string name="describe_screen_and_qna_content">Tính năng Mô tả nội dung trên màn hình và Hỏi Gemini hiện hỗ trợ thêm nhiều ngôn ngữ. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Tìm hiểu thêm trong trung tâm trợ giúp&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Phím tắt cho tính năng nhập liệu bằng giọng nói</string>
   <string name="shortcut_for_dictation_content">Giờ đây, khi dùng Gboard, bạn có thể nhấn đúp bằng 2 ngón tay để bắt đầu hoặc dừng tính năng nhập liệu bằng giọng nói.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="watch_remote_intent_success_confirmation_text">Đã mở trên điện thoại của bạn</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kiểm tra kết nối</string>
   <string name="watch_remote_intent_error_confirmation_text">Vui lòng kiểm tra xem điện thoại đã kết nối chưa.</string>
-  <string name="image_qna_voice_input_empty">Không nhận dạng được lời nói.</string>
-  <string name="image_qna_answer_unavailable">Không có câu trả lời nào.</string>
   <string name="title_pref_thick_border">Đường viền dày</string>
   <string name="title_pref_category_border_color">Màu</string>
   <string name="title_pref_default_color">Mặc định</string>
@@ -1242,76 +1214,17 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="title_decrease_touch_focus_latency">Giảm độ trễ tiêu điểm</string>
   <string name="detected_result">Đã phát hiện: %1$s</string>
   <string name="title_image_caption">Mô tả hình ảnh</string>
-  <string name="image_caption_with_gemini_prefix">Tả ảnh này. Không dùng ngôn ngữ đánh dấu trong câu trả lời.</string>
-  <string name="image_qna_with_history">Đây là cuộc trò chuyện về hình ảnh giữa người dùng và trợ lý AI. Hãy tiếp tục cuộc trò chuyện này dựa trên nhật ký đã cho bên dưới, trả lời tin nhắn sau cùng của NGƯỜI DÙNG. Hãy làm theo các hướng dẫn sau:
-**Hướng dẫn:**
-* Bắt đầu trả lời câu hỏi chỉ bằng một câu duy nhất
-* Sau đó, bạn có thể giải thích chi tiết hơn nếu thấy cần
-* Chỉ đưa ra ý kiến khi người dùng muốn. Nếu không, hãy bám sát sự thật
-* Nếu người dùng hỏi về vị trí của thành phần nào đó trên màn hình, hãy mô tả vị trí của thành phần so với toàn bộ màn hình (ví dụ: \"ở thanh thẻ gần trên cùng bên phải\") chứ không phải so với các thành phần khác hiển thị trên màn hình. Hãy suy nghĩ cẩn thận để tránh nhầm lẫn giữa bên trái và bên phải
-* Nếu người dùng yêu cầu bạn tương tác với màn hình (ví dụ: nhấn, di chuyển, chạm, tìm kiếm), bạn phải trả lời \"Rất tiếc, hiện tại tôi chỉ có thể trả lời các câu hỏi về màn hình\"
-* Nếu người dùng hỏi về thông tin không có trong ảnh chụp màn hình, hãy nói rõ điều đó, rồi trả lời câu hỏi dựa trên kiến thức chung của bạn
-* Không dùng bất kỳ định dạng đánh dấu nào trong câu trả lời.
-**Nhật ký trò chuyện.**</string>
-  <string name="screen_qna_with_history">Đây là cuộc trò chuyện về màn hình giữa người dùng và trợ lý AI. Hãy tiếp tục cuộc trò chuyện này dựa trên nhật ký đã cho bên dưới, trả lời tin nhắn sau cùng của NGƯỜI DÙNG. Hãy làm theo các hướng dẫn sau:
-**Hướng dẫn:**
-* Bắt đầu trả lời câu hỏi chỉ bằng một câu duy nhất
-* Sau đó, bạn có thể giải thích chi tiết hơn nếu thấy cần
-* Chỉ đưa ra ý kiến khi người dùng muốn. Nếu không, hãy bám sát sự thật
-* Nếu người dùng hỏi về vị trí của thành phần nào đó trên màn hình, hãy mô tả vị trí của thành phần so với toàn bộ màn hình (ví dụ: \"ở thanh thẻ gần trên cùng bên phải\") chứ không phải so với các thành phần khác hiển thị trên màn hình. Hãy suy nghĩ cẩn thận để tránh nhầm lẫn giữa bên trái và bên phải
-* Nếu người dùng yêu cầu bạn tương tác với màn hình (ví dụ: nhấn, di chuyển, chạm, tìm kiếm), bạn phải trả lời \"Rất tiếc, hiện tại tôi chỉ có thể trả lời các câu hỏi về màn hình\"
-* Nếu người dùng hỏi về thông tin không có trong ảnh chụp màn hình, hãy nói rõ điều đó, rồi trả lời câu hỏi dựa trên kiến thức chung của bạn
-* Không dùng bất kỳ định dạng đánh dấu nào trong câu trả lời.
-**Nhật ký trò chuyện.**</string>
-  <string name="image_qna_question_prefix">NGƯỜI DÙNG: %1$s</string>
-  <string name="image_qna_answer_prefix">MÔ HÌNH: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Tiếp tục luân phiên lượt lời của NGƯỜI DÙNG và MÔ HÌNH] ...</string>
-  <string name="screen_overview_with_screenshot">Nhiệm vụ của bạn là giúp một người không thể xem điện thoại của họ hiểu được nội dung trên màn hình của điện thoại đó. Hãy mô tả ảnh chụp màn hình này bằng một vài câu.
-
-Hướng dẫn
-Bắt đầu câu trả lời bằng \"Màn hình hiển thị\"
-Phần đầu của câu trả lời phải mô tả nội dung quan trọng và nổi bật nhất trên màn hình. Sau đây là một số ví dụ về nội dung quan trọng, nổi bật nhất cần mô tả
-* Trong một ứng dụng trò chuyện: người gửi và nội dung của tin nhắn gần đây nhất
-* Trong một ứng dụng mạng xã hội: bài đăng đầu tiên, kể cả người đăng, nội dung và nội dung mô tả về hình ảnh
-* Trong một ứng dụng tin tức: tiêu đề bài viết và nội dung mô tả về hình ảnh chính
-* Trong một ứng dụng mua sắm: nội dung mô tả về sản phẩm hiển thị và giá cả
-* Trong một ứng dụng lịch: sự kiện tiếp theo và một số sự kiện khác được hiển thị sau đó
-* Trong danh sách tin nhắn: tên và bản xem trước của tin nhắn đầu tiên, sau đó chỉ là tên của một số tin nhắn tiếp theo trong danh sách và số tin nhắn chưa đọc
-
-Sau đó, câu trả lời có thể mô tả địa điểm theo không gian và mục đích của thanh điều hướng cũng như các nút nổi bật.
-Không đề cập đến nội dung của thanh trạng thái ở trên cùng (ví dụ: thời gian, trạng thái mạng, pin).
-Không dùng bất kỳ định dạng đánh dấu nào trong câu trả lời.</string>
-  <string name="title_gemini_opt_in_dialog">Dùng thử tính năng Mô tả chi tiết về hình ảnh?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Dùng tính năng mô tả hình ảnh?</string>
-  <string name="title_gemini_result_dialog">Đã phát hiện: hình ảnh</string>
-  <string name="title_gemini_result_bottom_sheet">Mô tả hình ảnh</string>
-  <string name="title_gemini_screen_overview_result_dialog">Mô tả nội dung trên màn hình</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Tóm tắt</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Thao tác</string>
-  <string name="positive_button_gemini_opt_in_dialog">Bật</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Tôi đồng ý</string>
-  <string name="negative_button_gemini_opt_in_dialog">Không, cảm ơn</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Chuyển đến phần Cài đặt</string>
-  <string name="positive_button_gemini_download_dialog">Tải xuống và bật</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Văn bản, \"%1$s\".</string>
   <string name="detected_icon_label">Biểu tượng, \"%1$s\"</string>
   <string name="detected_image_description">Hình ảnh, \"%1$s\".</string>
   <string name="medium_confidence_image_description">Độ chính xác của nội dung mô tả %1$s: trung bình.</string>
   <string name="low_confidence_image_description">Độ chính xác của nội dung mô tả %1$s: thấp.</string>
   <string name="action_activate">Kích hoạt</string>
-  <string name="action_jump_focus">Chuyển tiêu điểm đến phần tử</string>
-  <string name="screen_overview_top_images_header">Hình ảnh chính:</string>
-  <string name="screen_overview_heres_the_elements">Sau đây là những phần tử mà tôi tìm thấy trong ứng dụng:</string>
-  <string name="screen_overview_no_result">Không tóm tắt được màn hình</string>
   <string name="image_caption_no_result">Không thể mô tả hình ảnh</string>
   <string name="image_caption_with_hide_screen">TalkBack không thể mô tả hình ảnh khi màn hình bị ẩn. Hãy làm hiện màn hình rồi thử lại.</string>
   <string name="feedback_button_state_set">đã chọn</string>
   <string name="feedback_button_state_unset">chưa được chọn</string>
-  <string name="action_text_like_button">Đánh dấu là câu trả lời tốt</string>
-  <string name="action_text_dislike_button">Đánh dấu là câu trả lời không tốt</string>
-  <string name="action_text_clear_like_button">Xoá câu trả lời tốt</string>
-  <string name="action_text_clear_dislike_button">Xoá câu trả lời không tốt</string>
   <string name="action_not_supported">Thao tác không được hỗ trợ.</string>
   <string name="hint_select_action">Vui lòng chọn một thao tác được hỗ trợ.</string>
   <string name="no_action_available">Không có thao tác nào.</string>
@@ -1360,36 +1273,6 @@ Không dùng bất kỳ định dạng đánh dấu nào trong câu trả lời.
   <string name="delete_icon_description_hint">Đã xoá tính năng tự động mô tả biểu tượng</string>
   <string name="delete_image_description_hint">Đã xoá tính năng tự động mô tả hình ảnh</string>
   <string name="delete_all_image_captioning_hint">Đã xoá tính năng tự động mô tả hình ảnh và biểu tượng</string>
-  <string name="gemini_enable_dialog_title">Sử dụng Gemini trong TalkBack</string>
-  <string name="gemini_disable_dialog_message">Tìm hiểu nội dung trên màn hình với Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Bật để kích hoạt tính năng Tìm hiểu nội dung trên màn hình với Gemini</string>
-  <string name="ai_services_update_dialog_title">Cập nhật ứng dụng %1$s để nghe nội dung mô tả về hình ảnh</string>
-  <string name="ai_services_update_dialog_message">Để nghe nội dung mô tả về hình ảnh, hãy tải phiên bản mới nhất của %1$s từ Google Play.\n\nSau khi quá trình tải xuống hoàn tất, hãy quay lại phần cài đặt của TalkBack và bật lại tính năng tự động mô tả hình ảnh.</string>
-  <string name="ai_services_update_dialog_button_text">Truy cập Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Dịch vụ điện toán riêng tư</string>
-  <string name="gemini_error_message">Đã xảy ra lỗi. Hãy thử lại.</string>
-  <string name="gemini_block_message">Không xử lý được hình ảnh này</string>
-  <string name="gemini_network_error">Không có kết nối Internet. Hãy kiểm tra Wi-Fi hoặc mạng di động rồi thử lại.</string>
-  <string name="gemini_screenshot_unavailable">Không có tính năng chụp ảnh màn hình</string>
-  <string name="gemini_error_parsing_result">Lỗi phân tích cú pháp phản hồi của Gemini</string>
-  <string name="detailed_image_description_icon_result">Biểu tượng: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Văn bản trong hình ảnh: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Không tải được nội dung mô tả chi tiết hơn về hình ảnh.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Hãy kết nối với Internet để xem nội dung mô tả chi tiết hơn về hình ảnh.</string>
-  <string name="image_qna_button_text">Hỏi Gemini</string>
-  <string name="image_qna_voice_input_listening">Đang lắng nghe</string>
-  <string name="image_qna_voice_input_description">Hỏi về hình ảnh</string>
-  <string name="image_qna_typing_button_text">Nhập câu hỏi cho Gemini</string>
-  <string name="image_qna_send_button_text">Hỏi</string>
-  <string name="image_qna_speak_question_description">Nói câu hỏi</string>
-  <string name="overviews_summary_intro">Thông tin tóm tắt về màn hình ứng dụng này: %1$s</string>
-  <string name="overviews_node_not_found">Rất tiếc, tôi không tìm thấy phần đó trên màn hình nữa.</string>
-  <string name="overviews_images_in_app">Đã tìm thấy hình ảnh chính</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Thao tác trong ứng dụng</string>
-  <string name="overviews_actions_in_app_description">Sau đây là những thao tác chính mà bạn có thể thực hiện trên màn hình ứng dụng này:</string>
-  <string name="overviews_parent_type">Thao tác trong ứng dụng</string>
   <string name="text_replaced_feedback">Đã thay thế văn bản</string>
   <string name="switch_gesture_set">Chuyển đổi tổ hợp cử chỉ</string>
   <string name="switch_gesture_set_to">Chuyển đổi sang tổ hợp cử chỉ %1$d</string>
