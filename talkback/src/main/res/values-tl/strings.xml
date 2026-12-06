@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Baguhin ang indicator ng focus</string>
   <string name="title_pref_category_manage_gestures">Mga Galaw</string>
   <string name="title_pref_manage_labels">Mga custom na label</string>
-  <string name="title_pref_manage_customize_menus">I-edit ang mga menu</string>
+  
   <string name="title_pref_category_context_menu">I-customize ang menu ng TalkBack</string>
   <string name="title_pref_category_selector_menu">I-customize ang reading controls</string>
   <string name="title_pref_category_navigation_menu">I-edit ang mga opsyon sa pag-navigate</string>
@@ -365,27 +365,27 @@ Gagawing pag-tap gamit ang dalawang daliri para i-activate ng mga pagkaantalang 
   <string name="title_pref_talkback_gesture_detection">Pangasiwaan ang mga galaw sa TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">I-off at i-on ulit ang TalkBack para i-activate ang setting na ito.</string>
   <string name="title_pref_auto_image_captioning">Mga awtomatikong paglalarawan</string>
-  <string name="title_pref_gemini_settings">Mga setting ng Gemini</string>
-  <string name="title_pref_gemini_enabled">Voice Command ng Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Makakuha ng detalyadong paglalarawan ng imaheng gawa ng AI kapag pinili mo ang “Ilarawan ang larawan” mula sa menu ng TalkBack.\n\nPuwede ka ring makakuha ng mga awtomatikong paglalarawan kapag nag-focus ka sa isang larawan o icon. Gumagana ang mga awtomatikong paglalarawan nang walang koneksyon sa internet.</string>
   <string name="title_pref_icon_detection">Mga awtomatikong paglalarawan ng icon</string>
   <string name="title_pref_image_description">Mga awtomatikong paglalarawan ng larawan</string>
   <string name="title_pref_text_recognition">Mga awtomatikong paglalarawan para sa text sa mga larawan</string>
-  <string name="dialog_title_turn_on_image_description">I-on ang mga paglalarawan ng larawan sa Mga Setting</string>
-  <string name="dialog_message_turn_on_image_description">Puwede mong subukan ulit pagkatapos i-on ang alinman sa awtomatiko o detalyadong paglalarawan ng larawan</string>
-  <string name="title_pref_detailed_image_description">Mga detalyadong paglalarawan ng larawan</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Makarinig ng mas mahahabang paglalarawan kapag pinili mo ang \"%1$s\" mula sa menu ng TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Makakarinig ka ng maikling paglalarawan kapag nag-focus ka sa isang larawan sa mga sinusuportahang app.\n\nPinoproseso ang mga larawan sa iyong device at hindi kailanman ipinapadala sa Google ang mga ito. \n\nPang-eksperimento ang Generative AI, kaya magkakamali ito. Kapag nagpatuloy ka, ibig sabihin, sumasang-ayon ka sa <a href="https://policies.google.com/terms/generative-ai">Mga Tuntunin ng Serbisyo ng Google</a>.</string>
-  <string name="enable_gemini">I-on</string>
-  <string name="powered_by_gemini">Pinapagana ng generative AI</string>
-  <string name="detailed_image_description_ongoing_hint">Kinukuha ang paglalarawan</string>
-  <string name="detailed_image_description_result_prefix">Na-detect: Larawan. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">May kailangang i-download para sa mga awtomatikong paglalarawan ng larawan</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Sa iyong device pinoproseso ang mga larawan at hindi kailanman ipinapadala ang mga ito sa Google.\n\nPang-eksperimento ang Generative AI, kaya magkakamali ito. Kapag nagpatuloy ka, ibig sabihin, sumasang-ayon ka sa %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Mga Tuntunin ng Serbisyo ng Google</string>
-  <string name="message_aifeature_downloading">Dina-download ang modelo ng AI. Puwede itong abutin nang ilang sandali. Aabisuhan ka kapag tapos na ito.</string>
-  <string name="message_aifeature_downloading_with_progress">Nagda-download pa rin. %1$d sa %2$dMB ang na-download.</string>
-  <string name="message_aifeature_download_complete">Na-download na ang modelo ng AI. Puwede na ngayong bumuo ng mga paglalarawan ng larawan ang TalkBack.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Para sa mga icon, larawan, at text sa mga larawan</string>
   <string name="summary_pref_auto_image_captioning_text_only">Para sa text sa mga larawan</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Para sa mga larawan at text sa mga larawan</string>
@@ -398,18 +398,18 @@ Gagawing pag-tap gamit ang dalawang daliri para i-activate ng mga pagkaantalang 
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Naka-on para sa mga icon na walang label lang</string>
   <string name="summary_pref_auto_icon_detection_disabled">Naka-off</string>
   <string name="title_pref_enable_auto_image_caption">Lahat ng larawan</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Lahat ng larawan\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Lubos na pinapalakas ang paggamit ng baterya</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Mga walang label na larawan lang</string>
   <string name="title_pref_disable_auto_image_caption">Huwag ilarawan ang mga larawan</string>
   <string name="title_pref_enable_auto_icon_detection">Lahat ng icon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Mga icon na walang label lang</string>
   <string name="title_pref_disable_auto_icon_detection">Huwag ilarawan ang mga icon</string>
-  <string name="dialog_message_on_device_ai_model_download">Makakarinig ka ng maikling paglalarawan kapag nag-focus ka sa isang larawan sa mga sinusuportahang app.\n\nSa iyong device pinoproseso ang mga larawan at hindi kailanman ipinapadala sa Google ang mga ito.\n\nPang-eksperimento ang Generative AI, kaya magkakamali ito. Kapag nagpatuloy ka, ibig sabihin, sumasang-ayon ka sa %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Naka-on</string>
-  <string name="title_pref_disable_gemini_support">Naka-off</string>
-  <string name="summary_pref_gemini_support_enabled">Naka-enable ang Gemini</string>
-  <string name="summary_pref_gemini_support_disabled">Naka-disable ang Gemini</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Itinago ang screen</string>
   <string name="screen_brightness_restored">Ipinapakita ang screen</string>
   <string name="screen_dimming_exit_instruction_line1">Itinago ng serbisyo sa accessibility na TalkBack ang screen</string>
@@ -620,7 +620,7 @@ Gagawing pag-tap gamit ang dalawang daliri para i-activate ng mga pagkaantalang 
   <string name="summary_support_change_a11y_volume">Dagdagan o bawasan ang dami ng accessibility</string>
   <string name="summary_support_change_touch_explore_latency">Dagdagan o bawasan ang pagkaantala sa pag-focus sa pag-type</string>
   <string name="summary_support_change_touch_focus_latency">Dagdagan o bawasan ang pagkaantala sa pag-focus</string>
-  <string name="summary_screen_overview">Ibuod ang screen gamit ang mga action button</string>
+  
   <string name="summary_screen_overview_no_actions">Makinig ng buod ng content sa screen</string>
   <string name="summary_image_caption">Bigkasin ang text at mga icon sa loob ng napiling larawan</string>
   <string name="summary_summarize_view">Sabihin ang buod ng view</string>
@@ -961,8 +961,8 @@ Gagawing pag-tap gamit ang dalawang daliri para i-activate ng mga pagkaantalang 
   <string name="update_welcome_text_content_with_link">Alamin kung paano gamitin ang iyong braille display sa TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Nagpapakilala ang update na ito sa TalkBack ng suporta para sa Ilarawan ang screen sa mas maraming wika at iba pang pagpapahusay sa kalidad na nagpapadali sa paggamit ng TalkBack.\n\nMatututo ka pa tungkol sa mga pagbabagong ito sa mga susunod na screen.\n\nPuwede mong suriin ang impormasyong ito sa ibang pagkakataon sa Mga setting ng TalkBack &gt; Mga bagong feature sa TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Nagpapakilala ang update na ito sa TalkBack ng suporta para sa Ilarawan ang screen sa mas maraming wika at iba pang pagpapahusay sa kalidad na nagpapadali sa paggamit ng TalkBack.\n\nMatututo ka pa tungkol sa mga pagbabagong ito sa mga susunod na screen.\n\nPuwede mong suriin ang impormasyong ito sa ibang pagkakataon sa Mga setting ng TalkBack, pagkatapos ay Mga bagong feature sa TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Mga bagong wika para sa Ilarawan ang screen at Mag-ask sa Gemini</string>
-  <string name="describe_screen_and_qna_content">Available na sa mga karagdagang wika ang Ilarawan ang screen at Mag-ask sa Gemini. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Matuto pa sa help center&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Shortcut para sa voice typing</string>
   <string name="shortcut_for_dictation_content">Habang ginagamit ang Gboard, puwede ka nang mag-double tap gamit ang dalawang daliri para simulan o ihinto ang voice typing.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Gagawing pag-tap gamit ang dalawang daliri para i-activate ng mga pagkaantalang 
   <string name="watch_remote_intent_success_confirmation_text">Binuksan sa iyong telepono</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Suriin ang koneksyon</string>
   <string name="watch_remote_intent_error_confirmation_text">Pakitingnan kung nakakonekta ang telepono.</string>
-  <string name="image_qna_voice_input_empty">Walang nakilalang speech.</string>
-  <string name="image_qna_answer_unavailable">Walang sagot.</string>
+  
+  
   <string name="title_pref_thick_border">Makakapal na border</string>
   <string name="title_pref_category_border_color">Kulay</string>
   <string name="title_pref_default_color">Default</string>
@@ -1242,76 +1242,44 @@ Gagawing pag-tap gamit ang dalawang daliri para i-activate ng mga pagkaantalang 
   <string name="title_decrease_touch_focus_latency">Bawasan ang pagkaantala sa pag-focus</string>
   <string name="detected_result">Na-detect: %1$s</string>
   <string name="title_image_caption">Ilarawan ang larawan</string>
-  <string name="image_caption_with_gemini_prefix">Ilarawan ang larawang ito. Huwag gumamit ng anumang markup sa sagot.</string>
-  <string name="image_qna_with_history">Isa itong pag-uusap sa pagitan ng user at AI assistant tungkol sa larawan. Ipagpatuloy ang pag-uusap batay sa history na ibinigay sa ibaba, na tumutugon sa huling mensahe ng USER. Sundin ang mga tagubiling ito:
-**Mga tagubilin:**
-* Simulan ang iyong sagot sa isang pangungusap na sagot sa tanong
-* Pagkatapos, puwede kang magbigay ng higit pang detalye kung makakatulong iyon
-* Magbigay lang ng opinyon kung humihingi ng opinyon ang user. Kung hindi, mga katotohanan lang ang ibigay
-* Kung magtatanong ang user tungkol sa lokasyon ng isang bagay sa screen, ilarawan ang posisyon nito kaugnay ng buong screen (hal. \"in the tab bar near the top on the right side (sa bar ng tab malapit sa itaas sa kanang bahagi)\"), hindi kaugnay ng iba pang element na nakikita sa screen. Mag-isip nang mabuti para hindi mapagpalit ang kaliwa at kanan
-* Kung hihilingin sa iyo ng user na makipag-interact sa screen (hal. mag-tap, mag-scroll, i-tap, maghanap), dapat kang sumagot ng \"Sorry, I can only answer questions about the screen at this time (Pasensya na, mga tanong lang tungkol sa screen ang masasagot ko sa ngayon)\"
-* Kung magtatanong ang user tungkol sa impormasyong hindi nakikita sa screenshot, linawing hindi nakikita sa screen ang impormasyon saka sagutin ang tanong batay sa pangkalahatang kaalaman mo
-* Huwag gumamit ng anumang markdown sa sagot mo.
-**History ng Pag-uusap:**</string>
-  <string name="screen_qna_with_history">Isa itong pag-uusap sa pagitan ng user at AI assistant tungkol sa screen. Ipagpatuloy ang pag-uusap batay sa history na ibinigay sa ibaba, na tumutugon sa huling mensahe ng USER. Sundin ang mga tagubiling ito:
-**Mga tagubilin:**
-* Simulan ang iyong sagot sa isang pangungusap na sagot sa tanong
-* Pagkatapos, puwede kang magbigay ng higit pang detalye kung makakatulong iyon
-* Magbigay lang ng opinyon kung humihingi ng opinyon ang user. Kung hindi, mga katotohanan lang ang ibigay
-* Kung magtatanong ang user tungkol sa lokasyon ng isang bagay sa screen, ilarawan ang posisyon nito kaugnay ng buong screen (hal. \"in the tab bar near the top on the right side (sa bar ng tab malapit sa itaas sa kanang bahagi)\"), hindi kaugnay ng iba pang element na nakikita sa screen. Mag-isip nang mabuti para hindi mapagpalit ang kaliwa at kanan
-* Kung hihilingin sa iyo ng user na makipag-interact sa screen (hal. mag-tap, mag-scroll, i-tap, maghanap), dapat kang sumagot ng \"Sorry, I can only answer questions about the screen at this time (Pasensya na, mga tanong lang tungkol sa screen ang masasagot ko sa ngayon)\"
-* Kung magtatanong ang user tungkol sa impormasyong hindi nakikita sa screenshot, linawing hindi nakikita sa screen ang impormasyon saka sagutin ang tanong batay sa pangkalahatang kaalaman mo
-* Huwag gumamit ng anumang markdown sa sagot mo.
-**History ng Pag-uusap:**</string>
-  <string name="image_qna_question_prefix">USER: %1$s</string>
-  <string name="image_qna_answer_prefix">MODELO: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Ipagpatuloy ang pakikipagpalitan ng USER at ng MODELO] ...</string>
-  <string name="screen_overview_with_screenshot">Tungkulin mong tumulong sa taong hindi nakikita ang kanyang telepono na maunawaan kung ano ang nasa screen ng kanyang telepono. Ilarawan ang screenshot na ito sa ilang pangungusap.
-
-Mga Tagubilin
-Simulan ang iyong sagot sa \"Ipinapakita sa screen ang\"
-Dapat ilarawan ng simula ng sagot ang pinakamahalaga at kapansin-pansing content sa screen. Narito ang ilang halimbawa kung ano ang posibleng pinakamahalaga at kapansin-pansing content na ilalarawan
-* Sa app sa pag-chat: ang nagpadala at text ng pinakahuling mensahe
-* Sa app para sa social media: ang unang post, kasama kung sino ang nag-post nito, ang text, at paglalarawan ng imahe
-* Sa app para sa balita: ang pamagat ng artikulo at paglalarawan ng pangunahing imahe
-* Sa app para sa pamimili: ang paglalarawan ng ipinapakitang produkto at presyo
-* Sa app ng kalendaryo: ang susunod na event at ang bilang ng iba pang event na ipinapakita pagkatapos nito
-* Sa listahan ng mga mensahe: ang pangalan at preview para sa unang mensahe at pagkatapos ay mga pangalan lang para sa susunod na ilang nasa listahan, at kung gaano karaming mensahe ang hindi nababasa
-
-Pagkatapos nito, puwedeng ilarawan ng sagot ang spatial na lokasyon at layunin ng mga navigation bar at kitang-kitang button.
-Huwag banggitin ang mga content ng status bar sa itaas (hal. oras, status ng network, baterya).
-Huwag gumamit ng anumang markdown sa iyong sagot.</string>
-  <string name="title_gemini_opt_in_dialog">Makakuha ng mga detalyadong paglalarawan ng larawan?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Makakuha ng mga paglalarawan ng larawan?</string>
-  <string name="title_gemini_result_dialog">Na-detect: larawan</string>
-  <string name="title_gemini_result_bottom_sheet">Paglalarawan ng larawan</string>
-  <string name="title_gemini_screen_overview_result_dialog">Paglalarawan ng screen</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Buod</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Mga Pagkilos</string>
-  <string name="positive_button_gemini_opt_in_dialog">I-on</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Sumasang-ayon ako</string>
-  <string name="negative_button_gemini_opt_in_dialog">Huwag na lang</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Pumunta sa Mga Setting</string>
-  <string name="positive_button_gemini_download_dialog">I-download at i-on</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Text, \"%1$s\".</string>
   <string name="detected_icon_label">Icon, \"%1$s\".</string>
   <string name="detected_image_description">Larawan, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Katumpakan ng paglalarawan: katamtaman.</string>
   <string name="low_confidence_image_description">%1$s Katumpakan ng paglalarawan: mababa.</string>
   <string name="action_activate">I-activate</string>
-  <string name="action_jump_focus">Ilipat ang focus sa element</string>
-  <string name="screen_overview_top_images_header">Mga major na larawan:</string>
-  <string name="screen_overview_heres_the_elements">Ito ang mga element na nahanap ko sa app:</string>
-  <string name="screen_overview_no_result">Hindi mabuod ang screen</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Hindi mailarawan ang larawan</string>
   <string name="image_caption_with_hide_screen">Hindi available ang mga paglalarawan ng larawan kapag naka-hide ang screen. Ipakita ang iyong screen at subukan ulit.</string>
   <string name="feedback_button_state_set">pinili</string>
   <string name="feedback_button_state_unset">hindi pinili</string>
-  <string name="action_text_like_button">Markahan bilang magandang sagot</string>
-  <string name="action_text_dislike_button">Markahan bilang hindi magandang sagot</string>
-  <string name="action_text_clear_like_button">I-clear ang magandang sagot</string>
-  <string name="action_text_clear_dislike_button">I-clear ang hindi magandang sagot</string>
+  
+  
+  
+  
   <string name="action_not_supported">Hindi sinusuportahan ang pagkilos.</string>
   <string name="hint_select_action">Pumili ng sinusuportahang pagkilos.</string>
   <string name="no_action_available">Walang pagkilos.</string>
@@ -1360,36 +1328,36 @@ Huwag gumamit ng anumang markdown sa iyong sagot.</string>
   <string name="delete_icon_description_hint">Na-delete ang mga awtomatikong paglalarawan ng icon</string>
   <string name="delete_image_description_hint">Na-delete ang mga awtomatikong paglalarawan ng larawan</string>
   <string name="delete_all_image_captioning_hint">Na-delete ang mga awtomatikong paglalarawan ng larawan at icon</string>
-  <string name="gemini_enable_dialog_title">Gamitin ang Gemini sa TalkBack</string>
-  <string name="gemini_disable_dialog_message">Pag-unawa sa screen gamit ang Gemini</string>
-  <string name="disable_gemini_dialog_subtext">I-on para i-enable ang pag-unawa sa screen gamit ang Gemini</string>
-  <string name="ai_services_update_dialog_title">I-update ang %1$s app para ilarawan ang mga larawan</string>
-  <string name="ai_services_update_dialog_message">Para marinig ang mga paglalarawan ng larawan, kunin ang pinakabagong bersyon ng %1$s sa Google Play.\n\nKapag na-download na ito, bumalik sa mga setting ng TalkBack at i-on ulit ang mga awtomatikong paglalarawan ng larawan.</string>
-  <string name="ai_services_update_dialog_button_text">Pumunta sa Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Nagkaproblema. Subukan ulit.</string>
-  <string name="gemini_block_message">Hindi maproseso ang larawang ito</string>
-  <string name="gemini_network_error">Walang koneksyon sa internet. Suriin ang iyong Wi-Fi o mobile network at subukan ulit.</string>
-  <string name="gemini_screenshot_unavailable">Hindi available ang screen capture</string>
-  <string name="gemini_error_parsing_result">Error sa pag-parse sa sagot ng Gemini</string>
-  <string name="detailed_image_description_icon_result">Icon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Text sa larawan: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Hindi makakuha ng mas detalyadong paglalarawan ng larawan.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Kumonekta sa internet para sa mas detalyadong paglalarawan ng larawan.</string>
-  <string name="image_qna_button_text">Mag-ask sa Gemini</string>
-  <string name="image_qna_voice_input_listening">Nakikinig</string>
-  <string name="image_qna_voice_input_description">Magtanong tungkol sa larawan</string>
-  <string name="image_qna_typing_button_text">I-type ang tanong para sa Gemini</string>
-  <string name="image_qna_send_button_text">Magtanong</string>
-  <string name="image_qna_speak_question_description">Sabihin ang tanong</string>
-  <string name="overviews_summary_intro">Buod ng screen ng app na ito: %1$s</string>
-  <string name="overviews_node_not_found">Paumanhin, hindi ko na makita ang bahaging iyon ng screen.</string>
-  <string name="overviews_images_in_app">May nakitang mga major na larawan</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Mga aksyon sa app</string>
-  <string name="overviews_actions_in_app_description">Narito ang mga major na aksyon na puwede mong makuha mula sa screen ng app na ito:</string>
-  <string name="overviews_parent_type">Mga aksyon sa app</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Pinalitan ang text</string>
   <string name="switch_gesture_set">Palitan ang Hanay ng Galaw</string>
   <string name="switch_gesture_set_to">Lumipat sa hanay ng galaw %1$d</string>
