@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ផ្លាស់ប្ដូរសូចនាករផ្ដោត</string>
   <string name="title_pref_category_manage_gestures">ចលនា</string>
   <string name="title_pref_manage_labels">ស្លាក​ផ្ទាល់ខ្លួន</string>
-  
   <string name="title_pref_category_context_menu">ប្ដូរម៉ឺនុយ TalkBack តាមបំណង</string>
   <string name="title_pref_category_selector_menu">ប្ដូរការគ្រប់គ្រង​ការអានតាមបំណង</string>
   <string name="title_pref_category_navigation_menu">កែ​ជម្រើស​រុករក</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">គ្រប់គ្រងចលនានៅក្នុងមុខងារ TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">បិទមុខងារ TalkBack បន្ទាប់មកបើកឡើងវិញ ដើម្បីបើកដំណើរការការកំណត់។</string>
   <string name="title_pref_auto_image_captioning">ការពណ៌នាដោយស្វ័យប្រវត្តិ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">ទទួលបានការពណ៌នារូបភាព AI លម្អិត នៅពេលអ្នកជ្រើសរើស \“ពណ៌នារូបភាព\” ពីម៉ឺនុយ TalkBack។\n\nអ្នកក៏អាចទទួលបានការពណ៌នាដោយស្វ័យប្រវត្តិផងដែរ នៅពេលអ្នកផ្ដោតលើរូបភាព ឬរូបតំណាង។ ការពណ៌នាដោយស្វ័យប្រវត្តិដំណើរការដោយមិនមានការតភ្ជាប់អ៊ីនធឺណិត។</string>
   <string name="title_pref_icon_detection">ការពណ៌នារូបតំណាងដោយស្វ័យប្រវត្តិ</string>
   <string name="title_pref_image_description">ការពណ៌នារូបភាពដោយស្វ័យប្រវត្តិ</string>
   <string name="title_pref_text_recognition">ការពណ៌នាដោយស្វ័យប្រវត្តិសម្រាប់អក្សរនៅក្នុងរូបភាព</string>
-  
-  
-  
   <string name="summary_pref_ai_description">ស្ដាប់ឮការពណ៌នាកាន់តែវែង ពេលអ្នកជ្រើសរើស \"%1$s\" ពីម៉ឺនុយ TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">រូបភាពត្រូវបានដំណើរការនៅលើឧបករណ៍របស់អ្នក និងមិនត្រូវបានបញ្ជូនទៅ Google ទេ។\n\nAI ដែលមានសមត្ថភាពបង្កើតស្ថិតក្នុងដំណាក់កាលពិសោធន៍ ដូច្នេះវានឹងមានកំហុស។ តាមរយៈការបន្ត អ្នក​យល់ព្រម​តាម %1$s។</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">សម្រាប់រូបតំណាង រូបភាព និងអក្សរនៅក្នុងរូបភាព</string>
   <string name="summary_pref_auto_image_captioning_text_only">សម្រាប់អក្សរនៅក្នុងរូបភាព</string>
   <string name="summary_pref_auto_image_captioning_no_icon">សម្រាប់រូបភាព និងអក្សរនៅក្នុងរូបភាព</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">បើកសម្រាប់តែរូបតំណាងគ្មានស្លាកប៉ុណ្ណោះ</string>
   <string name="summary_pref_auto_icon_detection_disabled">បិទ</string>
   <string name="title_pref_enable_auto_image_caption">រូបភាព​ទាំង​អស់</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">តែរូបភាពដែលគ្មានស្លាកប៉ុណ្ណោះ</string>
   <string name="title_pref_disable_auto_image_caption">កុំពណ៌នារូបភាព</string>
   <string name="title_pref_enable_auto_icon_detection">រូបតំណាងទាំងអស់</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">តែរូបតំណាងគ្មានស្លាកប៉ុណ្ណោះ</string>
   <string name="title_pref_disable_auto_icon_detection">កុំពណ៌នារូបតំណាង</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">បានលាក់អេក្រង់</string>
   <string name="screen_brightness_restored">កំពុងបង្ហាញ​អេក្រង់</string>
   <string name="screen_dimming_exit_instruction_line1">សេវាកម្ម​ភាពងាយស្រួលរបស់​មុខងារតបវិញ​បានលាក់​អេក្រង់</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">បង្កើន ឬបន្ថយកម្រិតសំឡេងភាពងាយស្រួល</string>
   <string name="summary_support_change_touch_explore_latency">បង្កើន ឬបន្ថយការពន្យារពេលការផ្ដោតលើការវាយបញ្ចូល</string>
   <string name="summary_support_change_touch_focus_latency">បង្កើន ឬបន្ថយការពន្យារពេលការផ្ដោត</string>
-  
   <string name="summary_screen_overview_no_actions">ស្ដាប់ឮការសង្ខេបខ្លឹមសារនៅលើអេក្រង់</string>
   <string name="summary_image_caption">អានអក្សរ និងរូបតំណាងនៅក្នុងរូបភាពដែលបានជ្រើសរើសឱ្យឮ</string>
   <string name="summary_summarize_view">អានសេចក្ដីសង្ខេបអំពីទិដ្ឋភាព</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">ស្វែងយល់អំពីរបៀបប្រើប្រាស់ឧបករណ៍បង្ហាញអក្សរស្ទាបរបស់អ្នកជាមួយ TalkBack។</string>
   <string name="update_welcome_talkback_16.1">កំណែ TalkBack ថ្មីនេះដាក់ចេញលទ្ធភាពប្រើប្រាស់ \"ពណ៌នាអេក្រង់\" ជាភាសាកាន់តែច្រើន និងការកែលម្អគុណភាពផ្សេងទៀតដែលធ្វើឱ្យ TalkBack កាន់តែងាយស្រួលប្រើ។\n\nអ្នកនឹងស្វែងយល់បន្ថែមអំពីការផ្លាស់ប្ដូរទាំងនេះនៅក្នុងអេក្រង់ពីរបីបន្ទាប់ទៀត។\n\nអ្នកអាច​ពិនិត្យមើល​ព័ត៌មាននេះ​នៅពេលក្រោយ​នៅក្នុង ការកំណត់ TalkBack &gt; មុខងារ​ថ្មីៗនៅក្នុង TalkBack។</string>
   <string name="update_welcome_talkback_16.1_tts">កំណែ TalkBack ថ្មីនេះដាក់ចេញលទ្ធភាពប្រើប្រាស់ \"ពណ៌នាអេក្រង់\" ជាភាសាកាន់តែច្រើន និងការកែលម្អគុណភាពផ្សេងទៀតដែលធ្វើឱ្យ TalkBack កាន់តែងាយស្រួលប្រើ។\n\nអ្នកនឹងស្វែងយល់បន្ថែមអំពីការផ្លាស់ប្ដូរទាំងនេះនៅក្នុងអេក្រង់ពីរបីបន្ទាប់ទៀត។\n\nអ្នកអាច​ពិនិត្យមើល​ព័ត៌មាននេះ​នៅពេលក្រោយ​នៅក្នុង \"ការកំណត់ TalkBack\" បន្ទាប់មក \"មុខងារ​ថ្មីៗនៅក្នុង TalkBack\"។</string>
-  
-  
   <string name="shortcut_for_dictation_title">ផ្លូវ​កាត់សម្រាប់ការវាយបញ្ចូលដោយប្រើសំឡេង</string>
   <string name="shortcut_for_dictation_content">ឥឡូវនេះ នៅពេលកំពុងប្រើ Gboard អ្នកអាចប្រើ​ការចុចពីរដងដោយប្រើម្រាមដៃពីរ ដើម្បីចាប់ផ្ដើម ឬបញ្ឈប់ការវាយបញ្ចូលដោយប្រើសំឡេង។
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">បានបើក​នៅលើ​ទូរសព្ទ​របស់អ្នក</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ពិនិត្យមើល​ការតភ្ជាប់</string>
   <string name="watch_remote_intent_error_confirmation_text">សូមពិនិត្យមើលថាតើទូរសព្ទត្រូវបានភ្ជាប់ឬអត់។</string>
-  
-  
   <string name="title_pref_thick_border">ស៊ុម​ក្រាស់</string>
   <string name="title_pref_category_border_color">ពណ៌</string>
   <string name="title_pref_default_color">លំនាំដើម</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">បន្ថយការពន្យារពេលការផ្ដោត</string>
   <string name="detected_result">បានរកឃើញ៖ %1$s</string>
   <string name="title_image_caption">ពណ៌នា​រូបភាព</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ចូលទៅ \"ការកំណត់\"</string>
-  
-  
   <string name="detected_recognized_text">អក្សរ, \"%1$s\"។</string>
   <string name="detected_icon_label">រូបតំណាង, \"%1$s\"។</string>
   <string name="detected_image_description">រូបភាព, \"%1$s\"។</string>
   <string name="medium_confidence_image_description">ភាពត្រឹមត្រូវនៃការពណ៌នាអំពី%1$s៖ មធ្យម។</string>
   <string name="low_confidence_image_description">ភាពត្រឹមត្រូវនៃការពណ៌នាអំពី%1$s៖ ទាប។</string>
   <string name="action_activate">បើកដំណើរការ</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">មិនអាចពណ៌នារូបភាពបានទេ</string>
   <string name="image_caption_with_hide_screen">ការពណ៌នារូបភាពមិនមានទេ នៅពេលដែលអេក្រង់ត្រូវបានលាក់។ បង្ហាញអេក្រង់របស់អ្នក ហើយព្យាយាមម្ដងទៀត។</string>
   <string name="feedback_button_state_set">បាន​ជ្រើសរើស</string>
   <string name="feedback_button_state_unset">មិនបានជ្រើសរើសទេ</string>
-  
-  
-  
-  
   <string name="action_not_supported">មិនស្គាល់​សកម្មភាពនេះទេ។</string>
   <string name="hint_select_action">សូមជ្រើសរើស​សកម្មភាព​ដែលស្គាល់។</string>
   <string name="no_action_available">មិនមានសកម្មភាពទេ។</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">បានលុបការពណ៌នារូបតំណាងដោយស្វ័យប្រវត្តិ</string>
   <string name="delete_image_description_hint">បានលុបការពណ៌នារូបភាពដោយស្វ័យប្រវត្តិ</string>
   <string name="delete_all_image_captioning_hint">បានលុបការពណ៌នារូបភាព និងរូបតំណាងដោយស្វ័យប្រវត្តិ</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">បានជំនួសអក្សរ</string>
   <string name="switch_gesture_set">ប្ដូរសំណុំចលនា</string>
   <string name="switch_gesture_set_to">ប្ដូរទៅសំណុំចលនា %1$d</string>
