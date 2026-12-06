@@ -19,6 +19,7 @@ import static com.google.android.accessibility.talkback.Feedback.ContinuousRead.
 import static com.google.android.accessibility.talkback.Feedback.ContinuousRead.Action.START_AT_TOP;
 import static com.google.android.accessibility.talkback.Feedback.DimScreen.Action.BRIGHTEN;
 import static com.google.android.accessibility.talkback.Feedback.DimScreen.Action.DIM;
+import static com.google.android.accessibility.talkback.Feedback.EditText.Action.TOGGLE_VOICE_DICTATION;
 import static com.google.android.accessibility.talkback.Feedback.Focus.Action.CLICK_CURRENT;
 import static com.google.android.accessibility.talkback.Feedback.Focus.Action.DOUBLE_CLICK_CURRENT;
 import static com.google.android.accessibility.talkback.Feedback.Focus.Action.LONG_CLICK_CURRENT;
@@ -29,6 +30,7 @@ import static com.google.android.accessibility.talkback.Feedback.Keyboard.Action
 import static com.google.android.accessibility.talkback.Feedback.Speech.Action.APPEND_LAST;
 import static com.google.android.accessibility.talkback.Feedback.Speech.Action.COPY_LAST;
 import static com.google.android.accessibility.talkback.Feedback.Speech.Action.TOGGLE_VOICE_FEEDBACK;
+import static com.google.android.accessibility.talkback.Feedback.UniversalSearch.Action.CANCEL_SEARCH;
 import static com.google.android.accessibility.talkback.Feedback.UniversalSearch.Action.SHOW_CONTROL_LIST;
 import static com.google.android.accessibility.talkback.Feedback.UniversalSearch.Action.SHOW_HEADING_LIST;
 import static com.google.android.accessibility.talkback.Feedback.UniversalSearch.Action.SHOW_LANDMARK_LIST;
@@ -57,10 +59,13 @@ import static com.google.android.accessibility.utils.traversal.TraversalStrategy
 import android.accessibilityservice.AccessibilityService;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.text.SpannableStringBuilder;
 import android.text.TextUtils;
 import android.util.Patterns;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.CollectionInfoCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.CollectionItemInfoCompat;
 import com.google.android.accessibility.talkback.preference.TalkBackPreferencesActivity;
 import com.google.android.accessibility.talkback.ActorState;
 import com.google.android.accessibility.talkback.Feedback;
@@ -84,6 +89,7 @@ import com.google.android.accessibility.talkback.focusmanagement.NavigationTarge
 import com.google.android.accessibility.talkback.focusmanagement.interpreter.ScreenStateMonitor;
 import com.google.android.accessibility.talkback.focusmanagement.record.FocusActionInfo;
 import com.google.android.accessibility.talkback.gesture.GestureShortcutMapping;
+import com.google.android.accessibility.talkback.labeling.LabelDialogManager;
 import com.google.android.accessibility.talkback.monitor.BatteryMonitor;
 import com.google.android.accessibility.talkback.preference.base.TalkBackKeyboardShortcutPreferenceFragment;
 import com.google.android.accessibility.talkback.selector.SelectorController;
@@ -95,11 +101,13 @@ import com.google.android.accessibility.talkback.utils.GeminiCommandUtils;
 import com.google.android.accessibility.talkback.utils.VerbosityPreferences;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
 import com.google.android.accessibility.utils.Performance.EventId;
+import com.google.android.accessibility.utils.Role;
 import com.google.android.accessibility.utils.SettingsUtils;
 import com.google.android.accessibility.utils.SharedPreferencesUtils;
 import com.google.android.accessibility.utils.SpannableUtils.SpannableWithOffset;
 import com.google.android.accessibility.utils.WebInterfaceUtils;
 import com.google.android.accessibility.utils.input.CursorGranularity;
+import com.google.android.accessibility.utils.labeling.Label;
 import com.google.android.accessibility.utils.monitor.CollectionState;
 import com.google.android.accessibility.utils.output.FeedbackItem;
 import com.google.android.accessibility.utils.output.SpeechController;
@@ -708,6 +716,11 @@ public class KeyComboMapper {
               pipeline.returnFeedback(
                   eventId, Feedback.requestedSpeech(batteryMonitor.getBatteryStateDescription()));
       case TOGGLE_SPEECH -> result = toggleSpeech(eventId);
+      // HAROLD: layer 4 actions (Batch B) — keyboard parity with the gesture dispatch.
+      case WHERE_AM_I -> result = whereAmI(eventId);
+      case MAGIC_TAP -> result = magicTap(eventId);
+      case SCRUB_BACK -> result = scrubBack(eventId);
+      case LABEL_FOCUSED_ITEM -> result = labelFocusedItem(eventId);
       // HAROLD (Stage G, Batch O form): Direct Touch toggle — keyboard
       // parity; the exit door that works mid-session because key events
       // are never passed through.
@@ -940,6 +953,192 @@ public class KeyComboMapper {
       // Stability rule: a failed toggle logs and skips; it never blocks the event pipeline.
       LogUtils.w(TAG, "Unable to toggle Direct Touch: %s", e);
       return false;
+    }
+  }
+
+  /**
+   * HAROLD: "Where am I?" (layer 4, Batch B) — keyboard parity with the gesture dispatch:
+   * the current window title plus, when the focused item sits in a collection, its
+   * position in the collection. The item itself is not re-read. Missing pieces are
+   * omitted; if nothing can be composed the action reports failure.
+   */
+  private boolean whereAmI(EventId eventId) {
+    try {
+      SpannableStringBuilder text = new SpannableStringBuilder();
+      CharSequence title = screenState.getActiveWindowTitle();
+      if (!TextUtils.isEmpty(title)) {
+        text.append(title);
+      }
+      CharSequence position =
+          getCollectionPosition(
+              accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false));
+      if (!TextUtils.isEmpty(position)) {
+        if (text.length() > 0) {
+          text.append(". ");
+        }
+        text.append(position);
+      }
+      if (text.length() == 0) {
+        return false;
+      }
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.speech(
+              text.toString(),
+              SpeakOptions.create().setQueueMode(SpeechController.QUEUE_MODE_INTERRUPT)));
+    } catch (Exception e) {
+      // Stability rule: a failed action logs and skips; it never blocks the event pipeline.
+      LogUtils.w(TAG, "Unable to compose Where Am I: %s", e);
+      return false;
+    }
+  }
+
+  /**
+   * HAROLD: returns "Item X of Y" for a node inside a collection (list or grid), composed
+   * from the node's collection item info and the nearest ancestor's collection info, or
+   * null when the node is not in a collection or the counts are unknown.
+   */
+  private CharSequence getCollectionPosition(AccessibilityNodeInfoCompat node) {
+    if (node == null) {
+      return null;
+    }
+    CollectionItemInfoCompat itemInfo = node.getCollectionItemInfo();
+    if (itemInfo == null) {
+      return null;
+    }
+    int rowIndex = itemInfo.getRowIndex();
+    int columnIndex = itemInfo.getColumnIndex();
+    if (rowIndex < 0 || columnIndex < 0) {
+      return null;
+    }
+    AccessibilityNodeInfoCompat ancestor = node.getParent();
+    while (ancestor != null) {
+      CollectionInfoCompat collectionInfo = ancestor.getCollectionInfo();
+      if (collectionInfo != null) {
+        int rowCount = collectionInfo.getRowCount();
+        int columnCount = collectionInfo.getColumnCount();
+        if (rowCount <= 0 || columnCount <= 0) {
+          return null;
+        }
+        int position = rowIndex * columnCount + columnIndex + 1;
+        int total = rowCount * columnCount;
+        if (position > total) {
+          return null;
+        }
+        return accessibilityService.getString(
+            R.string.template_harold_item_position, position, total);
+      }
+      ancestor = ancestor.getParent();
+    }
+    return null;
+  }
+
+  /**
+   * HAROLD: Magic Tap (layer 4, Batch B) — keyboard parity with the gesture dispatch,
+   * same cascade in the same order: (a) call active or ringing → headset hook (answer or
+   * end); (b) edit field focused → dictation; (c) otherwise → headset hook media
+   * play/pause. Fail-open to the base media-control behavior on any exception.
+   *
+   * <p>HAROLD (D-24): parity includes the gesture dispatch's honest failure — if an
+   * edit field is focused but dictation cannot start, speak that instead of falling
+   * through to media play/pause.
+   */
+  private boolean magicTap(EventId eventId) {
+    try {
+      if (accessibilityService instanceof TalkBackService talkBackService
+          && talkBackService.isPhoneCallActive()) {
+        return pipeline.returnFeedback(
+            eventId,
+            Feedback.systemAction(SystemActionPerformer.GLOBAL_ACTION_KEYCODE_HEADSETHOOK));
+      }
+      AccessibilityNodeInfoCompat editor = getEditTextInputFocus();
+      if (editor != null) {
+        if (FeatureFlagReader.enableVoiceDictationShortcut(accessibilityService)) {
+          boolean result =
+              pipeline.returnFeedback(eventId, Feedback.edit(editor, TOGGLE_VOICE_DICTATION));
+          if (result) {
+            return true;
+          }
+        }
+        // HAROLD (D-24): the tap was aimed at dictation and dictation could not
+        // start — say so, and do not silently substitute media play/pause.
+        return pipeline.returnFeedback(
+            eventId,
+            Feedback.speech(
+                accessibilityService.getString(
+                    R.string.announcement_voice_input_when_gboard_not_onscreen)));
+      }
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.systemAction(SystemActionPerformer.GLOBAL_ACTION_KEYCODE_HEADSETHOOK));
+    } catch (Exception e) {
+      LogUtils.w(TAG, "Magic tap failed; falling back to media control: %s", e);
+      return pipeline.returnFeedback(
+          eventId,
+          Feedback.systemAction(SystemActionPerformer.GLOBAL_ACTION_KEYCODE_HEADSETHOOK));
+    }
+  }
+
+  /**
+   * HAROLD: Scrub Back (layer 4, Batch B, v1) — keyboard parity with the gesture
+   * dispatch: dismiss a showing Harold overlay (Harold menu, Item Chooser) first,
+   * otherwise perform the global Back action.
+   */
+  private boolean scrubBack(EventId eventId) {
+    try {
+      if (menuManager.isMenuShowing() || actorState.getSearchState().isUiVisible()) {
+        menuManager.dismissAll();
+        pipeline.returnFeedback(eventId, Feedback.universalSearch(CANCEL_SEARCH));
+        return true;
+      }
+      return pipeline.returnFeedback(
+          eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_BACK));
+    } catch (Exception e) {
+      LogUtils.w(TAG, "Scrub back failed; falling back to Back: %s", e);
+      return pipeline.returnFeedback(
+          eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_BACK));
+    }
+  }
+
+  /**
+   * HAROLD: opens the existing label editor for the accessibility-focused node (layer 4,
+   * Batch B) — keyboard parity with the gesture dispatch, following the labeling
+   * context-menu rule's flow: add when the node has no label yet, edit when it has one.
+   * If focus is absent or the node cannot take a label, a brief spoken notice only.
+   */
+  private boolean labelFocusedItem(EventId eventId) {
+    try {
+      AccessibilityNodeInfoCompat node =
+          accessibilityFocusMonitor.getAccessibilityFocus(/* useInputFocusIfEmpty= */ false);
+      if (node == null || !actorState.getLabelManagerState().supportsLabel(node)) {
+        return pipeline.returnFeedback(
+            eventId,
+            Feedback.speech(
+                accessibilityService.getString(R.string.value_harold_nothing_to_label)));
+      }
+      long viewLabelId = actorState.getLabelManagerState().getLabelIdForNode(node);
+      if (viewLabelId == Label.NO_ID) {
+        return LabelDialogManager.addLabel(
+            accessibilityService,
+            node.getViewIdResourceName(),
+            /* needToRestoreFocus= */ true,
+            pipeline);
+      }
+      return LabelDialogManager.editLabel(
+          accessibilityService, viewLabelId, /* needToRestoreFocus= */ true, pipeline);
+    } catch (Exception e) {
+      LogUtils.w(TAG, "Unable to open the label editor: %s", e);
+      return false;
+    }
+  }
+
+  /** Mirrors GestureController's helper of the same name: the input-focused edit field. */
+  private AccessibilityNodeInfoCompat getEditTextInputFocus() {
+    AccessibilityNodeInfoCompat node = accessibilityFocusMonitor.getInputFocus();
+    if (Role.getRole(node) == Role.ROLE_EDIT_TEXT) {
+      return node;
+    } else {
+      return null;
     }
   }
 
