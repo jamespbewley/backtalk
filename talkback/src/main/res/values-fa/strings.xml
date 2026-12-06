@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">تغییر نشانگر کانونی کردن</string>
   <string name="title_pref_category_manage_gestures">اشاره‌ها</string>
   <string name="title_pref_manage_labels">برچسب‌های سفارشی</string>
-  
   <string name="title_pref_category_context_menu">‏سفارشی‌سازی منوِ Talkback</string>
   <string name="title_pref_category_selector_menu">سفارشی‌سازی کنترل‌های خواندن</string>
   <string name="title_pref_category_navigation_menu">ویرایش گزینه‌های پیمایش</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">‏کنترل اشاره‌ها در TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">‏برای فعال کردن این تنظیم، TalkBack را خاموش و دوباره روشن کنید.</string>
   <string name="title_pref_auto_image_captioning">توضیحات خودکار</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">‏هنگام انتخاب کردن \«شرح تصویر\» در منو TalkBack، شرح دقیق تصویر را از هوش مصنوعی دریافت می‌کنید.\n\nهمچنین می‌توانید هنگام تمرکز کردن روی تصویر یا نماد، شرح آن را به‌طور خودکار دریافت کنید. شرح خودکار بدون اتصال اینترنت کار می‌کند.</string>
   <string name="title_pref_icon_detection">شرح خودکار نماد</string>
   <string name="title_pref_image_description">شرح خودکار تصاویر</string>
   <string name="title_pref_text_recognition">شرح خودکار برای نوشتار درون تصاویر</string>
-  
-  
-  
   <string name="summary_pref_ai_description">‏با انتخاب «%1$s» از منو TalkBack، شرح طولانی‌تر را می‌شنوید.</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">‏تصاویر در دستگاه شما پردازش می‌شوند و هرگز برای Google ارسال نمی‌شوند.\n\nهوش مصنوعی زایا آزمایشی است، بنابراین اشتباهاتی خواهد داشت. درصورت ادامه دادن، موافقتتان را با %1$s اعلام می‌کنید.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">برای نمادها، تصاویر، و نوشتار درون تصاویر</string>
   <string name="summary_pref_auto_image_captioning_text_only">برای نوشتار درون تصاویر</string>
   <string name="summary_pref_auto_image_captioning_no_icon">برای تصاویر و نوشتار درون تصاویر</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">روشن فقط برای نمادهای بدون برچسب</string>
   <string name="summary_pref_auto_icon_detection_disabled">خاموش</string>
   <string name="title_pref_enable_auto_image_caption">همه تصاویر</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">فقط تصاویر بدون برچسب</string>
   <string name="title_pref_disable_auto_image_caption">نیاز به شرح تصاویر نیست</string>
   <string name="title_pref_enable_auto_icon_detection">همه نمادها</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">فقط نمادهای بدون برچسب</string>
   <string name="title_pref_disable_auto_icon_detection">نیاز به شرح نمادها نیست</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">صفحه‌نمایش پنهان شده است</string>
   <string name="screen_brightness_restored">صفحه‌نمایش نمایان است</string>
   <string name="screen_dimming_exit_instruction_line1">‏سرویس دسترس‌پذیری TalkBack صفحه‌نمایش را پنهان کرده است</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">افزایش یا کاهش دادن میزان صدای دسترس‌پذیری</string>
   <string name="summary_support_change_touch_explore_latency">«تأخیر در تمرکز هنگام تایپ» را افزایش یا کاهش دهید</string>
   <string name="summary_support_change_touch_focus_latency">افزایش یا کاهش «تأخیر در تمرکز»</string>
-  
   <string name="summary_screen_overview_no_actions">شنیدن خلاصه‌ای از محتوای نشان‌داده‌شده در صفحه</string>
   <string name="summary_image_caption">نوشتار و نمادهای درون تصویر انتخاب‌شده خوانده می‌شوند</string>
   <string name="summary_summarize_view">گفتن خلاصه نما</string>
@@ -962,8 +938,6 @@
   <string name="update_welcome_text_content_with_link">‏با نحوه استفاده از نمایشگر بریل با TalkBack آشنا شوید.</string>
   <string name="update_welcome_talkback_16.1">‏این به‌روزرسانی TalkBack پشتیبانی از ویژگی توصیف صفحه را در زبان‌های بیشتر و همچنین بهبودهای دیگری اضافه می‌کند که استفاده از TalkBack را آسان‌تر می‌سازد.\n\n در چند صفحه بعدی با این تغییرات بیشتر آشنا می‌شوید. \n\n بعداً می‌توانید این اطلاعات را در تنظیمات TalkBack &gt; ویژگی‌های جدید در TalkBack مرور کنید.</string>
   <string name="update_welcome_talkback_16.1_tts">‏این به‌روزرسانی TalkBack پشتیبانی از ویژگی توضیح صفحه را در زبان‌های بیشتر اضافه می‌کند و همچنین بهبودهایی دارد که استفاده از TalkBack را آسان‌تر می‌سازد.\n\nدر چند صفحه بعدی، درباره این تغییرات بیشتر خواهید آموخت.\n\nبعداً می‌توانید این اطلاعات را در تنظیمات TalkBack، سپس در بخش ویژگی‌های جدید در TalkBack مرور کنید.</string>
-  
-  
   <string name="shortcut_for_dictation_title">میان‌بر برای تایپ صوتی</string>
   <string name="shortcut_for_dictation_content">‏هنگام استفاده از Gboard، می‌توانید از دو تک‌ضرب دو انگشتی برای شروع یا توقف تایپ صوتی استفاده کنید.
 &lt;br&gt;
@@ -1225,8 +1199,6 @@
   <string name="watch_remote_intent_success_confirmation_text">در تلفنتان باز شد</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">بررسی اتصال</string>
   <string name="watch_remote_intent_error_confirmation_text">لطفاً بررسی کنید تلفن متصل باشد.</string>
-  
-  
   <string name="title_pref_thick_border">حاشیه ضخیم</string>
   <string name="title_pref_category_border_color">رنگ</string>
   <string name="title_pref_default_color">پیش‌فرض</string>
@@ -1243,44 +1215,17 @@
   <string name="title_decrease_touch_focus_latency">کاهش «تأخیر در تمرکز»</string>
   <string name="detected_result">شناسایی‌شده: %1$s</string>
   <string name="title_image_caption">شرح تصویر</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">رفتن به تنظیمات</string>
-  
-  
   <string name="detected_recognized_text">نوشتار، «%1$s».</string>
   <string name="detected_icon_label">نماد، «%1$s».</string>
   <string name="detected_image_description">تصویر، «%1$s».</string>
   <string name="medium_confidence_image_description">%1$s دقت توضیحات: متوسط.</string>
   <string name="low_confidence_image_description">%1$s دقت توضیحات: کم.</string>
   <string name="action_activate">فعال کردن</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">امکان توصیف تصویر وجود ندارد</string>
   <string name="image_caption_with_hide_screen">وقتی صفحه‌نمایش پنهان است، توضیحات تصویر دردسترس نیست. صفحه‌نمایش را نمایان کنید و دوباره امتحان کنید.</string>
   <string name="feedback_button_state_set">انتخاب‌شده</string>
   <string name="feedback_button_state_unset">انتخاب‌نشده</string>
-  
-  
-  
-  
   <string name="action_not_supported">کنش پشتیبانی نمی‌شود.</string>
   <string name="hint_select_action">لطفاً کنش پشتیبانی‌شده‌ای انتخاب کنید.</string>
   <string name="no_action_available">کنشی وجود ندارد.</string>
@@ -1329,36 +1274,6 @@
   <string name="delete_icon_description_hint">شرح‌های خودکار نماد حذف شد</string>
   <string name="delete_image_description_hint">شرح‌های خودکار تصویر حذف شد</string>
   <string name="delete_all_image_captioning_hint">شرح‌های خودکار تصویر و نماد حذف شد</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">نوشتار جایگزین شد</string>
   <string name="switch_gesture_set">تغییر مجموعه اشاره</string>
   <string name="switch_gesture_set_to">تغییر مجموعه اشاره به %1$d</string>
