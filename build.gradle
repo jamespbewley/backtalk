@@ -27,7 +27,7 @@ android {
     namespace = "com.android.talkback"
     defaultConfig {
         applicationId = talkbackApplicationId
-        versionCode = 10
+        versionCode = 11
         versionName = talkbackVersionName
         minSdk = 26
         targetSdk = 37
