@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Aldatu fokuaren adierazlea</string>
   <string name="title_pref_category_manage_gestures">Keinuak</string>
   <string name="title_pref_manage_labels">Etiketa pertsonalizatuak</string>
-  <string name="title_pref_manage_customize_menus">Editatu menuak</string>
+  
   <string name="title_pref_category_context_menu">Pertsonalizatu TalkBack-en menua</string>
   <string name="title_pref_category_selector_menu">Pertsonalizatu irakurketa kontrolatzeko aukerak</string>
   <string name="title_pref_category_navigation_menu">Editatu nabigazio-aukerak</string>
@@ -365,27 +365,27 @@ Atzerapena 0,3 segundokoa baino gutxiagokoa bada, elementuak 2 hatzekin aktibat
   <string name="title_pref_talkback_gesture_detection">Kudeatu TalkBack-en keinuak</string>
   <string name="toast_pref_talkback_gesture_detection">Ezarpena aktibatzeko, desaktibatu TalkBack eta, gero, aktiba ezazu berriro.</string>
   <string name="title_pref_auto_image_captioning">Azalpen automatikoak</string>
-  <string name="title_pref_gemini_settings">Gemini-ren ezarpenak</string>
-  <string name="title_pref_gemini_enabled">Gemini-ren ahozko aginduak</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Lortu irudien AA bidezko azalpen xehatuak TalkBack-en menuan \\"Azaldu irudi hau\\" hautatuta.\n\nHalaber, irudi edo ikono bat fokuratuta lor ditzakezu azalpen automatikoak. Azalpen automatikoek ez dute Interneteko konexiorik behar.</string>
   <string name="title_pref_icon_detection">Ikonoen azalpen automatikoak</string>
   <string name="title_pref_image_description">Irudien azalpen automatikoak</string>
   <string name="title_pref_text_recognition">Irudietako testuaren azalpen automatikoak</string>
-  <string name="dialog_title_turn_on_image_description">Aktibatu irudien azalpenak ezarpenetan</string>
-  <string name="dialog_message_turn_on_image_description">Irudien azalpen automatikoak edo xehatuak aktibatu ondoren saia zaitezke berriro</string>
-  <string name="title_pref_detailed_image_description">Irudien azalpen xehatuak</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Entzun azalpen luzeagoak TalkBack-en menuan \"%1$s\" hautatzean</string>
-  <string name="dialog_message_on_device_ai_description">Azalpen labur bat entzungo duzu aplikazio bateragarrietan irudi bat fokuratzean.\n\nIrudiak gailuan prozesatzen dira eta ez dira inoiz bidaltzen Google-ra. \n\nAA generatiboa esperimentala da; beraz, akatsak egingo ditu. Aurrera eginez gero, onartu egingo dituzu <a href="https://policies.google.com/terms/generative-ai">Google-ren Zerbitzu Baldintzak</a>.</string>
-  <string name="enable_gemini">Aktibatu</string>
-  <string name="powered_by_gemini">AA generatiboaren eskutik</string>
-  <string name="detailed_image_description_ongoing_hint">Azalpena eskuratzen</string>
-  <string name="detailed_image_description_result_prefix">Hauteman da: irudi bat. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Deskarga bat egin behar da irudiak automatikoki azaltzeko</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Argazkiak gailuan prozesatzen dira eta ez dira inoiz bidaltzen Google-ra.\n\nAA generatiboa esperimentala da; beraz, akatsak egingo ditu. Aurrera eginez gero, onartu egingo dituzu %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-ren Zerbitzu-baldintzak</string>
-  <string name="message_aifeature_downloading">AAko eredua deskargatzen. Baliteke denbora pixka bat behar izatea. Jakinarazpen bat jasoko duzu deskarga amaitu denean.</string>
-  <string name="message_aifeature_downloading_with_progress">Oraindik deskargatzen. %1$d/%2$d MB deskargatu dira.</string>
-  <string name="message_aifeature_download_complete">Deskargatu da AAko eredua. Orain, TalkBack-ek irudien azalpenak sor ditzake.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Ikonoetarako, irudietarako eta irudietako testuetarako</string>
   <string name="summary_pref_auto_image_captioning_text_only">Irudietako testuetarako</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Irudietako irudi eta testuetarako</string>
@@ -398,18 +398,18 @@ Atzerapena 0,3 segundokoa baino gutxiagokoa bada, elementuak 2 hatzekin aktibat
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Etiketatu gabeko ikonoetarako soilik aktibatuta</string>
   <string name="summary_pref_auto_icon_detection_disabled">Desaktibatuta</string>
   <string name="title_pref_enable_auto_image_caption">Irudi guztiak</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Irudi guztiak\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Nabarmen handitzen du bateria-erabilera</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Etiketatu gabeko irudiak soilik</string>
   <string name="title_pref_disable_auto_image_caption">Ez azaldu irudiak</string>
   <string name="title_pref_enable_auto_icon_detection">Ikono guztiak</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Etiketatu gabeko ikonoak soilik</string>
   <string name="title_pref_disable_auto_icon_detection">Ez azaldu ikonoak</string>
-  <string name="dialog_message_on_device_ai_model_download">Azalpen labur bat entzungo duzu aplikazio bateragarrietan irudi bat fokuratzean.\n\nIrudiak gailuan prozesatzen dira eta ez dira inoiz bidaltzen Google-ra.\n\nAA generatiboa esperimentala da; beraz, akatsak egingo ditu. Aurrera eginez gero, onartu egingo dituzu %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Aktibatuta</string>
-  <string name="title_pref_disable_gemini_support">Desaktibatuta</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini gaituta dago</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini desgaituta dago</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Pantaila ezkutatu da</string>
   <string name="screen_brightness_restored">Pantaila ikusgai dago</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack erabilerraztasun-zerbitzuak pantaila ezkutatu du</string>
@@ -620,7 +620,7 @@ Atzerapena 0,3 segundokoa baino gutxiagokoa bada, elementuak 2 hatzekin aktibat
   <string name="summary_support_change_a11y_volume">Igo edo jaitsi erabilerraztasun-eginbideen bolumena</string>
   <string name="summary_support_change_touch_explore_latency">Areagotu edo murriztu idazteko fokuratze-atzerapena</string>
   <string name="summary_support_change_touch_focus_latency">Areagotu edo murriztu fokuratze-atzerapena</string>
-  <string name="summary_screen_overview">Laburbildu pantaila ekintza-botoiekin</string>
+  
   <string name="summary_screen_overview_no_actions">Entzun pantailako edukiaren laburpena</string>
   <string name="summary_image_caption">Irakurri ozen hautatutako irudiko testua eta ikonoak</string>
   <string name="summary_summarize_view">Irakurri ikuspegiaren laburpena ozen</string>
@@ -961,8 +961,8 @@ Atzerapena 0,3 segundokoa baino gutxiagokoa bada, elementuak 2 hatzekin aktibat
   <string name="update_welcome_text_content_with_link">Lortu TalkBack-ekin braille-pantaila erabiltzeko argibideak.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-en eguneratze honekin, pantaila azaltzeko eginbiderako hizkuntza gehiago gehitu dira, baita TalkBack-en erabilera errazten duten beste kalitate-hobekuntza batzuk ere.\n\nHurrengo pantailetan lortuko duzu aldaketa horiei buruzko informazio gehiago.\n\nOndoren informazioa berrikusi nahi baduzu, joan TalkBack-en ezarpenak &gt; TalkBack-en eginbide berriak atalera.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-en eguneratze honekin, pantaila azaltzeko eginbiderako hizkuntza gehiago gehitu dira, baita TalkBack-en erabilera errazten duten beste kalitate-hobekuntza batzuk ere.\n\nHurrengo pantailetan lortuko duzu aldaketa horiei buruzko informazio gehiago.\n\nOndoren informazioa berrikusi nahi baduzu, joan TalkBack-en ezarpenetako TalkBack-en eginbide berriak atalera.</string>
-  <string name="describe_screen_and_qna_title">Pantaila azaltzeko eta Gemini-rekin hitz egiteko eginbideetarako hizkuntza berriak</string>
-  <string name="describe_screen_and_qna_content">Pantaila azaltzeko eta Gemini-rekin hitz egiteko eginbideak hizkuntza gehiagotan daude erabilgarri orain. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Lortu informazio gehiago laguntza-zentroan&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Ahozko idazketarako lasterbidea</string>
   <string name="shortcut_for_dictation_content">Gboard erabiltzen ari zarela, 2 hatzekin birritan sakatuta ahozko idazketa abiarazi edo geldiaraz dezakezu.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Atzerapena 0,3 segundokoa baino gutxiagokoa bada, elementuak 2 hatzekin aktibat
   <string name="watch_remote_intent_success_confirmation_text">Ireki da telefonoan</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Egiaztatu konexioa</string>
   <string name="watch_remote_intent_error_confirmation_text">Egiaztatu telefonoa konektatuta dagoela.</string>
-  <string name="image_qna_voice_input_empty">Ez da hauteman hizketarik.</string>
-  <string name="image_qna_answer_unavailable">Ez dago erantzunik erabilgarri.</string>
+  
+  
   <string name="title_pref_thick_border">Ertz lodiak</string>
   <string name="title_pref_category_border_color">Kolorea</string>
   <string name="title_pref_default_color">Lehenetsia</string>
@@ -1242,76 +1242,44 @@ Atzerapena 0,3 segundokoa baino gutxiagokoa bada, elementuak 2 hatzekin aktibat
   <string name="title_decrease_touch_focus_latency">Murriztu fokuratze-atzerapena</string>
   <string name="detected_result">%1$s hauteman da</string>
   <string name="title_image_caption">Azaldu irudia</string>
-  <string name="image_caption_with_gemini_prefix">Azaldu irudi hau. Ez erabili markatzerik erantzunean.</string>
-  <string name="image_qna_with_history">Erabiltzaile batek eta AA bidezko laguntzaile batek irudi bati buruz izandako elkarrizketa bat da hau. Jarraitu elkarrizketarekin jarraian emandako historian oinarrituta, ERABILTZAILEAREN azken mezuari erantzunda. Jarraitu argibide hauei:
-**Argibideak:**
-* Erantzunaren hasieran, erantzun galderari esaldi bakar batekin.
-* Ondoren, eman xehetasun gehiago lagungarria bada.
-* Ez eman iritzirik erabiltzailearen asmoa iritzi bat jasotzea bada izan ezik. Bestela, eman datuak soilik.
-* Erabiltzaileak pantailako elementu baten kokapenari buruzko galdera bat egiten badu, azaldu pantaila osoa aintzat hartuta daukan kokapena (adibidez, eskuinaldean goi-goian dagoen fitxa-barran), ez pantailako beste elementu batzuen araberako kokapena. Pentsatu arretaz, ezkerra eta eskuina nahastea ekiditeko.
-* Erabiltzaileak pantailarekin interakzioan jarduteko eskatzen badizu (adibidez, sakatu, egin gora/behera, bilatu), \"Barkatu, une honetan pantailari buruzko galderei soilik erantzuten diet\" erantzun behar duzu.
-* Erabiltzaileak pantaila-argazkian ikusgai ez dagoen informazioari buruzko galdera bat egiten badizu, erantzun galderari zure ezagutza orokorraz baliatuta.
-* Ez erabili markatzerik erantzunean.
-**Elkarrizketaren historia:**</string>
-  <string name="screen_qna_with_history">Erabiltzaile batek eta AA bidezko laguntzaile batek pantailari buruz izandako elkarrizketa bat da. Jarraitu elkarrizketarekin jarraian emandako historian oinarrituta, ERABILTZAILEAREN azken mezuari erantzunda. Jarraitu argibide hauei:
-**Argibideak:**
-* Erantzunaren hasieran, erantzun galderari esaldi bakar batekin.
-* Ondoren, eman xehetasun gehiago lagungarria bada.
-* Ez eman iritzirik erabiltzailearen asmoa iritzi bat jasotzea bada izan ezik. Bestela, eman datuak soilik.
-* Erabiltzaileak pantailako elementu baten kokapenari buruzko galdera bat egiten badu, azaldu pantaila osoa aintzat hartuta daukan kokapena (adibidez, eskuinaldean goi-goian dagoen fitxa-barran), ez pantailako beste elementu batzuen araberako kokapena. Pentsatu arretaz, ezkerra eta eskuina nahastea ekiditeko.
-* Erabiltzaileak pantailarekin interakzioan jarduteko eskatzen badizu (adibidez, sakatu, egin gora/behera, bilatu), \"Barkatu, une honetan pantailari buruzko galderei soilik erantzuten diet\" erantzun behar duzu.
-* Erabiltzaileak pantaila-argazkian ikusgai ez dagoen informazioari buruzko galdera bat egiten badizu, erantzun galderari zure ezagutza orokorraz baliatuta.
-* Ez erabili markatzerik erantzunean.
-**Elkarrizketaren historia:**</string>
-  <string name="image_qna_question_prefix">ERABILTZAILEA: %1$s</string>
-  <string name="image_qna_answer_prefix">EREDUA: %1$s</string>
-  <string name="image_qna_with_history_postfix">… [jarraitu ERABILTZAILEA eta EREDUA txandakatuz] …</string>
-  <string name="screen_overview_with_screenshot">Zure lana telefonoa ikusi ezin duen pertsona bati telefonoaren pantailan zer dagoen ulertzen laguntzea da. Azaldu pantaila-argazki hau esaldi labur batzuetan.
-
-Argibideak:
-Erantzunak honela hasi behar du: \"Pantailan…\".
-Esaldiaren hasieran pantailako eduki garrantzitsu eta nabarmenena azaldu behar da. Hona hemen eduki garrantzitsu eta nabarmenena zein den adierazten duten adibide batzuk:
-* txat-aplikazio batean: azken mezuaren igorlea eta testua
-* sare sozialetako aplikazio batean: lehen argitalpena (argitaratzailea, testua eta irudiaren azalpena barne)
-* albisteen aplikazio batean: artikuluaren izena eta irudi nagusiaren azalpena
-* erosketen aplikazio batean: agertzen den produktuaren azalpena eta prezioa
-* egutegi-aplikazio batean: hurrengo gertaera eta ikusgai dauden hurrengo gertaeren kopurua
-* mezuen zerrenda batean: lehen mezuaren izena eta aurrebista eta, ondoren, zerrendago hurrengo mezu batzuen izena soilik, eta zenbat mezu dauden irakurri gabe
-
-Horren ondoren, nabigazio-barraren eta botoi nagusien kokapena eta helburua azal daitezke erantzunean.
-Ez aipatu goiko egoera-barraren edukia (adibidez, ordua, sarearen egoera edo bateria).
-Ez erabili markatzerik erantzunean.</string>
-  <string name="title_gemini_opt_in_dialog">Irudien azalpen xehatuak lortu nahi dituzu?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Irudien deskribapenak lortu nahi dituzu?</string>
-  <string name="title_gemini_result_dialog">Irudi bat hauteman da</string>
-  <string name="title_gemini_result_bottom_sheet">Irudiaren azalpena</string>
-  <string name="title_gemini_screen_overview_result_dialog">Pantailaren azalpena</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Laburpena</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Ekintzak</string>
-  <string name="positive_button_gemini_opt_in_dialog">Aktibatu</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ados</string>
-  <string name="negative_button_gemini_opt_in_dialog">Ez, eskerrik asko</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Joan Ezarpenak atalera</string>
-  <string name="positive_button_gemini_download_dialog">Deskargatu eta aktibatu</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">\"%1$s\" dioen testua.</string>
   <string name="detected_icon_label">\"%1$s\" adierazten duen ikonoa.</string>
   <string name="detected_image_description">\"%1$s\" erakusten duen irudia.</string>
   <string name="medium_confidence_image_description">%1$s Azalpenaren zehaztasuna: ertaina.</string>
   <string name="low_confidence_image_description">%1$s Azalpenaren zehaztasuna: txikia.</string>
   <string name="action_activate">Aktibatu</string>
-  <string name="action_jump_focus">Eraman fokua elementura</string>
-  <string name="screen_overview_top_images_header">Irudi nagusiak:</string>
-  <string name="screen_overview_heres_the_elements">Hona hemen aplikazioan aurkitu ditudan elementuak:</string>
-  <string name="screen_overview_no_result">Ezin da laburbildu pantaila</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Ezin da azaldu irudia</string>
   <string name="image_caption_with_hide_screen">Irudien azalpenak ez daude erabilgarri pantaila ezkutatuta dagoenean. Ezarri pantaila ikusgai eta saiatu berriro.</string>
   <string name="feedback_button_state_set">hautatuta</string>
   <string name="feedback_button_state_unset">hautatu gabe</string>
-  <string name="action_text_like_button">Markatu erantzun on gisa</string>
-  <string name="action_text_dislike_button">Markatu erantzun oker gisa</string>
-  <string name="action_text_clear_like_button">Garbitu erantzun ona</string>
-  <string name="action_text_clear_dislike_button">Garbitu erantzun okerra</string>
+  
+  
+  
+  
   <string name="action_not_supported">Ez da onartzen ekintza hori.</string>
   <string name="hint_select_action">Hautatu onartzen den ekintza bat.</string>
   <string name="no_action_available">Ez dago ekintzarik.</string>
@@ -1360,36 +1328,36 @@ Ez erabili markatzerik erantzunean.</string>
   <string name="delete_icon_description_hint">Ezabatu dira ikonoen azalpen automatikoak</string>
   <string name="delete_image_description_hint">Ezabatu dira irudien azalpen automatikoak</string>
   <string name="delete_all_image_captioning_hint">Ezabatu dira irudi eta ikonoen azalpen automatikoak</string>
-  <string name="gemini_enable_dialog_title">Erabili Gemini TalkBack-en</string>
-  <string name="gemini_disable_dialog_message">Gemini bidez pantaila ulertzea</string>
-  <string name="disable_gemini_dialog_subtext">Aktiba ezazu Gemini bidez pantaila ulertzeko aukera gaitzeko</string>
-  <string name="ai_services_update_dialog_title">Eguneratu %1$s aplikazioa irudien azalpenak lortzeko</string>
-  <string name="ai_services_update_dialog_message">Irudien azalpenak entzuteko, eskuratu %1$s aplikazioaren azken bertsioa Google Play-n.\n\nDeskargatu ondoren, itzuli TalkBack-en ezarpenetara eta aktibatu irudien azalpen automatikoak berriro.</string>
-  <string name="ai_services_update_dialog_button_text">Joan Google Play-ra</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Arazoren bat izan da. Saiatu berriro.</string>
-  <string name="gemini_block_message">Ezin da prozesatu irudia</string>
-  <string name="gemini_network_error">Ez zaude konektatuta Internetera. Egiaztatu wifi-konexioa edo sare mugikorra eta saiatu berriro.</string>
-  <string name="gemini_screenshot_unavailable">Pantaila-kapturak egiteko eginbidea ez dago erabilgarri</string>
-  <string name="gemini_error_parsing_result">Gemini-ren erantzunak analizatzeko errorea</string>
-  <string name="detailed_image_description_icon_result">Ikonoa: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Irudiko testua: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Ezin da lortu irudiaren azalpen xehatuagorik.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Irudiaren azalpen xehatuago bat lortzeko, konektatu Internetera.</string>
-  <string name="image_qna_button_text">Galdetu Gemini-ri</string>
-  <string name="image_qna_voice_input_listening">Entzuten</string>
-  <string name="image_qna_voice_input_description">Egin irudiari buruzko galdera bat</string>
-  <string name="image_qna_typing_button_text">Idatzi galdera bat Gemini-rentzat</string>
-  <string name="image_qna_send_button_text">Galdetu</string>
-  <string name="image_qna_speak_question_description">Esan galdera ozen</string>
-  <string name="overviews_summary_intro">Aplikazio honen pantailaren laburpena: %1$s</string>
-  <string name="overviews_node_not_found">Sentitzen dut, ezin dut pantailaren zati hori aurkitu.</string>
-  <string name="overviews_images_in_app">Aurkitutako irudi nagusiak</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Aplikazioko ekintzak</string>
-  <string name="overviews_actions_in_app_description">Hona hemen aplikazioaren pantaila honetatik egin ditzakezun ekintza nagusiak:</string>
-  <string name="overviews_parent_type">Aplikazioko ekintzak</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Testua ordeztea</string>
   <string name="switch_gesture_set">Aldatu keinu multzoa</string>
   <string name="switch_gesture_set_to">Aldatu keinu multzo honetara: %1$d</string>
