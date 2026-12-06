@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Muuta valitun kohdan osoitinta</string>
   <string name="title_pref_category_manage_gestures">Eleet</string>
   <string name="title_pref_manage_labels">Omat tunnisteet</string>
-  
   <string name="title_pref_category_context_menu">Muokkaa TalkBack-valikkoa</string>
   <string name="title_pref_category_selector_menu">Muuta lukuasetuksia</string>
   <string name="title_pref_category_navigation_menu">Muokkaa navigointivaihtoehtoja</string>
@@ -365,27 +364,12 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="title_pref_talkback_gesture_detection">Eleiden käsittely TalkBackissa</string>
   <string name="toast_pref_talkback_gesture_detection">Aktivoi asetus laittamalla TalkBack pois päältä ja takaisin päälle.</string>
   <string name="title_pref_auto_image_captioning">Automaattiset kuvaukset</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Saat yksityiskohtaisia tekoälyn generoimien kuvien kuvauksia, kun valitset TalkBack-valikosta \"Kuvaile kuvaa\".\n\nVoit myös saada kuvaukset automaattisesti, kun kohdistat kuvaan tai kuvakkeeseen. Automaattiset kuvaukset toimivat ilman internetyhteyttä.</string>
   <string name="title_pref_icon_detection">Automaattiset kuvakkeiden kuvaukset</string>
   <string name="title_pref_image_description">Automaattiset kuvien kuvaukset</string>
   <string name="title_pref_text_recognition">Automaattiset kuvien tekstien kuvaukset</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Kuule pidempiä kuvauksia, kun valitset TalkBack-valikossa \"%1$s\"</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Kuvat käsitellään laitteella, eikä niitä koskaan lähetetä Googlelle.\n\nGeneratiivinen tekoäly on kokeellinen, joten se tekee virheitä. Jatkamalla hyväksyt seuraavat ehdot: %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Kuvakkeet, kuvat ja kuvien teksti</string>
   <string name="summary_pref_auto_image_captioning_text_only">Kuvissa oleva teksti</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Kuvat ja kuvissa oleva teksti</string>
@@ -398,18 +382,11 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Päällä vain nimettömille kuvakkeille</string>
   <string name="summary_pref_auto_icon_detection_disabled">Pois päältä</string>
   <string name="title_pref_enable_auto_image_caption">Kaikki kuvat</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Vain nimettömät kuvat</string>
   <string name="title_pref_disable_auto_image_caption">Älä kuvaile kuvia</string>
   <string name="title_pref_enable_auto_icon_detection">Kaikki kuvakkeet</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Vain nimettömät kuvakkeet</string>
   <string name="title_pref_disable_auto_icon_detection">Älä kuvaile kuvakkeita</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Näyttö piilotettu</string>
   <string name="screen_brightness_restored">Näyttö näkyvillä</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBackin esteettömyyspalvelu on piilottanut näytön</string>
@@ -620,7 +597,6 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="summary_support_change_a11y_volume">Lisää tai vähennä saavutettavuuden äänenvoimakkuutta</string>
   <string name="summary_support_change_touch_explore_latency">Lisää tai vähennä kirjoittamisen valinnan viivettä</string>
   <string name="summary_support_change_touch_focus_latency">Lisää tai vähennä valinnan viivettä</string>
-  
   <string name="summary_screen_overview_no_actions">Kuuntele yhteenveto näytöllä olevasta sisällöstä</string>
   <string name="summary_image_caption">Lue ääneen teksti ja kuvakkeet valitusta kuvasta</string>
   <string name="summary_summarize_view">Sano ääneen näkymän yhteenveto</string>
@@ -961,8 +937,6 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="update_welcome_text_content_with_link">Katso, miten voit käyttää pistekirjoitusnäyttöä TalkBackin kanssa.</string>
   <string name="update_welcome_talkback_16.1">Tämä TalkBack-päivitys tuo tuen Kuvaile näyttöä ‑ominaisuudelle useammilla kielillä sekä muita laadunparannuksia, jotka helpottavat TalkBackin käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin siirtymällä TalkBack-asetuksiin &gt; TalkBackin uudet ominaisuudet.</string>
   <string name="update_welcome_talkback_16.1_tts">Tämä TalkBack-päivitys tuo tukea Kuvaile näyttöä ‑ominaisuudelle useammilla kielillä sekä muita laadunparannuksia, jotka helpottavat TalkBackin käyttöä.\n\nSaat lisätietoa muutoksista seuraavilla näytöillä.\n\nVoit tarkistaa tiedot myöhemmin siirtymällä TalkBack-asetuksiin ja valitsemalla TalkBackin uudet ominaisuudet.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Puhekirjoituksen pikanäppäin</string>
   <string name="shortcut_for_dictation_content">Kun käytät Gboardia, voit aloittaa tai lopettaa puhekirjoituksen kaksoisnapauttamalla kahdella sormella.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="watch_remote_intent_success_confirmation_text">Avattiin puhelimellasi</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Tarkista yhteys</string>
   <string name="watch_remote_intent_error_confirmation_text">Tarkista, onko puhelin yhdistetty.</string>
-  
-  
   <string name="title_pref_thick_border">Paksut reunat</string>
   <string name="title_pref_category_border_color">Väri</string>
   <string name="title_pref_default_color">Oletus</string>
@@ -1242,44 +1214,17 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="title_decrease_touch_focus_latency">Lyhennä valinnan viivettä</string>
   <string name="detected_result">Havaittu: %1$s</string>
   <string name="title_image_caption">Kuvaile kuvaa</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Avaa Asetukset</string>
-  
-  
   <string name="detected_recognized_text">Teksti, \"%1$s\".</string>
   <string name="detected_icon_label">Kuvake, \"%1$s\".</string>
   <string name="detected_image_description">Kuva, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Kuvauksen tarkkuus: keskitaso.</string>
   <string name="low_confidence_image_description">%1$s Kuvauksen tarkkuus: alhainen.</string>
   <string name="action_activate">Aktivoi</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Kuvaa ei voi kuvailla</string>
   <string name="image_caption_with_hide_screen">Kuvien kuvaukset eivät ole saatavilla, kun näyttö on piilotettu. Tuo näyttö näkyviin ja yritä uudelleen.</string>
   <string name="feedback_button_state_set">valittu</string>
   <string name="feedback_button_state_unset">ei valittu</string>
-  
-  
-  
-  
   <string name="action_not_supported">Toimintoa ei tueta.</string>
   <string name="hint_select_action">Valitse tuettu toiminto.</string>
   <string name="no_action_available">Ei toimintoja</string>
@@ -1328,36 +1273,6 @@ Jos viive on alle 0,3 sekuntia, aktivoiminen kaksoisnapauttamalla muuttuu aktivo
   <string name="delete_icon_description_hint">Automaattiset kuvakkeiden kuvaukset poistettu</string>
   <string name="delete_image_description_hint">Automaattiset kuvien kuvaukset poistettu</string>
   <string name="delete_all_image_captioning_hint">Automaattiset kuvien ja kuvakkeiden kuvaukset poistettu</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Teksti vaihdettu</string>
   <string name="switch_gesture_set">Vaihda elejoukkoa</string>
   <string name="switch_gesture_set_to">Vaihda elejoukkoon %1$d</string>
