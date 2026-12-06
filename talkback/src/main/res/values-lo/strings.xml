@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">ປ່ຽນສັນຍານບອກສະຖານະໂຟກັສ</string>
   <string name="title_pref_category_manage_gestures">ທ່າທາງ</string>
   <string name="title_pref_manage_labels">ປ້າຍກຳກັບແບບກຳນົດເອງ</string>
-  <string name="title_pref_manage_customize_menus">ແກ້ໄຂເມນູ</string>
+  
   <string name="title_pref_category_context_menu">ປັບແຕ່ງເມນູ Talkback</string>
   <string name="title_pref_category_selector_menu">ປັບແຕ່ງການຄວບຄຸມການອ່ານ</string>
   <string name="title_pref_category_navigation_menu">ແກ້ໄຂຕົວເລືອກການນຳທາງ</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">ຈັດການທ່າທາງໃນ TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">ປິດ TalkBack ແລ້ວເປີດຄືນໃໝ່ເພື່ອເປີດໃຊ້ການຕັ້ງຄ່າ.</string>
   <string name="title_pref_auto_image_captioning">ຄຳອະທິບາຍອັດຕະໂນມັດ</string>
-  <string name="title_pref_gemini_settings">ການຕັ້ງຄ່າ Gemini</string>
-  <string name="title_pref_gemini_enabled">ຄຳສັ່ງສຽງ Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">ຮັບຄຳອະທິບາຍຮູບ AI ແບບລະອຽດເມື່ອທ່ານເລືອກ \“ອະທິບາຍຮູບ\” ຈາກເມນູ TalkBack.\n\nທ່ານຍັງສາມາດຮັບຄຳອະທິບາຍອັດຕະໂນມັດໄດ້ນຳເມື່ອທ່ານໂຟກັສຢູ່ທີ່ຮູບ ຫຼື ໄອຄອນ. ຄໍາອະທິບາຍອັດຕະໂນມັດເຮັດວຽກໂດຍບໍ່ມີການເຊື່ອມຕໍ່ອິນເຕີເນັດ.</string>
   <string name="title_pref_icon_detection">ຄຳອະທິບາຍໄອຄອນອັດຕະໂນມັດ</string>
   <string name="title_pref_image_description">ຄຳອະທິບາຍຮູບອັດຕະໂນມັດ</string>
   <string name="title_pref_text_recognition">ຄຳອະທິບາຍສຳລັບຂໍ້ຄວາມໃນຮູບອັດຕະໂນມັດ</string>
-  <string name="dialog_title_turn_on_image_description">ເປີດໃຊ້ຄຳອະທິບາຍຮູບໃນການຕັ້ງຄ່າ</string>
-  <string name="dialog_message_turn_on_image_description">ທ່ານສາມາດລອງໃໝ່ໄດ້ຫຼັງຈາກເປີດໃຊ້ຄຳອະທິບາຍຮູບອັດຕະໂນມັດ ຫຼື ໂດຍລະອຽດ</string>
-  <string name="title_pref_detailed_image_description">ຄຳອະທິບາຍຮູບແບບລະອຽດ</string>
+  
+  
+  
   <string name="summary_pref_ai_description">ຟັງຄຳອະທິບາຍທີ່ຍາວຂຶ້ນເມື່ອທ່ານເລືອກ \"%1$s\" ຈາກເມນູ TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">ທ່ານຈະໄດ້ຍິນຄຳອະທິບາຍສັ້ນໆເມື່ອທ່ານໂຟກັສໃສ່ຮູບໃນແອັບທີ່ຮອງຮັບ.\n\nຮູບພາບຖືກປະມວນຜົນຢູ່ອຸປະກອນຂອງທ່ານ ແລະ ຈະບໍ່ຖືກສົ່ງໃຫ້ Google. \n\nAI ສ້າງເນື້ອຫາເປັນເວີຊັນທົດລອງ, ດັ່ງນັ້ນມັນຈຶ່ງອາດເຮັດວຽກຜິດພາດໄດ້. ໂດຍການສືບຕໍ່, ແມ່ນຖືວ່າທ່ານຍອມຮັບ <a href="https://policies.google.com/terms/generative-ai">ຂໍ້ກຳນົດບໍລິການຂອງ Google</a>.</string>
-  <string name="enable_gemini">ເປີດ</string>
-  <string name="powered_by_gemini">ຂັບເຄື່ອນໂດຍ AI ສ້າງເນື້ອຫາ</string>
-  <string name="detailed_image_description_ongoing_hint">ກຳລັງໂຫຼດຄຳອະທິບາຍ</string>
-  <string name="detailed_image_description_result_prefix">ກວດພົບ: ຮູບພາບ. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">ຈຳເປັນຕ້ອງດາວໂຫຼດສຳລັບຄຳອະທິບາຍຮູບອັດຕະໂນມັດ</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">ຮູບພາບໄດ້ຮັບການປະມວນຜົນຢູ່ອຸປະກອນຂອງທ່ານ ແລະ ຈະບໍ່ມີການສົ່ງໄປໃຫ້ Google.\n\nAI ສ້າງເນື້ອຫາເປັນເວີຊັນທົດລອງ, ດັ່ງນັ້ນຈຶ່ງອາດເຮັດວຽກຜິດພາດໄດ້. ໂດຍການສືບຕໍ່, ແມ່ນຖືວ່າທ່ານຍອມຮັບ %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">ຂໍ້ກຳນົດບໍລິການຂອງ Google</string>
-  <string name="message_aifeature_downloading">ກຳລັງດາວໂຫຼດໂມເດວ AI. ຂັ້ນຕອນນີ້ອາດໃຊ້ເວລາໜ້ອຍໜຶ່ງ. ທ່ານຈະໄດ້ຮັບການແຈ້ງເຕືອນເມື່ອດຳເນີນການສຳເລັດແລ້ວ.</string>
-  <string name="message_aifeature_downloading_with_progress">ກຳລັງດາວໂຫຼດຢູ່. ດາວໂຫຼດແລ້ວ %1$d ຈາກ %2$dMB.</string>
-  <string name="message_aifeature_download_complete">ດາວໂຫຼດໂມເດວ AI ແລ້ວ. ຕອນນີ້ TalkBack ສາມາດສ້າງຄຳອະທິບາຍຮູບໄດ້ແລ້ວ.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">ສຳລັບໄອຄອນ, ຮູບ ແລະ ຂໍ້ຄວາມໃນຮູບ</string>
   <string name="summary_pref_auto_image_captioning_text_only">ສຳລັບຂໍ້ຄວາມໃນຮູບ</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ສຳລັບຮູບ ແລະ ຂໍ້ຄວາມໃນຮູບ</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ເປີດສຳລັບໄອຄອນທີ່ບໍ່ມີປ້າຍກຳກັບເທົ່ານັ້ນ</string>
   <string name="summary_pref_auto_icon_detection_disabled">ປິດ</string>
   <string name="title_pref_enable_auto_image_caption">ຮູບທັງໝົດ</string>
-  <string name="title_pref_enable_auto_image_caption_arg">ຮູບພາບທັງໝົດ\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">ການໃຊ້ແບັດເຕີຣີເພີ່ມຂຶ້ນຢ່າງຫຼວງຫຼາຍ</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ຮູບທີ່ບໍ່ມີປ້າຍກຳກັບເທົ່ານັ້ນ</string>
   <string name="title_pref_disable_auto_image_caption">ຢ່າອະທິບາຍຮູບ</string>
   <string name="title_pref_enable_auto_icon_detection">ໄອຄອນທັງໝົດ</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ໄອຄອນທີ່ບໍ່ມີປ້າຍກຳກັບເທົ່ານັ້ນ</string>
   <string name="title_pref_disable_auto_icon_detection">ຢ່າອະທິບາຍໄອຄອນ</string>
-  <string name="dialog_message_on_device_ai_model_download">ທ່ານຈະໄດ້ຍິນຄຳອະທິບາຍສັ້ນໆເມື່ອທ່ານໂຟກັສໃສ່ຮູບພາບໃນແອັບທີ່ຮອງຮັບ.\n\nຮູບພາບຖືກປະມວນຜົນຢູ່ອຸປະກອນຂອງທ່ານ ແລະ ຈະບໍ່ມີການສົ່ງໄປຫາ Google.\n\nAI ສ້າງເນື້ອຫາເປັນເວີຊັນທົດລອງ, ດັ່ງນັ້ນມັນຈຶ່ງອາດເຮັດວຽກຜິດພາດໄດ້. ໂດຍການສືບຕໍ່, ແມ່ນຖືວ່າທ່ານຍອມຮັບ %1$s.</string>
-  <string name="title_pref_enable_gemini_support">ເປີດ</string>
-  <string name="title_pref_disable_gemini_support">ປິດ</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini ຖືກເປີດການນຳໃຊ້ຢູ່</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini ຖືກປິດການນຳໃຊ້ຢູ່</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">ເຊື່ອງໜ້າຈໍແລ້ວ</string>
   <string name="screen_brightness_restored">ກຳລັງສະແດງໜ້າຈໍ</string>
   <string name="screen_dimming_exit_instruction_line1">ບໍລິການຊ່ຍເຂົ້າເຖິງ TalkBack ໄດ້ເຊື່ອງໜ້າຈໍໄວ້ແລ້ວ</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">ເພີ່ມ ຫຼື ຫຼຸດລະດັບສຽງການຊ່ວຍເຂົ້າເຖິງ</string>
   <string name="summary_support_change_touch_explore_latency">ເພີ່ມ ຫຼື ຫຼຸດຄວາມຫຼ້າຊ້າໂຟກັສການພິມ</string>
   <string name="summary_support_change_touch_focus_latency">ເພີ່ມ ຫຼື ຫຼຸດຄວາມຫຼ້າຊ້າໂຟກັສ</string>
-  <string name="summary_screen_overview">ສະຫຼຸບໜ້າຈໍດ້ວຍປຸ່ມຄຳສັ່ງ</string>
+  
   <string name="summary_screen_overview_no_actions">ຟັງສະຫຼຸບເນື້ອຫາຢູ່ໜ້າຈໍ</string>
   <string name="summary_image_caption">ເວົ້າຂໍ້ຄວາມ ແລະ ໄອຄອນພາຍໃນຮູບທີ່ເລືອກ</string>
   <string name="summary_summarize_view">ກ່າວການສະຫຼຸບການເບິ່ງ</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">ສຶກສາວິທີໃຊ້ຈໍສະແດງຜົນຕົວອັກສອນນູນຂອງທ່ານກັບ TalkBack.</string>
   <string name="update_welcome_talkback_16.1">ການອັບເດດ TalkBack ນີ້ແນະນຳການຮອງຮັບໜ້າຈໍອະທິບາຍເປັນພາສາເພີ່ມເຕີມ ແລະ ການປັບປຸງຄຸນນະພາບອື່ນໆທີ່ເຮັດໃຫ້ TalkBack ໃຊ້ງ່າຍຂຶ້ນ.\n\nທ່ານຈະໄດ້ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການປ່ຽນແປງເຫຼົ່ານີ້ໃນສອງສາມໜ້າຈໍຕໍ່ໄປ.\n\nທ່ານສາມາດກວດເບິ່ງຂໍ້ມູນນີ້ໄດ້ພາຍຫຼັງໃນການຕັ້ງຄ່າ TalkBack &gt; ຄຸນສົມບັດໃໝ່ໃນ TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">ການອັບເດດ TalkBack ນີ້ແນະນຳການຮອງຮັບໜ້າຈໍອະທິບາຍເປັນພາສາເພີ່ມເຕີມ ແລະ ການປັບປຸງຄຸນນະພາບອື່ນໆທີ່ເຮັດໃຫ້ TalkBack ໃຊ້ງ່າຍຂຶ້ນ.\n\nທ່ານຈະໄດ້ສຶກສາເພີ່ມເຕີມກ່ຽວກັບການປ່ຽນແປງເຫຼົ່ານີ້ໃນສອງສາມໜ້າຈໍຕໍ່ໄປ.\n\nທ່ານສາມາດກວດເບິ່ງຂໍ້ມູນນີ້ໄດ້ພາຍຫຼັງໃນການຕັ້ງຄ່າ TalkBack ຈາກນັ້ນເລືອກຄຸນສົມບັດໃໝ່ໃນ TalkBack.</string>
-  <string name="describe_screen_and_qna_title">ພາສາໃໝ່ສຳລັບການອະທິບາຍໜ້າຈໍ ແລະ ຖາມ Gemini</string>
-  <string name="describe_screen_and_qna_content">ຕອນນີ້ການອະທິບາຍໜ້າຈໍ ແລະ ຖາມ Gemini ສາມາດໃຊ້ໄດ້ໃນພາສາເພີ່ມເຕີມແລ້ວ. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;ສຶກສາເພີ່ມເຕີມໄດ້ໃນສູນຊ່ວຍເຫຼືອ&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">ທາງລັດສຳລັບການພິມດ້ວຍສຽງ</string>
   <string name="shortcut_for_dictation_content">ໃນຂະນະທີ່ໃຊ້ Gboard, ຕອນນີ້ທ່ານສາມາດໃຊ້ 2 ນິ້ວແຕະສອງເທື່ອເພື່ອເລີ່ມ ຫຼື ຢຸດການພິມດ້ວຍສຽງໄດ້ແລ້ວ.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">ເປີດຢູ່ໂທລະສັບຂອງທ່ານແລ້ວ</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">ກວດສອບການເຊື່ອມຕໍ່</string>
   <string name="watch_remote_intent_error_confirmation_text">ກະລຸນາກວດສອບວ່າເຊື່ອມຕໍ່ໂທລະສັບແລ້ວຫຼືຍັງ.</string>
-  <string name="image_qna_voice_input_empty">ບໍ່ມີການຈຳແນກສຽງເວົ້າ.</string>
-  <string name="image_qna_answer_unavailable">ບໍ່ມີຄຳຕອບໃຫ້.</string>
+  
+  
   <string name="title_pref_thick_border">ຂອບໜາ</string>
   <string name="title_pref_category_border_color">ສີ</string>
   <string name="title_pref_default_color">ຄ່າເລີ່ມຕົ້ນ</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">ຫຼຸດຄວາມຫຼ້າຊ້າໂຟກັສ</string>
   <string name="detected_result">ກວດພົບ: %1$s</string>
   <string name="title_image_caption">ອະທິບາຍຮູບ</string>
-  <string name="image_caption_with_gemini_prefix">ອະທິບາຍຮູບນີ້. ຢ່າໃຊ້ມາກອັບໃນຄຳຕອບ.</string>
-  <string name="image_qna_with_history">ນີ້ແມ່ນບົດສົນທະນາລະຫວ່າງຜູ້ໃຊ້ ແລະ ຜູ້ຊ່ວຍ AI ກ່ຽວກັບຮູບ. ກະລຸນາສືບຕໍ່ບົດສົນທະນາ ໂດຍອ້າງອີງຈາກປະຫວັດທີ່ລະບຸໄວ້ທາງລຸ່ມນີ້, ໂດຍຕອບກັບຂໍ້ຄວາມສຸດທ້າຍຂອງຜູ້ໃຊ້. ປະຕິບັດຕາມຄຳແນະນຳເຫຼົ່ານີ້:
-**ຄຳແນະນຳ:**
-* ເລີ່ມຄຳຕອບຂອງເຈົ້າດ້ວຍຄຳຕອບປະໂຫຍກດຽວຕໍ່ຄຳຖາມ
-* ຫຼັງຈາກນັ້ນ, ເຈົ້າສາມາດອະທິບາຍເພີ່ມເຕີມດ້ວຍລາຍລະອຽດອີກໄດ້ຫາກມັນຈະມີປະໂຫຍດ
-* ໃຫ້ຄວາມເຫັນສະເພາະເມື່ອຜູ້ໃຊ້ມີເຈດຕະນາທີ່ຈະໄດ້ຮັບຄວາມເຫັນເທົ່ານັ້ນ. ບໍ່ດັ່ງນັ້ນໃຫ້ຍຶດຕາມຂໍ້ເທັດຈິງ
-* ຫາກຜູ້ໃຊ້ຖາມກ່ຽວກັບຕຳແໜ່ງບາງຢ່າງຢູ່ໜ້າຈໍ, ໃຫ້ອະທິບາຍຕຳແໜ່ງຂອງສິ່ງນັ້ນທຽບກັບທັງໜ້າຈໍ (ຕ.ຢ. \"ໃນແຖບໃກ້ກັບທາງເທິງຝັ່ງຂວາ\") ບໍ່ແມ່ນທຽບກັບອົງປະກອບອື່ນທີ່ເບິ່ງເຫັນໄດ້ຢູ່ໜ້າຈໍ. ຄິດໃຫ້ຮອບຄອບເພື່ອຫຼີກເວັ້ນການສັບສົນຊ້າຍຂວາ
-* ຫາກຜູ້ໃຊ້ຖາມໃຫ້ໂຕ້ຕອບກັບໜ້າຈໍ (ຕ.ຢ. ແຕະ, ເລື່ອນ, ແຕະ, ຊອກຫາ), ເຈົ້າຈະຕ້ອງຕອບ \"ຂໍອະໄພ, ຕອນນີ້ຂ້ອຍສາມາດຕອບຄຳຖາມກ່ຽວກັບໜ້າຈໍໄດ້ເທົ່ານັ້ນ\"
-* ຫາກຜູ້ໃຊ້ຖາມກ່ຽວກັບຂໍ້ມູນທີ່ບໍ່ມີໃນຮູບໜ້າຈໍ, ໃຫ້ຊີ້ແຈງວ່າບໍ່ມີຂໍ້ມູນນັ້ນຢູ່ໜ້າຈໍແລ້ວຈາກນັ້ນໃຫ້ຕອບຄຳຖາມໂດຍອ້າງອີງໃສ່ຄວາມຮູ້ທົ່ວໄປຂອງເຈົ້າ
-* ຢ່າໃຊ້ markdown ໃນຄຳຕອບຂອງເຈົ້າ.
-**ປະຫວັດການສົນທະນາ:**</string>
-  <string name="screen_qna_with_history">ນີ້ແມ່ນບົດສົນທະນາລະຫວ່າງຜູ້ໃຊ້ ແລະ ຜູ້ຊ່ວຍ AI ກ່ຽວກັບໜ້າຈໍ. ກະລຸນາສືບຕໍ່ບົດສົນທະນາ ໂດຍອ້າງອີງຈາກປະຫວັດທີ່ລະບຸໄວ້ທາງລຸ່ມນີ້, ໂດຍຕອບກັບຂໍ້ຄວາມສຸດທ້າຍຂອງຜູ້ໃຊ້. ປະຕິບັດຕາມຄຳແນະນຳເຫຼົ່ານີ້:
-**ຄຳແນະນຳ:**
-* ເລີ່ມຄຳຕອບຂອງເຈົ້າດ້ວຍຄຳຕອບປະໂຫຍກດຽວຕໍ່ຄຳຖາມ
-* ຫຼັງຈາກນັ້ນ, ເຈົ້າສາມາດອະທິບາຍເພີ່ມເຕີມດ້ວຍລາຍລະອຽດອີກໄດ້ຫາກມັນຈະມີປະໂຫຍດ
-* ໃຫ້ຄວາມເຫັນສະເພາະເມື່ອຜູ້ໃຊ້ມີເຈດຕະນາທີ່ຈະໄດ້ຮັບຄວາມເຫັນເທົ່ານັ້ນ. ບໍ່ດັ່ງນັ້ນໃຫ້ຍຶດຕາມຂໍ້ເທັດຈິງ
-* ຫາກຜູ້ໃຊ້ຖາມກ່ຽວກັບຕຳແໜ່ງບາງຢ່າງຢູ່ໜ້າຈໍ, ໃຫ້ອະທິບາຍຕຳແໜ່ງຂອງສິ່ງນັ້ນທຽບກັບທັງໜ້າຈໍ (ຕ.ຢ. \"ໃນແຖບໃກ້ກັບທາງເທິງຝັ່ງຂວາ\") ບໍ່ແມ່ນທຽບກັບອົງປະກອບອື່ນທີ່ເບິ່ງເຫັນໄດ້ຢູ່ໜ້າຈໍ. ຄິດໃຫ້ຮອບຄອບເພື່ອຫຼີກເວັ້ນການສັບສົນຊ້າຍຂວາ
-* ຫາກຜູ້ໃຊ້ຖາມໃຫ້ໂຕ້ຕອບກັບໜ້າຈໍ (ຕ.ຢ. ແຕະ, ເລື່ອນ, ແຕະ, ຊອກຫາ), ເຈົ້າຈະຕ້ອງຕອບ \"ຂໍອະໄພ, ຕອນນີ້ຂ້ອຍສາມາດຕອບຄຳຖາມກ່ຽວກັບໜ້າຈໍໄດ້ເທົ່ານັ້ນ\"
-* ຫາກຜູ້ໃຊ້ຖາມກ່ຽວກັບຂໍ້ມູນທີ່ບໍ່ມີໃນຮູບໜ້າຈໍ, ໃຫ້ຊີ້ແຈງວ່າບໍ່ມີຂໍ້ມູນນັ້ນຢູ່ໜ້າຈໍແລ້ວຈາກນັ້ນໃຫ້ຕອບຄຳຖາມໂດຍອ້າງອີງໃສ່ຄວາມຮູ້ທົ່ວໄປຂອງເຈົ້າ
-* ຢ່າໃຊ້ markdown ໃນຄຳຕອບຂອງເຈົ້າ.
-**ປະຫວັດການສົນທະນາ:**</string>
-  <string name="image_qna_question_prefix">ຜູ້ໃຊ້: %1$s</string>
-  <string name="image_qna_answer_prefix">ໂມເດວ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Continue alternating USER and MODEL turns] ...</string>
-  <string name="screen_overview_with_screenshot">ໜ້າທີ່ຂອງທ່ານແມ່ນເພື່ອຊ່ວຍໃຫ້ຜູ້ທີ່ບໍ່ສາມາດເບິ່ງໂທລະສັບຂອງເຂົາເຈົ້າໄດ້ເຂົ້າໃຈສິ່ງທີ່ຢູ່ໜ້າຈໍໂທລະສັບຂອງຕົນເອງ. ອະທິບາຍຮູບໜ້າຈໍນີ້ໃນສອງສາມປະໂຫຍກ.
-
-ຄຳແນະນຳ
-ເລີ່ມຄຳຕອບຂອງທ່ານດ້ວຍ \"ໜ້າຈໍສະແດງ\"
-ສ່ວນຕົ້ນຂອງຄຳຕອບຄວນອະທິບາຍເນື້ອຫາທີ່ສຳຄັນ ແລະ ໂດດເດັ່ນທີ່ສຸດຢູ່ໜ້າຈໍ. ຕົວຢ່າງເນື້ອຫາທີ່ສຳຄັນ ແລະ ໂດດເດັ່ນທີ່ສຸດທີ່ຄວນອະທິບາຍອາດເປັນ
-* ໃນແອັບສົນທະນາ: ຜູ້ສົ່ງ ແລະ ເນື້ອຫາຂອງຂໍ້ຄວາມຫຼ້າສຸດ
-* ໃນແອັບໂຊຊຽວມີເດຍ: ໂພສທຳອິດ, ເຊິ່ງຮວມທັງຜູ້ໂພສ, ຂໍ້ຄວາມ ແລະ ຄຳອະທິບາຍຮູບພາບ
-* ໃນແອັບຂ່າວ: ຊື່ບົດຄວາມ ແລະ ຄຳອະທິບາຍຮູບພາບຫຼັກ
-* ໃນແອັບຊື້ເຄື່ອງ: ຄຳອະທິບາຍຜະລິດຕະພັນທີ່ສະແດງ ແລະ ລາຄາ
-* ໃນແອັບປະຕິທິນ: ກິດຈະກຳຕໍ່ໄປ ແລະ ຈຳນວນກິດຈະກຳອື່ນໆທີ່ສະແດງຫຼັງຈາກນັ້ນ
-* ໃນລາຍຊື່ຂໍ້ຄວາມ: ຊື່ ແລະ ຕົວຢ່າງຂອງຂໍ້ຄວາມທຳອິດ ຈາກນັ້ນສະແດງສະເພາະຊື່ຂອງຂໍ້ຄວາມຕໍ່ໄປໃນລາຍຊື່ ແລະ ຈຳນວນຂໍ້ຄວາມທີ່ຍັງບໍ່ໄດ້ອ່ານ
-
-ຫຼັງຈາກນັ້ນ, ຄຳຕອບຈະອະທິບາຍສະຖານທີ່ດ້ານມິຕິພື້ນທີ່ ແລະ ຈຸດປະສົງຂອງແຖບການນຳທາງ ແລະ ປຸ່ມທີ່ໂດດເດັ່ນໄດ້.
-ບໍ່ຕ້ອງກ່າວເຖິງເນື້ອຫາຂອງແຖບສະຖານະທາງເທິງ (ເຊັ່ນ: ເວລາ, ສະຖານະເຄືອຂ່າຍ, ແບັດເຕີຣີ).
-ກະລຸນາຢ່າໃຊ້ Markdown ໃດໆໃນຄຳຕອບຂອງທ່ານ.</string>
-  <string name="title_gemini_opt_in_dialog">ຮັບຄຳອະທິບາຍຮູບພາບໂດຍລະອຽດບໍ?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">ຮັບຄຳອະທິບາຍຮູບບໍ?</string>
-  <string name="title_gemini_result_dialog">ກວດພົບ: ຮູບພາບ</string>
-  <string name="title_gemini_result_bottom_sheet">ຄຳອະທິບາຍຮູບ</string>
-  <string name="title_gemini_screen_overview_result_dialog">ຄຳອະທິບາຍໜ້າຈໍ</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">ສະຫຼຸບ</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">ຄຳສັ່ງ</string>
-  <string name="positive_button_gemini_opt_in_dialog">ເປີດ</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">ຂ້ອຍຍອມຮັບ</string>
-  <string name="negative_button_gemini_opt_in_dialog">ບໍ່, ຂອບໃຈ</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">ເຂົ້າໄປການຕັ້ງຄ່າ</string>
-  <string name="positive_button_gemini_download_dialog">ດາວໂຫຼດ ແລະ ເປີດ</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">ຂໍ້ຄວາມ, \"%1$s\".</string>
   <string name="detected_icon_label">ໄອຄອນ, \"%1$s\".</string>
   <string name="detected_image_description">ຮູບ, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s ຄວາມຖືກຕ້ອງຂອງຄຳອະທິບາຍ: ປານກາງ.</string>
   <string name="low_confidence_image_description">%1$s ຄວາມຖືກຕ້ອງຂອງຄຳອະທິບາຍ: ຕ່ຳ.</string>
   <string name="action_activate">ເປີດນຳໃຊ້</string>
-  <string name="action_jump_focus">ຂ້າມໂຟກັສໄປຫາອົງປະກອບ</string>
-  <string name="screen_overview_top_images_header">ຮູບພາບຫຼັກ:</string>
-  <string name="screen_overview_heres_the_elements">ອົງປະກອບທີ່ຂ້ອຍພົບໃນແອັບມີດັ່ງນີ້:</string>
-  <string name="screen_overview_no_result">ບໍ່ສາມາດສະຫຼຸບໜ້າຈໍ</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">ບໍ່ສາມາດອະທິບາຍຮູບໄດ້</string>
   <string name="image_caption_with_hide_screen">ຄຳອະທິບາຍຮູບພາບຈະບໍ່ສາມາດນຳໃຊ້ໄດ້ເມື່ອມີການເຊື່ອງໜ້າຈໍ. ສະແດງໜ້າຈໍຂອງທ່ານແລ້ວລອງໃໝ່.</string>
   <string name="feedback_button_state_set">ເລືອກແລ້ວ</string>
   <string name="feedback_button_state_unset">ບໍ່ໄດ້ເລືອກ</string>
-  <string name="action_text_like_button">ໝາຍວ່າເປັນຄຳຕອບດີ</string>
-  <string name="action_text_dislike_button">ໝາຍວ່າເປັນຄຳຕອບບໍ່ດີ</string>
-  <string name="action_text_clear_like_button">ລຶບລ້າງຄຳຕອບດີ</string>
-  <string name="action_text_clear_dislike_button">ລຶບລ້າງຄຳຕອບບໍ່ດີ</string>
+  
+  
+  
+  
   <string name="action_not_supported">ບໍ່ຮອງຮັບຄຳສັ່ງ.</string>
   <string name="hint_select_action">ກະລຸນາເລືອກຄຳສັ່ງທີ່ຮອງຮັບ.</string>
   <string name="no_action_available">ບໍ່ມີຄຳສັ່ງ.</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">ລຶບຄຳອະທິບາຍໄອຄອນອັດຕະໂນມັດແລ້ວ</string>
   <string name="delete_image_description_hint">ລຶບຄຳອະທິບາຍຮູບອັດຕະໂນມັດແລ້ວ</string>
   <string name="delete_all_image_captioning_hint">ລຶບຄຳອະທິບາຍຮູບ ແລະ ໄອຄອນອັດຕະໂນມັດແລ້ວ</string>
-  <string name="gemini_enable_dialog_title">ໃຊ້ Gemini ໃນ TalkBack</string>
-  <string name="gemini_disable_dialog_message">ຄວາມເຂົ້າໃຈໜ້າຈໍດ້ວຍ Gemini</string>
-  <string name="disable_gemini_dialog_subtext">ເປີດເພື່ອເປີດການນຳໃຊ້ຄວາມເຂົ້າໃຈໜ້າຈໍດ້ວຍ Gemini</string>
-  <string name="ai_services_update_dialog_title">ອັບເດດແອັບ %1$s ເພື່ອອະທິບາຍຮູບ</string>
-  <string name="ai_services_update_dialog_message">ເພື່ອຟັງຄຳອະທິບາຍຮູບ, ກະລຸນາອັບເດດ %1$s ເປັນເວີຊັນຫຼ້າສຸດຈາກ Google Play.\n\nເມື່ອການດາວໂຫຼດສຳເລັດ, ໃຫ້ກັບຄືນມາຫາການຕັ້ງຄ່າ TalkBack ແລ້ວເປີດຄຳອະທິບາຍຮູບອັດຕະໂນມັດອີກຄັ້ງ.</string>
-  <string name="ai_services_update_dialog_button_text">ເຂົ້າໄປ Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">ມີບາງຢ່າງຜິດພາດເກີດຂຶ້ນ. ກະລຸນາລອງໃໝ່.</string>
-  <string name="gemini_block_message">ບໍ່ສາມາດປະມວນຜົນຮູບພາບນີ້ໄດ້</string>
-  <string name="gemini_network_error">ບໍ່ມີການເຊື່ອມຕໍ່ອິນເຕີເນັດ. ກວດສອບ Wi-Fi ຫຼື ເຄືອຂ່າຍມືຖືຂອງທ່ານແລ້ວລອງໃໝ່.</string>
-  <string name="gemini_screenshot_unavailable">ການຖ່າຍຮູບໜ້າຈໍບໍ່ມີໃຫ້</string>
-  <string name="gemini_error_parsing_result">ຜິດພາດໃນການແຍກວິເຄາະຄຳຕອບຂອງ Gemini</string>
-  <string name="detailed_image_description_icon_result">ໄອຄອນ: %1$s</string>
-  <string name="detailed_image_description_ocr_result">ຂໍ້ຄວາມໃນຮູບ: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. ບໍ່ສາມາດຮັບຄຳອະທິບາຍຮູບທີ່ມີລາຍລະອຽດເພີ່ມເຕີມໄດ້.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. ເຊື່ອມຕໍ່ຫາອິນເຕີເນັດເພື່ອຄຳອະທິບາຍຮູບທີ່ມີລາຍລະອຽດເພີ່ມເຕີມໄດ້.</string>
-  <string name="image_qna_button_text">ຖາມ Gemini</string>
-  <string name="image_qna_voice_input_listening">ກຳລັງຟັງ</string>
-  <string name="image_qna_voice_input_description">ຖາມກ່ຽວກັບຮູບ</string>
-  <string name="image_qna_typing_button_text">ພິມຄຳຖາມໃຫ້ Gemini</string>
-  <string name="image_qna_send_button_text">ຖາມ</string>
-  <string name="image_qna_speak_question_description">ເວົ້າຄຳຖາມ</string>
-  <string name="overviews_summary_intro">ສະຫຼຸບໜ້າຈໍແອັບນີ້: %1$s</string>
-  <string name="overviews_node_not_found">ຂ້ອຍຂໍໂທດ, ຂ້ອຍບໍ່ສາມາດຊອກຫາສ່ວນນັ້ນຂອງໜ້າຈໍໄດ້ອີກຕໍ່ໄປ.</string>
-  <string name="overviews_images_in_app">ພົບຮູບພາບຫຼັກ</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">ການດຳເນີນການໃນແອັບ</string>
-  <string name="overviews_actions_in_app_description">ການດຳເນີນການຫຼັກທີ່ທ່ານສາມາດເຮັດໄດ້ຈາກໜ້າຈໍແອັບນີ້ມີດັ່ງນີ້:</string>
-  <string name="overviews_parent_type">ການດຳເນີນການໃນແອັບ</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">ແທນທີ່ຂໍ້ຄວາມແລ້ວ</string>
   <string name="switch_gesture_set">ສະຫຼັບຊຸດທ່າທາງ</string>
   <string name="switch_gesture_set_to">ສະຫຼັບໄປຫາຊຸດທ່າທາງ %1$d</string>
