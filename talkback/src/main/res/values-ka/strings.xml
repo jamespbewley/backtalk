@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ფოკუსის ინდიკატორის შეცვლა</string>
   <string name="title_pref_category_manage_gestures">ჟესტები</string>
   <string name="title_pref_manage_labels">მორგებული ლეიბლები</string>
-  
   <string name="title_pref_category_context_menu">Talkback მენიუს მორგება</string>
   <string name="title_pref_category_selector_menu">წაკითხვის მართვის საშუალებების პარამეტრების დაყენება</string>
   <string name="title_pref_category_navigation_menu">ნავიგაციის ვარიანტების რედაქტირება</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">ჟესტების გაშიფვრა TalkBack-ში</string>
   <string name="toast_pref_talkback_gesture_detection">გამორთეთ და შემდეგ ისევ ჩართეთ TalkBack პარამეტრის გასააქტიურებლად.</string>
   <string name="title_pref_auto_image_captioning">ავტომატური აღწერილობები</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">მიიღეთ გენერაციული სურათის დეტალური აღწერები \“Describe image\”-ის არჩევისას TalkBack მენიუდან.\n\nავტომატური აღწერების მიღება სურათის ან ხატულას ფოკუსში მოქცევის დროსაც შეგიძლიათ. ავტომატური აღწერები ინტერნეტ-კავშირის გარეშეც მუშაობს.</string>
   <string name="title_pref_icon_detection">ხატულას ავტომატური აღწერები</string>
   <string name="title_pref_image_description">სურათის ავტომატური აღწერები</string>
   <string name="title_pref_text_recognition">სურათში არსებული ტექსტების ავტომატური აღწერები</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack-ის მენიუში „%1$s“ ერთეულის არჩევისას მოისმენთ უფრო დეტალურ აღწერებს.</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">სურათები მუშავდება თქვენს მოწყობილობაში და არასდროს ეგზავნება Google-ს.\n\nგენერაციული ხელოვნური ინტელექტი ექსპერიმენტულია, შესაბამისად, დაუშვებს შეცდომებს. გაგრძელებით თქვენ ეთანხმებით %1$s-ს.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">ხატულების, სურათებისა და სურათებში ტექსტისთვის</string>
   <string name="summary_pref_auto_image_captioning_text_only">სურათების ტექსტისთვის</string>
   <string name="summary_pref_auto_image_captioning_no_icon">სურათებისთვის და სურათების ტექსტისთვის</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ჩართული მხოლოდ ულეიბლო ხატულებისთვის</string>
   <string name="summary_pref_auto_icon_detection_disabled">გამორთული</string>
   <string name="title_pref_enable_auto_image_caption">ყველა სურათი</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">მხოლოდ ულეიბლო სურათები</string>
   <string name="title_pref_disable_auto_image_caption">არ აღიწეროს სურათები</string>
   <string name="title_pref_enable_auto_icon_detection">ყველა ხატულა</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">მხოლოდ ულეიბლო ხატულები</string>
   <string name="title_pref_disable_auto_icon_detection">არ აღიწეროს ხატულები</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">ეკრანი დამალულია</string>
   <string name="screen_brightness_restored">ეკრანი ნაჩვენებია</string>
   <string name="screen_dimming_exit_instruction_line1">გამარტივებული წვდომის მომსახურებამ TalkBack ეკრანი დამალა</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">მისაწვდომობის ხმის სიმძლავრის გაზრდა ან შემცირება</string>
   <string name="summary_support_change_touch_explore_latency">აკრეფის ფოკუსის დაყოვნების გაზრდა ან შემცირება</string>
   <string name="summary_support_change_touch_focus_latency">ფოკუსის დაყოვნების გაზრდა ან შემცირება</string>
-  
   <string name="summary_screen_overview_no_actions">ეკრანზე ნაჩვენები კონტენტის შეჯამების მოსმენა</string>
   <string name="summary_image_caption">ტექსტის წარმოთქმა და ხატულების ახსნა მონიშნულ სურათში</string>
   <string name="summary_summarize_view">ხედის შეჯამების წარმოთქმა</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">შეიტყვეთ, როგორ გამოიყენოთ თქვენი ბრაილის ეკრანი TalkBack-ის საშუალებით.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-ის ამ განახლებაში წარმოგიდგენთ ეკრანის აღწერის მხარდაჭერას კიდევ უფრო მეტ ენაზე და ხარისხის სხვა გაუმჯობესებებს, რომლებიც მის გამოყენებას ამარტივებს.\n\nამ ცვლილებების შესახებ მეტს შეიტყობთ შემდეგ ეკრანებზე.\n\nმ ინფორმაციის მოგვიანებით მიმოხილვისთვის გადადით TalkBack-ის პარამეტრებში &gt; TalkBack-ის ახალ ფუნქციებში.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-ის ამ განახლებაში წარმოგიდგენთ ეკრანის აღწერის მხარდაჭერას კიდევ უფრო მეტ ენაზე და ხარისხის სხვა გაუმჯობესებებს, რომლებიც TalkBack-ის გამოყენებას ამარტივებს.\n\nამ ცვლილებების შესახებ მეტს შეიტყობთ შემდეგ ეკრანებზე.\n\nამ ინფორმაციის მოგვიანებით მიმოხილვისთვის გადადით TalkBack-ის პარამეტრებში და შემდეგ TalkBack-ის ახალ ფუნქციებში.</string>
-  
-  
   <string name="shortcut_for_dictation_title">ხმოვანი აკრეფის მალსახმობი</string>
   <string name="shortcut_for_dictation_content">Gboard-ით სარგებლობისას ხმოვანი აკრეფის დასაწყებად ან გასაჩერებლად შეგიძლიათ ორმაგად შეეხოთ ეკრანს ორი თითით.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">გახსნილია თქვენს ტელეფონში</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">შეამოწმეთ კავშირი</string>
   <string name="watch_remote_intent_error_confirmation_text">გთხოვთ, შეამოწმოთ დაკავშირებულია თუ არა ტელეფონი.</string>
-  
-  
   <string name="title_pref_thick_border">სქელი საზღვრები</string>
   <string name="title_pref_category_border_color">ფერი</string>
   <string name="title_pref_default_color">ნაგულისხმევი</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ფოკუსის დაყოვნების შემცირება</string>
   <string name="detected_result">აღმოჩენილია: %1$s</string>
   <string name="title_image_caption">აღწერე სურათი</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">პარამეტრებზე გადასვლა</string>
-  
-  
   <string name="detected_recognized_text">ტექსტი, „%1$s“.</string>
   <string name="detected_icon_label">ხატულა, „%1$s“.</string>
   <string name="detected_image_description">სურათი, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s აღწერილობის სიზუსტე: საშუალო.</string>
   <string name="low_confidence_image_description">%1$s აღწერილობის სიზუსტე: დაბალი.</string>
   <string name="action_activate">გააქტიურება</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">სურათის ახსნა ვერ ხერხდება</string>
   <string name="image_caption_with_hide_screen">როცა ეკრანი დამალულია, სურათის აღწერები მიუწვდომელია. აჩვენეთ ეკრანი და ხელახლა ცადეთ.</string>
   <string name="feedback_button_state_set">არჩეული</string>
   <string name="feedback_button_state_unset">არ არის არჩეული</string>
-  
-  
-  
-  
   <string name="action_not_supported">მოქმედება მხარდაუჭერელია.</string>
   <string name="hint_select_action">აირჩიეთ მხარდაჭერილი მოქმედება.</string>
   <string name="no_action_available">მოქმედებები არ არის.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">ხატულას ავტომატური აღწერა წაიშალა</string>
   <string name="delete_image_description_hint">სურათის ავტომატური აღწერა წაიშალა</string>
   <string name="delete_all_image_captioning_hint">სურათის და ხატულას ავტომატური აღწერა წაიშალა</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">ტექსტი ჩანაცვლებულია</string>
   <string name="switch_gesture_set">ჟესტების ნაკრების გადართვა</string>
   <string name="switch_gesture_set_to">ჟესტების ნაკრებზე გადართვა %1$d</string>
