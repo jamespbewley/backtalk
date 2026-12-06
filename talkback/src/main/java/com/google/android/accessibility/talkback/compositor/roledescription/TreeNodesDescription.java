@@ -226,12 +226,16 @@ public class TreeNodesDescription {
   /**
    * Returns the node status description text.
    *
-   * <p>Note: the status description provides collapsed/expanded, and checked/unchecked state of the
-   * node.
+   * <p>Note: the status description provides the checked/unchecked state of the node.
+   *
+   * <p>HAROLD (D-27): the collapsed/expanded state is deliberately NOT announced.
+   * James's ruling: readings carry the content — for a notification, the app name and
+   * the notification — not the expand state, the way VoiceOver reads. (The
+   * compositor.json tree description drops the same state in lockstep; the post-click
+   * state confirmation in EventTypeViewClickedFeedbackRule is a separate path and is
+   * unchanged.)
    */
   private CharSequence nodeStatusDescription(AccessibilityNodeInfoCompat node) {
-    CharSequence collapsedOrExpandedState =
-        AccessibilityNodeFeedbackUtils.getCollapsedOrExpandedStateText(node, context);
     boolean stateDescriptionIsEmpty =
         TextUtils.isEmpty(
             AccessibilityNodeFeedbackUtils.getNodeStateDescription(node, context, globalVariables));
@@ -245,7 +249,6 @@ public class TreeNodesDescription {
         "      nodeStatusDescription: %s",
         new StringBuilder()
             .append(String.format("role=%s", Role.roleToString(role)))
-            .append(String.format(", collapsedOrExpandedState=%s", collapsedOrExpandedState))
             .append(String.format(", stateDescriptionIsEmpty=%s", stateDescriptionIsEmpty))
             .append(String.format(", srcIsCheckable=%b", srcIsCheckable))
             .append(String.format(", srcIsChecked=%b", srcIsChecked))
@@ -259,10 +262,9 @@ public class TreeNodesDescription {
     if ((stateDescriptionIsEmpty || node.isFieldRequired())
         && srcIsCheckable
         && (collectionSelectionMode != SELECTION_MODE_NONE || srcIsChecked)) {
-      CharSequence checkedState = AccessibilityNodeFeedbackUtils.getCheckedStateText(node, context);
-      return CompositorUtils.joinCharSequences(collapsedOrExpandedState, checkedState);
+      return AccessibilityNodeFeedbackUtils.getCheckedStateText(node, context);
     }
-    return collapsedOrExpandedState;
+    return "";
   }
 
   /**

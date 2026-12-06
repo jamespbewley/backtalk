@@ -370,9 +370,15 @@ public class ScrollFeedbackManager implements AccessibilityEventListener {
       try {
         getSourceNodeIdMethod = AccessibilityRecord.class.getDeclaredMethod("getSourceNodeId");
         getSourceNodeIdMethod.setAccessible(true);
-      } catch (NoSuchMethodException e) {
-        LogUtils.d(TAG, "Error setting up fields: " + e.toString());
-        e.printStackTrace();
+      } catch (Throwable t) {
+        // HAROLD 1.1 (Stage H): same fail-soft hardening as AccessibilityEventProcessor.
+        // Any throw out of this static initializer (hidden-API enforcement,
+        // SecurityException, linkage error) would fail the EventId class with
+        // ExceptionInInitializerError the first time scroll feedback is processed.
+        // A null handle degrades EventId to window-only de-duplication (see the
+        // constructor below); scroll feedback itself keeps working.
+        getSourceNodeIdMethod = null;
+        LogUtils.d(TAG, "Error setting up fields: " + t.toString());
       }
     }
 
@@ -388,7 +394,10 @@ public class ScrollFeedbackManager implements AccessibilityEventListener {
 
     public EventId(AccessibilityEvent event)
         throws InvocationTargetException, IllegalAccessException {
-      @Nullable Object nodeId = getSourceNodeIdMethod.invoke(event);
+      // HAROLD 1.1 (Stage H): null-safe when the reflective setup above failed; nodeId
+      // degrades to 0 (de-duplication then keys on the window alone) instead of throwing.
+      @Nullable Object nodeId =
+          (getSourceNodeIdMethod == null) ? null : getSourceNodeIdMethod.invoke(event);
       this.nodeId = (nodeId == null) ? 0 : (long) nodeId;
       this.windowId = event.getWindowId();
       this.hashcode = toHashcode(this.nodeId, this.windowId);

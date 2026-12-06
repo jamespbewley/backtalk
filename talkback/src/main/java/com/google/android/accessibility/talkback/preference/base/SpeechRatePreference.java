@@ -67,7 +67,10 @@ public class SpeechRatePreference extends AccessibilitySeekBarPreference {
                   Math.max(
                       getValue() / SpeechRateAndPitchActor.RATE_STEP,
                       SpeechRateAndPitchActor.RATE_MINIMUM * 100);
-          setSeekBarValue(newRate);
+          int appliedRate = setSeekBarValue(newRate);
+          if (appliedRate >= 0) {
+            announceSpeechRate(appliedRate);
+          }
           return true;
         });
 
@@ -81,7 +84,10 @@ public class SpeechRatePreference extends AccessibilitySeekBarPreference {
                   Math.min(
                       getValue() * SpeechRateAndPitchActor.RATE_STEP,
                       SpeechRateAndPitchActor.RATE_MAXIMUM * 100);
-          setSeekBarValue(newRate);
+          int appliedRate = setSeekBarValue(newRate);
+          if (appliedRate >= 0) {
+            announceSpeechRate(appliedRate);
+          }
           return true;
         });
   }
@@ -90,14 +96,21 @@ public class SpeechRatePreference extends AccessibilitySeekBarPreference {
     return seekBar;
   }
 
-  private void setSeekBarValue(int newValue) {
+  // HAROLD (D-26): returns the rate actually applied (after snapping), or -1 when there
+  // is no SeekBar or the value did not change — the scroll-action handlers announce any
+  // non-negative result, so a clamped no-change adjustment stays silent.
+  private int setSeekBarValue(int newValue) {
     if (seekBar == null) {
-      return;
+      return -1;
     }
 
+    int previousValue = getValue();
     int forcedValue =
         (int)
             (SpeechRateAndPitchActor.forceRateToDefaultWhenClose((float) newValue / 100.0f) * 100);
+    if (forcedValue == previousValue) {
+      return -1;
+    }
 
     // We can't call seekBar.setProgress() because it calls setProgressInternal(int progress,
     // boolean fromUser, boolean animate) with fromUser being false. Use set progress accessibility
@@ -107,6 +120,29 @@ public class SpeechRatePreference extends AccessibilitySeekBarPreference {
     Bundle arg = new Bundle();
     arg.putFloat(
         AccessibilityNodeInfoCompat.ACTION_ARGUMENT_PROGRESS_VALUE, forcedValue - getMin());
-    seekBar.performAccessibilityAction(android.R.id.accessibilityActionSetProgress, arg);
+    boolean success =
+        seekBar.performAccessibilityAction(android.R.id.accessibilityActionSetProgress, arg);
+    if (!success) {
+      return -1;
+    }
+    // Keep the control's state description current so a later refocus reads the new rate
+    // instead of the value as of bind time.
+    ViewCompat.setStateDescription(
+        seekBar,
+        getContext().getString(R.string.tb_template_percent, String.valueOf(forcedValue)));
+    return forcedValue;
+  }
+
+  /**
+   * HAROLD (D-26): announces the newly applied speech rate with the rotor's own wording
+   * ({@code template_speech_rate_change}), so adjusting the rate here speaks the same
+   * sentence as adjusting it through the rotor.
+   */
+  private void announceSpeechRate(int ratePercent) {
+    if (seekBar == null) {
+      return;
+    }
+    seekBar.announceForAccessibility(
+        getContext().getString(R.string.template_speech_rate_change, ratePercent));
   }
 }

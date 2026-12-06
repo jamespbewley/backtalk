@@ -25,8 +25,10 @@ import static com.google.android.accessibility.utils.Role.ROLE_NONE;
 import android.accessibilityservice.AccessibilityService;
 import android.annotation.SuppressLint;
 import android.annotation.TargetApi;
+import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
 import android.graphics.Rect;
 import android.os.Build;
 import android.os.Build.VERSION_CODES;
@@ -74,6 +76,7 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import org.checkerframework.checker.initialization.qual.UnderInitialization;
 import org.checkerframework.checker.nullness.qual.Nullable;
 
@@ -1429,6 +1432,106 @@ public class WindowEventInterpreter implements WindowsDelegate, DisplayStateChan
         interpretation.getShouldAnnounceInputMethodChange());
   }
 
+  // HAROLD (D-18/D-20, Stage I batch 2): shade pane titles are rewritten to Harold's
+  // terminology ("Notification Center" / "Control Center" instead of the stock
+  // notification / quick settings shade titles), and the launcher is spoken by
+  // package, never by window title. This block incorporates, unchanged in behavior,
+  // the earlier fix-notification-center exact-match remap (verified: that file's
+  // WindowEventInterpreter is byte-identical to this batch's pristine base for the
+  // remap region — see STAGE.md).
+  private static final String STOCK_PANE_TITLE_NOTIFICATIONS = "Notifications";
+  private static final String STOCK_PANE_TITLE_QUICK_SETTINGS = "Quick settings";
+  private static final String STOCK_PANE_TITLE_NOTIFICATION_SHADE = "Notification shade";
+  private static final String HAROLD_PANE_TITLE_NOTIFICATION_CENTER = "Notification Center";
+  private static final String HAROLD_PANE_TITLE_CONTROL_CENTER = "Control Center";
+  // HAROLD (D-18 addendum): the phrase-family rules below apply only to windows owned
+  // by SystemUI, so a contains-match can never rename an app's own window in speech.
+  private static final String SYSTEM_UI_PACKAGE_NAME = "com.android.systemui";
+  // HAROLD (D-20): the launcher is announced as "Launcher" on every device, whatever
+  // OEM title ("One UI Home", "Pixel Launcher") or application label it carries.
+  private static final String HAROLD_TITLE_LAUNCHER = "Launcher";
+
+  // HAROLD (D-20): the device's HOME (launcher) package, resolved lazily and cached;
+  // the interpreter lives for the service's lifetime, and a mid-session launcher
+  // change is picked up on the next service start.
+  private @Nullable String homePackageName;
+  private boolean homePackageNameResolved;
+
+  /**
+   * Rewrites the stock SystemUI shade pane titles to Harold's terminology. Exact
+   * matches (after trimming, case-insensitive, so both AOSP "Quick settings" and OEM
+   * "Quick Settings" capitalizations are covered) are tried first. When the exact
+   * matches miss, bounded phrase families apply — but only to windows owned by
+   * SystemUI, whose OEM pane titles Harold cannot enumerate ("Notification shade" on
+   * Pixel, One UI's own titles on Samsung): a title carrying the quick-settings
+   * vocabulary is the Control Center (checked first — "quick" is the more specific
+   * signal), and a title carrying the notification-pane vocabulary is the Notification
+   * Center. Fail-open: null, unmatched, or any error returns the original title
+   * unchanged. Feedback-only: the cached raw titles used for internal bookkeeping are
+   * never passed through here.
+   */
+  private static @Nullable CharSequence remapSystemShadePaneTitle(
+      @Nullable CharSequence title, @Nullable CharSequence windowPackageName) {
+    try {
+      if (title == null) {
+        return null;
+      }
+      String text = title.toString().trim();
+      if (text.equalsIgnoreCase(STOCK_PANE_TITLE_NOTIFICATIONS)
+          || text.equalsIgnoreCase(STOCK_PANE_TITLE_NOTIFICATION_SHADE)) {
+        return HAROLD_PANE_TITLE_NOTIFICATION_CENTER;
+      }
+      if (text.equalsIgnoreCase(STOCK_PANE_TITLE_QUICK_SETTINGS)) {
+        return HAROLD_PANE_TITLE_CONTROL_CENTER;
+      }
+      if (windowPackageName != null && SYSTEM_UI_PACKAGE_NAME.contentEquals(windowPackageName)) {
+        String lower = text.toLowerCase(Locale.ROOT);
+        if (lower.contains("quick settings") || lower.contains("quick panel")) {
+          return HAROLD_PANE_TITLE_CONTROL_CENTER;
+        }
+        if (lower.contains("notification shade")
+            || lower.contains("notification panel")
+            || lower.contains("notifications")) {
+          return HAROLD_PANE_TITLE_NOTIFICATION_CENTER;
+        }
+      }
+    } catch (RuntimeException e) {
+      // Fail open: fall through and return the original title.
+    }
+    return title;
+  }
+
+  /**
+   * HAROLD (D-20): returns the device's HOME (launcher) package, resolving it on first
+   * use and caching the result. Null when no HOME activity resolves — the launcher
+   * rule then fails open and titles pass through unchanged.
+   */
+  private @Nullable String getHomePackageName() {
+    if (!homePackageNameResolved) {
+      homePackageNameResolved = true;
+      try {
+        Intent homeIntent = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME);
+        ResolveInfo resolveInfo =
+            service.getPackageManager().resolveActivity(homeIntent, PackageManager.MATCH_DEFAULT_ONLY);
+        if (resolveInfo != null && resolveInfo.activityInfo != null) {
+          homePackageName = resolveInfo.activityInfo.packageName;
+        }
+      } catch (RuntimeException e) {
+        // Fail open: no launcher renaming this session.
+      }
+    }
+    return homePackageName;
+  }
+
+  /** HAROLD (D-20): whether the given package is the device's launcher. */
+  private boolean isLauncherPackage(@Nullable CharSequence packageName) {
+    if (packageName == null) {
+      return false;
+    }
+    String homePackage = getHomePackageName();
+    return homePackage != null && homePackage.contentEquals(packageName);
+  }
+
   /** Returns window title for feedback. */
   public CharSequence getWindowTitleForFeedback(int windowId) {
     return getWindowTitleForFeedback(windowId, getWindowTitleInternal(windowId));
@@ -1436,15 +1539,33 @@ public class WindowEventInterpreter implements WindowsDelegate, DisplayStateChan
 
   /** Returns window title by priority: window title > application label > untitled. */
   private CharSequence getWindowTitleForFeedback(int windowId, @Nullable CharSequence title) {
+    @Nullable Window window = windowIdToData.get(windowId);
+    @Nullable CharSequence packageName = (window == null) ? null : window.eventPackageName;
+    // HAROLD (D-20): a window owned by the launcher package is announced as
+    // "Launcher", whatever OEM title it carries. Checking the package here — before
+    // the title is used — also covers the application-label fallback below, whose
+    // text never passes through the title remap ("One UI Home" is Samsung launcher's
+    // label as well as its title).
+    if (isLauncherPackage(packageName)) {
+      return HAROLD_TITLE_LAUNCHER;
+    }
+    // HAROLD (D-18): rewrite stock SystemUI shade pane titles before the title is used
+    // as feedback. Every spoken window title funnels through this method, while the
+    // cached raw titles used for pane appeared/disappeared bookkeeping stay in
+    // SystemUI's own terms.
+    title = remapSystemShadePaneTitle(title, packageName);
     if (TextUtils.isEmpty(title)) {
       // Try to fall back to application label if window title is not available.
-      @Nullable Window window = windowIdToData.get(windowId);
-      @Nullable CharSequence packageName = (window == null) ? null : window.eventPackageName;
       // Try to get package name from accessibility window info if it's not in the map.
       if (packageName == null) {
         packageName = getWindowPackageName(windowId);
       }
       if (packageName != null) {
+        // The fallback route can also carry the launcher (see above), so re-check the
+        // resolved package before speaking its label.
+        if (isLauncherPackage(packageName)) {
+          return HAROLD_TITLE_LAUNCHER;
+        }
         title = getApplicationLabel(packageName);
       }
     }

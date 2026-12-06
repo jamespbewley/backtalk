@@ -151,9 +151,16 @@ public class AccessibilityEventProcessor implements DisplayStateChangedListener 
     try {
       getSourceNodeIdMethod = AccessibilityRecord.class.getDeclaredMethod("getSourceNodeId");
       getSourceNodeIdMethod.setAccessible(true);
-    } catch (NoSuchMethodException e) {
-      LogUtils.d(TAG, "Error setting up fields: " + e.toString());
-      e.printStackTrace();
+    } catch (Throwable t) {
+      // HAROLD 1.1 (Stage H): fail soft on ANY failure, not just NoSuchMethodException.
+      // getSourceNodeId() is a non-SDK method; if the reflective open throws anything
+      // else (hidden-API enforcement, SecurityException, a linkage error), letting it
+      // escape a static initializer fails the whole class with
+      // ExceptionInInitializerError and takes the accessibility service down with it
+      // during startup. Leaving the handle null disables only the refocus
+      // de-duplication that uses it; both call sites already null-check the handle.
+      getSourceNodeIdMethod = null;
+      LogUtils.d(TAG, "Error setting up fields: " + t.toString());
     }
   }
 

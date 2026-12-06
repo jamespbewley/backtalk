@@ -299,16 +299,22 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
   private void handleScreenOffInBackgroundThread(EventId eventId) {
     SharedPreferences prefs = SharedPreferencesUtils.getSharedPreferences(service);
     final SpannableStringBuilder ttsText = new SpannableStringBuilder();
-    if (ScreenAnnouncementSettings.isOn(prefs, ScreenAnnouncementSettings.SAY_SCREEN_OFF)) {
-      ttsText.append(service.getString(R.string.value_screen_off));
-    }
+    // HAROLD (D-17 / Decision 20 partial, Stage I batch 2): "Screen off." is removed in
+    // ALL styles — the baseline's Backtalk screen-announcement setting
+    // (ScreenAnnouncementSettings.SAY_SCREEN_OFF, default ON) is deliberately NOT
+    // consulted here, so the line can never be spoken from this path. Lock feedback
+    // belongs to the lock announcement ("Screen locked.") and the style's lock sound
+    // (Stage J sound sets); this handler keeps only the ringer-state appendage below
+    // and the screen-off sound. The SAY_SCREEN_OFF preference key/setting itself is
+    // left in place (its settings row is Backtalk's own UI) but is now inert for
+    // speech — see STAGE.md.
     // Only announce ringer state if we're not in a call.
     if (isIdle()
         && ScreenAnnouncementSettings.isOn(prefs, ScreenAnnouncementSettings.SCREEN_OFF_RINGER)) {
       appendRingerStateAnnouncement(ttsText);
     }
 
-    // Speak "screen off".
+    // Speak whatever remains in ttsText (ringer state only).
     // REFERTO: Do not have any screen off message and any chime for Android Wear.
     Feedback.Part.@Nullable Builder feedback = null;
     if (!isWatch) {
@@ -360,6 +366,22 @@ public class RingerModeAndScreenMonitor extends SameThreadBroadcastReceiver
 
           // Stop queued speech and events. AccessibilityEventProcessor will block new events.
           service.clearQueues();
+
+          // HAROLD (D-38): deterministic hand-off to the keyguard monitor, immediately
+          // after the clear above: its first engagement check is now post-clear by
+          // construction (this replaces the racy 600 ms settle delay KeyguardLockMonitor
+          // used to guess around this clear). Additive and fail-open only — the callback
+          // is fully wrapped inside KeyguardLockMonitor, and the call itself is wrapped
+          // here, so nothing on this path can disturb the base screen-off behavior that
+          // follows.
+          try {
+            KeyguardLockMonitor keyguardLockMonitor = service.getKeyguardLockMonitor();
+            if (keyguardLockMonitor != null) {
+              keyguardLockMonitor.onScreenOffQueuesCleared();
+            }
+          } catch (Exception e) {
+            LogUtils.w(TAG, "Unable to hand off to the keyguard lock monitor: %s", e);
+          }
 
           if (screenOffFeedback != null) {
             pipeline.returnFeedback(eventId, screenOffFeedback);

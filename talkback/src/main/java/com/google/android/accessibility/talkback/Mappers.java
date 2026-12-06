@@ -256,32 +256,25 @@ public final class Mappers {
               .append(context.getString(R.string.harold_slow_charger_advisory));
         }
         announcement = haroldAnnouncement.toString();
-      } else if (powerConnected) {
-        if (batteryPercent == BatteryMonitor.UNKNOWN_LEVEL) {
-          announcement =
-              context.getString(
-                  R.string.template_charging_lite,
-                  context.getString(R.string.notification_type_status_started));
-        } else {
-          announcement =
-              context.getString(
-                  R.string.template_charging,
-                  context.getString(R.string.notification_type_status_started),
-                  String.valueOf(batteryPercent));
+      } else {
+        // HAROLD (D-29 fallback, Stage I batch 1): the plug type is unknown, so no
+        // specific wired/wireless phrase can be picked — but the announcement still
+        // speaks Harold's generic phrasing family ("Charger connected." + the battery
+        // sentence) instead of the base's "Charging Started…" templates. The generic
+        // wording was proposed to James and is pending his final approval (D-29
+        // flag); it is a fallback string only. (On the old base this was the
+        // unknown-plug branch of a plug-typed mapper, replaced wholesale there
+        // because the baseline carried no plug types; here Stage D's known-type
+        // family above is preserved and only the fallback is reworded.)
+        int phraseRes =
+            powerConnected
+                ? R.string.harold_charger_connected
+                : R.string.harold_charger_disconnected;
+        StringBuilder haroldPowerAnnouncement = new StringBuilder(context.getString(phraseRes));
+        if (batteryPercent != BatteryMonitor.UNKNOWN_LEVEL) {
+          haroldPowerAnnouncement.append(' ').append(haroldBatterySentence(batteryPercent));
         }
-      } else { // Power disconnected
-        if (batteryPercent == BatteryMonitor.UNKNOWN_LEVEL) {
-          announcement =
-              context.getString(
-                  R.string.template_charging_lite,
-                  context.getString(R.string.notification_type_status_stopped));
-        } else {
-          announcement =
-              context.getString(
-                  R.string.template_charging,
-                  context.getString(R.string.notification_type_status_stopped),
-                  String.valueOf(batteryPercent));
-        }
+        announcement = haroldPowerAnnouncement.toString();
       }
       if (announcement == null) {
         return null;
@@ -303,8 +296,15 @@ public final class Mappers {
       if (batteryLevel.percent == BatteryMonitor.UNKNOWN_LEVEL) {
         return null;
       }
-      StringBuilder haroldAnnouncement =
-          new StringBuilder(haroldBatterySentence(batteryLevel.percent));
+      StringBuilder haroldAnnouncement = new StringBuilder();
+      if (batteryLevel.reason == Interpretation.BatteryLevel.Reason.SERVICE_START) {
+        // HAROLD (D-31): the service-start announcement is composed as ONE utterance —
+        // "Harold starting, Battery level 45%." — per James's format spec. When this
+        // interpretation is emitted, TalkBackService skips the separate
+        // spoken-feedback-on event, so the start line is spoken exactly once.
+        haroldAnnouncement.append(context.getString(R.string.talkback_on)).append(", ");
+      }
+      haroldAnnouncement.append(haroldBatterySentence(batteryLevel.percent));
       switch (batteryLevel.reason) {
         case LOW_20 ->
             haroldAnnouncement.append(' ').append(context.getString(R.string.value_harold_battery_low));
@@ -320,11 +320,13 @@ public final class Mappers {
       }
       SpeechController.SpeakOptions speakOptions =
           SpeechController.SpeakOptions.create()
-              // The service-start announcement queues behind "Harold starting" instead of
-              // interrupting it; threshold announcements interrupt like the charger ones.
+              // The service-start announcement IS the start line (D-31: composed with
+              // "Harold starting" as one utterance), so it takes the
+              // spoken-feedback-on event's uninterruptible delivery; threshold
+              // announcements interrupt like the charger ones.
               .setQueueMode(
                   batteryLevel.reason == Interpretation.BatteryLevel.Reason.SERVICE_START
-                      ? SpeechController.QUEUE_MODE_QUEUE
+                      ? SpeechController.QUEUE_MODE_UNINTERRUPTIBLE_BY_NEW_SPEECH
                       : SpeechController.QUEUE_MODE_INTERRUPT)
               .setFlags(
                   FeedbackItem.FLAG_NO_HISTORY

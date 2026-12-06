@@ -1917,6 +1917,12 @@ public class TalkBackService extends AccessibilityServiceCompat
     return ringerModeAndScreenMonitor;
   }
 
+  // HAROLD (D-38): lets RingerModeAndScreenMonitor hand off to the keyguard monitor
+  // immediately after its screen-off queue clear (see KeyguardLockMonitor).
+  public KeyguardLockMonitor getKeyguardLockMonitor() {
+    return keyguardLockMonitor;
+  }
+
   @VisibleForTesting
   public GlobalVariables getGlobalVariables() {
     return globalVariables;
@@ -2123,12 +2129,21 @@ public class TalkBackService extends AccessibilityServiceCompat
 
     // HAROLD (Batch E): this existing event is what speaks "Harold starting" — its wording
     // comes from the talkback_on string (see STAGE.md string list); no new mechanism.
-    compositor.handleEvent(Compositor.EVENT_SPOKEN_FEEDBACK_ON, talkbackOnEventId);
-
-    // HAROLD (James, Q4): the battery level is announced right after "Harold starting"
-    // (it queues behind that line — see the BatteryLevel branch in Mappers).
+    // HAROLD (James, Q4; D-31, Stage I batch 1): the start announcement is ONE
+    // utterance — "Harold starting, battery level 45%." When the battery monitor can
+    // supply a level, it emits the composed line (see the SERVICE_START composition
+    // in Mappers) and the plain spoken-feedback-on event is skipped, so the start
+    // line is never spoken twice. When no level is available, the event fires on its
+    // own, exactly as before. DEPENDENCY: BatteryMonitor.announceLevelAtServiceStart
+    // (Stage I) emits Stage D's Interpretation.BatteryLevel — see STAGE.md. (This
+    // gating replaces Stage D's earlier hook, which fired the event first and called
+    // announceLevelAtServiceStart() after it; that arrangement is subsumed here.)
+    boolean startLineComposed = false;
     if (batteryMonitor != null) {
-      batteryMonitor.announceLevelAtServiceStart();
+      startLineComposed = batteryMonitor.announceLevelAtServiceStart();
+    }
+    if (!startLineComposed) {
+      compositor.handleEvent(Compositor.EVENT_SPOKEN_FEEDBACK_ON, talkbackOnEventId);
     }
 
     // Hides the screen after announcing that TalkBack is on, so "Screen hidden" is spoken second.

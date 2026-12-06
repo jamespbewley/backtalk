@@ -403,6 +403,18 @@ public class GestureController {
           && editor != null) {
         result = pipeline.returnFeedback(eventId, Feedback.edit(editor, TOGGLE_VOICE_DICTATION));
       }
+      if (!result && editor != null && !service.isPhoneCallActive()) {
+        // HAROLD (D-24, Stage I batch 3 — adapted): the combined media/voice action is
+        // the baseline's Magic Tap cascade. When an edit field has input focus, the
+        // tap was aimed at dictation; if dictation could not start, speak the honest
+        // failure instead of silently substituting media play/pause. (The old base
+        // had this logic in a dedicated magicTap() method in both GestureController
+        // and KeyComboMapper; the baseline restructured the gesture side into this
+        // action dispatch, and its KeyComboMapper has no dictation dispatch at all —
+        // see STAGE.md.)
+        speak(service.getString(R.string.announcement_voice_input_when_gboard_not_onscreen));
+        result = true;
+      }
       if (!result) {
         LogUtils.d(LOG_TAG, "Voice input failed, try media control instead.");
         result =

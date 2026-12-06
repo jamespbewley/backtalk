@@ -126,15 +126,17 @@ public final class InputTextFeedbackRules {
 
     CharSequence beforeText =
         refineInputText(context, event.getBeforeText(), globalVariables.getCountRepeatedSymbols());
+    // HAROLD (D-28): Harold never says "Cleared text" (James's ruling — there is no
+    // need for that announcement). A plain clear therefore produces no changed-text
+    // output at all, and a cut speaks only the cut text, without the appended
+    // "Cleared text".
     CharSequence changedText =
         isCutAction
             ? FeatureFlagReader.reduceDuplicateTextCutFeedback(context)
                 ? ""
-                : joinCharSequences(
-                    SpannableUtils.getSpannedFormattedString(
-                        context.getString(R.string.template_text_cut), beforeText),
-                    context.getString(R.string.value_text_cleared))
-            : context.getString(R.string.value_text_cleared);
+                : SpannableUtils.getSpannedFormattedString(
+                    context.getString(R.string.template_text_cut), beforeText)
+            : "";
     CharSequence notifyErrorState =
         updateAndGetErrorStateText(eventOptions, context, lastAnnouncedErrorInfo);
     CharSequence ttsOutput = joinCharSequences(changedText, notifyErrorState);

@@ -46,6 +46,7 @@ import static com.google.android.accessibility.utils.gestures.GestureManifold.GE
 import android.accessibilityservice.AccessibilityGestureEvent;
 import android.accessibilityservice.AccessibilityService;
 import android.accessibilityservice.TouchInteractionController;
+import android.app.KeyguardManager;
 import android.content.ComponentCallbacks;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -639,7 +640,25 @@ public class TouchInteractionMonitor
         case STATE_DRAGGING -> handleMotionEventStateDragging(event);
         default -> {}
       }
+    } else if (state == STATE_TOUCH_INTERACTING
+        && event.getPointerCount() == 2
+        && isKeyguardLocked()) {
+      // HAROLD (D-32, safety belt; Stage I batch 1): while the keyguard is locked, a
+      // two-finger stream must reach the delegation path even if a matcher has already
+      // latched gestureStarted — on the lock screen, delegation of the two-finger swipe
+      // to SystemUI IS the unlock, and no matcher may sit between the user's fingers and
+      // SystemUI there. The root fix (matchers not claiming streams before their
+      // patterns are discriminated — the detectors' final form, owned by the F-gestures
+      // stage) makes this belt unreachable in the normal case; it guarantees the lock
+      // screen even if a matcher still claims early.
+      handleMotionEventStateTouchInteracting(event);
     }
+  }
+
+  /** HAROLD (D-32): whether the keyguard is currently locked, for the delegation belt. */
+  private boolean isKeyguardLocked() {
+    KeyguardManager keyguardManager = context.getSystemService(KeyguardManager.class);
+    return keyguardManager != null && keyguardManager.isKeyguardLocked();
   }
 
   public void handleMotionEventStateTouchInteracting(MotionEvent event) {
