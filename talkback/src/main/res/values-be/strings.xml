@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Змяніць індыкатар пераходу</string>
   <string name="title_pref_category_manage_gestures">Жэсты</string>
   <string name="title_pref_manage_labels">Карыстальніцкія меткі</string>
-  
   <string name="title_pref_category_context_menu">Наладзіць меню TalkBack</string>
   <string name="title_pref_category_selector_menu">Наладзіць элементы кіравання чытаннем</string>
   <string name="title_pref_category_navigation_menu">Змяніць параметры навігацыі</string>
@@ -363,27 +362,12 @@
   <string name="title_pref_talkback_gesture_detection">Уключыць распазнаванне жэстаў у TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Каб актываваць наладу, выключыце і зноў уключыце TalkBack.</string>
   <string name="title_pref_auto_image_captioning">Аўтаматычныя апісанні</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">AI будзе ствараць падрабязныя апісанні відарысаў, калі вы выбераце пункт \"Апісаць відарыс\" у меню TalkBack.\n\nТаксама аўтаматычныя апісанні могуць з’яўляцца, калі вы пяройдзеце да відарыса ці значка. Аўтаматычныя апісанні працуюць без падключэння да інтэрнэту.</string>
   <string name="title_pref_icon_detection">Аўтаматычнае апісанне значкоў</string>
   <string name="title_pref_image_description">Аўтаматычнае апісанне відарысаў</string>
   <string name="title_pref_text_recognition">Аўтаматычнае апісанне тэксту на відарысах</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Слухайце даўжэйшыя апісанні, выбраўшы пункт \"%1$s\" у меню TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Відарысы апрацоўваюцца на прыладзе і ніколі не адпраўляюцца ў Google.\n\nФункцыя генератыўнага штучнага інтэлекту з’яўляецца эксперыментальнай і можа рабіць памылкі. Працягваючы, вы прымаеце палажэнні наступнага дакумента: %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Для значкоў, відарысаў і тэксту на відарысах</string>
   <string name="summary_pref_auto_image_captioning_text_only">Для тэксту на відарысах</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Для відарысаў і тэксту на відарысах</string>
@@ -396,18 +380,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Уключана толькі для значкоў без метак</string>
   <string name="summary_pref_auto_icon_detection_disabled">Выключана</string>
   <string name="title_pref_enable_auto_image_caption">Усе відарысы</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Толькі відарысы без метак</string>
   <string name="title_pref_disable_auto_image_caption">Не апісваць відарысы</string>
   <string name="title_pref_enable_auto_icon_detection">Усе значкі</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Толькі значкі без метак</string>
   <string name="title_pref_disable_auto_icon_detection">Не апісваць значкі</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Экран зацемнены</string>
   <string name="screen_brightness_restored">Паказваецца экран</string>
   <string name="screen_dimming_exit_instruction_line1">Служба спецыяльных магчымасцей TalkBack зацямніла экран</string>
@@ -618,7 +595,6 @@
   <string name="summary_support_change_a11y_volume">Рэгуляванне гучнасці для спецыяльных магчымасцей</string>
   <string name="summary_support_change_touch_explore_latency">Павялічыць ці паменшыць час затрымкі фокуса пры ўводзе</string>
   <string name="summary_support_change_touch_focus_latency">Павялічыць ці паменшыць час затрымкі фокуса</string>
-  
   <string name="summary_screen_overview_no_actions">Праслухаць зводку змесціва на экране</string>
   <string name="summary_image_caption">Агучваць тэкст і значкі на выбраным відарысе</string>
   <string name="summary_summarize_view">Галасавое апісанне экрана</string>
@@ -959,8 +935,6 @@
   <string name="update_welcome_text_content_with_link">Даведайцеся, як выкарыстоўваць брайлеўскі дысплэй з TalkBack.</string>
   <string name="update_welcome_talkback_16.1">У гэтым абнаўленні TalkBack ёсць падтрымка большай колькасці моў для функцыі апісання экрана і іншыя паляпшэнні, якія павышаюць якасць і зручнасць выкарыстання TalkBack.\n\nБольш падрабязна пра гэтыя змены вы даведаецеся на наступных экранах.\n\nТаксама з гэтай інфармацыяй можна азнаёміцца пазней у меню TalkBack \"Налады TalkBack &gt; Новыя функцыі\".</string>
   <string name="update_welcome_talkback_16.1_tts">У гэтым абнаўленні TalkBack ёсць падтрымка большай колькасці моў для функцыі апісання экрана і іншыя паляпшэнні, якія павышаюць якасць і зручнасць выкарыстання TalkBack.\n\nБольш падрабязна пра гэтыя змены вы даведаецеся на наступных экранах.\n\nТаксама з гэтай інфармацыяй можна азнаёміцца пазней: адкрыйце налады TalkBack і выберыце \"Новыя функцыі\".</string>
-  
-  
   <string name="shortcut_for_dictation_title">Спалучэнне клавіш для галасавога ўводу</string>
   <string name="shortcut_for_dictation_content">Цяпер падчас выкарыстання Gboard вы можаце двойчы націснуць двума пальцамі, каб пачаць ці спыніць галасавы ўвод.
 &lt;br&gt;
@@ -1222,8 +1196,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Адкрыта на тэлефоне</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Праверце падключэнне</string>
   <string name="watch_remote_intent_error_confirmation_text">Праверце, ці падключаны тэлефон.</string>
-  
-  
   <string name="title_pref_thick_border">Тоўстыя межы</string>
   <string name="title_pref_category_border_color">Колер</string>
   <string name="title_pref_default_color">Стандартны</string>
@@ -1240,44 +1212,17 @@
   <string name="title_decrease_touch_focus_latency">Паменшыць час затрымкі фокуса</string>
   <string name="detected_result">Выяўлена на відарысе: \"%1$s\"</string>
   <string name="title_image_caption">Апісаць відарыс</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Перайсці ў налады</string>
-  
-  
   <string name="detected_recognized_text">Тэкст, \"%1$s\".</string>
   <string name="detected_icon_label">Значок, \"%1$s\".</string>
   <string name="detected_image_description">Відарыс, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Дакладнасць апісання: сярэдняя.</string>
   <string name="low_confidence_image_description">%1$s Дакладнасць апісання: нізкая.</string>
   <string name="action_activate">Актываваць</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Не ўдалося апісаць відарыс</string>
   <string name="image_caption_with_hide_screen">Апісанні відарысаў недаступныя пры схаваным экране. Зрабіце экран бачным і паўтарыце спробу.</string>
   <string name="feedback_button_state_set">выбрана</string>
   <string name="feedback_button_state_unset">не выбрана</string>
-  
-  
-  
-  
   <string name="action_not_supported">Дзеянне не падтрымліваецца.</string>
   <string name="hint_select_action">Выберыце дзеянне, якое падтрымліваецца.</string>
   <string name="no_action_available">Няма дзеянняў.</string>
@@ -1326,36 +1271,6 @@
   <string name="delete_icon_description_hint">Аўтаматычныя апісанні значкоў выдалены</string>
   <string name="delete_image_description_hint">Аўтаматычныя апісанні відарысаў выдалены</string>
   <string name="delete_all_image_captioning_hint">Аўтаматычныя апісанні відарысаў і значкоў выдалены</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Тэкст заменены</string>
   <string name="switch_gesture_set">Пераключыць набор жэстаў</string>
   <string name="switch_gesture_set_to">Пераключыцца да набору жэстаў %1$d</string>
