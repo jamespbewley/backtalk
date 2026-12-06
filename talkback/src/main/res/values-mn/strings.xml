@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Сонголтын заалтыг өөрчлөх</string>
   <string name="title_pref_category_manage_gestures">Зангаа</string>
   <string name="title_pref_manage_labels">Захиалгат шошго</string>
-  <string name="title_pref_manage_customize_menus">Цэс засах</string>
   <string name="title_pref_category_context_menu">Talkback-н цэсийг тохируулан өөрчлөх</string>
   <string name="title_pref_category_selector_menu">Унших хяналтыг өөрчлөх</string>
   <string name="title_pref_category_navigation_menu">Навигацын сонголтыг засах</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack-д зангаануудыг зохицуулах</string>
   <string name="toast_pref_talkback_gesture_detection">Уг тохиргоог идэвхжүүлэх бол TalkBack-г унтраагаад, дараа нь дахин асаана уу.</string>
   <string name="title_pref_auto_image_captioning">Автомат тайлбарууд</string>
-  <string name="title_pref_gemini_settings">Gemini-н тохиргоо</string>
-  <string name="title_pref_gemini_enabled">Gemini-н дуут тушаал</string>
   <string name="title_pref_category_automatic_description_summary">Та TalkBack-н цэсээс \“Зураг тайлбарлах\”-ыг сонгохдоо ХОУ-аар үүсгэсэн зургийн нарийвчилсан тайлбарыг аваарай.\n\nТа мөн зураг эсвэл дүрс тэмдэг сонгохдоо автомат тайлбар авах боломжтой. Автомат тайлбар интернэт холболтгүйгээр ажилладаг.</string>
   <string name="title_pref_icon_detection">Дүрс тэмдгийн автомат тайлбар</string>
   <string name="title_pref_image_description">Зургийн автомат тайлбар</string>
   <string name="title_pref_text_recognition">Зураг дахь текстийн автомат тайлбар</string>
-  <string name="dialog_title_turn_on_image_description">Зургийн тайлбарыг Тохиргоонд асаах</string>
-  <string name="dialog_message_turn_on_image_description">Та зургийн автомат эсвэл нарийвчилсан тайлбарыг асаасныхаа дараа дахин оролдох боломжтой</string>
-  <string name="title_pref_detailed_image_description">Зургийн нарийвчилсан тайлбар</string>
   <string name="summary_pref_ai_description">Та TalkBack-н цэсээс \"%1$s\"-г сонгох үедээ илүү урт тайлбар сонсоорой</string>
-  <string name="dialog_message_on_device_ai_description">Та дэмжигдсэн аппад зураг сонгохдоо товч тайлбар сонсоно.\n\nЗургийг таны төхөөрөмж дээр боловсруулдаг бөгөөд Google рүү хэзээ ч илгээдэггүй. \n\nҮүсгэгч ХОУ нь туршилтынх тул алдаа гаргана. Үргэлжлүүлснээр та <a href="https://policies.google.com/terms/generative-ai">Google-н үйлчилгээний нөхцөлийг</a> зөвшөөрнө.</string>
-  <string name="enable_gemini">Асаах</string>
-  <string name="powered_by_gemini">Үүсгэгч ХОУ-аар дэмждэг</string>
-  <string name="detailed_image_description_ongoing_hint">Тайлбарыг авч байна</string>
-  <string name="detailed_image_description_result_prefix">Илэрсэн: Зураг. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Зургийн автомат тайлбарыг авахын тулд татах шаардлагатай</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">Зургийг таны төхөөрөмж дээр боловсруулдаг бөгөөд Google рүү хэзээ ч илгээдэггүй.\n\nҮүсгэгч ХОУ нь туршилтынх тул алдаа гаргана. Үргэлжлүүлснээр та %1$s-г зөвшөөрч байна.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-н үйлчилгээний нөхцөл</string>
-  <string name="message_aifeature_downloading">ХОУ-ы загварыг татаж байна. Үүнд хэсэг хугацаа шаардаж болно. Үүнийг дууссан үед танд мэдэгдэнэ.</string>
-  <string name="message_aifeature_downloading_with_progress">Татсаар байна. %2$d МБ-аас %1$d-г татсан.</string>
-  <string name="message_aifeature_download_complete">ХОУ-ы загварыг татсан. TalkBack одоо зургийн тайлбар үүсгэх боломжтой.</string>
   <string name="summary_pref_auto_image_captioning">Дүрс тэмдэг, зураг болон зургийн текстэд зориулсан</string>
   <string name="summary_pref_auto_image_captioning_text_only">Зургийн текстэд</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Зураг болон зургийн текстэд</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Зөвхөн шошголоогүй дүрс тэмдгүүдэд асаалттай</string>
   <string name="summary_pref_auto_icon_detection_disabled">Унтраалттай</string>
   <string name="title_pref_enable_auto_image_caption">Бүх зураг</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Бүх зураг\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Батарей ашиглалтыг ихээхэн нэмэгдүүлдэг</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Зөвхөн шошголоогүй зургууд</string>
   <string name="title_pref_disable_auto_image_caption">Зургуудыг бүү тайлбарла</string>
   <string name="title_pref_enable_auto_icon_detection">Бүх дүрс тэмдэг</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Зөвхөн шошголоогүй дүрс тэмдгүүд</string>
   <string name="title_pref_disable_auto_icon_detection">Дүрс тэмдгүүдийг бүү тайлбарла</string>
-  <string name="dialog_message_on_device_ai_model_download">Та дэмжигдсэн аппад зураг сонгохдоо товч тайлбар сонсоно.\n\nЗургийг таны төхөөрөмж дээр боловсруулдаг бөгөөд Google рүү хэзээ ч илгээдэггүй.\n\nҮүсгэгч ХОУ нь туршилтынх тул алдаа гаргана. Та үргэлжлүүлснээр %1$s-г зөвшөөрч байна.</string>
-  <string name="title_pref_enable_gemini_support">Асаах</string>
-  <string name="title_pref_disable_gemini_support">Унтраах</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini-г идэвхжүүлсэн</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini-г идэвхгүй болгосон</string>
   <string name="screen_dimmed">Дэлгэцийг нуусан</string>
   <string name="screen_brightness_restored">Дэлгэцийг харуулж байна</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack хандалтын үйлчилгээ дэлгэцийг нуусан байна</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Хандалтын дууны түвшнийг өсгөх эсвэл бууруулах</string>
   <string name="summary_support_change_touch_explore_latency">Шивэх сонголтын саатлыг ихэсгэх/багасгах</string>
   <string name="summary_support_change_touch_focus_latency">Сонголтын саатлыг нэмэгдүүлэх, багасгах</string>
-  <string name="summary_screen_overview">Үйлдэл хийх товчоор дэлгэцийг хураангуйлах</string>
   <string name="summary_screen_overview_no_actions">Дэлгэц дээрх контентын хураангуйг сонсоно</string>
   <string name="summary_image_caption">Сонгосон зураг дахь текст болон дүрс тэмдгийг чангаар унших</string>
   <string name="summary_summarize_view">Харагдах байдлын хураангуйг унших</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack-р брайл дэлгэцийг хэрхэн ашиглахыг мэдэж авна уу.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-н энэ шинэчлэлт нь илүү олон хэлээр Дэлгэцийг тайлбарлах тусламж, TalkBack-г ашиглахад хялбар болгох чанарын бусад сайжруулалтыг танилцуулж байна.\n\nТа эдгээр өөрчлөлтийн талаар дараагийн хэдэн дэлгэцээс нэмэлт мэдээлэл авна.\n\nТа энэ мэдээллийг дараа нь TalkBack-н тохиргоо &gt; TalkBack-н шинэ онцлогуудаас хянах боломжтой.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-н энэ шинэчлэлт нь илүү олон хэлээр Дэлгэцийг тайлбарлах тусламж, TalkBack-г ашиглахад хялбар болгох чанарын бусад сайжруулалтыг танилцуулж байна.\n\nТа эдгээр өөрчлөлтийн талаар дараагийн хэдэн дэлгэцээс нэмэлт мэдээлэл авна.\n\nТа энэ мэдээллийг дараа нь TalkBack-н тохиргооноос, тэгээд TalkBack-н шинэ онцлогуудаас хянах боломжтой.</string>
-  <string name="describe_screen_and_qna_title">Дэлгэц тайлбарлах, Gemini-с асуух шинэ хэлнүүд</string>
-  <string name="describe_screen_and_qna_content">Дэлгэц тайлбарлах, Gemini-с асуухад одоо нэмэлт хэл ашиглах боломжтой боллоо. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Тусламжийн төвөөс нэмэлт мэдээлэл авна уу&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">Дуу хоолойгоор бичих товчлол</string>
   <string name="shortcut_for_dictation_content">Та Gboard-г ашиглаж байхдаа дуу хоолойгоор бичихийг эхлүүлэх, зогсоохын тулд хоёр хуруугаараа хоёр товшихыг ашиглах боломжтой боллоо.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Таны утсанд нээсэн</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Холболтыг шалгах</string>
   <string name="watch_remote_intent_error_confirmation_text">Утас холбогдсон эсэхийг шалгана уу.</string>
-  <string name="image_qna_voice_input_empty">Ямар ч яриаг таниагүй.</string>
-  <string name="image_qna_answer_unavailable">Ямар ч хариулт боломжгүй.</string>
   <string name="title_pref_thick_border">Өргөн хүрээ</string>
   <string name="title_pref_category_border_color">Өнгө</string>
   <string name="title_pref_default_color">Өгөгдмөл</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Сонголтын саатлыг багасгах</string>
   <string name="detected_result">Илэрсэн: %1$s</string>
   <string name="title_image_caption">Зургийг тодорхойлох</string>
-  <string name="image_caption_with_gemini_prefix">Энэ зургийг тайлбарла. Хариултад тэмдэглэгээт бүү ашигла.</string>
-  <string name="image_qna_with_history">Энэ нь зургийн талаарх хэрэглэгч, ХОУ-ы туслахын хоорондох харилцан яриа юм. Доор өгөгдсөн түүхэд тулгуурлан ХЭРЭГЛЭГЧИЙН сүүлийн мессежид хариулж, харилцан яриаг үргэлжлүүлээрэй. Эдгээр зааварчилгааг дагана уу:
-**Зааварчилгаа:**
-* Асуултад нэг өгүүлбэрээр хариулж эхлүүлээрэй
-* Үүний дараа тустай санагдвал та илүү дэлгэрэнгүй тайлбарлаж болно
-* Зөвхөн хэрэглэгч үзэл бодол сонсох зорилготой бол үзэл бодлоо хэлээрэй. Эс бөгөөс баримтад тулгуурлаарай
-* Хэрэглэгч дэлгэц дээрх ямар нэг зүйлийн байршлын талаар асуувал бусад харагдаж буй элементтэй харьцуулж биш, харин бүтэн дэлгэцтэй харьцуулан байршлыг (ж.нь: \"баруун талын дээд хэсэгт байрлах таб хэсэгт\") нь тайлбарлаарай. Зүүн, баруун талыг андуурахаас зайлсхийхийн тулд няхуур хандаарай
-* Хэрэглэгч танаас дэлгэцтэй харилцан үйлдэл хийхийг (ж.нь: товших, гүйлгэх, хайх гэх мэт) хүсвэл та \"Уучлаарай, би одоогоор зөвхөн дэлгэцийн талаарх асуултад л хариулах боломжтой\" гэж хариулах ёстой
-* Хэрэв хэрэглэгч дэлгэцийн агшнаас харагдахгүй байгаа мэдээллийн талаар асуувал тухайн мэдээлэл дэлгэц дээр харагдахгүй байгааг тодруулаад, өөрийн ерөнхий мэдлэгт тулгуурлан асуултад хариулаарай
-* Хариултдаа ямар нэг тэмдэглэгээ бүү ашиглаарай.
-**Харилцан ярианы түүх:**</string>
-  <string name="screen_qna_with_history">Энэ нь дэлгэцийн талаарх хэрэглэгч, ХОУ-ы туслахын хоорондох харилцан яриа юм. Доор өгөгдсөн түүхэд тулгуурлан ХЭРЭГЛЭГЧИЙН сүүлийн мессежид хариулж, харилцан яриаг үргэлжлүүлээрэй. Эдгээр зааварчилгааг дагана уу:
-**Зааварчилгаа:**
-* Асуултад нэг өгүүлбэрээр хариулж эхлүүлээрэй
-* Үүний дараа тустай санагдвал та илүү дэлгэрэнгүй тайлбарлаж болно
-* Зөвхөн хэрэглэгч үзэл бодол сонсох зорилготой бол үзэл бодлоо хэлээрэй. Эс бөгөөс баримтад тулгуурлаарай
-* Хэрэглэгч дэлгэц дээрх ямар нэг зүйлийн байршлын талаар асуувал бусад харагдаж буй элементтэй харьцуулж биш, харин бүтэн дэлгэцтэй харьцуулан байршлыг (ж.нь: \"баруун талын дээд хэсэгт байрлах таб хэсэгт\") нь тайлбарлаарай. Зүүн, баруун талыг андуурахаас зайлсхийхийн тулд няхуур хандаарай
-* Хэрэглэгч танаас дэлгэцтэй харилцан үйлдэл хийхийг (ж.нь: товших, гүйлгэх, хайх гэх мэт) хүсвэл та \"Уучлаарай, би одоогоор зөвхөн дэлгэцийн талаарх асуултад л хариулах боломжтой\" гэж хариулах ёстой
-* Хэрэв хэрэглэгч дэлгэцийн агшнаас харагдахгүй байгаа мэдээллийн талаар асуувал тухайн мэдээлэл дэлгэц дээр харагдахгүй байгааг тодруулаад, өөрийн ерөнхий мэдлэгт тулгуурлан асуултад хариулаарай
-* Хариултдаа ямар нэг тэмдэглэгээ бүү ашиглаарай.
-**Харилцан ярианы түүх:**</string>
-  <string name="image_qna_question_prefix">ХЭРЭГЛЭГЧ: %1$s</string>
-  <string name="image_qna_answer_prefix">ЗАГВАР: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [ХЭРЭГЛЭГЧ болон ЗАГВАРЫН хооронд ээлжлэн сольж үргэлжлүүлнэ үү] ...</string>
-  <string name="screen_overview_with_screenshot">Таны ажил бол утсаа харах боломжгүй хүнд утасных нь дэлгэц дээр юу байгааг ойлгоход туслах юм. Энэ дэлгэцийн агшныг цөөн хэдэн өгүүлбэрээр тайлбарлана уу.
-
-Зааварчилгаа
-Хариултаа \"Дэлгэц дараах зүйлийг харуулж байна\" гэж эхлүүлээрэй
-Хариултын эхлэл нь дэлгэц дээрх хамгийн чухал, гол агуулгыг тайлбарлах ёстой. Хамгийн чухал, гол агуулга юу байж болохыг тайлбарлах зарим жишээ энд байна
-* Чатын аппад: Хамгийн сүүлийн мессежийн илгээгч, текст
-* Сошиал медиагийн аппад: Хэн үүнийг нийтэлсэн, текст, зургийн тайлбар зэрэг эхний нийтлэл
-* Мэдээний аппад: Нийтлэлийн нэр, үндсэн зургийн тайлбар
-* Худалдан авалтын аппад: Харуулсан бүтээгдэхүүний тайлбар, үнэ
-* Календарийн аппад: Дараагийн үйл явдал, дараа нь харуулсан бусад үйл явдлын тоо
-* Мессежүүдийн жагсаалтад: Эхний мессежийн нэр, урьдчилан үзэлт, дараа нь жагсаалтын ердөө цөөн хэдэн мессежийн нэр, хэдэн мессежийг уншаагүй болох
-
-Үүний дараа хариулт орчны байршил, навигацын самбар, чухал товчнуудын зорилгыг тайлбарлаж болно.
-Дээд талд байх статус самбарын агуулгыг бүү дурд (ж.нь: Цаг, сүлжээний статус, батарей).
-Хариултдаа ямар нэг тэмдэглэгээ бүү ашигла.</string>
-  <string name="title_gemini_opt_in_dialog">Зургийн нарийвчилсан тайлбарыг авах уу?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Зургийн тайлбарыг авах уу?</string>
-  <string name="title_gemini_result_dialog">Илэрсэн: зураг</string>
-  <string name="title_gemini_result_bottom_sheet">Зургийн тайлбар</string>
-  <string name="title_gemini_screen_overview_result_dialog">Дэлгэцийн тайлбар</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Хураангуй</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Үйлдэл</string>
-  <string name="positive_button_gemini_opt_in_dialog">Асаах</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Би зөвшөөрч байна</string>
-  <string name="negative_button_gemini_opt_in_dialog">Үгүй, баярлалаа</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">Тохиргоо руу очих</string>
-  <string name="positive_button_gemini_download_dialog">Татаад, асаах</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">Текст, \"%1$s\".</string>
   <string name="detected_icon_label">Дүрс тэмдэг, \"%1$s\".</string>
   <string name="detected_image_description">Зураг, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Тайлбарын нарийвчлал: дундаж.</string>
   <string name="low_confidence_image_description">%1$s Тайлбарын нарийвчлал: бага.</string>
   <string name="action_activate">Идэвхжүүлэх</string>
-  <string name="action_jump_focus">Сонголтыг элемент рүү шилжүүлэх</string>
-  <string name="screen_overview_top_images_header">Чухал зураг:</string>
-  <string name="screen_overview_heres_the_elements">Би аппаас эдгээр элементийг оллоо:</string>
-  <string name="screen_overview_no_result">Дэлгэцийг хураангуйлах боломжгүй</string>
   <string name="image_caption_no_result">Зургийг тайлбарлах боломжгүй</string>
   <string name="image_caption_with_hide_screen">Дэлгэцийг нуусан үед зургийн тайлбар авах боломжгүй. Дэлгэцээ харуулаад, дахин оролдоно уу.</string>
   <string name="feedback_button_state_set">сонгосон</string>
   <string name="feedback_button_state_unset">сонгоогүй</string>
-  <string name="action_text_like_button">Сайн хариулт гэж тэмдэглэх</string>
-  <string name="action_text_dislike_button">Муу хариулт гэж тэмдэглэх</string>
-  <string name="action_text_clear_like_button">Сайн хариултыг арилгах</string>
-  <string name="action_text_clear_dislike_button">Муу хариултыг арилгах</string>
   <string name="action_not_supported">Үйлдлийг дэмждэггүй.</string>
   <string name="hint_select_action">Дэмжигдсэн үйлдлийг сонгоно уу.</string>
   <string name="no_action_available">Үйлдлүүд алга.</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">Дүрс тэмдгийн автомат тайлбарыг устгасан</string>
   <string name="delete_image_description_hint">Зургийн автомат тайлбарыг устгасан</string>
   <string name="delete_all_image_captioning_hint">Зураг болон дүрс тэмдгийн автомат тайлбарыг устгасан</string>
-  <string name="gemini_enable_dialog_title">TalkBack-д Gemini-г ашиглах</string>
-  <string name="gemini_disable_dialog_message">Gemini-н тусламжтайгаар дэлгэцийг ойлгох</string>
-  <string name="disable_gemini_dialog_subtext">Gemini-н тусламжтайгаар дэлгэцийг ойлгохыг идэвхжүүлэхийн тулд асаана уу</string>
-  <string name="ai_services_update_dialog_title">Зураг тайлбарлахын тулд %1$s аппыг шинэчилнэ үү</string>
-  <string name="ai_services_update_dialog_message">Зургийн тайлбарыг сонсохын тулд %1$s-н хамгийн сүүлийн хувилбарыг Google Play-с аваарай.\n\nТатаж дуусмагц TalkBack-н тохиргоо руу буцаж очоод, зургийн автомат тайлбарыг дахин асаана уу.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play рүү очих</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Ямар нэг алдаа гарлаа. Дахин оролдоно уу.</string>
-  <string name="gemini_block_message">Энэ зургийг боловсруулах боломжгүй.</string>
-  <string name="gemini_network_error">Интернэт холболт алга. Wi-Fi эсвэл хөдөлгөөнт холбооны сүлжээгээ шалгаад, дахин оролдоно уу.</string>
-  <string name="gemini_screenshot_unavailable">Дэлгэцийн зураг авах боломжгүй</string>
-  <string name="gemini_error_parsing_result">Gemini-н хариултыг шинжлэхэд алдаа гарлаа</string>
-  <string name="detailed_image_description_icon_result">Дүрс тэмдэг: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Зургийн текст: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Зургийн илүү нарийвчилсан тайлбарыг авах боломжгүй.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Зургийн илүү нарийвчилсан тайлбарыг авах бол интернэтэд холбогдоно уу.</string>
-  <string name="image_qna_button_text">Gemini-с хүсэх</string>
-  <string name="image_qna_voice_input_listening">Сонсож байна</string>
-  <string name="image_qna_voice_input_description">Зургийн талаар асуух</string>
-  <string name="image_qna_typing_button_text">Gemini-д зориулж асуулт бичих</string>
-  <string name="image_qna_send_button_text">Асуух</string>
-  <string name="image_qna_speak_question_description">Асуултыг уншина уу</string>
-  <string name="overviews_summary_intro">Энэ аппын дэлгэцийн хураангуй: %1$s</string>
-  <string name="overviews_node_not_found">Намайг уучлаарай, би дэлгэцийн тэр хэсгийг дахиад олж чадахгүй байна.</string>
-  <string name="overviews_images_in_app">Чухал зураг олдлоо</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Апп дахь үйлдэл</string>
-  <string name="overviews_actions_in_app_description">Та энэ аппын дэлгэцээс эдгээр чухал үйлдлийг хийж болно:</string>
-  <string name="overviews_parent_type">Апп дахь үйлдэл</string>
   <string name="text_replaced_feedback">Текст солигдсон</string>
   <string name="switch_gesture_set">Зангааны багцыг сэлгэх</string>
   <string name="switch_gesture_set_to">Зангааны %1$d багц руу сэлгэх</string>
