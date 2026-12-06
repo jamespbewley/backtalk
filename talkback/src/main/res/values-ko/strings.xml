@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">초점 표시기 변경</string>
   <string name="title_pref_category_manage_gestures">동작</string>
   <string name="title_pref_manage_labels">맞춤 라벨</string>
-  <string name="title_pref_manage_customize_menus">메뉴 수정</string>
+  
   <string name="title_pref_category_context_menu">TalkBack 메뉴 맞춤설정</string>
   <string name="title_pref_category_selector_menu">읽기 제어 기능 맞춤설정</string>
   <string name="title_pref_category_navigation_menu">탐색 옵션 수정</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack 지원 동작 처리</string>
   <string name="toast_pref_talkback_gesture_detection">설정을 활성화하려면 TalkBack을 껐다가 다시 켜보세요.</string>
   <string name="title_pref_auto_image_captioning">자동 설명</string>
-  <string name="title_pref_gemini_settings">Gemini 설정</string>
-  <string name="title_pref_gemini_enabled">Gemini 음성 명령</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">TalkBack 메뉴에서 \“이미지 설명\”을 선택하면 자세한 AI 생성 이미지 설명을 확인할 수 있습니다.\n\n이미지나 아이콘에 포커스를 맞추면 자동 설명을 볼 수도 있습니다. 자동 설명은 인터넷 연결 없이도 작동합니다.</string>
   <string name="title_pref_icon_detection">아이콘 자동 설명</string>
   <string name="title_pref_image_description">이미지 자동 설명</string>
   <string name="title_pref_text_recognition">이미지의 텍스트에 대한 자동 설명</string>
-  <string name="dialog_title_turn_on_image_description">설정에서 이미지 설명을 사용 설정하세요</string>
-  <string name="dialog_message_turn_on_image_description">이미지 자동 설명 또는 자세한 설명 기능을 사용 설정한 후 다시 시도해 보세요.</string>
-  <string name="title_pref_detailed_image_description">자세한 이미지 설명</string>
+  
+  
+  
   <string name="summary_pref_ai_description">TalkBack 메뉴에서 \"%1$s\" 항목을 선택하면 더 긴 설명을 들을 수 있습니다</string>
-  <string name="dialog_message_on_device_ai_description">지원되는 앱에서 이미지에 포커스를 맞추면 간략한 설명이 음성으로 제공됩니다.\n\n이미지는 사용자의 기기에서 처리되며 Google로 전송되지 않습니다. \n\n생성형 AI는 실험 기능이기 때문에 실수가 발생할 수 있습니다. 계속하면 <a href="https://policies.google.com/terms/generative-ai">Google 서비스 약관</a>에 동의하는 것으로 간주됩니다.</string>
-  <string name="enable_gemini">사용 설정</string>
-  <string name="powered_by_gemini">생성형 AI가 제공</string>
-  <string name="detailed_image_description_ongoing_hint">설명 가져오는 중</string>
-  <string name="detailed_image_description_result_prefix">감지됨: 이미지. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">이미지 자동 설명을 사용하려면 다운로드가 필요합니다</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">이미지는 사용자의 기기에서 처리되며 Google로 전송되지 않습니다.\n\n생성형 AI는 실험 기능이기 때문에 실수가 발생할 수 있습니다. 계속 진행하면 %1$s에 동의하는 것으로 간주됩니다.</string>
-  <string name="dialog_message_gen_ai_tos_link">Google 서비스 약관</string>
-  <string name="message_aifeature_downloading">AI 모델을 다운로드 중입니다. 잠시만 기다려 주세요. 준비되면 알려드리겠습니다.</string>
-  <string name="message_aifeature_downloading_with_progress">아직 다운로드가 진행 중입니다. %1$d/%2$dMB가 다운로드되었습니다.</string>
-  <string name="message_aifeature_download_complete">AI 모델이 다운로드되었습니다. 이제 TalkBack에서 이미지 설명을 생성할 수 있습니다.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">아이콘, 이미지, 이미지에 포함된 텍스트</string>
   <string name="summary_pref_auto_image_captioning_text_only">이미지에 포함된 텍스트에 대한 설명</string>
   <string name="summary_pref_auto_image_captioning_no_icon">이미지 및 이미지에 포함된 텍스트에 대한 설명</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">라벨이 지정되지 않은 아이콘에만 사용</string>
   <string name="summary_pref_auto_icon_detection_disabled">사용 안함</string>
   <string name="title_pref_enable_auto_image_caption">모든 이미지</string>
-  <string name="title_pref_enable_auto_image_caption_arg">모든 이미지\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">배터리 사용량이 크게 증가할 수 있습니다.</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">라벨이 지정되지 않은 이미지만</string>
   <string name="title_pref_disable_auto_image_caption">이미지 설명 안함</string>
   <string name="title_pref_enable_auto_icon_detection">모든 아이콘</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">라벨이 지정되지 않은 아이콘만</string>
   <string name="title_pref_disable_auto_icon_detection">아이콘 설명 안함</string>
-  <string name="dialog_message_on_device_ai_model_download">지원되는 앱에서 이미지에 포커스를 맞추면 간략한 설명이 음성으로 제공됩니다.\n\n이미지는 사용자의 기기에서 처리되며 Google로 전송되지 않습니다.\n\n생성형 AI는 실험 기능이기 때문에 실수가 발생할 수 있습니다. 계속 진행하면 %1$s에 동의하는 것으로 간주됩니다.</string>
-  <string name="title_pref_enable_gemini_support">사용</string>
-  <string name="title_pref_disable_gemini_support">사용 안함</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini가 사용 설정됨</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini가 사용 중지됨</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">화면 숨겨짐</string>
   <string name="screen_brightness_restored">화면 표시 중</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack 접근성 서비스에서 화면을 숨겼습니다.</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">접근성 볼륨을 높이거나 줄입니다.</string>
   <string name="summary_support_change_touch_explore_latency">입력 포커스 지연 시간 늘리기 또는 줄이기</string>
   <string name="summary_support_change_touch_focus_latency">포커스 지연 시간 늘리기 또는 줄이기</string>
-  <string name="summary_screen_overview">작업 버튼으로 화면 요약</string>
+  
   <string name="summary_screen_overview_no_actions">화면의 콘텐츠 요약 듣기</string>
   <string name="summary_image_caption">선택된 이미지 내 텍스트와 아이콘을 읽어줍니다.</string>
   <string name="summary_summarize_view">보기 요약 말하기</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">TalkBack으로 점자 디스플레이를 사용하는 방법을 알아보세요.</string>
   <string name="update_welcome_talkback_16.1">이번 TalkBack 업데이트에서는 화면 설명을 지원하는 언어가 추가되었으며 더욱 간편하게 TalkBack을 사용할 수 있도록 품질이 개선되었습니다.\n\n다음 화면에서는 이러한 변경사항에 관해 자세히 알아봅니다.\n\n이 정보는 나중에 TalkBack 설정 &gt; TalkBack의 새로운 기능에서 다시 확인할 수 있습니다.</string>
   <string name="update_welcome_talkback_16.1_tts">이번 TalkBack 업데이트에서는 화면 설명을 지원하는 언어가 추가되었으며 더욱 간편하게 TalkBack을 사용할 수 있도록 품질이 개선되었습니다.\n\n다음 화면에서는 이러한 변경사항에 관해 자세히 알아봅니다.\n\n이 정보는 나중에 TalkBack 설정에 있는 TalkBack의 새로운 기능에서 다시 확인할 수 있습니다.</string>
-  <string name="describe_screen_and_qna_title">\'화면 설명\' 및 \'Gemini에게 물어보기\'에 지원되는 새로운 언어</string>
-  <string name="describe_screen_and_qna_content">이제 \'화면 설명\' 및 \'Gemini에게 물어보기\'를 더 많은 언어로 사용할 수 있습니다. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;고객센터에서 자세히 알아보기&lt;/a&gt;</string>
+  
+  
   <string name="shortcut_for_dictation_title">음성 입력 바로가기</string>
   <string name="shortcut_for_dictation_content">Gboard를 사용할 때 이제 두 손가락으로 두 번 탭하여 음성 입력을 시작하거나 중지할 수 있습니다.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">휴대전화에서 열림</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">연결 확인</string>
   <string name="watch_remote_intent_error_confirmation_text">휴대전화가 연결되어 있는지 확인하세요.</string>
-  <string name="image_qna_voice_input_empty">인식된 음성이 없습니다.</string>
-  <string name="image_qna_answer_unavailable">제공된 답변이 없습니다.</string>
+  
+  
   <string name="title_pref_thick_border">두꺼운 테두리</string>
   <string name="title_pref_category_border_color">색상</string>
   <string name="title_pref_default_color">기본</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">포커스 지연 감소</string>
   <string name="detected_result">감지됨: %1$s</string>
   <string name="title_image_caption">이미지 설명</string>
-  <string name="image_caption_with_gemini_prefix">이 이미지를 설명해 주세요. 대답 시 마크업을 사용하지 마세요.</string>
-  <string name="image_qna_with_history">사용자와 AI 어시스턴트가 이미지에 관해 나눈 대화입니다. 아래에 제공된 기록을 바탕으로 사용자의 마지막 메시지에 이어서 대화를 계속하시기 바랍니다. 다음 안내를 따르세요.
-**안내:**
-* 질문에 대한 대답을 한 문장으로 시작하세요.
-* 그 후 도움이 될 것 같으면 자세히 설명할 수 있습니다.
-* 사용자의 의도가 의견을 듣는 것이라면 의견만 제시하세요. 그렇지 않은 경우 사실에 충실하세요.
-* 사용자가 화면에서 어떤 항목의 위치를 묻는 경우, 화면에 표시되는 다른 요소가 아닌 전체 화면을 기준으로 위치를 설명하세요(예: \'오른쪽 상단의 탭 표시줄에 있음\'). 좌우를 혼동하지 않도록 신중하게 생각하세요.
-* 사용자가 화면과 상호작용하도록 요청하는 경우(예: 탭, 스크롤, 탭, 검색) \'죄송합니다. 현재는 화면에 관한 질문에만 답변할 수 있습니다\'라고 대답해야 합니다.
-* 사용자가 스크린샷에 표시되지 않는 정보에 대해 질문하는 경우 화면에 정보가 표시되지 않는다고 명확히 설명한 후 일반적인 지식을 바탕으로 질문에 답변하세요.
-* 대답에 마크다운을 사용하지 마세요.
-**대화 기록:**</string>
-  <string name="screen_qna_with_history">사용자와 AI 어시스턴트가 화면에 관해 나눈 대화입니다. 아래에 제공된 기록을 바탕으로 사용자의 마지막 메시지에 이어서 대화를 계속하시기 바랍니다. 다음 안내를 따르세요.
-**안내:**
-* 질문에 대한 대답을 한 문장으로 시작하세요.
-* 그 후 도움이 될 것 같으면 자세히 설명할 수 있습니다.
-* 사용자의 의도가 의견을 듣는 것이라면 의견만 제시하세요. 그렇지 않은 경우 사실에 충실하세요.
-* 사용자가 화면에서 어떤 항목의 위치를 묻는 경우, 화면에 표시되는 다른 요소가 아닌 전체 화면을 기준으로 위치를 설명하세요(예: \'오른쪽 상단의 탭 표시줄에 있음\'). 좌우를 혼동하지 않도록 신중하게 생각하세요.
-* 사용자가 화면과 상호작용하도록 요청하는 경우(예: 탭, 스크롤, 탭, 검색) \'죄송합니다. 현재는 화면에 관한 질문에만 답변할 수 있습니다\'라고 대답해야 합니다.
-* 사용자가 스크린샷에 표시되지 않는 정보에 대해 질문하는 경우 화면에 정보가 표시되지 않는다고 명확히 설명한 후 일반적인 지식을 바탕으로 질문에 답변하세요.
-* 대답에 마크다운을 사용하지 마세요.
-**대화 기록:**</string>
-  <string name="image_qna_question_prefix">사용자: %1$s</string>
-  <string name="image_qna_answer_prefix">모델: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [사용자와 모델이 대화를 번갈아 이어 가기] ...</string>
-  <string name="screen_overview_with_screenshot">휴대전화를 볼 수 없는 사용자가 휴대전화 화면에 표시된 내용을 이해할 수 있도록 도와야 합니다. 몇 문장으로 이 스크린샷을 설명해 주세요.
-
-안내
-답변은 \'화면에 표시되는 내용은\'이라는 말로 시작하세요.
-답변의 시작 부분에는 화면에서 가장 중요하고 눈에 띄는 콘텐츠를 설명해야 합니다. 다음은 설명할 가장 중요하고 두드러진 콘텐츠의 예입니다.
-* 채팅 앱: 최근 메시지의 발신자 및 메시지 내용
-* 소셜 미디어 앱: 첫 번째 게시물(게시물 작성자, 메시지 내용, 이미지 설명 포함)
-* 뉴스 앱: 기사 제목, 주요 이미지 설명
-* 쇼핑 앱: 표시된 제품의 설명 및 가격
-* 캘린더 앱: 다음 일정 및 이후에 표시되는 다른 일정 수
-* 메시지 목록: 이름 및 미리보기(첫 번째 메시지), 이름(두 번째 이후부터 표시되는 메시지), 읽지 않은 메시지 수
-
-이후에는 답변에서 탐색 메뉴 및 눈에 띄는 버튼의 공간적 위치와 용도를 설명할 수 있습니다.
-상단의 상태 표시줄에 있는 콘텐츠(예: 시간, 네트워크 상태, 배터리)를 언급하지 마세요.
-대답 시 마크다운을 사용하지 마세요.</string>
-  <string name="title_gemini_opt_in_dialog">이미지에 대한 자세한 설명을 표시하시겠습니까?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">이미지 설명을 표시하시겠습니까?</string>
-  <string name="title_gemini_result_dialog">감지됨: 이미지</string>
-  <string name="title_gemini_result_bottom_sheet">이미지 설명</string>
-  <string name="title_gemini_screen_overview_result_dialog">화면 설명</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">요약</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">작업</string>
-  <string name="positive_button_gemini_opt_in_dialog">사용 설정</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">동의</string>
-  <string name="negative_button_gemini_opt_in_dialog">나중에</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">설정으로 이동</string>
-  <string name="positive_button_gemini_download_dialog">다운로드 및 사용 설정</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">텍스트, \'%1$s\'</string>
   <string name="detected_icon_label">아이콘, \'%1$s\'</string>
   <string name="detected_image_description">이미지, \'%1$s\'</string>
   <string name="medium_confidence_image_description">%1$s 설명 정확성이 보통입니다.</string>
   <string name="low_confidence_image_description">%1$s 설명 정확성이 낮습니다.</string>
   <string name="action_activate">활성화</string>
-  <string name="action_jump_focus">요소로 포커스 이동</string>
-  <string name="screen_overview_top_images_header">주요 이미지:</string>
-  <string name="screen_overview_heres_the_elements">앱에서 찾은 요소는 다음과 같습니다</string>
-  <string name="screen_overview_no_result">화면을 요약할 수 없음</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">이미지를 설명하는 텍스트가 없습니다.</string>
   <string name="image_caption_with_hide_screen">화면이 숨겨져 있는 경우 이미지 설명을 사용할 수 없습니다. 화면을 표시하고 다시 시도해 보세요.</string>
   <string name="feedback_button_state_set">선택됨</string>
   <string name="feedback_button_state_unset">선택되지 않음</string>
-  <string name="action_text_like_button">만족스러운 대답으로 표시</string>
-  <string name="action_text_dislike_button">불만족스러운 대답으로 표시</string>
-  <string name="action_text_clear_like_button">만족스러운 대답 지우기</string>
-  <string name="action_text_clear_dislike_button">불만족스러운 대답 지우기</string>
+  
+  
+  
+  
   <string name="action_not_supported">지원되지 않는 작업입니다.</string>
   <string name="hint_select_action">지원되는 작업을 선택해 주세요.</string>
   <string name="no_action_available">작업이 없습니다.</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">아이콘 자동 설명 삭제됨</string>
   <string name="delete_image_description_hint">이미지 자동 설명 삭제됨</string>
   <string name="delete_all_image_captioning_hint">이미지 및 아이콘 자동 설명이 삭제됨</string>
-  <string name="gemini_enable_dialog_title">TalkBack에서 Gemini 사용</string>
-  <string name="gemini_disable_dialog_message">Gemini로 화면 이해하기</string>
-  <string name="disable_gemini_dialog_subtext">Gemini로 화면 이해하기를 사용하도록 설정</string>
-  <string name="ai_services_update_dialog_title">%1$s 앱을 업데이트하여 이미지 설명 사용하기</string>
-  <string name="ai_services_update_dialog_message">이미지 설명을 들으려면 Google Play에서 최신 버전의 %1$s 앱을 다운로드하세요.\n\n다운로드가 완료되면 TalkBack 설정으로 돌아와 자동 이미지 설명 기능을 다시 사용 설정하세요.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play로 이동</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">프라이빗 컴퓨트 서비스</string>
-  <string name="gemini_error_message">문제가 발생했습니다. 다시 시도해 주세요.</string>
-  <string name="gemini_block_message">이미지를 처리할 수 없음</string>
-  <string name="gemini_network_error">인터넷에 연결되어 있지 않습니다. Wi-Fi 또는 모바일 네트워크를 확인한 후 다시 시도하세요.</string>
-  <string name="gemini_screenshot_unavailable">화면 캡처를 사용할 수 없음</string>
-  <string name="gemini_error_parsing_result">Gemini 대답 파싱 오류</string>
-  <string name="detailed_image_description_icon_result">아이콘: %1$s</string>
-  <string name="detailed_image_description_ocr_result">이미지의 텍스트: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. 자세한 이미지 설명을 가져올 수 없습니다.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. 자세한 이미지 설명을 확인하려면 인터넷에 연결하세요.</string>
-  <string name="image_qna_button_text">Gemini에게 물어보기</string>
-  <string name="image_qna_voice_input_listening">듣는 중</string>
-  <string name="image_qna_voice_input_description">이미지에 관해 질문하세요.</string>
-  <string name="image_qna_typing_button_text">Gemini에 질문 입력</string>
-  <string name="image_qna_send_button_text">물어보기</string>
-  <string name="image_qna_speak_question_description">질문 말하기</string>
-  <string name="overviews_summary_intro">이 앱 화면의 요약: %1$s</string>
-  <string name="overviews_node_not_found">죄송합니다. 더 이상 화면의 해당 부분을 찾을 수 없습니다.</string>
-  <string name="overviews_images_in_app">주요 이미지 찾음</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">앱에서의 활동</string>
-  <string name="overviews_actions_in_app_description">이 앱 화면에서 할 수 있는 주요 작업은 다음과 같습니다.</string>
-  <string name="overviews_parent_type">앱에서의 활동</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">텍스트 대체됨</string>
   <string name="switch_gesture_set">제스처 세트 전환</string>
   <string name="switch_gesture_set_to">%1$d 제스처 세트로 전환</string>
