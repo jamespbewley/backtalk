@@ -705,17 +705,12 @@ public class SelectorController implements UserInputEventListener {
   /** Selector event notifier. */
   private final SelectorEventNotifier selectorEventNotifier;
 
-  private final OnSharedPreferenceChangeListener sharedPreferenceChangeListener =
-      (prefs, key) -> {
-        // Clears selector gestures but doesn't update them now because GestureShortcutMapping
-        // hasn't finished reloading yet.
-        cachedAdjustSelectedSettingGestureNames = null;
-        // HAROLD (layer 4, Batch E): Rotor Items edits apply live — drop the cached
-        // configuration so the next cycle rebuild reads the new order/enabled set.
-        if (TextUtils.equals(key, context.getString(R.string.pref_harold_rotor_items_key))) {
-          cachedRotorConfiguration = null;
-        }
-      };
+  // HAROLD (layer 4, Batch E, B6-fix2): assigned in the constructor, after
+  // this.context — a field initializer runs before the constructor body, so it
+  // cannot read the blank final `context` (javac: variable might not have been
+  // initialized). The listener only fires after construction, so the move is
+  // behavior-identical.
+  private final OnSharedPreferenceChangeListener sharedPreferenceChangeListener;
 
   /** HAROLD (layer 4, Batch E): cached Rotor Items configuration; see {@link #getRotorConfiguration()}. */
   private RotorItem.@Nullable Configuration cachedRotorConfiguration;
@@ -775,6 +770,17 @@ public class SelectorController implements UserInputEventListener {
       VolumeMonitor volumeMonitor,
       CollectionState collectionState) {
     this.context = context;
+    sharedPreferenceChangeListener =
+        (prefs, key) -> {
+          // Clears selector gestures but doesn't update them now because GestureShortcutMapping
+          // hasn't finished reloading yet.
+          cachedAdjustSelectedSettingGestureNames = null;
+          // HAROLD (layer 4, Batch E): Rotor Items edits apply live — drop the cached
+          // configuration so the next cycle rebuild reads the new order/enabled set.
+          if (TextUtils.equals(key, context.getString(R.string.pref_harold_rotor_items_key))) {
+            cachedRotorConfiguration = null;
+          }
+        };
     this.pipeline = pipeline;
     this.actorState = actorState;
     this.accessibilityFocusMonitor = accessibilityFocusMonitor;
