@@ -170,7 +170,6 @@
         <ignore regexp="ai_service_error_timeout" />
         <ignore regexp="ai_service_error_with_code" />
         <ignore regexp="ai_service_error_with_details" />
-        <ignore regexp="summary_pref_gemini_api_key_other_service" />
         <ignore regexp="title_pref_restore_focus_on_back" />
         <ignore regexp="summary_pref_restore_focus_on_back" />
         <ignore regexp="title_pref_scroll_to_restore_previous_focus" />
@@ -179,8 +178,6 @@
         <ignore regexp="category_expanded" />
         <ignore regexp="title_selector_vertical_navigation" />
         <ignore regexp="summary_selector_vertical_navigation" />
-        <ignore regexp="title_pref_gemini_model" />
-        <ignore regexp="gemini_model_dialog_message" />
         <ignore regexp="title_pref_touch_stops_speech" />
         <ignore regexp="title_pref_selector_links_controls_web_only" />
         <ignore regexp="shortcut_scroll_to_top" />
@@ -276,16 +273,7 @@
         <ignore regexp="template_media_volume_change_increase" />
         <ignore regexp="title_pref_media_controls" />
         <ignore regexp="title_pref_media_volume" />
-        <ignore regexp="gemini_api_key_dialog_message" />
-        <ignore regexp="gemini_api_key_get" />
-        <ignore regexp="gemini_api_key_hint" />
-        <ignore regexp="gemini_api_key_save" />
-        <ignore regexp="gemini_api_terms_link" />
-        <ignore regexp="summary_pref_gemini_api_key_built_in" />
-        <ignore regexp="summary_pref_gemini_api_key_not_set" />
-        <ignore regexp="summary_pref_gemini_api_key_set" />
         <ignore regexp="summary_pref_scripts" />
-        <ignore regexp="title_pref_gemini_api_key" />
         <ignore regexp="title_pref_speech_control" />
         <ignore regexp="update_wifi_download_failed" />
         <ignore regexp="title_pref_swipe_before_lift" />

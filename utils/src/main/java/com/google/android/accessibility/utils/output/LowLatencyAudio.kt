@@ -48,7 +48,7 @@ import java.util.concurrent.TimeUnit
  * The track keeps running while there is something to play and for a moment after, so that the
  * next sound starts at once, then pauses. Its thread ends then, and nothing runs until the next
  * sound or speech. While an app records from the microphone, the track pauses as soon as what it
- * played has been heard: some apps, such as Gemini, don't take the user's voice while accessibility
+ * played has been heard: some apps, such as voice assistants, don't take the user's voice while accessibility
  * audio plays, even silence. Speech and sounds that start while an app records play the usual
  * way instead, for the same reason.
  */
@@ -992,7 +992,7 @@ class LowLatencyAudio private constructor(context: Context, private val attribut
 
     /**
      * Whether an app is recording from the microphone. Speech and sounds then play the usual way:
-     * some apps, such as Gemini, don't hear the user while the accessibility service itself plays
+     * some apps, such as voice assistants, don't hear the user while the accessibility service itself plays
      * audio, but do while the speech engine plays it.
      */
     @JvmStatic fun isMicrophoneInUse(): Boolean = microphoneInUse

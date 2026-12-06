@@ -93,7 +93,6 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import androidx.core.view.accessibility.AccessibilityWindowInfoCompat;
 import com.google.android.accessibility.talkback.ActorState;
 import com.google.android.accessibility.talkback.Feedback;
-import com.google.android.accessibility.talkback.Feedback.GeminiRequest;
 import com.google.android.accessibility.talkback.Feedback.TalkBackUI;
 import com.google.android.accessibility.talkback.Feedback.TalkBackUI.Item;
 import com.google.android.accessibility.talkback.Feedback.TriggerIntent.Action;
@@ -129,7 +128,6 @@ import com.google.android.accessibility.talkback.trainingcommon.content.Tutorial
 import com.google.android.accessibility.talkback.utils.DateTimeUtils;
 import com.google.android.accessibility.talkback.utils.DebugProperties;
 import com.google.android.accessibility.talkback.utils.FocusIndicatorUtils;
-import com.google.android.accessibility.talkback.utils.GeminiCommandUtils;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
 import com.google.android.accessibility.utils.AccessibilityServiceCompatUtils;
 import com.google.android.accessibility.utils.monitor.RecentUserInput;
@@ -440,10 +438,8 @@ public class GestureController {
           pipeline.returnFeedback(
               eventId, Feedback.systemAction(AccessibilityService.GLOBAL_ACTION_BACK));
     } else if (action.equals(service.getString(R.string.shortcut_value_home))) {
-      // Dismiss overlays such as TalkBack menu, Gemini bottom sheet dialog and screen search.
+      // Dismiss overlays such as TalkBack menu and screen search.
       menuManager.dismissAll();
-      pipeline.returnFeedback(
-          eventId, Feedback.geminiAction(GeminiRequest.Action.DISMISS_BOTTOM_SHEET));
       pipeline.returnFeedback(eventId, Feedback.universalSearch(CANCEL_SEARCH));
 
       result =
@@ -702,23 +698,6 @@ public class GestureController {
       result =
           pipeline.returnFeedback(
               eventId, Feedback.performBrailleDisplayAction(TOGGLE_BRAILLE_DISPLAY_ON_OR_OFF));
-    } else if (action.equals(service.getString(R.string.shortcut_value_screen_overview))) {
-      result =
-          pipeline.returnFeedback(
-              EVENT_ID_UNTRACKED,
-              GeminiCommandUtils.feedbackForScreenOverview(
-                  service,
-                  accessibilityFocusMonitor.getAccessibilityFocus(
-                      /* useInputFocusIfEmpty= */ false)));
-    } else if (action.equals(service.getString(R.string.shortcut_value_describe_image))) {
-      result =
-          pipeline.returnFeedback(
-              EVENT_ID_UNTRACKED,
-              GeminiCommandUtils.feedbackForDescribeImage(
-                  service,
-                  accessibilityFocusMonitor.getAccessibilityFocus(
-                      /* useInputFocusIfEmpty= */ false),
-                  actorState));
     } else if (action.equals(service.getString(R.string.shortcut_value_row_up))) {
       result =
           pipeline.returnFeedback(

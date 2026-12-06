@@ -27,7 +27,6 @@ import com.google.android.accessibility.talkback.actor.NodeActionPerformer;
 import com.google.android.accessibility.talkback.actor.PassThroughModeActor;
 import com.google.android.accessibility.talkback.actor.SpeechRateAndPitchActor;
 import com.google.android.accessibility.talkback.actor.TextEditActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor;
 import com.google.android.accessibility.talkback.actor.search.UniversalSearchActor;
 import com.google.android.accessibility.talkback.focusmanagement.record.AccessibilityFocusActionHistory;
 import com.google.android.accessibility.utils.StringBuilderUtils;
@@ -110,9 +109,6 @@ public class ActorStateWritable {
   /** Read-only on-demand data-puller for CustomLabelManager state data. */
   public final LabelManager.State labelerState;
 
-  /** Read-only on-demand data-reader for Gemini state data. */
-  public final GeminiActor.State geminiState;
-
   /** Read-only on-demand data-puller for search state data. */
   public final UniversalSearchActor.State searchState;
 
@@ -134,7 +130,6 @@ public class ActorStateWritable {
       SpeechRateAndPitchActor.RateState speechRateState,
       PassThroughModeActor.State passThroughModeState,
       LabelManager.State labelerState,
-      GeminiActor.State geminiState,
       UniversalSearchActor.State searchState,
       TextEditActor.State editState) {
     this.dimScreen = dimScreen;
@@ -148,7 +143,6 @@ public class ActorStateWritable {
     this.speechRateState = speechRateState;
     this.passThroughModeState = passThroughModeState;
     this.labelerState = labelerState;
-    this.geminiState = geminiState;
     this.searchState = searchState;
     this.editState = editState;
   }
@@ -217,8 +211,6 @@ public class ActorStateWritable {
             "speechRatePercent", speechRateState.getSpeechRatePercentage(), 100),
         StringBuilderUtils.optionalTag(
             "passThroughModeState", passThroughModeState.isPassThroughModeActive()),
-        StringBuilderUtils.optionalTag("hasAiCore", geminiState.hasAiCore()),
-        StringBuilderUtils.optionalTag("isAiFeatureAvailable", geminiState.isAiFeatureAvailable()),
         StringBuilderUtils.optionalText("searchKeyword", searchState.getLastKeyword()));
   }
 }

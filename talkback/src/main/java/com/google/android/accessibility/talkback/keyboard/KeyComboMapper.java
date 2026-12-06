@@ -97,7 +97,6 @@ import com.google.android.accessibility.talkback.selector.SelectorController.Ann
 import com.google.android.accessibility.talkback.training.TutorialInitiator;
 import com.google.android.accessibility.talkback.trainingcommon.TrainingActivity;
 import com.google.android.accessibility.talkback.utils.DateTimeUtils;
-import com.google.android.accessibility.talkback.utils.GeminiCommandUtils;
 import com.google.android.accessibility.talkback.utils.VerbosityPreferences;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
 import com.google.android.accessibility.utils.Performance.EventId;
@@ -670,23 +669,6 @@ public class KeyComboMapper {
           result = pipeline.returnFeedback(eventId, Feedback.dimScreen(DIM));
         }
       }
-      case SCREEN_OVERVIEW ->
-          result =
-              pipeline.returnFeedback(
-                  eventId,
-                  GeminiCommandUtils.feedbackForScreenOverview(
-                      accessibilityService,
-                      accessibilityFocusMonitor.getAccessibilityFocus(
-                          /* useInputFocusIfEmpty= */ false)));
-      case DESCRIBE_IMAGE ->
-          result =
-              pipeline.returnFeedback(
-                  eventId,
-                  GeminiCommandUtils.feedbackForDescribeImage(
-                      accessibilityService,
-                      accessibilityFocusMonitor.getAccessibilityFocus(
-                          /* useInputFocusIfEmpty= */ false),
-                      actorState));
       case REFOCUS_CURRENT_NODE -> {
         AccessibilityNodeInfoCompat currentFocusedNode =
             accessibilityFocusMonitor.getAccessibilityFocus(

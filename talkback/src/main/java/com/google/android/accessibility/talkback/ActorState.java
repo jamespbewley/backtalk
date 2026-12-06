@@ -27,7 +27,6 @@ import com.google.android.accessibility.talkback.actor.NodeActionPerformer;
 import com.google.android.accessibility.talkback.actor.PassThroughModeActor;
 import com.google.android.accessibility.talkback.actor.SpeechRateAndPitchActor;
 import com.google.android.accessibility.talkback.actor.TextEditActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor;
 import com.google.android.accessibility.talkback.actor.search.UniversalSearchActor;
 import com.google.android.accessibility.talkback.focusmanagement.record.AccessibilityFocusActionHistory;
 import com.google.android.accessibility.utils.labeling.LabelManager;
@@ -117,10 +116,6 @@ public final class ActorState {
 
   public LabelManager.State getLabelManagerState() {
     return writable.labelerState;
-  }
-
-  public GeminiActor.State getGeminiState() {
-    return writable.geminiState;
   }
 
   public UniversalSearchActor.State getSearchState() {

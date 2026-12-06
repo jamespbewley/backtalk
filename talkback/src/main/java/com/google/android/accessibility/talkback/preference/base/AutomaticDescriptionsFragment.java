@@ -16,27 +16,20 @@
 
 package com.google.android.accessibility.talkback.preference.base;
 
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.GEMINI_OPT_IN_CONSENT;
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.GEMINI_OPT_IN_DISSENT;
-import static com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.GEMINI_OPT_IN_SHOW_DIALOG;
 import static com.google.android.accessibility.talkback.dynamicfeature.ModuleDownloadPrompter.Requester.SETTINGS;
 import static com.google.android.accessibility.talkback.dynamicfeature.ModuleStateManager.setLegacyUninstall;
-import static com.google.android.accessibility.talkback.imagecaption.ImageCaptionConstants.FeatureSwitchDialogResources.IMAGE_DESCRIPTION_AICORE_OPT_IN;
 import static com.google.android.accessibility.talkback.imagecaption.ImageCaptionUtils.CaptionType.ICON_LABEL;
 import static com.google.android.accessibility.talkback.imagecaption.ImageCaptionUtils.CaptionType.IMAGE_DESCRIPTION;
 import static com.google.android.accessibility.talkback.imagecaption.ImageCaptionUtils.getAutomaticImageCaptioningState;
 import static com.google.android.accessibility.talkback.imagecaption.Request.ERROR_INSUFFICIENT_STORAGE;
 import static com.google.android.accessibility.talkback.imagecaption.Request.ERROR_NETWORK_ERROR;
-import static com.google.common.util.concurrent.MoreExecutors.directExecutor;
 
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.SharedPreferences;
 import android.content.SharedPreferences.Editor;
-import android.content.SharedPreferences.OnSharedPreferenceChangeListener;
 import android.os.Bundle;
 import androidx.fragment.app.FragmentActivity;
-import android.text.TextUtils;
 import android.widget.Toast;
 import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
@@ -44,17 +37,10 @@ import androidx.annotation.VisibleForTesting;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import androidx.preference.Preference;
 import androidx.preference.Preference.OnPreferenceClickListener;
-import androidx.preference.TwoStatePreference;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.TalkBackAnalyticsImpl;
 import com.google.android.accessibility.talkback.TalkBackService;
 import com.google.android.accessibility.talkback.actor.ImageCaptioner;
-import com.google.android.accessibility.talkback.actor.gemini.AiCoreEndpoint;
-import com.google.android.accessibility.talkback.actor.gemini.AiCoreEndpoint.AiFeatureDownloadCallback;
-import com.google.android.accessibility.talkback.actor.gemini.AiServicePreference;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiApiKeyPreference;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiModelPreference;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics;
 import com.google.android.accessibility.talkback.analytics.TalkBackAnalytics.ImageCaptionLogKeys;
 import com.google.android.accessibility.talkback.dynamicfeature.DownloaderFactory;
@@ -77,15 +63,11 @@ import com.google.android.accessibility.utils.SharedPreferencesUtils;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
 import com.google.common.collect.ImmutableList;
 import com.google.common.collect.ImmutableMap;
-import com.google.common.util.concurrent.FutureCallback;
-import com.google.common.util.concurrent.Futures;
-import com.google.common.util.concurrent.ListenableFuture;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
-import java.util.Optional;
 
 /** A {@link TalkbackBaseFragment} to hold a set of automatic descriptions preferences. */
 public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
@@ -102,9 +84,6 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
   private TalkBackAnalytics analytics;
   private SharedPreferences prefs;
   @Nullable private ModuleStateManager moduleStateManager;
-  @Nullable private AiCoreEndpoint aiCoreEndpoint;
-  @Nullable private ListenableFuture<Boolean> hasAiCoreFuture;
-  private Optional<Boolean> useAiCore = Optional.empty();
 
   public AutomaticDescriptionsFragment() {
     super(R.xml.automatic_descriptions_preferences);
@@ -125,11 +104,6 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
 
     analytics = new TalkBackAnalyticsImpl(context);
     prefs = SharedPreferencesUtils.getSharedPreferences(context);
-
-    if (aiCoreEndpoint == null) {
-      aiCoreEndpoint = new AiCoreEndpoint(context, /* withService= */ false);
-    }
-    hasAiCoreFuture = aiCoreEndpoint.hasAiCoreAsynchronous();
 
     if (moduleStateManager == null) {
       moduleStateManager =
@@ -154,11 +128,6 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
     setupIconDetectionPreference();
     setupImageDescriptionPreference();
     setupTextRecognitionPreference();
-    setupDetailedImageDescriptionPreference(
-        FeatureSwitchDialogResources.DETAILED_IMAGE_DESCRIPTION);
-    GeminiApiKeyPreference.setUp(this);
-    GeminiModelPreference.setUp(this);
-    AiServicePreference.setUp(this);
   }
 
   @Override
@@ -171,68 +140,7 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
       MddNotification.cancel(context);
     }
 
-    if (useAiCore.isPresent()) {
-      // Refresh the UI of the image description preference.
-      Preference imageDescriptionPreference =
-          findPreferenceByResId(R.string.pref_image_description_key);
-
-      if (imageDescriptionPreference == null || !ImageCaptioner.supportsIconDetection(context)) {
-        return;
-      }
-
-      if (useAiCore.get()) {
-        setupPreferenceForGeminiNano(imageDescriptionPreference);
-      } else {
-        setupPreferenceForGarcon(imageDescriptionPreference);
-      }
-
-      setupDetailedImageDescriptionPreference(
-          FeatureSwitchDialogResources.DETAILED_IMAGE_DESCRIPTION);
-    }
-    prefs.registerOnSharedPreferenceChangeListener(onSharedPreferenceChangeListener);
   }
-
-  @Override
-  public void onPause() {
-    super.onPause();
-    prefs.unregisterOnSharedPreferenceChangeListener(onSharedPreferenceChangeListener);
-  }
-
-  private final OnSharedPreferenceChangeListener onSharedPreferenceChangeListener =
-      new OnSharedPreferenceChangeListener() {
-        @Override
-        public void onSharedPreferenceChanged(SharedPreferences prefs, String key) {
-          if (!isAdded() || (getActivity() == null)) {
-            LogUtils.w(
-                TAG, "Fragment is not attached to activity, do not update the setting page.");
-            return;
-          }
-
-          if (TextUtils.equals(
-              key,
-              getString(
-                  FeatureSwitchDialogResources.DETAILED_IMAGE_DESCRIPTION
-                      .switchPreferenceKeys
-                      .switchKey))) {
-            TwoStatePreference preference =
-                findPreference(
-                    getString(
-                        FeatureSwitchDialogResources.DETAILED_IMAGE_DESCRIPTION
-                            .switchPreferenceKeys
-                            .switchKey));
-            if (preference != null) {
-              preference.setChecked(
-                  getBooleanPref(
-                      FeatureSwitchDialogResources.DETAILED_IMAGE_DESCRIPTION
-                          .switchPreferenceKeys
-                          .switchKey,
-                      FeatureSwitchDialogResources.DETAILED_IMAGE_DESCRIPTION
-                          .switchPreferenceKeys
-                          .switchDefaultValue));
-            }
-          }
-        }
-      };
 
   @Override
   public void onDestroy() {
@@ -241,26 +149,12 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
       moduleStateManager = null;
     }
 
-    if (aiCoreEndpoint != null) {
-      aiCoreEndpoint.setAiFeatureDownloadCallback(null);
-      aiCoreEndpoint.onUnbind();
-      aiCoreEndpoint = null;
-    }
-
     super.onDestroy();
   }
 
   @VisibleForTesting
   void setModuleStateManager(ModuleStateManager moduleStateManager) {
     this.moduleStateManager = moduleStateManager;
-  }
-
-  @VisibleForTesting
-  void setAiCoreEndpoint(AiCoreEndpoint endpoint) {
-    if (aiCoreEndpoint != null) {
-      aiCoreEndpoint.onUnbind();
-    }
-    aiCoreEndpoint = endpoint;
   }
 
   private void setupIconDetectionPreference() {
@@ -309,31 +203,7 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
       return;
     }
 
-    Futures.addCallback(
-        hasAiCoreFuture,
-        new FutureCallback<Boolean>() {
-          @Override
-          public void onSuccess(Boolean hasAiCore) {
-            if (hasAiCore && GeminiConfiguration.isOnDeviceGeminiImageCaptioningEnabled(context)) {
-              useAiCore = Optional.of(true);
-              getActivity()
-                  .runOnUiThread(() -> setupPreferenceForGeminiNano(imageDescriptionPreference));
-            } else {
-              useAiCore = Optional.of(false);
-              getActivity()
-                  .runOnUiThread(() -> setupPreferenceForGarcon(imageDescriptionPreference));
-            }
-            moduleStateManager.setHasAiCore(useAiCore);
-          }
-
-          @Override
-          public void onFailure(Throwable t) {
-            useAiCore = Optional.of(false);
-            getActivity().runOnUiThread(() -> setupPreferenceForGarcon(imageDescriptionPreference));
-            moduleStateManager.setHasAiCore(useAiCore);
-          }
-        },
-        directExecutor());
+    setupPreferenceForGarcon(imageDescriptionPreference);
   }
 
   /** Updates the summary of preference and sets {@link OnPreferenceClickListener}. */
@@ -420,140 +290,6 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
         FeatureSwitchDialogResources.IMAGE_DESCRIPTION);
   }
 
-  private void setupPreferenceForGeminiNano(Preference optInPreference) {
-    FeatureSwitchDialogResources switchDialogResources;
-    if (getBooleanPref(
-        IMAGE_DESCRIPTION_AICORE_OPT_IN.switchPreferenceKeys.switchKey,
-        IMAGE_DESCRIPTION_AICORE_OPT_IN.switchPreferenceKeys.switchDefaultValue)) {
-      boolean isAiFeatureDownloading = false;
-      if (aiCoreEndpoint != null) {
-        isAiFeatureDownloading = aiCoreEndpoint.isAiFeatureDownloading();
-        if (isAiFeatureDownloading) {
-          aiCoreEndpoint.setAiFeatureDownloadCallback(
-              new AiFeatureDownloadCallback() {
-                @Override
-                public void onDownloadProgress(long currentSizeInBytes, long totalSizeInBytes) {
-                  // Do nothing.
-                }
-
-                @Override
-                public void onDownloadCompleted() {
-                  FragmentActivity activity = getActivity();
-                  if (activity == null) {
-                    LogUtils.d(TAG, "AiFeature download completed - The activity is null.");
-                    return;
-                  }
-                  getActivity().runOnUiThread(() -> setupPreferenceForGeminiNano(optInPreference));
-                }
-              });
-        }
-      }
-
-      if (isAiFeatureDownloading) {
-        optInPreference.setSummary(R.string.summary_pref_module_downloading);
-        optInPreference.setOnPreferenceClickListener(
-            pref -> {
-              showToast(getActivity(), R.string.message_aifeature_downloading);
-              return true;
-            });
-      } else {
-        switchDialogResources = FeatureSwitchDialogResources.IMAGE_DESCRIPTION_AICORE_SCOPE;
-        optInPreference.setSummary(
-            getSummaryFromFeatureSwitchDialog(context, prefs, switchDialogResources));
-        optInPreference.setOnPreferenceClickListener(
-            pref -> {
-              if (displayDialogForGeminiNano(optInPreference)) {
-                return true;
-              }
-
-              new FeatureSwitchDialog(context, switchDialogResources, /* isDeletable= */ false) {
-                @Override
-                public void handleDialogClick(int buttonClicked) {
-                  super.handleDialogClick(buttonClicked);
-                  switch (buttonClicked) {
-                    case DialogInterface.BUTTON_POSITIVE -> {
-                      setupPreferenceForGeminiNano(optInPreference);
-                      return;
-                    }
-                    case DialogInterface.BUTTON_NEGATIVE -> {
-                      return;
-                    }
-                    default -> {
-                      // do nothing.
-                    }
-                  }
-                }
-              }.setIncludeNegativeButton(false).showDialog();
-
-              return true;
-            });
-      }
-    } else {
-      switchDialogResources = IMAGE_DESCRIPTION_AICORE_OPT_IN;
-      FeatureSwitchDialog optinDialog =
-          new FeatureSwitchDialog(
-              context, switchDialogResources, /* isDeletable= */ false, R.string.enable_gemini) {
-            @Override
-            public void handleDialogClick(int buttonClicked) {
-              switch (buttonClicked) {
-                case DialogInterface.BUTTON_POSITIVE -> {
-                  SharedPreferencesUtils.putBooleanPref(
-                      prefs,
-                      context.getResources(),
-                      switchDialogResources.switchPreferenceKeys.switchKey,
-                      true);
-                  setupPreferenceForGeminiNano(optInPreference);
-                  analytics.onGeminiOptInFromSettings(
-                      GEMINI_OPT_IN_CONSENT, /* serverSide= */ false);
-                  return;
-                }
-                case DialogInterface.BUTTON_NEGATIVE -> {
-                  analytics.onGeminiOptInFromSettings(
-                      GEMINI_OPT_IN_DISSENT, /* serverSide= */ false);
-                  return;
-                }
-                default -> {
-                  // do nothing.
-                }
-              }
-            }
-          };
-
-      optInPreference.setSummary(R.string.summary_pref_auto_image_captioning_disabled);
-      optInPreference.setOnPreferenceClickListener(
-          pref -> {
-            if (displayDialogForGeminiNano(optInPreference)) {
-              return true;
-            }
-
-            optinDialog.showDialog();
-            analytics.onGeminiOptInFromSettings(GEMINI_OPT_IN_SHOW_DIALOG, /* serverSide= */ false);
-            return true;
-          });
-    }
-  }
-
-  private boolean displayDialogForGeminiNano(Preference optInPreference) {
-    if (aiCoreEndpoint != null) {
-      if (aiCoreEndpoint.needAiCoreUpdate()) {
-        aiCoreEndpoint.displayAiCoreUpdateDialog();
-        return true;
-      } else if (aiCoreEndpoint.needAstreaUpdate()) {
-        aiCoreEndpoint.displayAstreaUpdateDialog();
-        return true;
-      } else if (aiCoreEndpoint.isAiFeatureDownloadable()) {
-        // Show the feature download dialog if the feature state backs to DOWNLOADABLE.
-        aiCoreEndpoint.displayAiFeatureDownloadDialog(
-            unused -> {
-              setupPreferenceForGeminiNano(optInPreference);
-            });
-        return true;
-      }
-    }
-
-    return false;
-  }
-
   private ImmutableMap<Preference, FeatureSwitchDialogResources>
       getPreferencesAndResourcesForDynamicFeature() {
     Map<Preference, FeatureSwitchDialogResources> preferencesAndResources = new HashMap<>();
@@ -579,56 +315,6 @@ public class AutomaticDescriptionsFragment extends TalkbackBaseFragment {
       preferences.add(preference);
     }
     return ImmutableList.copyOf(preferences);
-  }
-
-  private boolean getBooleanPref(int key, int defaultValue) {
-    return SharedPreferencesUtils.getBooleanPref(prefs, context.getResources(), key, defaultValue);
-  }
-
-  private void setupDetailedImageDescriptionPreference(
-      FeatureSwitchDialogResources switchDialogResources) {
-    TwoStatePreference optInPreference =
-        (TwoStatePreference) findPreferenceByResId(R.string.pref_detailed_image_description_key);
-    if (optInPreference == null) {
-      return;
-    }
-    optInPreference.setChecked(
-        getBooleanPref(
-            switchDialogResources.switchPreferenceKeys.switchKey,
-            switchDialogResources.switchPreferenceKeys.switchDefaultValue));
-    optInPreference.setOnPreferenceChangeListener(
-        (preference, newValue) -> {
-          if (Boolean.TRUE.equals(newValue)) {
-            new FeatureSwitchDialog(
-                context, switchDialogResources, /* isDeletable= */ false, R.string.enable_gemini) {
-              @Override
-              public void handleDialogClick(int buttonClicked) {
-                super.handleDialogClick(buttonClicked);
-                switch (buttonClicked) {
-                  case DialogInterface.BUTTON_POSITIVE -> {
-                    optInPreference.setChecked(true);
-                    analytics.onGeminiOptInFromSettings(
-                        GEMINI_OPT_IN_CONSENT, /* serverSide= */ true);
-                    return;
-                  }
-                  case DialogInterface.BUTTON_NEGATIVE -> {
-                    LogUtils.v(TAG, "Does not accept the Opt-in.");
-                    analytics.onGeminiOptInFromSettings(
-                        GEMINI_OPT_IN_DISSENT, /* serverSide= */ true);
-                    return;
-                  }
-                  default -> {
-                    // do nothing.
-                  }
-                }
-              }
-            }.showDialog();
-            analytics.onGeminiOptInFromSettings(GEMINI_OPT_IN_SHOW_DIALOG, /* serverSide= */ true);
-            return false;
-          } else {
-            return true;
-          }
-        });
   }
 
   private void setupTextRecognitionPreference() {

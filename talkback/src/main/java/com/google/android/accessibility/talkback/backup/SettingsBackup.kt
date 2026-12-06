@@ -18,7 +18,6 @@ package com.google.android.accessibility.talkback.backup
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.google.android.accessibility.talkback.actor.gemini.GeminiApiKey
 import com.google.android.accessibility.talkback.update.Updater
 import com.google.android.accessibility.utils.SharedPreferencesUtils
 import org.json.JSONArray
@@ -62,7 +61,9 @@ object SettingsBackup {
 
   private val EXCLUDED_KEYS =
     setOf(
-      GeminiApiKey.PREF_KEY,
+      // HAROLD (2.2): the AI-service key is removed; the literal stays so a stored API key is never
+      // exported or overwritten on restore.
+      "pref_gemini_api_key",
       Updater.PREF_LAST_CHECK_TIME,
       Updater.PREF_LAST_NOTIFIED_BUILD,
       "pref_developer_version_code",

@@ -42,7 +42,6 @@ public class PrimesController implements LatencyExtensionWriter {
     IMAGE_CAPTION_IMAGE_DESCRIPTION_SUCCEED,
     IMAGE_CAPTION_IMAGE_DESCRIPTION_FAILED,
     IMAGE_CAPTION_IMAGE_PROCESS_BLOCK_OVERLAY,
-    GEMINI_RESPONSE_LATENCY,
     // This is only logged when the duration between the two requests is below the framework delay.
     LATENCY_BETWEEN_SCREENSHOT_CAPTURE_REQUEST,
 
@@ -50,7 +49,6 @@ public class PrimesController implements LatencyExtensionWriter {
     EVENT_BASED_PERFORMING_ACTION,
     GESTURE_EVENT_LATENCY,
     TOUCH_CONTROLLER_STATE_CHANGE_LATENCY,
-    GEMINI_ON_DEVICE_RESPONSE_LATENCY,
     END_TO_END_LATENCY,
     TOUCH_EXPLORE_DELAY_TYPING_100,
     TOUCH_EXPLORE_DELAY_TYPING_150,

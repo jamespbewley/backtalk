@@ -22,7 +22,6 @@ import android.text.TextUtils;
 import androidx.preference.Preference;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.actor.ImageCaptioner;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
 import com.google.android.accessibility.utils.SharedPreferencesUtils;
@@ -103,9 +102,6 @@ public class ContextMenuFragment extends TalkbackBaseFragment {
     if (screenOverviewPreference != null) {
       boolean visible = ImageCaptioner.supportsImageCaption(context);
       screenOverviewPreference.setVisible(visible);
-      if (visible && GeminiConfiguration.isScreenQnaActionsEnabled(context)) {
-        screenOverviewPreference.setSummary(R.string.summary_screen_overview);
-      }
     }
 
     // For describe-image menu item.

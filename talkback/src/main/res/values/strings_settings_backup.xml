@@ -9,7 +9,7 @@
     <!-- Backup and restore: loads all settings from a file. [CHAR LIMIT=40] -->
     <string name="settings_backup_import">Import settings</string>
     <!-- Summary of the import action. [CHAR LIMIT=NONE] -->
-    <string name="settings_backup_import_summary">Replace your settings with those in a file you exported. Settings tied to this phone, such as paired braille displays and your Gemini API key, are kept as they are.</string>
+    <string name="settings_backup_import_summary">Replace your settings with those in a file you exported. Settings tied to this phone, such as paired braille displays, are kept as they are.</string>
     <!-- Toast after the settings were saved to a file. [CHAR LIMIT=40] -->
     <string name="settings_backup_export_done">Settings exported</string>
     <!-- Toast when the settings could not be saved to a file. [CHAR LIMIT=60] -->

@@ -27,7 +27,7 @@ else
 fi
 echo
 
-# Keep anything else in local.properties, such as gemini.api.key, and only add the SDK path.
+# Keep anything else in local.properties, and only add the SDK path.
 if ! grep -q '^sdk\.dir=' local.properties 2>/dev/null; then
   echo "#### Add sdk.dir to local.properties"
   echo "sdk.dir=${ANDROID_SDK}" >> local.properties

@@ -132,13 +132,6 @@ import com.google.android.accessibility.talkback.actor.TextEditActor;
 import com.google.android.accessibility.talkback.actor.TouchLatencyAdjustor;
 import com.google.android.accessibility.talkback.actor.TypoNavigator;
 import com.google.android.accessibility.talkback.actor.VolumeAdjustor;
-import com.google.android.accessibility.talkback.actor.gemini.AiCoreEndpoint;
-import com.google.android.accessibility.talkback.actor.gemini.ArateaEndpoint;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiFunctionUtils;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiRestEndpoint;
-import com.google.android.accessibility.talkback.actor.gemini.LocalGemmaRequestPerformer;
 import com.google.android.accessibility.talkback.actor.search.UniversalSearchActor;
 import com.google.android.accessibility.talkback.actor.search.UniversalSearchManager;
 import com.google.android.accessibility.talkback.actor.voicecommands.VoiceCommandActor;
@@ -659,7 +652,6 @@ public class TalkBackService extends AccessibilityServiceCompat
   private Compositor compositor;
   private DirectionNavigationActor.StateReader directionNavigationActorStateReader;
   private FullScreenReadActor fullScreenReadActor;
-  private GeminiActor geminiActor;
   private EditTextActionHistory editTextActionHistory;
 
   /** Interface for monitoring current and previous cursor position in editable node */
@@ -2445,9 +2437,6 @@ public class TalkBackService extends AccessibilityServiceCompat
     imageCaptioner =
         new ImageCaptioner(
             this, imageCaptionStorage, accessibilityFocusMonitor, analytics, primesController);
-    GeminiFunctionUtils.setImageCaptioner(imageCaptioner);
-    GeminiFunctionUtils.clearSupportLocaleList();
-
     // TODO: ScreenState should be passed through pipeline.
     focuser =
         new FocusActor(
@@ -2549,19 +2538,6 @@ public class TalkBackService extends AccessibilityServiceCompat
 
     languageActor = new LanguageActor(this, speechLanguage);
 
-    geminiActor =
-        new GeminiActor(
-            this,
-            analytics,
-            primesController,
-            GeminiConfiguration.useAratea(this)
-                ? new ArateaEndpoint(this, getApplication())
-                : new GeminiRestEndpoint(
-                    this,
-                    BuildConfig.GEMINI_API_KEY,
-                    new LocalGemmaRequestPerformer(this)),
-            new AiCoreEndpoint(this));
-
     KeyboardActor keyboardActor = new KeyboardActor(this);
 
     // Construct pipeline.
@@ -2643,7 +2619,6 @@ public class TalkBackService extends AccessibilityServiceCompat
                 keyboardActor,
                 imageCaptioner,
                 universalSearchActor,
-                geminiActor,
                 new TouchLatencyAdjustor(this),
                 this::requestServiceFlag,
                 new BrailleDisplayActor(() -> brailleDisplay),
@@ -2845,7 +2820,7 @@ public class TalkBackService extends AccessibilityServiceCompat
                 interruptFullScreenReadActor();
                 clearQueues();
                 if (imageCaptioner != null) {
-                  // The pause drops a description from Gemini on its way to the caption that
+                  // The pause drops a description on its way to the caption that
                   // waits for it, which would then hold every later screenshot for good.
                   imageCaptioner.clearRequests();
                 }

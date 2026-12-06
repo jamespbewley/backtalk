@@ -325,8 +325,7 @@ public class AccessibilityFocusInterpreter
       boolean needsCaption =
           !forceMuteFeedback
               && ImageCaptioner.supportsImageCaption(context)
-              && ImageCaptioner.needAutomaticCaptioning(
-                  context, node, actorState.getGeminiState().hasAiCore())
+              && ImageCaptioner.needAutomaticCaptioning(context, node)
               && actorState.getLabelManagerState().getLabelIdForNode(node) == Label.NO_ID;
       pipelineInterpretations.input(
           Performance.getInstance().onEventReceived(event),

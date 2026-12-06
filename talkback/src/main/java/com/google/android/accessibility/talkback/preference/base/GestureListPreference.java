@@ -29,8 +29,6 @@ import androidx.annotation.Nullable;
 import com.google.android.accessibility.material.preference.AccessibilitySuiteDialogPreference;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.actor.GestureReporter;
-import com.google.android.accessibility.talkback.actor.ImageCaptioner;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.gesture.GestureShortcutMapping;
 import com.google.android.accessibility.talkback.gesture.NavigationGestureActions;
@@ -618,21 +616,6 @@ public final class GestureListPreference extends AccessibilitySuiteDialogPrefere
               resources.getString(R.string.shortcut_toggle_braille_display),
               resources.getString(R.string.shortcut_value_toggle_braille_display),
               TYPE_ACTION_ITEM));
-    }
-
-    if (ImageCaptioner.supportsImageCaption(getContext())) {
-      builder.add(
-          new ActionItem(
-              resources.getString(R.string.title_image_caption),
-              resources.getString(R.string.shortcut_value_describe_image),
-              TYPE_ACTION_ITEM));
-      if (GeminiConfiguration.screenOverviewEnabled(getContext())) {
-        builder.add(
-            new ActionItem(
-                resources.getString(R.string.title_summarize_view),
-                resources.getString(R.string.shortcut_value_screen_overview),
-                TYPE_ACTION_ITEM));
-      }
     }
 
     return builder.build();

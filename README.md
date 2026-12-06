@@ -40,7 +40,7 @@ You need JDK 17 or newer, the Android SDK with platform 37, and NDK 27.3.1375072
 
 ### Linux or macOS
 
-Set `ANDROID_SDK` to your SDK path, then run `./build.sh`. This builds the phone and watch APKs, and keeps anything else that's in `local.properties`, such as a Gemini API key.
+Set `ANDROID_SDK` to your SDK path, then run `./build.sh`. This builds the phone and watch APKs, and keeps anything else that's in `local.properties`.
 
 ### Windows
 
@@ -54,32 +54,9 @@ Set `ANDROID_HOME` to your SDK path, then run:
 
 Library and plugin versions are in `gradle/libs.versions.toml`. Renovate opens pull requests to update them each week, and GitHub Actions builds each pull request.
 
-### Image descriptions with Gemini
+### Image descriptions
 
-Google's source release does not include the Gemini settings, so **Describe image** only reads text in images, and **Describe screen** does not work, unless you add your own Gemini API key. Backtalk adds its own support for Describe screen, including follow-up questions. To add a key:
-
-1.  Open Backtalk settings, then **Automatic descriptions**, then **Gemini API key**.
-2.  Choose **Get a key** to open [Google AI Studio](https://aistudio.google.com/apikey) and create a key.
-3.  Paste the key into the field, and choose **Save**. It works at once.
-
-To remove the key, clear the field and save.
-
-If you build Backtalk yourself, you can also build a key into the APK instead. Add `gemini.api.key=YOUR_KEY` to `local.properties` in the project folder, then build and install Backtalk again. A key entered in settings takes the place of the built-in key. Git ignores `local.properties`, so your key is not committed, but do not share an APK that contains your key. To build in a different model, add `gemini.model=MODEL_NAME`. The default is `gemini-3.5-flash`. You can also change the model without building, in **Automatic descriptions** > **Gemini model**.
-
-Images and screenshots that you describe are sent to Google. On the free tier, Google can use this data to improve its products.
-
-### On-device AI
-
-If you do not want to use an API key, or you have hit the free tier limit, Backtalk can describe images and screens with a Gemma 4 model that runs on your phone. Nothing is sent to Google or anyone else when you use it.
-
-1.  Open Backtalk settings, then **Automatic descriptions**, then **On-device AI**.
-2.  Choose a model. **Gemma 4 E2B** gives the best answers for its size: 2.6 GB, and it needs a phone with about 6 GB of memory, though on a phone with 8 GB it's slow, since it takes about 3 GB while it answers and those phones usually have less free. **Gemma 4 E4B** is 3.7 GB, gives better answers, and needs about 8 GB. The list also has other small vision models from the [LiteRT community](https://huggingface.co/litert-community), from 0.4 GB up, so that you can try them. Those are marked experimental: they are community conversions that the Backtalk developers have not tried, and some may not work or may follow the screen description format badly. The list only shows models that your phone has enough memory for, plus any you already have. Until you choose a model, Backtalk picks one that loads with the memory a phone usually has free: Gemma 4 E2B on phones with 12 GB or more, and otherwise the largest model no bigger than a fifth of the phone's memory, such as SmolVLM2 2.2B on a phone with 8 GB.
-3.  Choose **Download model**. It downloads once from [Hugging Face](https://huggingface.co/litert-community) and carries on where it stopped if the connection drops. A notification shows the progress. Backtalk downloads the file from a fixed version of the model on Hugging Face, so that a newer upload doesn't break it, checks it against a known SHA-256 hash, and deletes it if it does not match. Or choose **Use a model file from storage** to use a `.litertlm` file that you downloaded yourself, such as `gemma-4-E2B-it.litertlm` from `litert-community/gemma-4-E2B-it-litert-lm`. Backtalk works out which model it is.
-4.  Turn on **Use on-device AI**.
-
-You still need to turn on Gemini support in the Gemini settings, which switches on Describe image and Describe screen. After that, they use the model on your phone. Turn **Use on-device AI** off to go back to the Gemini API.
-
-Answers take several seconds and use battery, more than the cloud on a mid-range phone. The model loads on the first request and unloads after two idle minutes to free memory. The model runs in its own process, so if the phone runs out of memory, Android stops the model and not Backtalk, and Backtalk says so. Before it loads a model, Backtalk checks that the phone has at least as much free memory as the model's size, and if not, it does not load it, and says there is not enough free memory, as part of the image or screen description it gives instead. To test with a model that is too big for your phone, turn on **Ignore on-device AI memory limits** in **Advanced settings** > **Developer settings**. It lists every model, lets you choose any downloaded one, and skips the free memory check. If answers fail or the phone slows down, try the other model, or turn **Use the GPU** on or off. On-device AI needs a 64-bit ARM phone and adds about 22 MB to the app.
+**Describe image** only reads text in images. **Describe screen** is not available.
 
 ## Install
 
@@ -99,7 +76,7 @@ Earlier builds of Backtalk installed as `com.android.talkback`. To move to the n
 2.  Turn on the new Backtalk when asked. Your settings and custom labels come along.
 3.  The old Backtalk turns itself off, and a notification asks to remove it. Tap it to uninstall the old app.
 
-On-device AI models are not carried over, so download them again in the new app. If you used the braille keyboard or an accessibility shortcut, turn them on again for the new Backtalk.
+If you used the braille keyboard or an accessibility shortcut, turn them on again for the new Backtalk.
 
 To make the switch fully automatic, grant the new app permission to change secure settings before you turn it on: `adb shell pm grant fyi.quin.backtalk android.permission.WRITE_SECURE_SETTINGS`. Then the new Backtalk turns the old one off, and moves the accessibility shortcut and the braille keyboard over, by itself.
 

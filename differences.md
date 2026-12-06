@@ -691,13 +691,9 @@ Backtalk only uses a display from an app once you allow it, after a warning that
 
 ## Image and screen descriptions
 
-### Gemini API key
+### Image descriptions
 
-Google's source release doesn't include working Gemini support, so without an API key, **Describe image** only reads text in images and **Describe screen** doesn't work. Backtalk adds **Automatic descriptions** > **Gemini API key**, where you can add your own key, **Gemini model**, where you can switch to another model when Google retires or overloads one, and its own Describe screen with follow-up questions. For more information, see [Image descriptions with Gemini](README.md#image-descriptions-with-gemini).
-
-### On-device AI
-
-Backtalk can describe images and screens with a model that runs on your phone, so nothing is sent to Google or anyone else. For more information, see [On-device AI](README.md#on-device-ai).
+**Describe image** only reads text in images. **Describe screen** is not available.
 
 ### Text in images without Google Play services
 
@@ -705,7 +701,7 @@ TalkBack reads text in images with the ML Kit that runs inside Google Play servi
 
 ### Clear error messages
 
-When Gemini can't describe something, TalkBack says "Something went wrong". Backtalk says what failed: the key wasn't accepted, the usage limit was reached, Gemini is busy, Gemini took too long, or there's no internet connection. For other errors, Backtalk says the error code and the first sentence of Google's message, in English. Describe screen speaks its errors instead of showing them in a toast.
+There is no image-description service to fail: **Describe image** only reads text in images, and **Describe screen** is not available.
 
 ## Scripts
 

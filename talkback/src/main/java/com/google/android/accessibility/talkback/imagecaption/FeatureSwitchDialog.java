@@ -17,16 +17,11 @@
 package com.google.android.accessibility.talkback.imagecaption;
 
 import static android.view.View.GONE;
-import static com.google.android.accessibility.talkback.imagecaption.ImageCaptionConstants.FeatureSwitchDialogResources.IMAGE_DESCRIPTION_AICORE_SCOPE;
-import static com.google.android.accessibility.talkback.imagecaption.ImageCaptionConstants.TYPE_DETAILED_DESCRIPTION;
 
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.SharedPreferences;
-import android.text.SpannableString;
-import android.text.method.LinkMovementMethod;
-import android.text.style.TextAppearanceSpan;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.RadioButton;
@@ -34,8 +29,6 @@ import android.widget.RadioGroup;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import com.google.android.accessibility.talkback.R;
-import com.google.android.accessibility.talkback.actor.DimScreenActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiFunctionUtils;
 import com.google.android.accessibility.talkback.dialog.BaseDialog;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.imagecaption.ImageCaptionConstants.FeatureSwitchDialogResources;
@@ -79,21 +72,6 @@ public class FeatureSwitchDialog extends BaseDialog {
   @SuppressLint("InflateParams")
   @Override
   public View getCustomizedView(LayoutInflater inflater) {
-    if (resources.descriptionType == TYPE_DETAILED_DESCRIPTION) {
-      final View root =
-          inflater.inflate(R.layout.detailed_image_description_dialog, /* root= */ null);
-      TextView textView = root.findViewById(R.id.ai_descriptiog_switch_dialog_message);
-      if (textView != null) {
-        textView.setText(
-            GeminiFunctionUtils.consentMessage(
-                context,
-                this,
-                DimScreenActor.isDimScreenEnabled(context, prefs),
-                resources.messageRes));
-        textView.setMovementMethod(LinkMovementMethod.getInstance());
-      }
-      return root;
-    }
     final ScrollView root =
         (ScrollView)
             inflater.inflate(R.layout.automatic_image_caption_switch_dialog, /* root= */ null);
@@ -129,23 +107,6 @@ public class FeatureSwitchDialog extends BaseDialog {
       enableAlways.setText(R.string.title_pref_enable_auto_icon_detection);
       enableUnlabelledOnly.setText(R.string.title_pref_enable_auto_icon_detection_unlabelled_only);
       disable.setText(R.string.title_pref_disable_auto_icon_detection);
-    } else if (resources == IMAGE_DESCRIPTION_AICORE_SCOPE) {
-      String subText =
-          context.getString(R.string.subtitle_pref_enable_auto_image_caption_with_aicore);
-      String rawText =
-          context.getString(R.string.title_pref_enable_auto_image_caption_arg, subText);
-      SpannableString text = new SpannableString(rawText);
-      int spanIndexStart = rawText.indexOf(subText);
-      if (spanIndexStart >= 0) {
-        text.setSpan(
-            new TextAppearanceSpan(context, R.style.A11yAlertDialogSubtitleStyle),
-            spanIndexStart,
-            rawText.length(),
-            0);
-      }
-
-      enableAlways.setText(text);
-    }
 
     switch (ImageCaptionUtils.getAutomaticImageCaptioningState(context, prefs, resources)) {
       case ON_ALL_IMAGES -> enableAlways.setChecked(true);

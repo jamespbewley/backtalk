@@ -119,24 +119,7 @@ public final class ImageCaptionConstants {
     TEXT_RECOGNITION(
         R.string.title_pref_text_recognition,
         R.string.switch_text_recognition_dialog_message,
-        FeatureSwitchPreferenceKeys.TEXT_RECOGNITION),
-
-    IMAGE_DESCRIPTION_AICORE_OPT_IN(
-        R.string.title_pref_image_description,
-        R.string.dialog_message_on_device_ai_description,
-        FeatureSwitchPreferenceKeys.IMAGE_DESCRIPTION_AICORE_OPT_IN,
-        TYPE_DETAILED_DESCRIPTION),
-
-    IMAGE_DESCRIPTION_AICORE_SCOPE(
-        R.string.title_pref_image_description,
-        R.string.switch_image_description_dialog_message,
-        FeatureSwitchPreferenceKeys.IMAGE_DESCRIPTION_AICORE_SCOPE),
-
-    DETAILED_IMAGE_DESCRIPTION(
-        R.string.title_pref_detailed_image_description,
-        R.string.dialog_message_detailed_ai_description,
-        FeatureSwitchPreferenceKeys.DETAILED_IMAGE_DESCRIPTION,
-        TYPE_DETAILED_DESCRIPTION);
+        FeatureSwitchPreferenceKeys.TEXT_RECOGNITION);
 
     @StringRes public final int titleRes;
     @StringRes public final int messageRes;
@@ -262,25 +245,7 @@ public final class ImageCaptionConstants {
         R.string.pref_auto_text_recognition_key,
         R.bool.pref_auto_text_recognition_default,
         R.string.pref_auto_text_recognition_unlabelled_only_key,
-        R.bool.pref_auto_text_recognition_unlabelled_only_default),
-
-    IMAGE_DESCRIPTION_AICORE_OPT_IN(
-        R.string.pref_auto_on_devices_image_description_key,
-        R.bool.pref_auto_on_device_image_description_default,
-        R.string.pref_auto_on_device_image_description_unlabelled_only_key,
-        R.bool.pref_auto_on_device_image_description_unlabelled_only_default),
-
-    IMAGE_DESCRIPTION_AICORE_SCOPE(
-        R.string.pref_auto_on_devices_image_description_key,
-        R.bool.pref_auto_on_device_image_description_default,
-        R.string.pref_auto_on_device_image_description_unlabelled_only_key,
-        R.bool.pref_auto_on_device_image_description_unlabelled_only_default),
-
-    DETAILED_IMAGE_DESCRIPTION(
-        R.string.pref_detailed_image_description_key,
-        R.bool.pref_detailed_image_description_default,
-        -1,
-        -1);
+        R.bool.pref_auto_text_recognition_unlabelled_only_default);
 
     /** A preference key to record whether the automatic image caption feature is enabled. */
     public final int switchKey;

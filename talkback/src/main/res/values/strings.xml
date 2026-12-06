@@ -1553,17 +1553,7 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
     -->
     <string name="title_pref_auto_image_captioning">Automatic descriptions</string>
 
-  <!--
-  Source: Preference title.
-  Description: This preference to control Gemini feature. [CHAR_LIMIT=NONE]
-  -->
-    <string name="title_pref_gemini_settings">Gemini settings</string>
 
-    <!--
-    Source: Preference title.
-    Description: This preference to control Gemini feature. [CHAR_LIMIT=NONE]
-    -->
-    <string name="title_pref_gemini_enabled">Gemini voice commands</string>
 
   <!--
   Source: Preference title.
@@ -1593,18 +1583,15 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
       Source: Dialog title.
       Description: This dialog leads user to the Image & icon descriptions [CHAR_LIMIT=NONE]
     -->
-    <string name="dialog_title_turn_on_image_description">Turn on image descriptions in Settings</string>
   <!--
     Source: Dialog message.
     Description: This dialog leads user to the Image & icon descriptions [CHAR_LIMIT=NONE]
   -->
-  <string name="dialog_message_turn_on_image_description">You can try again after turning on either automatic or detailed image descriptions</string>
 
   <!--
     Source: Preference title.
     Description: This preference to enable/disable the recognize text in images. [CHAR_LIMIT=NONE]
   -->
-  <string name="title_pref_detailed_image_description">Detailed image descriptions</string>
 
   <!--
     Source: Preference title.
@@ -1613,34 +1600,22 @@ Delays below 0.3 seconds will change double-tap to activate to two-finger tap to
   <string name="summary_pref_ai_description">Hear longer descriptions when you select \"<xliff:g id="Backtalk menu item" example="Describe image">%1$s</xliff:g>\" from the Harold menu</string>
 
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_detailed_ai_description">Selected images are sent to Google\'s Gemini API to be described. With On-device AI turned on, they\'re described on this phone instead and aren\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. The <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
 
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_on_device_ai_description">You’ll hear a brief description when you focus on an image in supported apps.\n\nImages are processed on your device and never sent to Google. \n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to <a href="https://policies.google.com/terms/generative-ai">Google\'s Terms of Service</a>.</string>
 
   <!-- Click the button will open the instruction activity that educate the users. [CHAR LIMIT=40]-->
-  <string name="enable_gemini">Turn on</string>
 
   <!-- Click the button will open the instruction activity that educate the users. [CHAR LIMIT=60]-->
-  <string name="powered_by_gemini">Powered by generative AI </string>
-  <!-- The hint to user when an image has sent to Gemini for detailed described. [CHAR LIMIT=60]-->
-  <string name="detailed_image_description_ongoing_hint">Getting description</string>
-  <string name="detailed_image_description_result_prefix">Detected: Image. <xliff:g id="Gemini reply" example="That's a wonderful world.">%1$s</xliff:g></string>
 
   <!-- Dialog title for on-device image captioning model download.  -->
-  <string name="dialog_title_on_device_ai_download_needed">Download needed for automatic image descriptions</string>
   <!-- -->
   <string name="dialog_message_on_device_detailed_ai_promotion">Images are processed on your device and never sent to Google.\n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to <xliff:g id="Gen AI Terms of Service" example="Google\'s Terms of Service">%1$s</xliff:g>.</string>
 
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_gen_ai_tos_link">Google\'s Terms of Service</string>
 
   <!-- Message for AI feature downloading without the download progress. [CHAR LIMIT=NONE]  -->
-  <string name="message_aifeature_downloading">Downloading AI model. This may take a while. You’ll be notified when it’s complete.</string>
   <!-- Message for AI feature downloading with the download progress. [CHAR LIMIT=NONE]  -->
-  <string name="message_aifeature_downloading_with_progress">Downloading still in progress. <xliff:g id="Download progress" example="50">%1$d</xliff:g> of <xliff:g id="Feature size" example="4096">%2$d</xliff:g>MB downloaded.</string>
   <!-- Message for AI feature download completed. [CHAR LIMIT=NONE]  -->
-  <string name="message_aifeature_download_complete">AI model downloaded. Harold can now generate image descriptions.</string>
 
   <!--
     Source: Summary subtext for the "Automatic descriptions" setting.
@@ -1718,12 +1693,10 @@ Description: Explain that the feature is enabled for all images. [CHAR_LIMIT=NON
     Source: Option text for "Describe images" with sub text option.
     Description: Explain that the increase of battery usage. [CHAR_LIMIT=NONE]
   -->
-  <string name="title_pref_enable_auto_image_caption_arg">All images\n<xliff:g id="Subtext of the title" example="Increases battery usage">%1$s</xliff:g></string>
   <!--
     Source: Summary text for "Automatic Describe images" for "All images".
     Description: Explain that enabling the feature may increases battery usage. [CHAR_LIMIT=NONE]
   -->
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Significantly increases battery usage</string>
 
   <!--
     Source: Option text for for "Describe images" and "Describe text in images" settings.
@@ -1755,37 +1728,14 @@ Description: Explain that the feature is enabled for all images. [CHAR_LIMIT=NON
   -->
   <string name="title_pref_disable_auto_icon_detection">Don\'t describe icons</string>
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_detailed_ai_promotion">Detailed image descriptions are powered by generative AI. Selected images are sent to Google\'s Gemini API to be described. With On-device AI turned on, they\'re described on this phone instead and aren\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. You can turn off detailed image descriptions anytime in Harold settings.\n\nThe <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
 
   <!-- Message for dialog shown when a user wants to enable screen description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_screen_overview_promotion">A screenshot of the screen is sent to Google\'s Gemini API to be described, which takes several seconds. With On-device AI turned on, it\'s described on this phone instead and isn\'t sent.\n\nWith a free API key, Google may keep what it receives, use it to improve its products, and have people review it. Generative AI is experimental, so it will make mistakes. The <xliff:g id="Gemini API terms" example="Gemini API Additional Terms of Service">%1$s</xliff:g> apply.</string>
 
   <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-  <string name="dialog_message_on_device_ai_model_download">You’ll hear a brief description when you focus on an image in supported apps.\n\nImages are processed on your device and never sent to Google.\n\nGenerative AI is experimental, so it will make mistakes. By continuing, you agree to <xliff:g id="Gen AI Terms of Service" example="Google\'s Terms of Service">%1$s</xliff:g>.</string>
 
-  <!--
-    Source: Option text for the "Gemini support" setting.
-    Description: To turn on the feature. [CHAR LIMIT=NONE]
-  -->
-  <string name="title_pref_enable_gemini_support">On</string>
 
-  <!--
-    Source: Option text for the "Gemini support" setting.
-    Description: To turn off the feature. [CHAR LIMIT=NONE]
-  -->
-  <string name="title_pref_disable_gemini_support">Off</string>
 
-  <!--
-    Source: Summary subtext for the "Gemini support" setting.
-    Description: Explains whether user has opted in Gemini . [CHAR LIMIT=NONE]
-  -->
-    <string name="summary_pref_gemini_support_enabled">Gemini is enabled</string>
 
-  <!--
-    Source: Summary subtext for the "Gemini support" setting.
-    Description: Explains whether user has opted in Gemini . [CHAR LIMIT=NONE]
-  -->
-  <string name="summary_pref_gemini_support_disabled">Gemini is disabled</string>
 
   <!--
     Source: A value for announcing screen has been dimmed.
@@ -2301,7 +2251,6 @@ Description: Explain that the feature is enabled for all images. [CHAR_LIMIT=NON
     <!-- Summary for the quick menu containing touch focus latency change. [CHAR_LIMIT=90] -->
     <string name="summary_support_change_touch_focus_latency">Increase or decrease focus delay</string>
     <!-- Summary for the menu item to provide screen overview with action buttons. [CHAR_LIMIT=150]-->
-    <string name="summary_screen_overview">Summarize the screen with action buttons</string>
     <!-- Summary for the menu item to provide screen overview. [CHAR_LIMIT=150]-->
     <string name="summary_screen_overview_no_actions">Hear a summary of the content on the screen</string>
     <!-- Summary for the menu item to provide captions for an image. [CHAR_LIMIT=150]-->
@@ -3403,9 +3352,7 @@ Description: Explain that the feature is enabled for all images. [CHAR_LIMIT=NON
   <!-- The speech of the text about what's new in TalkBack 16.1. [CHAR_LIMIT=NONE]-->
   <string name="update_welcome_talkback_16.1_tts">This Harold update introduces support for Describe screen in more languages and other quality improvements that make Harold easier to use.\n\nYou\'ll learn more about these changes in the next few screens.\n\nYou can review this information later in Harold settings then New features in Harold.</string>
   <!-- The title of the Shortcut for describe screen page. [CHAR_LIMIT=NONE]-->
-  <string name="describe_screen_and_qna_title">New languages for Describe screen and Ask Gemini</string>
   <!-- The content of the Shortcut for describe screen page. [CHAR_LIMIT=NONE]-->
-  <string name="describe_screen_and_qna_content"><![CDATA[Describe screen and Ask Gemini are now available in additional languages. <a href="https://support.google.com/accessibility/android?p=talkback_16_1">Learn more in the help center</a>.]]></string>
   <!-- The title of the Shortcut for dictation page. [CHAR_LIMIT=NONE]-->
   <string name="shortcut_for_dictation_title">Shortcut for voice typing</string>
   <!-- The content of the Shortcut for dictation page. [CHAR_LIMIT=NONE]-->
@@ -3990,9 +3937,7 @@ Description: Explain that the feature is enabled for all images. [CHAR_LIMIT=NON
   <!-- Warning message for the error result from the RemoteIntent. [CHAR_LIMIT=NONE] -->
   <string name="watch_remote_intent_error_confirmation_text">Please check if the phone is connected.</string>
   <!-- A warning text to fill the place holder of voice input in image Q&A chat. [CHAR_LIMIT=NONE] -->
-  <string name="image_qna_voice_input_empty">No speech recognized.</string>
   <!-- A warning text to fill the place holder of answer from Geimini in image Q&A chat. [CHAR_LIMIT=NONE] -->
-  <string name="image_qna_answer_unavailable">No answer available.</string>
 
   <!-- Focus indicator -->
   <!--
@@ -4041,79 +3986,8 @@ Description: Explain that the feature is enabled for all images. [CHAR_LIMIT=NON
   <string name="detected_result">Detected: <xliff:g example="Text, this is an image.">%1$s</xliff:g></string>
   <!-- The title of menu item to provide captions for an image. [CHAR_LIMIT=60] -->
   <string name="title_image_caption">Describe image</string>
-  <!-- The prefix of a Gemini request for image captioning. [CHAR_LIMIT=60] -->
-  <string name="image_caption_with_gemini_prefix">Describe this image. Do not use any markup in the response.</string>
-  <!-- The prompt of Image Q&A that contains the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_with_history">This is a conversation between a user and an AI assistant about the image. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
-**Instructions:**
-* Start your response with a one-sentence answer to the question
-* After that, you can elaborate with more detail if it seems helpful
-* Only give opinions if the user\'s intent is to get an opinion. Otherwise stick to facts
-* If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \"in the tab bar near the top on the right side\") not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \"Sorry, I can only answer questions about the screen at this time\"
-* If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
-* Do not use any markdown in your response.
-**Conversation History:**</string>
-  <!-- The prompt of Screen Q&A that contains the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="screen_qna_with_history">This is a conversation between a user and an AI assistant about the screen. Please continue the conversation based on the history provided below, responding to the final USER message. Follow these instructions:
-**Instructions:**
-* Start your response with a one-sentence answer to the question
-* After that, you can elaborate with more detail if it seems helpful
-* Only give opinions if the user\'s intent is to get an opinion. Otherwise stick to facts
-* If the user asks about the location of something on the screen, describe its position relative to the whole screen (e.g. \"in the tab bar near the top on the right side\") not relative to other visible elements on the screen. Think carefully to avoid mixing up left and right
-* If the user asks you to interact with the screen (e.g. tap, scroll, tap, search), you must respond \"Sorry, I can only answer questions about the screen at this time\"
-* If the user asks about information that is not visible in the screenshot, clarify that the information is not shown on the screen and then answer the question based on your general knowledge
-* Do not use any markdown in your response.
-**Conversation History:**</string>
-  <!-- The prefix of the question from the user for the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_question_prefix">USER: <xliff:g example="How many lollipops in this image?">%1$s</xliff:g></string>
-  <!-- The prefix of the answer from the model for the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_answer_prefix">MODEL: <xliff:g example="There are 3 lollipops in this image.">%1$s</xliff:g></string>
-  <!-- The postfix of the answer from the model for the dialog history. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_with_history_postfix">... [Continue alternating USER and MODEL turns] ...</string>
-  <!-- The prompt to request screen overview. [CHAR_LIMIT=NONE] -->
-  <string name="screen_overview_with_screenshot">
-   "Your job is to help someone who cannot see their phone to understand what is on their phone screen. Describe this screenshot in a few sentences.
-
-Instructions
-Start your response with \"The screen shows\"
-The beginning of the response should describe the most important, salient content on the screen. Here are some examples of what the most important, salient content to describe might be
-* In a chat app: the sender and text of the most recent message
-* In a social media app: the first post, including who posted it, the text, and a description of the image
-* In a news app: the article title and a description of the primary image
-* In a shopping app: a description of the product shown and the price
-* In a calendar app: the next event and the number other events are shown afterward
-* In a list of messages: the name and preview for the first message and then only the names for the next few in the list, and how many messages are unread
-
-After that, the response can describe the spatial location and purpose of navigation bars and prominent buttons.
-Do not mention the contents of the status bar at the top (e.g. time, network status, battery).
-Do not use any markdown in your response."</string>
-    <!-- The title of Gemini opt-in dialog. [CHAR_LIMIT=NONE] -->
-  <string name="title_gemini_opt_in_dialog">Get detailed image descriptions?</string>
-  <!-- The title of Gemini Nano opt-in dialog. [CHAR_LIMIT=NONE] -->
-  <string name="title_on_device_gemini_opt_in_dialog">Get image descriptions?</string>
-  <!-- The title of Gemini result dialog. [CHAR_LIMIT=NONE] -->
-  <string name="title_gemini_result_dialog">Detected: image</string>
-  <!-- The title of Gemini result bottom sheet. [CHAR_LIMIT=NONE] -->
-  <string name="title_gemini_result_bottom_sheet">Image description</string>
-  <!-- The title of Screen Overview result dialog. [CHAR_LIMIT=NONE] -->
-  <string name="title_gemini_screen_overview_result_dialog">Screen description</string>
-  <!-- The text of Summary button in Screen Overview result dialog. [CHAR_LIMIT=NONE] -->
-  <string name="title_gemini_screen_overview_summary_page_button_label">Summary</string>
-  <!-- The text of Actions button in Screen Overview result dialog. [CHAR_LIMIT=NONE] -->
-  <string name="title_gemini_screen_overview_action_page_button_label">Actions</string>
-  <!-- The label of positive button in the Gemini opt-in dialog. [CHAR_LIMIT=NONE] -->
-  <string name="positive_button_gemini_opt_in_dialog">Turn on</string>
-  <!-- The label of positive button in the Gemini Nano opt-in dialog. [CHAR_LIMIT=NONE] -->
-  <string name="positive_button_gemini_nano_opt_in_dialog">I agree</string>
-  <!-- The label of negative button in the Gemini opt-in dialog. [CHAR_LIMIT=NONE] -->
-  <string name="negative_button_gemini_opt_in_dialog">No thanks</string>
   <!-- The label of positive button in the Turn-on image descriptions dialog. [CHAR_LIMIT=NONE] -->
   <string name="positive_button_turn_on_image_descriptions_dialog">Go to Settings</string>
-  <!-- The label of positive button in the Gemini download dialog. [CHAR_LIMIT=NONE] -->
-  <string name="positive_button_gemini_download_dialog">Download &amp; turn on</string>
-  <!-- The label of positive button in the Gemini result dialog. [CHAR_LIMIT=NONE] -->
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <!--
   Source: The text which is recognized from an image.
   Description: This is spoken to the user. [CHAR_LIMIT=NONE]
@@ -4147,23 +4021,19 @@ Do not use any markdown in your response."</string>
   <!--
   Label of an accessibility action when clicking a button to take the user's focus to that UI element in the app. [CHAR_LIMIT=NONE]
   -->
-  <string name="action_jump_focus">Jump focus to element</string>
 
   <!--
    Header introducing the most prominent images found in the screen. [CHAR_LIMIT=NONE]
   -->
-  <string name="screen_overview_top_images_header">Major images:</string>
 
   <!--
   Header introducing buttons and other UI elements found in the app. [CHAR_LIMIT=NONE]
   -->
-  <string name="screen_overview_heres_the_elements">Here\'s the elements I found in the app:</string>
 
   <!--
   Source: Hint spoken when image caption on an image but there is no text.
   Description: This is spoken to the user. [CHAR_LIMIT=NONE]
   -->
-  <string name="screen_overview_no_result">Cannot summarize screen</string>
   <!--
   Source: Hint spoken when image caption on an image but there is no text.
   Description: This is spoken to the user. [CHAR_LIMIT=NONE]
@@ -4185,13 +4055,9 @@ Do not use any markdown in your response."</string>
   -->
   <string name="feedback_button_state_unset">not selected</string>
   <!-- Action text for like button. [CHAR_LIMIT=70]-->
-  <string name="action_text_like_button">Mark as a good response</string>
   <!-- Action text for dislike button. [CHAR_LIMIT=70]-->
-  <string name="action_text_dislike_button">Mark as a bad response</string>
   <!-- Action text to clear the good response. [CHAR_LIMIT=70]-->
-  <string name="action_text_clear_like_button">Clear good response</string>
   <!-- Action text to clear the bad response. [CHAR_LIMIT=70]-->
-  <string name="action_text_clear_dislike_button">Clear bad response</string>
 
 
   <!-- The currently selected action in the actions setting in the selector is not supported by the currently focused node. [CHAR_LIMIT=70] -->
@@ -4291,86 +4157,6 @@ Do not use any markdown in your response."</string>
   <string name="delete_image_description_hint">Automatic image descriptions deleted</string>
   <!-- The hint of the image-description module has been deleted. [CHAR_LIMIT=NONE]-->
   <string name="delete_all_image_captioning_hint">Automatic image &amp; icon descriptions deleted</string>
-  <!-- The title of the dialog to disable/enable of the Gemini support. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_enable_dialog_title">Use Gemini in Harold</string>
-  <!-- The message of the dialog to disable/enable of the Gemini support. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_disable_dialog_message">Screen understanding with Gemini</string>
-  <!-- The subtext of the dialog to disable Gemini feature. [CHAR_LIMIT=NONE]-->
-  <string name="disable_gemini_dialog_subtext">Turn on to enable screen understanding with Gemini</string>
-
-  <!-- The title of the dialog for updating AI services. [CHAR_LIMIT=NONE]-->
-  <string name="ai_services_update_dialog_title">Update <xliff:g example="AICore" id="service_app_name">%1$s</xliff:g> app to describe images</string>
-  <!-- The message of the dialog for updating AI services. [CHAR_LIMIT=NONE]-->
-  <string name="ai_services_update_dialog_message">To hear image descriptions, get the latest version of <xliff:g example="AICore" id="service_app_name">%1$s</xliff:g>  from Google Play.\n\nOnce downloading is complete, come back to Harold settings and turn on automatic image descriptions again. </string>
-  <!-- The confirm button for updating AI services. [CHAR_LIMIT=NONE]-->
-  <string name="ai_services_update_dialog_button_text">Go to Google Play</string>
-  <!-- The app name of AiCore. [CHAR_LIMIT=NONE]-->
-  <string name="aicore_app_name">AICore</string>
-  <!-- The app name of Astrea(go/astrea). [CHAR_LIMIT=NONE]-->
-  <string name="astrea_app_name">Private Compute Services</string>
-
-  <!-- The Gemini service unavailable . [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_message">Something went wrong. Try again.</string>
-  <!-- The Gemini service blocked . [CHAR_LIMIT=NONE]-->
-  <string name="gemini_block_message">Can\'t process this image</string>
-  <!-- The network is not accessible. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_network_error">No internet connection. Check your Wi-Fi or mobile network and try again.</string>
-  <!-- Fail to take screenshot. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_screenshot_unavailable">Screen capture unavailable</string>
-  <!-- Gemini response parsing error. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_parsing_result">Gemini response parsing error</string>
-  <!-- Gemini rejected the API key the user entered in Automatic descriptions settings. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_api_key">Gemini didn\'t accept the API key. Check the key in Automatic descriptions settings.</string>
-  <!-- The usage limit of the user's Gemini API key was reached. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_quota">The usage limit for your Gemini API key has been reached. Try again later.</string>
-  <!-- Gemini's servers are overloaded or had an internal error. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_busy">Gemini is busy right now. Try again in a moment.</string>
-  <!-- Gemini did not answer in time. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_timeout">Gemini took too long to answer. Try again.</string>
-  <!-- Gemini answered a request with an HTTP error that has no explanation. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_with_code">Gemini couldn\'t answer, error <xliff:g id="http_status" example="400">%1$d</xliff:g>.</string>
-  <!-- Gemini answered a request with an HTTP error and Google's explanation, which is in English. [CHAR_LIMIT=NONE]-->
-  <string name="gemini_error_with_details">Gemini couldn\'t answer, error <xliff:g id="http_status" example="400">%1$d</xliff:g>: <xliff:g id="details" example="User location is not supported for the API use.">%2$s</xliff:g></string>
-  <!-- Detailed image description result for icon detection. [CHAR_LIMIT=NONE]-->
-  <string name="detailed_image_description_icon_result">Icon: <xliff:g id="detailed_icon_result" example="BACK">%1$s</xliff:g></string>
-  <!-- Detailed image description result for OCR. [CHAR_LIMIT=NONE]-->
-  <string name="detailed_image_description_ocr_result">Text in image: <xliff:g id="detailed_ocr_result" example="That's a wonderful world.">%1$s</xliff:g></string>
-  <!-- Detailed image description fallback result with a common error. [CHAR_LIMIT=NONE]-->
-  <string name="detailed_image_description_fallback_result"><xliff:g id="fallback_result" example="Text in image: Hello world!!">%1$s</xliff:g>. Can\'t get a more detailed image description.</string>
-  <!-- The result of the detailed image description when Gemini failed, with the reason it failed. [CHAR_LIMIT=NONE]-->
-  <string name="detailed_image_description_fallback_result_with_reason"><xliff:g id="fallback_result" example="Text in image: Hello world!!">%1$s</xliff:g>. Can\'t get a more detailed image description: <xliff:g id="reason" example="Gemini is busy right now. Try again in a moment.">%2$s</xliff:g></string>
-  <!-- Detailed image description fallback result with a network error. [CHAR_LIMIT=NONE]-->
-  <string name="detailed_image_description_fallback_result_network_error"><xliff:g id="fallback_result_network_error" example="Text in image: Hello world!!">%1$s</xliff:g>. Connect to the internet for a more detailed image description.</string>
-
-  <!-- Image Q&A button text. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_button_text">Ask Gemini</string>
-  <!-- Image Q&A voice input is listening. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_voice_input_listening">Listening</string>
-  <!-- Image Q&A voice input description. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_voice_input_description">Ask about the image</string>
-  <!-- Image Q&A typing button text. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_typing_button_text">Type question for Gemini</string>
-  <!-- Image Q&A button for asking the question. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_send_button_text">Ask</string>
-  <!-- Image Q&A button for speaking an question. [CHAR_LIMIT=NONE]-->
-  <string name="image_qna_speak_question_description">Speak question</string>
-
-  <!-- Screen overview introducing the summary of the screen [CHAR_LIMIT=NONE]-->
-  <string name="overviews_summary_intro">Summary of this app screen: %1$s</string>
-
-  <!-- Screen Q&A error when it can't find a button or UI element to click. [CHAR_LIMIT=NONE]-->
-  <string name="overviews_node_not_found">I\'m sorry, I can\'t find that part of the screen anymore.</string>
-
-  <!-- Screen overview header delineating images found in the focused app [CHAR_LIMIT=NONE]-->
-  <string name="overviews_images_in_app">Major Images found</string>
-  <!-- Screen overview numbered list item [CHAR_LIMIT=NONE]-->
-  <string name="overviews_list_item"><xliff:g example="1">%1$d</xliff:g>. <xliff:g example="A majestic cassowary on the beach">%2$s</xliff:g></string>
-  <!-- Screen overview header delineating actions (buttons and UI elements) found in the focused app [CHAR_LIMIT=NONE]-->
-  <string name="overviews_actions_in_app">Actions in app</string>
-  <!-- Screen overview description of actions (buttons and UI elements) found in the focused app [CHAR_LIMIT=NONE]-->
-  <string name="overviews_actions_in_app_description">Here are the major actions that you can take from this app screen:</string>
-  <!-- Screen overview type of container of a UI element [CHAR_LIMIT=80]-->
-  <string name="overviews_parent_type">Actions in app</string>
 
   <!-- The hint to notify the misspelling word is replace by the spelling suggestion which is selected by the user. This is spoken to the user. [CHAR_LIMIT=NONE]-->
   <string name="text_replaced_feedback">Text replaced</string>
