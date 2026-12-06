@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Focusindicator wijzigen</string>
   <string name="title_pref_category_manage_gestures">Gebaren</string>
   <string name="title_pref_manage_labels">Aangepaste labels</string>
-  <string name="title_pref_manage_customize_menus">Menu\'s bewerken</string>
+  
   <string name="title_pref_category_context_menu">TalkBack-menu aanpassen</string>
   <string name="title_pref_category_selector_menu">Leesopties aanpassen</string>
   <string name="title_pref_category_navigation_menu">Navigatie-opties bewerken</string>
@@ -365,27 +365,27 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="title_pref_talkback_gesture_detection">Gebaren verwerken in TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Zet TalkBack uit en weer aan om de instelling te activeren.</string>
   <string name="title_pref_auto_image_captioning">Automatische beschrijvingen</string>
-  <string name="title_pref_gemini_settings">Gemini-instellingen</string>
-  <string name="title_pref_gemini_enabled">Gemini-spraakopdracht</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Krijg gedetailleerde AI-afbeeldingsbeschrijvingen als je Afbeelding beschrijven selecteert in het TalkBack-menu.\n\nJe kunt ook automatische beschrijvingen krijgen als je de focus op een afbeelding of icoon plaatst. Automatische beschrijvingen werken zonder internetverbinding.</string>
   <string name="title_pref_icon_detection">Automatische icoonbeschrijvingen</string>
   <string name="title_pref_image_description">Automatische afbeeldingsbeschrijvingen</string>
   <string name="title_pref_text_recognition">Automatische beschrijvingen voor tekst in afbeeldingen</string>
-  <string name="dialog_title_turn_on_image_description">Afbeeldingsbeschrijvingen aanzetten in Instellingen</string>
-  <string name="dialog_message_turn_on_image_description">Je kunt het opnieuw proberen nadat je automatische of gedetailleerde afbeeldingsbeschrijvingen hebt aangezet</string>
-  <string name="title_pref_detailed_image_description">Gedetailleerde afbeeldingsbeschrijvingen</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Luister naar langere beschrijvingen als je %1$s selecteert in het TalkBack-menu</string>
-  <string name="dialog_message_on_device_ai_description">Je hoort een korte beschrijving als je in ondersteunde apps de focus op een afbeelding plaatst.\n\nAfbeeldingen worden op je apparaat verwerkt en nooit naar Google gestuurd. \n\nGeneratieve AI is experimenteel, dus het maakt fouten. Als je doorgaat, ga je akkoord met de <a href="https://policies.google.com/terms/generative-ai">Servicevoorwaarden van Google</a>.</string>
-  <string name="enable_gemini">Aanzetten</string>
-  <string name="powered_by_gemini">Mogelijk gemaakt door generatieve AI</string>
-  <string name="detailed_image_description_ongoing_hint">Beschrijving ophalen</string>
-  <string name="detailed_image_description_result_prefix">Gevonden: Afbeelding. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Downloaden is nodig voor automatische afbeeldingsbeschrijvingen</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Afbeeldingen worden op je apparaat verwerkt en nooit naar Google gestuurd.\n\nGeneratieve AI is experimenteel, dus het maakt fouten. Als je doorgaat, ga je akkoord met de %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">Servicevoorwaarden van Google</string>
-  <string name="message_aifeature_downloading">Het AI-model wordt gedownload. Dit kan even duren. Je krijgt een melding als het klaar is.</string>
-  <string name="message_aifeature_downloading_with_progress">Het downloaden is nog steeds bezig. %1$d van %2$d MB gedownload.</string>
-  <string name="message_aifeature_download_complete">Het AI-model is gedownload. TalkBack kan nu afbeeldingsbeschrijvingen genereren.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Voor iconen, afbeeldingen en tekst in afbeeldingen</string>
   <string name="summary_pref_auto_image_captioning_text_only">Voor tekst in afbeeldingen</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Voor afbeeldingen en tekst in afbeeldingen</string>
@@ -398,18 +398,18 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Alleen aan voor niet-gelabelde iconen</string>
   <string name="summary_pref_auto_icon_detection_disabled">Uit</string>
   <string name="title_pref_enable_auto_image_caption">Alle afbeeldingen</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Alle afbeeldingen\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Hierdoor neemt het batterijgebruik aanzienlijk toe</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Alleen niet-gelabelde afbeeldingen</string>
   <string name="title_pref_disable_auto_image_caption">Afbeeldingen niet beschrijven</string>
   <string name="title_pref_enable_auto_icon_detection">Alle iconen</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Alleen niet-gelabelde iconen</string>
   <string name="title_pref_disable_auto_icon_detection">Iconen niet beschrijven</string>
-  <string name="dialog_message_on_device_ai_model_download">Je hoort een korte beschrijving als je in ondersteunde apps de focus op een afbeelding plaatst.\n\nAfbeeldingen worden op je apparaat verwerkt en nooit naar Google gestuurd.\n\nGeneratieve AI is experimenteel, dus het maakt fouten. Als je doorgaat, ga je akkoord met de %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Aan</string>
-  <string name="title_pref_disable_gemini_support">Uit</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini staat aan</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini staat uit</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Scherm is verborgen</string>
   <string name="screen_brightness_restored">Scherm wordt getoond</string>
   <string name="screen_dimming_exit_instruction_line1">De TalkBack-toegankelijkheidsservice heeft het scherm verborgen</string>
@@ -620,7 +620,7 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="summary_support_change_a11y_volume">Toegankelijkheidsvolume verhogen of verlagen</string>
   <string name="summary_support_change_touch_explore_latency">Focusvertraging voor typen vergroten of verkleinen</string>
   <string name="summary_support_change_touch_focus_latency">Focusvertraging vergroten of verkleinen</string>
-  <string name="summary_screen_overview">Het scherm samenvatten met actieknoppen</string>
+  
   <string name="summary_screen_overview_no_actions">Luister naar een samenvatting van de content op het scherm</string>
   <string name="summary_image_caption">Tekst en iconen binnen een geselecteerde afbeelding uitspreken</string>
   <string name="summary_summarize_view">Samenvatting van weergave hardop voorlezen</string>
@@ -961,8 +961,8 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="update_welcome_text_content_with_link">Ontdek hoe je je brailleleesregel gebruikt met TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Deze TalkBack-update introduceert ondersteuning voor Scherm beschrijven in meer talen en andere kwaliteitsverbeteringen die TalkBack gebruiksvriendelijker maken.\n\nJe krijgt meer informatie over deze wijzigingen in de volgende schermen.\n\nJe kunt deze informatie later doornemen via Instellingen voor TalkBack &gt; Nieuwe functies in TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Deze TalkBack-update introduceert ondersteuning voor Scherm beschrijven in meer talen en andere kwaliteitsverbeteringen die TalkBack gebruiksvriendelijker maken.\n\nJe krijgt meer informatie over deze wijzigingen in de volgende schermen.\n\nJe kunt deze informatie later doornemen via Instellingen voor TalkBack en dan Nieuwe functies in TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Nieuwe talen voor Scherm beschrijven en Vraag het Gemini</string>
-  <string name="describe_screen_and_qna_content">Scherm beschrijven en Vraag het Gemini zijn nu beschikbaar in meer talen. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Meer informatie in het Helpcentrum&lt;/a&gt;.</string>
+  
+  
   <string name="shortcut_for_dictation_title">Snelkoppeling voor spraakgestuurd typen</string>
   <string name="shortcut_for_dictation_content">Terwijl je Gboard gebruikt, kun je nu dubbeltikken met 2 vingers om spraakgestuurd typen te starten of te stoppen.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="watch_remote_intent_success_confirmation_text">Geopend op je telefoon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verbinding checken</string>
   <string name="watch_remote_intent_error_confirmation_text">Check of de telefoon is verbonden.</string>
-  <string name="image_qna_voice_input_empty">Geen spraak herkend.</string>
-  <string name="image_qna_answer_unavailable">Geen antwoord beschikbaar.</string>
+  
+  
   <string name="title_pref_thick_border">Dikke randen</string>
   <string name="title_pref_category_border_color">Kleur</string>
   <string name="title_pref_default_color">Standaard</string>
@@ -1242,76 +1242,44 @@ Vertragingen van minder dan 0,3 seconden veranderen dubbeltikken om te activeren
   <string name="title_decrease_touch_focus_latency">Focusvertraging verkleinen</string>
   <string name="detected_result">Waargenomen: %1$s</string>
   <string name="title_image_caption">Afbeelding beschrijven</string>
-  <string name="image_caption_with_gemini_prefix">Beschrijf deze afbeelding. Gebruik geen opmaak in de reactie.</string>
-  <string name="image_qna_with_history">Dit is een gesprek tussen een gebruiker en een AI-assistent over de afbeelding. Ga door met het gesprek op basis van de onderstaande geschiedenis en reageer op het laatste bericht van USER. Volg deze instructies:
-**Instructies:**
-* Begin je reactie met een antwoord van één zin op de vraag.
-* Daarna kun je meer details geven als dat nuttig lijkt.
-* Geef alleen een mening als het de bedoeling van de gebruiker is om een mening te krijgen. Anders houd je je aan de feiten
-* Als de gebruiker vraagt naar de locatie van iets op het scherm, beschrijf je de positie ten opzichte van het hele scherm (bijv. \'in de tabbladbalk rechts bovenaan\') en niet ten opzichte van andere zichtbare elementen op het scherm. Zorg dat je links en rechts niet verwisselt
-* Als de gebruiker je vraagt om interactie met het scherm (bijv. tikken, scrollen, tikken, zoeken), moet je antwoorden: \'Sorry, ik kan op dit moment alleen vragen over het scherm beantwoorden\'.
-* Als de gebruiker vragen stelt over informatie die niet zichtbaar is in de screenshot, verduidelijk je dat de informatie niet op het scherm wordt getoond en beantwoord je de vraag op basis van je algemene kennis.
-* Gebruik geen markdown in je reactie.
-**Gespreksgeschiedenis**</string>
-  <string name="screen_qna_with_history">Dit is een gesprek tussen een gebruiker en een AI-assistent over het scherm. Ga door met het gesprek op basis van de onderstaande geschiedenis en reageer op het laatste bericht van USER. Volg deze instructies:
-**Instructies:**
-* Begin je reactie met een antwoord van één zin op de vraag.
-* Daarna kun je meer details geven als dat nuttig lijkt.
-* Geef alleen een mening als het de bedoeling van de gebruiker is om een mening te krijgen. Anders houd je je aan de feiten
-* Als de gebruiker vraagt naar de locatie van iets op het scherm, beschrijf je de positie ten opzichte van het hele scherm (bijv. \'in de tabbladbalk rechts bovenaan\') en niet ten opzichte van andere zichtbare elementen op het scherm. Zorg dat je links en rechts niet verwisselt
-* Als de gebruiker je vraagt om interactie met het scherm (bijv. tikken, scrollen, tikken, zoeken), moet je antwoorden: \'Sorry, ik kan op dit moment alleen vragen over het scherm beantwoorden\'.
-* Als de gebruiker vragen stelt over informatie die niet zichtbaar is in de screenshot, verduidelijk je dat de informatie niet op het scherm wordt getoond en beantwoord je de vraag op basis van je algemene kennis.
-* Gebruik geen markdown in je reactie.
-**Gespreksgeschiedenis**</string>
-  <string name="image_qna_question_prefix">GEBRUIKER: %1$s</string>
-  <string name="image_qna_answer_prefix">MODEL: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Ga door met afwisselende beurten voor GEBRUIKER en MODEL] ...</string>
-  <string name="screen_overview_with_screenshot">Het is jouw taak om iemand die hun telefoon niet kan zien, te helpen begrijpen wat er op hun telefoonscherm staat. Beschrijf dit screenshot in een paar zinnen.
-
-Instructies
-Begin je reactie met \'Het scherm toont\'
-Het begin van de reactie moet de belangrijkste, opvallende content op het scherm beschrijven. Dit zijn enkele voorbeelden van wat de belangrijkste, opvallende content is die je kunt beschrijven:
-* In een chat-app: de afzender en tekst van het meest recente bericht
-* In een socialmedia-app: de eerste post, inclusief wie deze heeft gepost, de tekst en een beschrijving van de afbeelding
-* In een nieuws-app: de artikeltitel en een beschrijving van de primaire afbeelding
-* In een app voor winkelen: een beschrijving van het getoonde product en de prijs
-* In een agenda-app: de volgende afspraak en het aantal andere afspraken die daarna worden getoond
-* In een lijst met berichten: de naam en het voorbeeld van het eerste bericht en daarna alleen de namen van de volgende paar items in de lijst en hoeveel berichten ongelezen zijn
-
-Daarna kan het antwoord de ruimtelijke locatie en het doel van navigatiebalken en opvallende knoppen beschrijven.
-Noem de content van de statusbalk bovenaan niet (bijv. tijd, netwerkstatus, batterij).
-Gebruik geen markdown in je reactie.</string>
-  <string name="title_gemini_opt_in_dialog">Gedetailleerde afbeeldingsbeschrijvingen ophalen?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Afbeeldingsbeschrijvingen ophalen?</string>
-  <string name="title_gemini_result_dialog">Gevonden: afbeelding</string>
-  <string name="title_gemini_result_bottom_sheet">Beschrijving van de afbeelding</string>
-  <string name="title_gemini_screen_overview_result_dialog">Schermbeschrijving</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Samenvatting</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Acties</string>
-  <string name="positive_button_gemini_opt_in_dialog">Aanzetten</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ik ga akkoord</string>
-  <string name="negative_button_gemini_opt_in_dialog">Nee, bedankt</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Naar Instellingen</string>
-  <string name="positive_button_gemini_download_dialog">Downloaden en aanzetten</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Tekst, \'%1$s\'.</string>
   <string name="detected_icon_label">Icoon, \'%1$s\'.</string>
   <string name="detected_image_description">Afbeelding, \'%1$s\'.</string>
   <string name="medium_confidence_image_description">%1$s Nauwkeurigheid van beschrijving: gemiddeld.</string>
   <string name="low_confidence_image_description">%1$s Nauwkeurigheid van beschrijving: laag.</string>
   <string name="action_activate">Activeren</string>
-  <string name="action_jump_focus">Focus naar element verplaatsen</string>
-  <string name="screen_overview_top_images_header">Belangrijke afbeeldingen:</string>
-  <string name="screen_overview_heres_the_elements">Dit zijn de elementen die ik in de app heb gevonden:</string>
-  <string name="screen_overview_no_result">Kan scherm niet samenvatten</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Kan afbeelding niet beschrijven</string>
   <string name="image_caption_with_hide_screen">Afbeeldingsbeschrijvingen zijn niet beschikbaar als het scherm verborgen is. Toon je scherm en probeer het opnieuw.</string>
   <string name="feedback_button_state_set">geselecteerd</string>
   <string name="feedback_button_state_unset">niet geselecteerd</string>
-  <string name="action_text_like_button">Markeren als een goede reactie</string>
-  <string name="action_text_dislike_button">Markeren als een slechte reactie</string>
-  <string name="action_text_clear_like_button">Goede reactie wissen</string>
-  <string name="action_text_clear_dislike_button">Slechte reactie wissen</string>
+  
+  
+  
+  
   <string name="action_not_supported">Actie niet ondersteund.</string>
   <string name="hint_select_action">Selecteer een ondersteunde actie.</string>
   <string name="no_action_available">Geen acties.</string>
@@ -1360,36 +1328,36 @@ Gebruik geen markdown in je reactie.</string>
   <string name="delete_icon_description_hint">Automatische icoonbeschrijvingen verwijderd</string>
   <string name="delete_image_description_hint">Automatische afbeeldingsbeschrijvingen verwijderd</string>
   <string name="delete_all_image_captioning_hint">Automatische afbeeldings- en icoonbeschrijvingen verwijderd</string>
-  <string name="gemini_enable_dialog_title">Gemini gebruiken in TalkBack</string>
-  <string name="gemini_disable_dialog_message">Scherminterpretatie met Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Zet dit aan om scherminterpretatie met Gemini te activeren</string>
-  <string name="ai_services_update_dialog_title">Update de %1$s-app om afbeeldingen te beschrijven</string>
-  <string name="ai_services_update_dialog_message">Als je afbeeldingsbeschrijvingen wilt horen, download je de nieuwste versie van %1$s via Google Play.\n\nAls het downloaden klaar is, ga je terug naar de TalkBack-instellingen en zet je automatische afbeeldingsbeschrijvingen weer aan.</string>
-  <string name="ai_services_update_dialog_button_text">Naar Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Er is iets misgegaan. Probeer het opnieuw.</string>
-  <string name="gemini_block_message">Kan deze afbeelding niet verwerken</string>
-  <string name="gemini_network_error">Geen internetverbinding. Check je wifi- of mobiele netwerk en probeer het opnieuw.</string>
-  <string name="gemini_screenshot_unavailable">Schermopname is niet beschikbaar</string>
-  <string name="gemini_error_parsing_result">Parseerfout voor Gemini-reactie</string>
-  <string name="detailed_image_description_icon_result">Icoon: %1$s</string>
-  <string name="detailed_image_description_ocr_result">Tekst op afbeelding: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Kan geen gedetailleerdere afbeeldingsbeschrijving ophalen.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Maak verbinding met internet voor een gedetailleerdere afbeeldingsbeschrijving.</string>
-  <string name="image_qna_button_text">Vraag het Gemini</string>
-  <string name="image_qna_voice_input_listening">Ik luister</string>
-  <string name="image_qna_voice_input_description">Vragen over de afbeelding</string>
-  <string name="image_qna_typing_button_text">Vraag typen voor Gemini</string>
-  <string name="image_qna_send_button_text">Vragen</string>
-  <string name="image_qna_speak_question_description">Vraag inspreken</string>
-  <string name="overviews_summary_intro">Samenvatting van dit app-scherm: %1$s</string>
-  <string name="overviews_node_not_found">Ik kan dat deel van het scherm niet meer vinden.</string>
-  <string name="overviews_images_in_app">Belangrijke afbeeldingen gevonden</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Acties in app</string>
-  <string name="overviews_actions_in_app_description">Dit zijn de belangrijkste acties die je vanaf dit app-scherm kunt uitvoeren:</string>
-  <string name="overviews_parent_type">Acties in app</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Tekst vervangen</string>
   <string name="switch_gesture_set">Schakelen naar gebarenreeks</string>
   <string name="switch_gesture_set_to">Schakelen naar gebarenreeks %1$d</string>
