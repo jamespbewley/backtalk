@@ -4848,7 +4848,9 @@ public class TalkBackService extends AccessibilityServiceCompat
       }
       // No executor: the controller calls the monitor on the main thread as each event comes in, in
       // order with the timeouts that gesture detection counts there.
-      touchInteractionController.registerCallback(/* executor= */ null, touchInteractionMonitor);
+      if (FeatureSupport.supportGestureDetection()) {
+        touchInteractionController.registerCallback(/* executor= */ null, touchInteractionMonitor);
+      }
       displayIdToTouchInteractionMonitors.put(display.getDisplayId(), touchInteractionMonitor);
       userInterface.registerListener(touchInteractionMonitor);
       LogUtils.i(TAG, "Enabling service gesture detection on display %d", display.getDisplayId());
@@ -4879,7 +4881,6 @@ public class TalkBackService extends AccessibilityServiceCompat
     }
   }
 
-  @SuppressLint("NewApi")
   /**
    * HAROLD (Decision 24, VO-2, REWORKED per D-46): whether two-finger passthrough is enabled
    * for the gesture preset of record. The recorded preset key ({@code
@@ -4939,6 +4940,7 @@ public class TalkBackService extends AccessibilityServiceCompat
     }
   }
 
+  @SuppressLint("NewApi")
   private void unregisterGestureDetection() {
     List<Display> displays = WindowUtils.getAllDisplays(getApplicationContext());
     for (Display display : displays) {
