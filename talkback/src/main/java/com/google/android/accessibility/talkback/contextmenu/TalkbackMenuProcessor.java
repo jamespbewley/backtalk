@@ -30,7 +30,6 @@ import com.google.android.accessibility.talkback.Pipeline;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.TalkBackService;
 import com.google.android.accessibility.talkback.actor.DimScreenActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiConfiguration;
 import com.google.android.accessibility.talkback.contextmenu.ContextMenuItem.DeferredType;
 import com.google.android.accessibility.talkback.flags.FeatureFlagReader;
 import com.google.android.accessibility.talkback.menurules.NodeMenuRuleProcessor;
@@ -148,12 +147,6 @@ public class TalkbackMenuProcessor {
     // Image caption
     addItemOrSubMenuForCurrentNode(
         menu, R.id.image_caption_menu, R.string.title_image_caption, ORDER_IMAGE_CAPTION);
-
-    if (GeminiConfiguration.screenOverviewEnabled(service)) {
-      // Screen overview
-      addItemOrSubMenuForCurrentNode(
-          menu, R.id.summarize_view_menu, R.string.title_summarize_view, ORDER_SUMMARIZE_VIEW);
-    }
 
     // Text formatting
     addItemOrSubMenuForCurrentNode(
