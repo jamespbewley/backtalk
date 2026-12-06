@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ফোকাস ইন্ডিকেটর পরিবর্তন করুন</string>
   <string name="title_pref_category_manage_gestures">জেসচার</string>
   <string name="title_pref_manage_labels">কাস্টম লেবেল</string>
-  
   <string name="title_pref_category_context_menu">\'টকব্যাক\' মেনু কাস্টমাইজ করুন</string>
   <string name="title_pref_category_selector_menu">রিডিং কন্ট্রোল কাস্টমাইজ করুন</string>
   <string name="title_pref_category_navigation_menu">নেভিগেশন বিকল্প এডিট করুন</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">টকব্যাকে জেসচার ম্যানেজ করুন</string>
   <string name="toast_pref_talkback_gesture_detection">সেটিং অ্যাক্টিভেট করতে টকব্যাক বন্ধ করে আবার চালু করুন।</string>
   <string name="title_pref_auto_image_captioning">অটোমেটিক বিবরণ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">টকব্যাক মেনু থেকে \\"ছবির বিবরণ দিন\\" বেছে নিয়ে AI ছবির বিস্তারিত বিবরণ পান।\n\nএছাড়াও, কোনও ছবি বা আইকনের উপর ফোকাস করলে আপনি অটোমেটিক বিবরণ পেতে পারেন। ইন্টারনেট কানেকশন না থাকলেও অটোমেটিক বিবরণ কাজ করে।</string>
   <string name="title_pref_icon_detection">আইকনের অটোমেটিক বিবরণ</string>
   <string name="title_pref_image_description">ছবির অটোমেটিক বিবরণ</string>
   <string name="title_pref_text_recognition">ছবিতে দেখানো টেক্সটের অটোমেটিক বিবরণ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">টকব্যাক মেনু থেকে \"%1$s\" বেছে নিয়ে আরও দীর্ঘ বিবরণ শুনুন</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">আপনার ডিভাইসেই ছবি প্রসেস করা হয় এবং সেগুলি কখনই Google-এর কাছে পাঠানো হয় না।\n\nজেনারেটিভ AI এখনও পরীক্ষামূলক লেভেলে আছে, তাই এটি ভুল তথ্য দেখাতে পারে। চালিয়ে যাওয়ার অর্থ হল, আপনি %1$s মেনে চলার ব্যাপারে সম্মতি জানাচ্ছেন।</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">ছবির ভিতরে থাকা আইকন, ছবি ও টেক্সটের জন্য</string>
   <string name="summary_pref_auto_image_captioning_text_only">ছবিতে থাকা টেক্সটের জন্য</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ছবি ও ছবিতে থাকা টেক্সটের জন্য</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">শুধুমাত্র লেবেল না করা আইকনের জন্য চালু আছে</string>
   <string name="summary_pref_auto_icon_detection_disabled">বন্ধ আছে</string>
   <string name="title_pref_enable_auto_image_caption">সব ছবি</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">শুধুমাত্র লেবেল না করা ছবি</string>
   <string name="title_pref_disable_auto_image_caption">ছবির বিবরণ দিতে হবে না</string>
   <string name="title_pref_enable_auto_icon_detection">সব আইকন</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">শুধুমাত্র লেবেল না করা আইকন</string>
   <string name="title_pref_disable_auto_icon_detection">আইকনের বিবরণ দেবেন না</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">স্ক্রিন লুকানো হয়েছে</string>
   <string name="screen_brightness_restored">স্ক্রিন দেখানো হচ্ছে</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack অ্যাক্সেসযোগ্যতা পরিষেবা চালু আছে বলে স্ক্রিন লুকানো হয়েছে</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">অ্যাক্সেসিবিলিটি ভলিউম বাড়ায় অথবা কমায়</string>
   <string name="summary_support_change_touch_explore_latency">টাইপিং ফোকাস ডিলে বাড়ান বা কমান</string>
   <string name="summary_support_change_touch_focus_latency">\'ফোকাস ডিলে\' কমান বা বাড়ান</string>
-  
   <string name="summary_screen_overview_no_actions">স্ক্রিনে থাকা কন্টেন্টের সারসংক্ষেপ শুনুন</string>
   <string name="summary_image_caption">বাছাই করা ইমেজে থাকা টেক্সট ও আইকনগুলি পড়ে শোনাও</string>
   <string name="summary_summarize_view">ভিউয়ের সামারি বলুন</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">টকব্যাকের মাধ্যমে আপনার ব্রেইল ডিসপ্লে কীভাবে ব্যবহার করতে হয় তা জানুন।</string>
   <string name="update_welcome_talkback_16.1">এই টকব্যাক আপডেটের ফলে আরও অনেক ভাষায় \'স্ক্রিনের বিবরণ দিন\' ফিচার এবং অন্যান্য কোয়ালিটি সংক্রান্ত উন্নতি নিয়ে এসেছে, যা টকব্যাক ব্যবহার করা আরও সহজ করে তোলে।\n\nপরবর্তী কয়েকটি স্ক্রিনে আপনি এইসব পরিবর্তন সম্পর্কে আরও জানতে পারবেন।\n\nআপনি পরে টকব্যাক সেটিংস &gt; টকব্যাক-এ \'নতুন ফিচার\' বিকল্পে গিয়ে এই তথ্য পর্যালোচনা করতে পারবেন।</string>
   <string name="update_welcome_talkback_16.1_tts">এই টকব্যাক আপডেটের ফলে আরও অনেক ভাষায় \'স্ক্রিনের বিবরণ দিন\' ফিচার এবং অন্যান্য কোয়ালিটি সংক্রান্ত উন্নতি নিয়ে এসেছে, যা টকব্যাক ব্যবহার করা আরও সহজ করে তোলে।\n\nপরবর্তী কয়েকটি স্ক্রিনে আপনি এইসব পরিবর্তন সম্পর্কে আরও জানতে পারবেন।\n\nআপনি পরে টকব্যাক সেটিংস তারপরে টকব্যাক-এ \'নতুন ফিচার\' বিকল্পে গিয়ে এই তথ্য পর্যালোচনা করতে পারবেন।</string>
-  
-  
   <string name="shortcut_for_dictation_title">ভয়েস টাইপিংয়ের শর্টকাট</string>
   <string name="shortcut_for_dictation_content">Gboard ব্যবহার করার সময়, আপনি এখন ভয়েস টাইপিং শুরু বা বন্ধ করতে দুটি আঙুল দিয়ে ডবল ট্যাপ করতে পারবেন।
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">আপনার ফোনে খোলা হয়েছে</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">কানেকশন চেক করুন</string>
   <string name="watch_remote_intent_error_confirmation_text">ফোন কানেক্ট করা আছে কিনা তা চেক করুন।</string>
-  
-  
   <string name="title_pref_thick_border">পুরু বর্ডার</string>
   <string name="title_pref_category_border_color">রঙ</string>
   <string name="title_pref_default_color">ডিফল্ট</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">\'ফোকাস ডিলে\' কমান</string>
   <string name="detected_result">শনাক্ত করা হয়েছে: %1$s</string>
   <string name="title_image_caption">ছবির বিবরণ দিন</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">সেটিংসে যান</string>
-  
-  
   <string name="detected_recognized_text">টেক্সট, \"%1$s\"।</string>
   <string name="detected_icon_label">আইকন, \"%1$s\"।</string>
   <string name="detected_image_description">ইমেজ, \"%1$s\"।</string>
   <string name="medium_confidence_image_description">%1$s সংক্রান্ত বিবরণের অ্যাকুরেসি: মাঝারি।</string>
   <string name="low_confidence_image_description">%1$s সংক্রান্ত বিবরণের অ্যাকুরেসি: কম।</string>
   <string name="action_activate">চালু করুন</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ইমেজের বর্ণনা দেওয়া যাচ্ছে না</string>
   <string name="image_caption_with_hide_screen">স্ক্রিন লুকানো থাকলে ছবির বিবরণ দেখা যায় না। আপনার স্ক্রিন দেখুন ও আবার চেষ্টা করুন।</string>
   <string name="feedback_button_state_set">বেছে নেওয়া হয়েছে</string>
   <string name="feedback_button_state_unset">বেছে নেওয়া হয়নি</string>
-  
-  
-  
-  
   <string name="action_not_supported">অ্যাকশন কাজ করে না।</string>
   <string name="hint_select_action">কাজ করবে এমন একটি অ্যাকশন বেছে নিন।</string>
   <string name="no_action_available">কোনও অ্যাকশন নেই।</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">আইকনের অটোমেটিক বিবরণ মুছে ফেলা হয়েছে</string>
   <string name="delete_image_description_hint">ছবির অটোমেটিক বিবরণ মুছে ফেলা হয়েছে</string>
   <string name="delete_all_image_captioning_hint">ছবি ও আইকনের অটোমেটিক বিবরণ মুছে ফেলা হয়েছে</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">টেক্সট পরিবর্তন করা হয়েছে</string>
   <string name="switch_gesture_set">\'জেসচার সেট\' পাল্টান</string>
   <string name="switch_gesture_set_to">\'জেসচার সেট\' %1$d-এ পাল্টান</string>
