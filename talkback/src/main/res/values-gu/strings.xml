@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ફોકસ સૂચક બદલો</string>
   <string name="title_pref_category_manage_gestures">સંકેતો</string>
   <string name="title_pref_manage_labels">કસ્ટમ લેબલ</string>
-  <string name="title_pref_manage_customize_menus">ફેરફાર કરવાના મેનૂ</string>
   <string name="title_pref_category_context_menu">TalkBack મેનૂ કસ્ટમાઇઝ કરો</string>
   <string name="title_pref_category_selector_menu">વાંચનના નિયંત્રણો કસ્ટમાઇઝ કરો</string>
   <string name="title_pref_category_navigation_menu">નૅવિગેટશનના વિકલ્પોમાં ફેરફાર કરો</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBackમાં સંકેતો હૅન્ડલ કરો</string>
   <string name="toast_pref_talkback_gesture_detection">સેટિંગને સક્રિય કરવા માટે, TalkBackને બંધ કરીને ફરી ચાલુ કરો.</string>
   <string name="title_pref_auto_image_captioning">ઑટોમૅટિક વર્ણનો</string>
-  <string name="title_pref_gemini_settings">Geminiના સેટિંગ</string>
-  <string name="title_pref_gemini_enabled">Gemini વૉઇસ આદેશ</string>
   <string name="title_pref_category_automatic_description_summary">તમે TalkBack મેનૂમાં જઈને \“છબીનું વર્ણન કરો\” પસંદ કરો, પછી AI છબીના વિગતવાર વર્ણનો મેળવો.\n\nજ્યારે તમે કોઈ છબી કે આઇકન પર ફોકસ કરો છો, ત્યારે તમને ઑટોમૅટિક વર્ણનોની સુવિધા પણ મળી શકે છે. કોઈ ઇન્ટરનેટ કનેક્શન વિના પણ ઑટોમૅટિક વર્ણનોની સુવિધા કામ કરે છે.</string>
   <string name="title_pref_icon_detection">આઇકનના ઑટોમૅટિક વર્ણનો</string>
   <string name="title_pref_image_description">છબીના ઑટોમૅટિક વર્ણનો</string>
   <string name="title_pref_text_recognition">છબીઓમાંની ટેક્સ્ટ માટેના ઑટોમૅટિક વર્ણનો</string>
-  <string name="dialog_title_turn_on_image_description">સેટિંગમાં છબીના વર્ણનો ચાલુ કરો</string>
-  <string name="dialog_message_turn_on_image_description">તમે કાં તો છબીના ઑટોમૅટિક અથવા વિગતવાર વર્ણનો ચાલુ કર્યા પછી ફરીથી પ્રયાસ કરી શકો છો</string>
-  <string name="title_pref_detailed_image_description">છબીના વિગતવાર વર્ણનો</string>
   <string name="summary_pref_ai_description">TalkBack મેનૂમાંથી \"%1$s\" પસંદ કરો, ત્યારે વધુ લાંબા વર્ણનો સાંભળો</string>
-  <string name="dialog_message_on_device_ai_description">તમે જ્યારે સપોર્ટેડ ઍપમાં કોઈ છબી પર ફોકસ કરો, ત્યારે તમને સંક્ષિપ્ત વર્ણન સાંભળવા મળશે.\n\nછબીઓ પર પ્રક્રિયા તમારા ડિવાઇસમાં જ કરવામાં આવે છે અને તેને ક્યારેય Googleને મોકલવામાં આવતી નથી. \n\nજનરેટિવ AI પ્રાયોગિક છે, તેથી તે ભૂલો કરશે. આગળ વધીને, તમે Googleની <a href="https://policies.google.com/terms/generative-ai">સેવાની શરતો</a> સાથે સંમત થાઓ છો.</string>
-  <string name="enable_gemini">ચાલુ કરો</string>
-  <string name="powered_by_gemini">જનરેટિવ AI દ્વારા સંચાલિત</string>
-  <string name="detailed_image_description_ongoing_hint">વર્ણન મેળવી રહ્યાં છીએ</string>
-  <string name="detailed_image_description_result_prefix">ભાળ મળી: છબી. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">છબીના ઑટોમૅટિક વર્ણનો માટે ડાઉનલોડની જરૂર છે</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">છબીઓ પર પ્રક્રિયા તમારા ડિવાઇસમાં જ કરવામાં આવે છે અને ક્યારેય Googleને મોકલવામાં આવતી નથી.\n\nજનરેટિવ AI પ્રાયોગિક છે, તેથી તે ભૂલો કરશે. ચાલુ રાખીને, તમે %1$s સાથે સંમત થાઓ છો.</string>
-  <string name="dialog_message_gen_ai_tos_link">Googleની સેવાની શરતો</string>
-  <string name="message_aifeature_downloading">AI મૉડલ ડાઉનલોડ કરી રહ્યાં છીએ. આમાં થોડો સમય લાગી શકે છે. જ્યારે તે પૂર્ણ થશે, તમને નોટિફિકેશન મોકલવામાં આવશે.</string>
-  <string name="message_aifeature_downloading_with_progress">ડાઉનલોડની પ્રક્રિયા હજી પણ ચાલુ છે. %2$dમાંથી %1$d MB ડાઉનલોડ થયું.</string>
-  <string name="message_aifeature_download_complete">AI મૉડલ ડાઉનલોડ કર્યું. TalkBack હવે છબીના વર્ણનો જનરેટ કરી શકે છે.</string>
   <string name="summary_pref_auto_image_captioning">આઇકન, છબીઓ અને છબીઓમાંની ટેક્સ્ટ માટે</string>
   <string name="summary_pref_auto_image_captioning_text_only">છબીઓમાં ટેક્સ્ટ માટે</string>
   <string name="summary_pref_auto_image_captioning_no_icon">છબીઓમાં છબીઓ અને ટેક્સ્ટ માટે</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">માત્ર લેબલ વિનાના આઇકન માટે ચાલુ</string>
   <string name="summary_pref_auto_icon_detection_disabled">બંધ</string>
   <string name="title_pref_enable_auto_image_caption">તમામ છબીઓ</string>
-  <string name="title_pref_enable_auto_image_caption_arg">તમામ છબીઓ\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">નોંધપાત્ર રીતે બૅટરીનો વપરાશ વધે છે</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">માત્ર લેબલ વિનાની છબીઓ</string>
   <string name="title_pref_disable_auto_image_caption">છબીઓનું વર્ણન કરશો નહીં</string>
   <string name="title_pref_enable_auto_icon_detection">તમામ આઇકન</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">માત્ર લેબલ વિનાના આઇકન</string>
   <string name="title_pref_disable_auto_icon_detection">આઇકનનું વર્ણન કરશો નહીં</string>
-  <string name="dialog_message_on_device_ai_model_download">તમે જ્યારે સપોર્ટેડ ઍપમાં કોઈ છબી પર ફોકસ કરો, ત્યારે તમને સંક્ષિપ્ત વર્ણન સાંભળવા મળશે.\n\nછબીઓ પર પ્રક્રિયા તમારા ડિવાઇસમાં જ કરવામાં આવે છે અને તેને ક્યારેય Googleને મોકલવામાં આવતી નથી.\n\nજનરેટિવ AI પ્રાયોગિક છે, તેથી તે ભૂલો કરશે. ચાલુ રાખીને, તમે %1$s સાથે સંમત થાઓ છો.</string>
-  <string name="title_pref_enable_gemini_support">ચાલુ</string>
-  <string name="title_pref_disable_gemini_support">બંધ</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini ચાલુ છે</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini બંધ છે</string>
   <string name="screen_dimmed">સ્ક્રીન છુપાવી</string>
   <string name="screen_brightness_restored">સ્ક્રીન બતાવી રહ્યાં છીએ</string>
   <string name="screen_dimming_exit_instruction_line1">ટૉકબૅક ઍક્સેસિબિલિટી સેવાએ સ્ક્રીન છુપાવેલી છે</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">ઍક્સેસિબિલિટીનું વૉલ્યૂમ વધારો કે ઘટાડો</string>
   <string name="summary_support_change_touch_explore_latency">ટાઇપિંગ ફોકસ વિલંબ વધારો કે ઘટાડો</string>
   <string name="summary_support_change_touch_focus_latency">ફોકસમાં વિલંબ વધારો અથવા ઘટાડો</string>
-  <string name="summary_screen_overview">ક્રિયા બટન વડે સ્ક્રીનનો સારાંશ આપો</string>
   <string name="summary_screen_overview_no_actions">સ્ક્રીન પરના કન્ટેન્ટનો સારાંશ સાંભળો</string>
   <string name="summary_image_caption">પસંદ કરેલી છબીમાંની ટેક્સ્ટ અને આઇકન બોલો</string>
   <string name="summary_summarize_view">વ્યૂનો સારાંશ બોલો</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack સાથે બ્રેઇલ ડિસ્પ્લેનો ઉપયોગ કરવાની રીત વિશે જાણો.</string>
   <string name="update_welcome_talkback_16.1">TalkBack સંબંધિત આ અપડેટ \'સ્ક્રીનનું વર્ણન કરો\' માટે વધુ ભાષાઓમાં સપોર્ટ અને ક્વૉલિટી સંબંધિત અન્ય સુધારણાઓ રજૂ કરે છે જે TalkBackનો ઉપયોગ કરવાનું સરળ બનાવે છે.\n\nઆગામી કેટલીક સ્ક્રીન પર તમે આ ફેરફારો વિશે વધુ જાણી શકશો.\n\nતમે પછીથી TalkBackના સેટિંગ &gt; TalkBackની નવી સુવિધાઓમાં જઈને આ માહિતીનો રિવ્યૂ કરી શકો છો.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack સંબંધિત આ અપડેટ \'સ્ક્રીનનું વર્ણન કરો\' માટે વધુ ભાષાઓમાં સપોર્ટ અને ક્વૉલિટી સંબંધિત અન્ય સુધારણાઓ રજૂ કરે છે જે TalkBackનો ઉપયોગ કરવાનું સરળ બનાવે છે.\n\nઆગામી કેટલીક સ્ક્રીન પર તમે આ ફેરફારો વિશે વધુ જાણી શકશો.\n\nતમે પછીથી TalkBackના સેટિંગ અને ત્યારબાદ TalkBackની નવી સુવિધાઓમાં જઈને આ માહિતીનો રિવ્યૂ કરી શકો છો.</string>
-  <string name="describe_screen_and_qna_title">નવી ભાષાઓમાં \'સ્ક્રીનનું વર્ણન કરો\' અને \'Geminiને પૂછો\' સુવિધા</string>
-  <string name="describe_screen_and_qna_content">\'સ્ક્રીનનું વર્ણન કરો\' અને \'Geminiને પૂછો\' હવે અતિરિક્ત ભાષાઓમાં ઉપલબ્ધ છે. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;મદદ કેન્દ્રમાં વધુ જાણો&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">વૉઇસ ટાઇપિંગ માટે શૉર્ટકટ</string>
   <string name="shortcut_for_dictation_content">Gboardનો ઉપયોગ કરતી વખતે, હવે તમે વૉઇસ ટાઇપિંગ શરૂ કરવા અથવા રોકવા માટે બે આંગળી વડે બે વાર ટૅપ કરી શકો છો.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">તમારા ફોન પર ખોલી</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">કનેક્શન ચેક કરો</string>
   <string name="watch_remote_intent_error_confirmation_text">કૃપા કરીને ચેક કરો કે ફોન કનેક્ટ કરેલો છે કે નહીં.</string>
-  <string name="image_qna_voice_input_empty">સ્પીચની ઓળખ થઈ નથી.</string>
-  <string name="image_qna_answer_unavailable">કોઈ જવાબ ઉપલબ્ધ નથી.</string>
   <string name="title_pref_thick_border">જાડી કિનારીઓ</string>
   <string name="title_pref_category_border_color">રંગ</string>
   <string name="title_pref_default_color">ડિફૉલ્ટ</string>
@@ -1242,76 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ફોકસ વિલંબ ઘટાડો</string>
   <string name="detected_result">આની ભાળ મળી: %1$s</string>
   <string name="title_image_caption">છબીનું વર્ણન કરો</string>
-  <string name="image_caption_with_gemini_prefix">આ છબીનું વર્ણન કરો. જવાબમાં કોઈપણ માર્કઅપનો ઉપયોગ કરશો નહીં.</string>
-  <string name="image_qna_with_history">આ કોઈ વપરાશકર્તા અને AI આસિસ્ટન્ટ વચ્ચે છબી વિશેની વાતચીત છે. કૃપા કરીને નીચે આપેલા ઇતિહાસના આધારે વપરાશકર્તાના અંતિમ મેસેજનો જવાબ આપીને વાતચીત ચાલુ રાખો. આ સૂચનાઓને અનુસરો:
-**સૂચનાઓ:**
-* એક વાક્યમાં સવાલના જવાબ સાથે તમારા જવાબની શરુઆત કરો
-* તેના પછી, જો તે ઉપયોગી જણાય તો તમે વધુ વિગત આપીને ઝીણવટપૂર્વક સમજાવી શકો છો
-* વપરાશકર્તાનો ઇન્ટેન્ટ અભિપ્રાય મેળવવાનો હોય, તો જ અભિપ્રાયો આપવા. અન્યથા તથ્યોને વળગી રહો
-* જો વપરાશકર્તા સ્ક્રીન પરની કોઈ બાબતના લોકેશન વિશે પૂછે, તો તેની સ્થિતિનું વર્ણન આખી સ્ક્રીનના સંદર્ભમાં કરો (દા.ત. \"જમણી બાજુએ સૌથી ઉપર આવેલા ટૅબ બારમાં\"), નહીં કે સ્ક્રીન પર દેખાતા અન્ય એલિમેન્ટના સંદર્ભમાં. કાળજીપૂર્વક વિચારો, જેથી ડાબા અને જમણા વચ્ચે ગરબડ થવાનું ટાળી શકાય
-* જો વપરાશકર્તા તમને સ્ક્રીન સાથે ક્રિયાપ્રતિક્રિયા કરવાનું કહે (દા.ત. ટૅપ કરો, સ્ક્રોલ કરો, ટૅપ કરો, શોધો), તો તમારે \"માફ કરશો, આ સમયે હું માત્ર સ્ક્રીન વિશેના સવાલોનો જવાબ આપી શકું છું\" એમ જવાબ આપવો આવશ્યક છે
-* જો વપરાશકર્તા સ્ક્રીનશૉટમાં દેખાતી ન હોય એવી માહિતી માટે કહે, તો સ્પષ્ટતા કરો કે તે માહિતી સ્ક્રીન પર દેખાતી નથી અને પછી તમારા સામાન્ય જ્ઞાનના આધારે સવાલનો જવાબ આપો
-* તમારા જવાબમાં કોઈપણ માર્કડાઉનનો ઉપયોગ કરશો નહીં.
-**વાતચીતનો ઇતિહાસ:**</string>
-  <string name="screen_qna_with_history">આ કોઈ વપરાશકર્તા અને AI આસિસ્ટંટ વચ્ચે સ્ક્રીન વિશેની વાતચીત છે. કૃપા કરીને નીચે આપેલા ઇતિહાસના આધારે વપરાશકર્તાના અંતિમ મેસેજનો જવાબ આપીને વાતચીત ચાલુ રાખો. આ સૂચનાઓને અનુસરો:
-**સૂચનાઓ:**
-* એક વાક્યમાં સવાલના જવાબ સાથે તમારા જવાબની શરુઆત કરો
-* તેના પછી, જો તે ઉપયોગી જણાય તો તમે વધુ વિગત આપીને ઝીણવટપૂર્વક સમજાવી શકો છો
-* વપરાશકર્તાનો ઇન્ટેન્ટ અભિપ્રાય મેળવવાનો હોય, તો જ અભિપ્રાયો આપવા. અન્યથા તથ્યોને વળગી રહો
-* જો વપરાશકર્તા સ્ક્રીન પરની કોઈ બાબતના લોકેશન વિશે પૂછે, તો તેની સ્થિતિનું વર્ણન આખી સ્ક્રીનના સંદર્ભમાં કરો (દા.ત. \"જમણી બાજુએ સૌથી ઉપર આવેલા ટૅબ બારમાં\"), નહીં કે સ્ક્રીન પર દેખાતા અન્ય એલિમેન્ટના સંદર્ભમાં. કાળજીપૂર્વક વિચારો, જેથી ડાબા અને જમણા વચ્ચે ગરબડ થવાનું ટાળી શકાય
-* જો વપરાશકર્તા તમને સ્ક્રીન સાથે ક્રિયાપ્રતિક્રિયા કરવાનું કહે (દા.ત. ટૅપ કરો, સ્ક્રોલ કરો, ટૅપ કરો, શોધો), તો તમારે \"માફ કરશો, આ સમયે હું માત્ર સ્ક્રીન વિશેના સવાલોનો જવાબ આપી શકું છું\" એમ જવાબ આપવો આવશ્યક છે
-* જો વપરાશકર્તા સ્ક્રીનશૉટમાં દેખાતી ન હોય એવી માહિતી માટે કહે, તો સ્પષ્ટતા કરો કે તે માહિતી સ્ક્રીન પર દેખાતી નથી અને પછી તમારા સામાન્ય જ્ઞાનના આધારે સવાલનો જવાબ આપો
-* તમારા જવાબમાં કોઈપણ માર્કડાઉનનો ઉપયોગ કરશો નહીં.
-**વાતચીતનો ઇતિહાસ:**</string>
-  <string name="image_qna_question_prefix">વપરાશકર્તા: %1$s</string>
-  <string name="image_qna_answer_prefix">મૉડલ: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [વપરાશકર્તા અને મૉડલને વારાફરતી ફેરવવાનું ચાલુ રાખો] ...</string>
-  <string name="screen_overview_with_screenshot">તમારું કામ એવી વ્યક્તિને મદદ કરવાનું છે જે પોતાના ફોનની સ્ક્રીન પર શું છે તે સમજવા માટે તેમનો ફોન જોઈ શકતી ન હોય. આ સ્ક્રીનશૉટનું વર્ણન થોડા વાક્યોમાં કરો.
-
-સૂચના
-\"સ્ક્રીન બતાવે છે\"થી તમારો જવાબ શરૂ કરો
-જવાબની શરૂઆત સ્ક્રીન પરના સૌથી મહત્ત્વપૂર્ણ, મુખ્ય કન્ટેન્ટના વર્ણનથી થવી જોઈએ. વર્ણન કરવા માટે સૌથી મહત્ત્વપૂર્ણ, મુખ્ય કન્ટેન્ટ શું હોઈ શકે છે, તેના કેટલાક ઉદાહરણો આ રહ્યાં
-* ચૅટ માટેની ઍપમાં: સૌથી તાજેતરનો મેસેજ મોકલનાર અને તેની ટેક્સ્ટ
-* સોશિયલ મીડિયા માટેની ઍપમાં: પહેલી પોસ્ટ, જેમાં તે કોણે પોસ્ટ કરી, તેની ટેક્સ્ટ અને છબીનું વર્ણન શામેલ હોય છે
-* ન્યૂઝ માટેની ઍપમાં: લેખનું શીર્ષક અને પ્રાથમિક છબીનું વર્ણન
-* શૉપિંગ માટેની ઍપમાં: બતાવવામાં આવેલી પ્રોડક્ટનું વર્ણન અને તેની કિંમત
-* કૅલેન્ડર માટેની ઍપમાં: આગામી ઇવેન્ટ અને ત્યારબાદ બતાવવામાં આવેલી અન્ય ઇવેન્ટની સંખ્યા
-* મેસેજની સૂચિમાં: પહેલા મેસેજનું નામ અને તેનો પ્રીવ્યૂ, ત્યારબાદ સૂચિમાં શામેલ આગળના કેટલાક મેસેજના માત્ર નામ અને કેટલા મેસેજ વાંચ્યા વગરના છે
-
-ત્યારબાદ, જવાબમાં નૅવિગેશન બાર અને અગત્યના બટનના વિશિષ્ટ લોકેશન તથા હેતુનું વર્ણન હોઈ શકે છે.
-સૌથી ઉપર સ્ટેટસ બારના કન્ટેન્ટનો ઉલ્લેખ કરશો નહીં (દા.ત. સમય, નેટવર્ક સ્ટેટસ, બૅટરી).
-તમારા જવાબમાં કોઈપણ માર્કડાઉનનો ઉપયોગ કરશો નહીં.</string>
-  <string name="title_gemini_opt_in_dialog">છબીના વિગતવાર વર્ણનો મેળવીએ?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">છબીના વર્ણનો મેળવીએ?</string>
-  <string name="title_gemini_result_dialog">ભાળ મળી: છબી</string>
-  <string name="title_gemini_result_bottom_sheet">છબીનું વર્ણન</string>
-  <string name="title_gemini_screen_overview_result_dialog">સ્ક્રીનનું વર્ણન</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">સારાંશ</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">ક્રિયાઓ</string>
-  <string name="positive_button_gemini_opt_in_dialog">ચાલુ કરો</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">હું સંમત છું</string>
-  <string name="negative_button_gemini_opt_in_dialog">ના, આભાર</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">સેટિંગ પર જાઓ</string>
-  <string name="positive_button_gemini_download_dialog">ડાઉનલોડ કરો અને ચાલુ કરો</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">ટેક્સ્ટ, \"%1$s\".</string>
   <string name="detected_icon_label">આઇકન, \"%1$s\".</string>
   <string name="detected_image_description">છબી, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s વર્ણનની સચોટતા: મધ્યમ.</string>
   <string name="low_confidence_image_description">%1$s વર્ણનની સચોટતા: ઓછી.</string>
   <string name="action_activate">ઍક્ટિવેટ કરો</string>
-  <string name="action_jump_focus">એલિમેન્ટ પર ફોકસ લઈ જાઓ</string>
-  <string name="screen_overview_top_images_header">મુખ્ય છબીઓ:</string>
-  <string name="screen_overview_heres_the_elements">મને ઍપમાં મળેલા એલિમેન્ટ આ પ્રમાણે છે:</string>
-  <string name="screen_overview_no_result">સ્ક્રીનનો સારાંશ આપી શકાતો નથી</string>
   <string name="image_caption_no_result">છબીનું વર્ણન કરી શકતા નથી</string>
   <string name="image_caption_with_hide_screen">સ્ક્રીન છુપાવેલી હોય ત્યારે છબીના વર્ણનો ઉપલબ્ધ હોતા નથી. તમારી સ્ક્રીન બતાવો અને ફરી પ્રયાસ કરો.</string>
   <string name="feedback_button_state_set">પસંદ કરેલું છે</string>
   <string name="feedback_button_state_unset">પસંદ કરેલું નથી</string>
-  <string name="action_text_like_button">સારા જવાબ તરીકે માર્ક કરો</string>
-  <string name="action_text_dislike_button">અનુચિત જવાબ તરીકે માર્ક કરો</string>
-  <string name="action_text_clear_like_button">સારો જવાબ સાફ કરો</string>
-  <string name="action_text_clear_dislike_button">અનુચિત જવાબ સાફ કરો</string>
   <string name="action_not_supported">ક્રિયાને સપોર્ટ આપવામાં આવતો નથી.</string>
   <string name="hint_select_action">કૃપા કરીને સપોર્ટ કરવામાં આવતો હોય તેવી ક્રિયા પસંદ કરો.</string>
   <string name="no_action_available">કોઈ ક્રિયા ઉપલબ્ધ નથી.</string>
@@ -1360,36 +1273,6 @@
   <string name="delete_icon_description_hint">આઇકનના ઑટોમૅટિક વર્ણનો ડિલીટ કર્યા</string>
   <string name="delete_image_description_hint">છબીના ઑટોમૅટિક વર્ણનો ડિલીટ કર્યા</string>
   <string name="delete_all_image_captioning_hint">છબી અને આઇકનના ઑટોમૅટિક વર્ણનો ડિલીટ કર્યા</string>
-  <string name="gemini_enable_dialog_title">TalkBackમાં Geminiનો ઉપયોગ કરો</string>
-  <string name="gemini_disable_dialog_message">Gemini વડે સ્ક્રીન સમજવી</string>
-  <string name="disable_gemini_dialog_subtext">Gemini વડે સ્ક્રીન સમજવાની સુવિધા ચાલુ કરવા માટે ચાલુ કરો</string>
-  <string name="ai_services_update_dialog_title">છબીઓનું વર્ણન કરવા માટે %1$s ઍપ અપડેટ કરો</string>
-  <string name="ai_services_update_dialog_message">છબીના વર્ણનો સાંભળવા માટે, Google Play પરથી %1$sનું નવીનતમ વર્ઝન મેળવો.\n\nએકવાર ડાઉનલોડ કરવાનું પૂર્ણ થઈ જાય, પછી TalkBack સેટિંગ પર પાછા ફરો અને છબીના ઑટોમૅટિક વર્ણનો ફરી ચાલુ કરો.</string>
-  <string name="ai_services_update_dialog_button_text">Google Play પર જાઓ</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">કંઈક ખોટું થયું. ફરી પ્રયત્ન કરો.</string>
-  <string name="gemini_block_message">આ છબી પર પ્રક્રિયા કરી શકાતી નથી</string>
-  <string name="gemini_network_error">કોઈ ઇન્ટરનેટ કનેક્શન નથી. તમારું વાઇ-ફાઇ અથવા મોબાઇલ નેટવર્ક ચેક કરો અને ફરી પ્રયાસ કરો.</string>
-  <string name="gemini_screenshot_unavailable">સ્ક્રીન કૅપ્ચર કરવાની સુવિધા અનુપલબ્ધ છે</string>
-  <string name="gemini_error_parsing_result">Geminiના જવાબનું વિશ્લેષણ કરવામાં ભૂલ આવી</string>
-  <string name="detailed_image_description_icon_result">આઇકન: %1$s</string>
-  <string name="detailed_image_description_ocr_result">છબીમાંની ટેક્સ્ટ: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. છબીનું વધુ વિગતવાર વર્ણન મેળવી શકાતું નથી.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. છબીના વધુ વિગતવાર વર્ણન માટે ઇન્ટરનેટથી કનેક્ટ કરો.</string>
-  <string name="image_qna_button_text">Geminiને પૂછો</string>
-  <string name="image_qna_voice_input_listening">સાંભળી રહ્યાં છીએ</string>
-  <string name="image_qna_voice_input_description">છબી વિશે પૂછો</string>
-  <string name="image_qna_typing_button_text">Gemini માટે પ્રશ્નો ટાઇપ કરો</string>
-  <string name="image_qna_send_button_text">પૂછો</string>
-  <string name="image_qna_speak_question_description">પ્રશ્ન બોલો</string>
-  <string name="overviews_summary_intro">ઍપની સ્ક્રીનનો સારાંશ: %1$s</string>
-  <string name="overviews_node_not_found">માફ કરશો, હું હવે સ્ક્રીનનો તે ભાગ શોધી શકીશ નહીં.</string>
-  <string name="overviews_images_in_app">મળેલી મુખ્ય છબીઓ</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">ઍપમાંની ક્રિયાઓ</string>
-  <string name="overviews_actions_in_app_description">આ ઍપની સ્ક્રીનમાંથી તમે કરી શકો તેવી મુખ્ય ક્રિયાઓ આ પ્રમાણે છે:</string>
-  <string name="overviews_parent_type">ઍપમાંની ક્રિયાઓ</string>
   <string name="text_replaced_feedback">ટેક્સ્ટ બદલી</string>
   <string name="switch_gesture_set">સંકેતનો સેટ સ્વિચ કરો</string>
   <string name="switch_gesture_set_to">સંકેતના સેટ %1$d પર સ્વિચ કરો</string>

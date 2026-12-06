@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">تغییر نشانگر کانونی کردن</string>
   <string name="title_pref_category_manage_gestures">اشاره‌ها</string>
   <string name="title_pref_manage_labels">برچسب‌های سفارشی</string>
-  <string name="title_pref_manage_customize_menus">ویرایش منوها</string>
   <string name="title_pref_category_context_menu">‏سفارشی‌سازی منوِ Talkback</string>
   <string name="title_pref_category_selector_menu">سفارشی‌سازی کنترل‌های خواندن</string>
   <string name="title_pref_category_navigation_menu">ویرایش گزینه‌های پیمایش</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">‏کنترل اشاره‌ها در TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">‏برای فعال کردن این تنظیم، TalkBack را خاموش و دوباره روشن کنید.</string>
   <string name="title_pref_auto_image_captioning">توضیحات خودکار</string>
-  <string name="title_pref_gemini_settings">‏تنظیمات Gemini</string>
-  <string name="title_pref_gemini_enabled">‏فرمان صوتی Gemini</string>
   <string name="title_pref_category_automatic_description_summary">‏هنگام انتخاب کردن \«شرح تصویر\» در منو TalkBack، شرح دقیق تصویر را از هوش مصنوعی دریافت می‌کنید.\n\nهمچنین می‌توانید هنگام تمرکز کردن روی تصویر یا نماد، شرح آن را به‌طور خودکار دریافت کنید. شرح خودکار بدون اتصال اینترنت کار می‌کند.</string>
   <string name="title_pref_icon_detection">شرح خودکار نماد</string>
   <string name="title_pref_image_description">شرح خودکار تصاویر</string>
   <string name="title_pref_text_recognition">شرح خودکار برای نوشتار درون تصاویر</string>
-  <string name="dialog_title_turn_on_image_description">روش کردن شرح تصویر در «تنظیمات»</string>
-  <string name="dialog_message_turn_on_image_description">بعداز روشن کردن شرح تصویر خودکار یا دقیق، می‌توانید دوباره امتحان کنید</string>
-  <string name="title_pref_detailed_image_description">شرح دقیق تصویر</string>
   <string name="summary_pref_ai_description">‏با انتخاب «%1$s» از منو TalkBack، شرح طولانی‌تر را می‌شنوید.</string>
-  <string name="dialog_message_on_device_ai_description">‏وقتی روی تصویری در برنامه‌های پشتیبانی‌شده تمرکز می‌کنید، شرح مختصری خواهید شنید.\n\nتصاویر در دستگاهتان پردازش می‌شود و هرگز برای Google ارسال نمی‌شود. \n\nهوش مصنوعی زایا در مرحله آزمایش است و بنابراین اشتباهاتی خواهد داشت. درصورت ادامه دادن، با <a href="https://policies.google.com/terms/generative-ai">شرایط خدمات Google</a> موافقت می‌کنید.</string>
-  <string name="enable_gemini">روشن کردن</string>
-  <string name="powered_by_gemini">با بهره‌گیری از هوش مصنوعی زایا</string>
-  <string name="detailed_image_description_ongoing_hint">درحال دریافت شرح</string>
-  <string name="detailed_image_description_result_prefix">شناسایی: تصویر. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">برای شرح خودکار تصویر باید بارگیری کنید</string>
   <string name="dialog_message_on_device_detailed_ai_promotion">‏تصاویر در دستگاه شما پردازش می‌شوند و هرگز برای Google ارسال نمی‌شوند.\n\nهوش مصنوعی زایا آزمایشی است، بنابراین اشتباهاتی خواهد داشت. درصورت ادامه دادن، موافقتتان را با %1$s اعلام می‌کنید.</string>
-  <string name="dialog_message_gen_ai_tos_link">‏شرایط خدمات Google</string>
-  <string name="message_aifeature_downloading">درحال بارگیری مدل هوش مصنوعی. این کار ممکن است مدتی طول بکشد. وقتی تمام شود، به شما اطلاع داده خواهد شد.</string>
-  <string name="message_aifeature_downloading_with_progress">بارگیری همچنان درجریان است. %1$d از %2$d مگابایت بارگیری شده است.</string>
-  <string name="message_aifeature_download_complete">‏مدل هوش مصنوعی بارگیری شد. TalkBack اکنون می‌تواند شرح تصویر را ایجاد کند.</string>
   <string name="summary_pref_auto_image_captioning">برای نمادها، تصاویر، و نوشتار درون تصاویر</string>
   <string name="summary_pref_auto_image_captioning_text_only">برای نوشتار درون تصاویر</string>
   <string name="summary_pref_auto_image_captioning_no_icon">برای تصاویر و نوشتار درون تصاویر</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">روشن فقط برای نمادهای بدون برچسب</string>
   <string name="summary_pref_auto_icon_detection_disabled">خاموش</string>
   <string name="title_pref_enable_auto_image_caption">همه تصاویر</string>
-  <string name="title_pref_enable_auto_image_caption_arg">‏همه تصاویر\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">مصرف باتری را تا حد زیادی افزایش می‌دهد</string>
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">فقط تصاویر بدون برچسب</string>
   <string name="title_pref_disable_auto_image_caption">نیاز به شرح تصاویر نیست</string>
   <string name="title_pref_enable_auto_icon_detection">همه نمادها</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">فقط نمادهای بدون برچسب</string>
   <string name="title_pref_disable_auto_icon_detection">نیاز به شرح نمادها نیست</string>
-  <string name="dialog_message_on_device_ai_model_download">‏وقتی روی تصویری در برنامه‌های پشتیبانی‌شده تمرکز می‌کنید، شرح مختصری خواهید شنید.\n\nتصاویر در دستگاهتان پردازش می‌شود و هرگز برای Google ارسال نمی‌شود.\n\nهوش مصنوعی زایا در مرحله آزمایش است و بنابراین اشتباهاتی خواهد داشت. درصورت ادامه دادن، با %1$s موافقت می‌کنید.</string>
-  <string name="title_pref_enable_gemini_support">روشن</string>
-  <string name="title_pref_disable_gemini_support">خاموش</string>
-  <string name="summary_pref_gemini_support_enabled">‏Gemini فعال است</string>
-  <string name="summary_pref_gemini_support_disabled">‏Gemini غیرفعال است</string>
   <string name="screen_dimmed">صفحه‌نمایش پنهان شده است</string>
   <string name="screen_brightness_restored">صفحه‌نمایش نمایان است</string>
   <string name="screen_dimming_exit_instruction_line1">‏سرویس دسترس‌پذیری TalkBack صفحه‌نمایش را پنهان کرده است</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">افزایش یا کاهش دادن میزان صدای دسترس‌پذیری</string>
   <string name="summary_support_change_touch_explore_latency">«تأخیر در تمرکز هنگام تایپ» را افزایش یا کاهش دهید</string>
   <string name="summary_support_change_touch_focus_latency">افزایش یا کاهش «تأخیر در تمرکز»</string>
-  <string name="summary_screen_overview">خلاصه کردن صفحه‌نمایش با دکمه‌های کنش</string>
   <string name="summary_screen_overview_no_actions">شنیدن خلاصه‌ای از محتوای نشان‌داده‌شده در صفحه</string>
   <string name="summary_image_caption">نوشتار و نمادهای درون تصویر انتخاب‌شده خوانده می‌شوند</string>
   <string name="summary_summarize_view">گفتن خلاصه نما</string>
@@ -962,8 +938,6 @@
   <string name="update_welcome_text_content_with_link">‏با نحوه استفاده از نمایشگر بریل با TalkBack آشنا شوید.</string>
   <string name="update_welcome_talkback_16.1">‏این به‌روزرسانی TalkBack پشتیبانی از ویژگی توصیف صفحه را در زبان‌های بیشتر و همچنین بهبودهای دیگری اضافه می‌کند که استفاده از TalkBack را آسان‌تر می‌سازد.\n\n در چند صفحه بعدی با این تغییرات بیشتر آشنا می‌شوید. \n\n بعداً می‌توانید این اطلاعات را در تنظیمات TalkBack &gt; ویژگی‌های جدید در TalkBack مرور کنید.</string>
   <string name="update_welcome_talkback_16.1_tts">‏این به‌روزرسانی TalkBack پشتیبانی از ویژگی توضیح صفحه را در زبان‌های بیشتر اضافه می‌کند و همچنین بهبودهایی دارد که استفاده از TalkBack را آسان‌تر می‌سازد.\n\nدر چند صفحه بعدی، درباره این تغییرات بیشتر خواهید آموخت.\n\nبعداً می‌توانید این اطلاعات را در تنظیمات TalkBack، سپس در بخش ویژگی‌های جدید در TalkBack مرور کنید.</string>
-  <string name="describe_screen_and_qna_title">‏زبان‌های جدید برای صفحه «شرح دادن» و «پرسیدن از Gemini»</string>
-  <string name="describe_screen_and_qna_content">‏صفحه توصیف و Ask Gemini اکنون به زبان‌های دیگر دردسترس هستند. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;برای کسب معلومات بیشتر به مرکز راهنمایی مراجعه کنید&lt;/a&gt;.</string>
   <string name="shortcut_for_dictation_title">میان‌بر برای تایپ صوتی</string>
   <string name="shortcut_for_dictation_content">‏هنگام استفاده از Gboard، می‌توانید از دو تک‌ضرب دو انگشتی برای شروع یا توقف تایپ صوتی استفاده کنید.
 &lt;br&gt;
@@ -1225,8 +1199,6 @@
   <string name="watch_remote_intent_success_confirmation_text">در تلفنتان باز شد</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">بررسی اتصال</string>
   <string name="watch_remote_intent_error_confirmation_text">لطفاً بررسی کنید تلفن متصل باشد.</string>
-  <string name="image_qna_voice_input_empty">گفتار شناسایی نشد.</string>
-  <string name="image_qna_answer_unavailable">پاسخی دردسترس نیست.</string>
   <string name="title_pref_thick_border">حاشیه ضخیم</string>
   <string name="title_pref_category_border_color">رنگ</string>
   <string name="title_pref_default_color">پیش‌فرض</string>
@@ -1243,76 +1215,17 @@
   <string name="title_decrease_touch_focus_latency">کاهش «تأخیر در تمرکز»</string>
   <string name="detected_result">شناسایی‌شده: %1$s</string>
   <string name="title_image_caption">شرح تصویر</string>
-  <string name="image_caption_with_gemini_prefix">این تصویر را توصیف کن. در پاسخ از نشانه‌گذاری استفاده نکن.</string>
-  <string name="image_qna_with_history">این مکالمه‌ای بین یک کاربر و دستیار هوش مصنوعی درباره تصویر است. لطفاً براساس سابقه‌ای که در زیر آورده شده است مکالمه را ادامه بده و به پیام آخر «کاربر» پاسخ بده. این دستورالعمل‌ها را دنبال کن:
-**دستورالعمل‌ها:**
-* پاسخت را با جوابی یک‌جمله‌ای به سؤال آغاز کن
-* پس‌از آن، درصورت مفید بودن، می‌توانی جزئیات بیشتری ارائه بدهی
-* فقط درصورتی نظرت را ارائه بده که کاربر خواهان دریافت نظر باشد. درغیراین‌صورت، به واقعیت‌ها اکتفا کن
-* اگر کاربر درباره مکان چیزی روی صفحه سؤال کرد، موقعیت آن را نسبت‌به کل صفحه توصیف کن (مثلاً «در نوار زبانه در نزدیکی بالا سمت راست») و نه نسبت‌به دیگر عناصر قابل‌مشاهده در صفحه. بادقت فکر کن تا سمت چپ و راست را با هم اشتباه نگیری
-* اگر کاربر خواست با صفحه تعامل داشته باشی (مثلاً تک‌ضرب، پیمایش، تک‌ضرب، جستجو)، باید این‌گونه پاسخ بدهی: «متأسفم، درحال‌حاضر فقط می‌توانم به سؤالات درباره صفحه پاسخ بدهم»
-* اگر کاربر درباره اطلاعاتی پرسید که در نماگرفت دیده نمی‌شود، توضیح بده که این اطلاعات در صفحه نشان داده نشده است و سپس سؤال را براساس دانش عمومی‌ات پاسخ بده.
-* در پاسخت از هیچ‌گونه نشانه‌گذاری استفاده نکن.
-**سابقه مکالمه:**</string>
-  <string name="screen_qna_with_history">این مکالمه‌ای بین یک کاربر و دستیار هوش مصنوعی درباره صفحه است. لطفاً براساس سابقه‌ای که در زیر آورده شده است مکالمه را ادامه بده و به پیام آخر «کاربر» پاسخ بده. این دستورالعمل‌ها را دنبال کن:
-**دستورالعمل‌ها:**
-* پاسخت را با جوابی یک‌جمله‌ای به سؤال آغاز کن
-* پس‌از آن، درصورت مفید بودن، می‌توانی جزئیات بیشتری ارائه بدهی
-* فقط درصورتی نظرت را ارائه بده که کاربر خواهان دریافت نظر باشد. درغیراین‌صورت، به واقعیت‌ها اکتفا کن
-* اگر کاربر درباره مکان چیزی روی صفحه سؤال کرد، موقعیت آن را نسبت‌به کل صفحه توصیف کن (مثلاً «در نوار زبانه در نزدیکی بالا سمت راست») و نه نسبت‌به دیگر عناصر قابل‌مشاهده در صفحه. بادقت فکر کن تا سمت چپ و راست را با هم اشتباه نگیری
-* اگر کاربر خواست با صفحه تعامل داشته باشی (مثلاً تک‌ضرب، پیمایش، تک‌ضرب، جستجو)، باید این‌گونه پاسخ بدهی: «متأسفم، درحال‌حاضر فقط می‌توانم به سؤالات درباره صفحه پاسخ بدهم»
-* اگر کاربر درباره اطلاعاتی پرسید که در نماگرفت دیده نمی‌شود، توضیح بده که این اطلاعات در صفحه نشان داده نشده است و سپس سؤال را براساس دانش عمومی‌ات پاسخ بده.
-* در پاسخت از هیچ‌گونه نشانه‌گذاری استفاده نکن.
-**سابقه مکالمه:**</string>
-  <string name="image_qna_question_prefix">«کاربر»: %1$s</string>
-  <string name="image_qna_answer_prefix">«مدل»: %1$s</string>
-  <string name="image_qna_with_history_postfix">... [ادامه تناوب بین نوبت کاربر و مدل] ...</string>
-  <string name="screen_overview_with_screenshot">شما باید به فردی که نمی‌تواند تلفنش را ببیند کمک کنید آنچه روی صفحه‌نمایش تلفنش است درک کند. این نماگرفت را در چند جمله توصیف کنید.
-
-دستورالعمل‌ها
-پاسختان را با «صفحه‌نمایش نشان می‌دهد» شروع کنید
-بخش ابتدایی پاسخ باید مهم‌ترین و برجسته‌ترین محتوای روی صفحه‌نمایش را توصیف کند. در اینجا چند نمونه از مهم‌ترین و برجسته‌ترین محتوایی که باید توصیف شود ارائه شده است
-* در برنامه گپ: فرستنده و نوشتار جدیدترین پیام
-* در برنامه رسانه‌های اجتماعی: اولین پست، شامل فرستنده، نوشتار، و شرح تصویر
-* در برنامه خبری: عنوان مقاله و شرح تصویر اصلی
-* در برنامه خرید: شرح محصول نشان‌داده‌شده و قیمت آن
-* در برنامه تقویم: رویداد بعدی و تعداد رویدادهای دیگری که پس‌از آن نشان داده می‌شود
-* در فهرست پیام‌ها: نام و پیش‌نمایش اولین پیام و سپس فقط نام‌های موارد بعدی در فهرست، و تعداد پیام‌های خوانده نشده
-
-پس‌از آن، پاسخ می‌تواند به توصیف مکان فضایی و هدف نوارهای پیمایش و دکمه‌های برجسته بپردازد.
-محتوای نوار وضعیت در بالا را ذکر نکنید (برای نمونه، زمان، وضعیت شبکه، باتری).
-در پاسخ خود از هیچ‌گونه نشانه‌گذاری استفاده نکنید.</string>
-  <string name="title_gemini_opt_in_dialog">شرح دقیق تصویر دریافت شود؟</string>
-  <string name="title_on_device_gemini_opt_in_dialog">شرح تصویر دریافت شود؟</string>
-  <string name="title_gemini_result_dialog">شناسایی شد: تصویر</string>
-  <string name="title_gemini_result_bottom_sheet">شرح تصویر</string>
-  <string name="title_gemini_screen_overview_result_dialog">شرح صفحه</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">خلاصه</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">کنش‌ها</string>
-  <string name="positive_button_gemini_opt_in_dialog">روشن کردن</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">موافقم</string>
-  <string name="negative_button_gemini_opt_in_dialog">نه متشکرم</string>
   <string name="positive_button_turn_on_image_descriptions_dialog">رفتن به تنظیمات</string>
-  <string name="positive_button_gemini_download_dialog">بارگیری و روشن کردن</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
   <string name="detected_recognized_text">نوشتار، «%1$s».</string>
   <string name="detected_icon_label">نماد، «%1$s».</string>
   <string name="detected_image_description">تصویر، «%1$s».</string>
   <string name="medium_confidence_image_description">%1$s دقت توضیحات: متوسط.</string>
   <string name="low_confidence_image_description">%1$s دقت توضیحات: کم.</string>
   <string name="action_activate">فعال کردن</string>
-  <string name="action_jump_focus">بردن تمرکز به عنصر</string>
-  <string name="screen_overview_top_images_header">تصاویر اصلی:</string>
-  <string name="screen_overview_heres_the_elements">این‌ها عناصری هستند که در برنامه پیدا کرده‌ام:</string>
-  <string name="screen_overview_no_result">نمی‌توان صفحه را خلاصه کرد</string>
   <string name="image_caption_no_result">امکان توصیف تصویر وجود ندارد</string>
   <string name="image_caption_with_hide_screen">وقتی صفحه‌نمایش پنهان است، توضیحات تصویر دردسترس نیست. صفحه‌نمایش را نمایان کنید و دوباره امتحان کنید.</string>
   <string name="feedback_button_state_set">انتخاب‌شده</string>
   <string name="feedback_button_state_unset">انتخاب‌نشده</string>
-  <string name="action_text_like_button">علامت‌گذاری به‌عنوان پاسخ خوب</string>
-  <string name="action_text_dislike_button">علامت‌گذاری به‌عنوان پاسخ بد</string>
-  <string name="action_text_clear_like_button">پاک کردن پاسخ خوب</string>
-  <string name="action_text_clear_dislike_button">پاک کردن پاسخ بد</string>
   <string name="action_not_supported">کنش پشتیبانی نمی‌شود.</string>
   <string name="hint_select_action">لطفاً کنش پشتیبانی‌شده‌ای انتخاب کنید.</string>
   <string name="no_action_available">کنشی وجود ندارد.</string>
@@ -1361,36 +1274,6 @@
   <string name="delete_icon_description_hint">شرح‌های خودکار نماد حذف شد</string>
   <string name="delete_image_description_hint">شرح‌های خودکار تصویر حذف شد</string>
   <string name="delete_all_image_captioning_hint">شرح‌های خودکار تصویر و نماد حذف شد</string>
-  <string name="gemini_enable_dialog_title">‏استفاده از Gemini در TalkBack</string>
-  <string name="gemini_disable_dialog_message">‏درک صفحه‌نمایش با Gemini</string>
-  <string name="disable_gemini_dialog_subtext">‏برای فعال کردن درک صفحه‌نمایش با Gemini، روشن کنید</string>
-  <string name="ai_services_update_dialog_title">برای دریافت شرح تصاویر، برنامه %1$s را به‌روز کنید</string>
-  <string name="ai_services_update_dialog_message">‏برای شنیدن شرح تصاویر، جدیدترین نسخه %1$s را از Google Play دریافت کنید.\n\nوقتی بارگیری کامل شد، به تنظیمات TalkBack برگردید و شرح خودکار تصاویر را دوباره روشن کنید.</string>
-  <string name="ai_services_update_dialog_button_text">‏رفتن به Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">خدمات محاسباتی خصوصی</string>
-  <string name="gemini_error_message">مشکلی پیش آمد. دوباره امتحان کنید.</string>
-  <string name="gemini_block_message">نمی‌توان این تصویر را پردازش کرد</string>
-  <string name="gemini_network_error">‏اتصال اینترنت ندارید. شبکه Wi-Fi یا تلفن همراهتان را بررسی و دوباره امتحان کنید.</string>
-  <string name="gemini_screenshot_unavailable">ضبط صفحه‌نمایش دردسترس نیست</string>
-  <string name="gemini_error_parsing_result">‏خطا در تجزیه پاسخ Gemini</string>
-  <string name="detailed_image_description_icon_result">نماد: %1$s</string>
-  <string name="detailed_image_description_ocr_result">نوشتار در تصویر: %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. نمی‌توان شرح تصویر دقیق‌تری دریافت کرد.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. برای شرح تصویر دقیق‌تر، به اینترنت متصل شوید.</string>
-  <string name="image_qna_button_text">‏پرسیدن از Gemini</string>
-  <string name="image_qna_voice_input_listening">درحال گوش کردن</string>
-  <string name="image_qna_voice_input_description">پرسش درباره تصویر</string>
-  <string name="image_qna_typing_button_text">‏تایپ کردن سؤال برای Gemini</string>
-  <string name="image_qna_send_button_text">پرسیدن</string>
-  <string name="image_qna_speak_question_description">گفتن سؤال</string>
-  <string name="overviews_summary_intro">خلاصه این صفحه برنامه: %1$s</string>
-  <string name="overviews_node_not_found">متأسفانه دیگر نمی‌توانم آن قسمت از صفحه را پیدا کنم.</string>
-  <string name="overviews_images_in_app">تصاویر اصلی پیداشده</string>
-  <string name="overviews_list_item">‫%1$d.‏ %2$s</string>
-  <string name="overviews_actions_in_app">کنش‌ها در برنامه</string>
-  <string name="overviews_actions_in_app_description">این‌ها کنش‌های اصلی هستند که می‌توانید از صفحه این برنامه انجام دهید:</string>
-  <string name="overviews_parent_type">کنش‌ها در برنامه</string>
   <string name="text_replaced_feedback">نوشتار جایگزین شد</string>
   <string name="switch_gesture_set">تغییر مجموعه اشاره</string>
   <string name="switch_gesture_set_to">تغییر مجموعه اشاره به %1$d</string>
