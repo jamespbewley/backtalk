@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Fokusanzeige ändern</string>
   <string name="title_pref_category_manage_gestures">Touch-Gesten</string>
   <string name="title_pref_manage_labels">Benutzerdefinierte Labels</string>
-  
   <string name="title_pref_category_context_menu">Backtalk-Menü anpassen</string>
   <string name="title_pref_category_selector_menu">Vorleseoptionen anpassen</string>
   <string name="title_pref_category_navigation_menu">Navigationsoptionen bearbeiten</string>
@@ -365,27 +364,12 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="title_pref_talkback_gesture_detection">Touch-Gesten in Backtalk verarbeiten</string>
   <string name="toast_pref_talkback_gesture_detection">Schalte Backtalk aus und wieder ein, um die Einstellung zu aktivieren.</string>
   <string name="title_pref_auto_image_captioning">Automatische Beschreibungen</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Wenn du im Backtalk-Menü „Bild beschreiben“ auswählst, erhältst du detaillierte KI‑gestützte Bildbeschreibungen.\n\nWenn der Fokus auf ein Bild oder Symbol gerichtet ist, kannst du auch automatische Beschreibungen erhalten. Automatische Beschreibungen funktionieren auch ohne Internetverbindung.</string>
   <string name="title_pref_icon_detection">Automatische Symbolbeschreibungen</string>
   <string name="title_pref_image_description">Automatische Bildbeschreibungen</string>
   <string name="title_pref_text_recognition">Automatische Beschreibungen für Text in Bildern</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Längere Beschreibungen hören, wenn „%1$s“ im Backtalk-Menü ausgewählt ist</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Die Bilder werden auf deinem Gerät erstellt und zu keiner Zeit an Google gesendet.\n\nGenerative KI ist experimentell und wird daher Fehler machen. Wenn du fortfährst, stimmst du den %1$s zu.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Für Symbole, Bilder und Text in Bildern</string>
   <string name="summary_pref_auto_image_captioning_text_only">Für Text in Bildern</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Für Bilder und Text in Bildern</string>
@@ -398,18 +382,11 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Nur für unbeschriftete Symbole aktiviert</string>
   <string name="summary_pref_auto_icon_detection_disabled">Aus</string>
   <string name="title_pref_enable_auto_image_caption">Alle Bilder</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Nur unbeschriftete Bilder</string>
   <string name="title_pref_disable_auto_image_caption">Bilder nicht beschreiben</string>
   <string name="title_pref_enable_auto_icon_detection">Alle Symbole</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Nur unbeschriftete Symbole</string>
   <string name="title_pref_disable_auto_icon_detection">Symbole nicht beschreiben</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Display ausgeblendet</string>
   <string name="screen_brightness_restored">Display wird angezeigt</string>
   <string name="screen_dimming_exit_instruction_line1">Die Backtalk-Bedienungshilfe hat das Display ausgeblendet</string>
@@ -620,7 +597,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="summary_support_change_a11y_volume">Lautstärke der Bedienungshilfen erhöhen oder verringern</string>
   <string name="summary_support_change_touch_explore_latency">Fokusverzögerung beim Tippen erhöhen oder verringern</string>
   <string name="summary_support_change_touch_focus_latency">Fokusverzögerung erhöhen oder verringern</string>
-  
   <string name="summary_screen_overview_no_actions">Zusammenfassung der Inhalte auf dem Display anhören</string>
   <string name="summary_image_caption">In einem ausgewählten Bild Text vorlesen und Symbole beschreiben</string>
   <string name="summary_summarize_view">Zusammenfassung der Ansicht vorlesen lassen</string>
@@ -961,8 +937,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="update_welcome_text_content_with_link">Hier erfährst du, wie du deine Braillezeile mit Backtalk verwendest.</string>
   <string name="update_welcome_talkback_16.1">Mit diesem Backtalk-Update wird die Funktion „Bildschirminhalt beschreiben“ in weiteren Sprachen unterstützt und es gibt weitere Verbesserungen, die die Bedienung von Backtalk erleichtern.\n\nAuf den nächsten Bildschirmen erfährst du mehr zu diesen Änderungen.\n\nDu kannst dir diese Informationen auch später in den Backtalk-Einstellungen &gt; „Neue Funktionen in Backtalk“ ansehen.</string>
   <string name="update_welcome_talkback_16.1_tts">Mit diesem Backtalk-Update wird die Funktion „Bildschirminhalt beschreiben“ in weiteren Sprachen unterstützt und es gibt weitere Verbesserungen, die die Bedienung von Backtalk erleichtern.\n\nAuf den nächsten Bildschirmen erfährst du mehr zu diesen Änderungen.\n\nDu kannst dir diese Informationen auch später in den Backtalk-Einstellungen unter „Neue Funktionen in Backtalk“ ansehen.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Geste für Spracheingabe</string>
   <string name="shortcut_for_dictation_content">Wenn du Gboard verwendest, kannst du jetzt mit zwei Fingern doppeltippen, um die Spracheingabe zu starten oder zu beenden.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="watch_remote_intent_success_confirmation_text">Wurde auf dem Smartphone geöffnet</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verbindung prüfen</string>
   <string name="watch_remote_intent_error_confirmation_text">Bitte prüfe, ob das Smartphone verbunden ist.</string>
-  
-  
   <string name="title_pref_thick_border">Breiter Rand</string>
   <string name="title_pref_category_border_color">Farbe</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,44 +1214,17 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="title_decrease_touch_focus_latency">Fokusverzögerung verringern</string>
   <string name="detected_result">Erkannt: %1$s</string>
   <string name="title_image_caption">Bild beschreiben</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Zu den Einstellungen</string>
-  
-  
   <string name="detected_recognized_text">Text, „%1$s“.</string>
   <string name="detected_icon_label">Symbol, „%1$s“.</string>
   <string name="detected_image_description">Bild, „%1$s“.</string>
   <string name="medium_confidence_image_description">%1$s Genauigkeit der Beschreibung: mittel.</string>
   <string name="low_confidence_image_description">%1$s Genauigkeit der Beschreibung: gering.</string>
   <string name="action_activate">Aktivieren</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Bild kann nicht beschrieben werden</string>
   <string name="image_caption_with_hide_screen">Bildbeschreibungen sind nicht verfügbar, wenn der Bildschirm ausgeblendet ist. Blende den Bildschirm ein und versuche es noch einmal.</string>
   <string name="feedback_button_state_set">ausgewählt</string>
   <string name="feedback_button_state_unset">nicht ausgewählt</string>
-  
-  
-  
-  
   <string name="action_not_supported">Aktion wird nicht unterstützt.</string>
   <string name="hint_select_action">Bitte wähle eine unterstützte Aktion aus.</string>
   <string name="no_action_available">Keine Aktionen.</string>
@@ -1328,36 +1273,6 @@ Bei Verzögerungen unter 0,3 Sekunden wird die Aktivierung durch Doppeltippen z
   <string name="delete_icon_description_hint">Automatische Symbolbeschreibungen gelöscht</string>
   <string name="delete_image_description_hint">Automatische Bildbeschreibungen gelöscht</string>
   <string name="delete_all_image_captioning_hint">Automatische Bild- und Symbolbeschreibungen gelöscht</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Text wurde ersetzt</string>
   <string name="switch_gesture_set">Gesten-Set umschalten</string>
   <string name="switch_gesture_set_to">Auf Gesten-Set %1$d umschalten</string>
