@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ଫୋକସ ସୂଚକ ପରିବର୍ତ୍ତନ କରନ୍ତୁ</string>
   <string name="title_pref_category_manage_gestures">ଜେଶ୍ଚର</string>
   <string name="title_pref_manage_labels">କଷ୍ଟମ ଲେବଲ</string>
-  
   <string name="title_pref_category_context_menu">TalkBack ମେନୁ କଷ୍ଟମାଇଜ୍ କରନ୍ତୁ</string>
   <string name="title_pref_category_selector_menu">ପଢ଼ିବା ନିୟନ୍ତ୍ରଣଗୁଡ଼ିକୁ କଷ୍ଟମାଇଜ କରନ୍ତୁ</string>
   <string name="title_pref_category_navigation_menu">ନାଭିଗେସନ ବିକଳ୍ପଗୁଡ଼ିକୁ ଏଡିଟ କରନ୍ତୁ</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBackରେ ଥିବା ଜେଶ୍ଚରଗୁଡ଼ିକୁ ପରିଚାଳନା କରନ୍ତୁ</string>
   <string name="toast_pref_talkback_gesture_detection">ସେଟିଂକୁ ସକ୍ରିୟ କରିବା ପାଇଁ TalkBackକୁ ବନ୍ଦ କରି ତା\'ପରେ ପୁଣି ଚାଲୁ କରନ୍ତୁ।</string>
   <string name="title_pref_auto_image_captioning">ସ୍ୱତଃ ବର୍ଣ୍ଣନା</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">ଆପଣ TalkBack ମେନୁରୁ \\"ଇମେଜର ବର୍ଣ୍ଣନା କରନ୍ତୁ\\"କୁ ଚୟନ କଲେ ବିସ୍ତୃତ AI ଇମେଜ ବର୍ଣ୍ଣନା ପାଆନ୍ତୁ।\n\nଆପଣ ଏକ ଇମେଜ କିମ୍ୱା ଆଇକନ ଉପରେ ଫୋକସ କଲେ ଆପଣ ସ୍ୱତଃ ବର୍ଣ୍ଣନା ମଧ୍ୟ ପାଇପାରିବେ। ଏକ ଇଣ୍ଟର୍ନେଟ କନେକ୍ସନ ବିନା ସ୍ୱତଃ ବର୍ଣ୍ଣନା କାର୍ଯ୍ୟ କରେ।</string>
   <string name="title_pref_icon_detection">ସ୍ୱତଃ ଆଇକନ ବର୍ଣ୍ଣନା</string>
   <string name="title_pref_image_description">ସ୍ୱତଃ ଇମେଜ ବର୍ଣ୍ଣନା</string>
   <string name="title_pref_text_recognition">ଇମେଜଗୁଡ଼ିକରେ ଟେକ୍ସଟ ପାଇଁ ସ୍ୱତଃ ବର୍ଣ୍ଣନା</string>
-  
-  
-  
   <string name="summary_pref_ai_description">ଆପଣ TalkBack ମେନୁରୁ \"%1$s\" ଚୟନ କଲେ ଲମ୍ବା ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">ଇମେଜଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରକ୍ରିୟାନ୍ୱିତ କରାଯାଏ ଏବଂ ସେଗୁଡ଼ିକୁ କେବେ ବି Googleକୁ ପଠାଯାଏ ନାହିଁ।\n\nଜେନେରେଟିଭ AI ପରୀକ୍ଷାମୂଳକ ଅଟେ, ତେଣୁ ଏହା ଭୁଲ କରିବ। ଜାରି ରଖି, ଆପଣ %1$sରେ ସମ୍ମତ ହୁଅନ୍ତି।</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">ଆଇକନ, ଇମେଜ ଏବଂ ଇମେଜଗୁଡ଼ିକରେ ଥିବା ଟେକ୍ସଟ ପାଇଁ</string>
   <string name="summary_pref_auto_image_captioning_text_only">ଇମେଜଗୁଡ଼ିକରେ ଥିବା ଟେକ୍ସଟ ପାଇଁ</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ଇମେଜଗୁଡ଼ିକରେ ଥିବା ଇମେଜ ଏବଂ ଟେକ୍ସଟ ପାଇଁ</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">କେବଳ ଲେବଲ କରାଯାଇନଥିବା ଆଇକନଗୁଡ଼ିକ ପାଇଁ ଚାଲୁ ଅଛି</string>
   <string name="summary_pref_auto_icon_detection_disabled">ବନ୍ଦ ଅଛି</string>
   <string name="title_pref_enable_auto_image_caption">ସମସ୍ତ ଇମେଜ</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">କେବଳ ଲେବଲ କରାଯାଇନଥିବା ଇମେଜ</string>
   <string name="title_pref_disable_auto_image_caption">ଇମେଜକୁ ବର୍ଣ୍ଣନା କରନ୍ତୁ ନାହିଁ</string>
   <string name="title_pref_enable_auto_icon_detection">ସମସ୍ତ ଆଇକନ</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">କେବଳ ଲେବଲ କରାଯାଇନଥିବା ଆଇକନ</string>
   <string name="title_pref_disable_auto_icon_detection">ଆଇକନକୁ ବର୍ଣ୍ଣନା କରନ୍ତୁ ନାହିଁ</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">ସ୍କ୍ରିନ୍ ଲୁଚାଯାଇଛି</string>
   <string name="screen_brightness_restored">ସ୍କ୍ରିନ୍ ଦେଖାଯାଉଛି</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack ଆକ୍ସେସିବିଲିଟୀ ସେବା ସ୍କ୍ରିନକୁ ଲୁଚାଇ ଦେଇଛି</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">ଆକ୍ସେସିବିଲିଟୀ ଭଲ୍ୟୁମ ବଢ଼ାନ୍ତୁ କିମ୍ବା କମାନ୍ତୁ</string>
   <string name="summary_support_change_touch_explore_latency">ଟାଇପିଂ ଫୋକସ ବିଳମ୍ବ ବଢ଼ାନ୍ତୁ କିମ୍ବା କମାନ୍ତୁ</string>
   <string name="summary_support_change_touch_focus_latency">ଫୋକସ ବିଳମ୍ବ ବଢ଼ାନ୍ତୁ କିମ୍ବା କମାନ୍ତୁ</string>
-  
   <string name="summary_screen_overview_no_actions">ସ୍କ୍ରିନରେ ବିଷୟବସ୍ତୁର ଏକ ସାରାଂଶ ଶୁଣନ୍ତୁ</string>
   <string name="summary_image_caption">ଏକ ଚୟନିତ ଇମେଜ ମଧ୍ୟରେ ଥିବା ଟେକ୍ସଟ ଏବଂ ଆଇକନଗୁଡ଼ିକୁ କୁହନ୍ତୁ</string>
   <string name="summary_summarize_view">ଭ୍ୟୁର ସାରାଂଶ କୁହନ୍ତୁ</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack ସହ ଆପଣଙ୍କ ବ୍ରେଲି ଡିସପ୍ଲେକୁ କିପରି ବ୍ୟବହାର କରିବେ ତାହା ଜାଣନ୍ତୁ।</string>
   <string name="update_welcome_talkback_16.1">ଏହି TalkBack ଅପଡେଟ ଅଧିକ ଭାଷାରେ \'ସ୍କ୍ରିନର ବର୍ଣ୍ଣନା କରନ୍ତୁ\' ପାଇଁ ସପୋର୍ଟ ଏବଂ ଅନ୍ୟ ଗୁଣବତ୍ତା ଉନ୍ନତି ଆଣିଥାଏ ଯାହା TalkBackକୁ ବ୍ୟବହାର କରିବା ସହଜ କରିଥାଏ।\n\nଆପଣ ପରବର୍ତ୍ତୀ କିଛି ସ୍କ୍ରିନରେ ଏହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ବିଷୟରେ ଅଧିକ ଜାଣିବେ।\n\nଆପଣ ପରେ TalkBack ସେଟିଂସ &gt; TalkBackରେ ନୂଆ ଫିଚରରେ ଏହି ସୂଚନାର ରିଭ୍ୟୁ କରିପାରିବେ।</string>
   <string name="update_welcome_talkback_16.1_tts">ଏହି TalkBack ଅପଡେଟ ଅଧିକ ଭାଷାରେ \'ସ୍କ୍ରିନର ବର୍ଣ୍ଣନା କରନ୍ତୁ\' ପାଇଁ ସପୋର୍ଟ ଏବଂ ଅନ୍ୟ ଗୁଣବତ୍ତା ଉନ୍ନତି ଆଣିଥାଏ ଯାହା TalkBackକୁ ବ୍ୟବହାର କରିବା ସହଜ କରିଥାଏ।\n\nଆପଣ ପରବର୍ତ୍ତୀ କିଛି ସ୍କ୍ରିନରେ ଏହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ବିଷୟରେ ଅଧିକ ଜାଣିବେ।\n\nଆପଣ ପରେ TalkBack ସେଟିଂସ ତା\'ପରେ TalkBackରେ ନୂଆ ଫିଚରରେ ଏହି ସୂଚନାର ରିଭ୍ୟୁ କରିପାରିବେ।</string>
-  
-  
   <string name="shortcut_for_dictation_title">ଭଏସ ଟାଇପିଂ ପାଇଁ ସର୍ଟକଟ</string>
   <string name="shortcut_for_dictation_content">Gboard ବ୍ୟବହାର କରିବା ସମୟରେ, ଆପଣ ବର୍ତ୍ତମାନ ଭଏସ ଟାଇପିଂ ଆରମ୍ଭ କିମ୍ବା ବନ୍ଦ କରିବାକୁ ଦୁଇ ଆଙ୍ଗୁଠିରେ ଦୁଇଥର-ଟାପ କରିପାରିବେ।
 &lt;br&gt;
@@ -1223,8 +1197,6 @@
   <string name="watch_remote_intent_success_confirmation_text">ଆପଣଙ୍କ ଫୋନରେ ଖୋଲାଯାଇଛି</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">କନେକ୍ସନ ଯାଞ୍ଚ କରନ୍ତୁ</string>
   <string name="watch_remote_intent_error_confirmation_text">ଫୋନ ସଂଯୁକ୍ତ ଅଛି ନା ନାହିଁ ତାହା ଦୟାକରି ଯାଞ୍ଚ କରନ୍ତୁ।</string>
-  
-  
   <string name="title_pref_thick_border">ମୋଟା ବର୍ଡର୍</string>
   <string name="title_pref_category_border_color">ରଙ୍ଗ</string>
   <string name="title_pref_default_color">ଡିଫଲ୍ଟ</string>
@@ -1241,44 +1213,17 @@
   <string name="title_decrease_touch_focus_latency">ଫୋକସ ବିଳମ୍ବକୁ କମାନ୍ତୁ</string>
   <string name="detected_result">ଚିହ୍ନଟ କରାଯାଇଛି: %1$s</string>
   <string name="title_image_caption">ଇମେଜର ବର୍ଣ୍ଣନା କରନ୍ତୁ</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ସେଟିଂସକୁ ଯାଆନ୍ତୁ</string>
-  
-  
   <string name="detected_recognized_text">ଟେକ୍ସଟ, \"%1$s\"।</string>
   <string name="detected_icon_label">ଆଇକନ, \"%1$s\"।</string>
   <string name="detected_image_description">ଇମେଜ, \"%1$s\"।</string>
   <string name="medium_confidence_image_description">%1$s ବର୍ଣ୍ଣନାର ସଠିକତା: ମଧ୍ୟମ।</string>
   <string name="low_confidence_image_description">%1$s ବର୍ଣ୍ଣନାର ସଠିକତା: କମ।</string>
   <string name="action_activate">ସକ୍ରିୟ କରନ୍ତୁ</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ଇମେଜର ବର୍ଣ୍ଣନା କରାଯାଇପାରିବ ନାହିଁ</string>
   <string name="image_caption_with_hide_screen">ସ୍କ୍ରିନ ଲୁକ୍କାୟିତ ଥିବା ସମୟରେ ଇମେଜ ବର୍ଣ୍ଣନାଗୁଡ଼ିକ ଉପଲବ୍ଧ ହୋଇନଥାଏ। ଆପଣଙ୍କ ସ୍କ୍ରିନ ଦେଖାଇ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
   <string name="feedback_button_state_set">ଚୟନ କରାଯାଇଛି</string>
   <string name="feedback_button_state_unset">ଚୟନ କରାଯାଇନାହିଁ</string>
-  
-  
-  
-  
   <string name="action_not_supported">କାର୍ଯ୍ୟ ସମର୍ଥିତ ନୁହେଁ।</string>
   <string name="hint_select_action">ଦୟାକରି ଏକ ସମର୍ଥିତ କାର୍ଯ୍ୟକୁ ଚୟନ କରନ୍ତୁ।</string>
   <string name="no_action_available">କୌଣସି କାର୍ଯ୍ୟ ନାହିଁ।</string>
@@ -1327,36 +1272,6 @@
   <string name="delete_icon_description_hint">ଆଇକନର ସ୍ୱତଃ ବର୍ଣ୍ଣନାଗୁଡ଼ିକୁ ଡିଲିଟ କରାଯାଇଛି</string>
   <string name="delete_image_description_hint">ଇମେଜର ସ୍ୱତଃ ବର୍ଣ୍ଣନାଗୁଡ଼ିକୁ ଡିଲିଟ କରାଯାଇଛି</string>
   <string name="delete_all_image_captioning_hint">ଇମେଜ ଓ ଆଇକନର ସ୍ୱତଃ ବର୍ଣ୍ଣନାଗୁଡ଼ିକୁ ଡିଲିଟ କରାଯାଇଛି</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">ଟେକ୍ସଟ ପରିବର୍ତ୍ତନ କରାଯାଇଛି</string>
   <string name="switch_gesture_set">ଜେଶ୍ଚର ସେଟକୁ ସ୍ୱିଚ କରନ୍ତୁ</string>
   <string name="switch_gesture_set_to">ଜେଶ୍ଚର ସେଟ %1$dକୁ ସ୍ୱିଚ କରନ୍ତୁ</string>
