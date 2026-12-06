@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Verander fokusaanduier</string>
   <string name="title_pref_category_manage_gestures">Gebare</string>
   <string name="title_pref_manage_labels">Gepasmaakte etikette</string>
-  
   <string name="title_pref_category_context_menu">Pasmaak TalkBack-kieslys</string>
   <string name="title_pref_category_selector_menu">Pasmaak leeskontroles</string>
   <string name="title_pref_category_navigation_menu">Wysig navigasie-opsies</string>
@@ -365,27 +364,12 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="title_pref_talkback_gesture_detection">Hanteer gebare in TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Skakel TalkBack af en dan weer aan om die instelling te aktiveer.</string>
   <string name="title_pref_auto_image_captioning">Outomatiese beskrywings</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Kry gedetailleerde AI-prentbeskrywings wanneer jy \“Beskryf prent\” op die TalkBack-kieslys kies.\n\nJy kan ook outomatiese beskrywings kry wanneer jy op ’n prent of ikoon fokus. Outomatiese beskrywings werk sonder ’n internetverbinding.</string>
   <string name="title_pref_icon_detection">Outomatiese ikoonbeskrywings</string>
   <string name="title_pref_image_description">Outomatiese prentbeskrywings</string>
   <string name="title_pref_text_recognition">Outomatiese beskrywings vir teks in prente</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Hoor langer beskrywings wanneer jy “%1$s” op die TalkBack-kieslys kies</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Prente word op jou toestel verwerk en word nooit na Google toe gestuur nie.\n\nGeneratiewe AI is eksperimenteel en dit kan dus foute maak. Deur voort te gaan, stem jy in tot %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Vir ikone, prente en teks op prente</string>
   <string name="summary_pref_auto_image_captioning_text_only">Vir teks op prente</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Vir prente en teks op prente</string>
@@ -398,18 +382,11 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Net aan vir etiketlose ikone</string>
   <string name="summary_pref_auto_icon_detection_disabled">Af</string>
   <string name="title_pref_enable_auto_image_caption">Alle prente</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Net etiketlose prente</string>
   <string name="title_pref_disable_auto_image_caption">Moenie prente beskryf nie</string>
   <string name="title_pref_enable_auto_icon_detection">Alle ikone</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Net etiketlose ikone</string>
   <string name="title_pref_disable_auto_icon_detection">Moenie ikone beskryf nie</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Skerm word versteek</string>
   <string name="screen_brightness_restored">Wys tans skerm</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack-toeganklikheiddiens het die skerm versteek</string>
@@ -620,7 +597,6 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="summary_support_change_a11y_volume">Verhoog of verlaag toeganklikheidsvolume</string>
   <string name="summary_support_change_touch_explore_latency">Vermeerder of verminder tikfokusvertraging</string>
   <string name="summary_support_change_touch_focus_latency">Vermeerder of verminder fokusvertraging</string>
-  
   <string name="summary_screen_overview_no_actions">Hoor ’n opsomming van die inhoud op die skerm</string>
   <string name="summary_image_caption">Sê teks en ikone binne ’n gekose prent</string>
   <string name="summary_summarize_view">Praat opsomming van aansig</string>
@@ -961,8 +937,6 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="update_welcome_text_content_with_link">Vind uit hoe om jou brailleskerm met TalkBack te gebruik.</string>
   <string name="update_welcome_talkback_16.1">Hierdie TalkBack-opdatering stel ondersteuning vir Beskryf Skerm in meer tale en ander gehalteverbeterings bekend wat dit makliker maak om TalkBack te gebruik.\n\nJy sal op die volgende paar skerms meer oor hierdie veranderinge uitvind.\n\nJy kan hierdie inligting later hersien in TalkBack-instellings &gt; Nuwe kenmerke in TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Hierdie TalkBack-opdatering stel ondersteuning vir Beskryf Skerm in meer tale en ander gehalteverbeterings bekend wat TalkBack makliker maak om te gebruik.\n\nJy sal op die volgende paar skerms meer oor hierdie veranderinge uitvind.\n\nJy kan hierdie inligting later hersien in TalkBack-instellings en dan Nuwe kenmerke in TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Kortpad vir steminvoer</string>
   <string name="shortcut_for_dictation_content">Jy kan nou terwyl jy Gboard gebruik ’n dubbeltik met twee vingers gebruik om steminvoer te begin of te stop.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="watch_remote_intent_success_confirmation_text">Op jou foon oopgemaak</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Gaan verbinding na</string>
   <string name="watch_remote_intent_error_confirmation_text">Kontroleer asseblief of die foon gekoppel is.</string>
-  
-  
   <string name="title_pref_thick_border">Dik rande</string>
   <string name="title_pref_category_border_color">Kleur</string>
   <string name="title_pref_default_color">Verstek</string>
@@ -1242,44 +1214,17 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="title_decrease_touch_focus_latency">Verminder fokusvertraging</string>
   <string name="detected_result">Bespeur: %1$s</string>
   <string name="title_image_caption">Beskryf prent</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Gaan na Instellings</string>
-  
-  
   <string name="detected_recognized_text">Teks, “%1$s”.</string>
   <string name="detected_icon_label">Ikoon, “%1$s”.</string>
   <string name="detected_image_description">Prent, “%1$s”.</string>
   <string name="medium_confidence_image_description">%1$s Beskrywingakkuraatheid: medium.</string>
   <string name="low_confidence_image_description">%1$s Beskrywingakkuraatheid: laag.</string>
   <string name="action_activate">Aktiveer</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Kan nie prent beskryf nie</string>
   <string name="image_caption_with_hide_screen">Prentbeskrywings is nie beskikbaar wanneer die skerm versteek is nie. Wys jou skerm en probeer weer.</string>
   <string name="feedback_button_state_set">gekies</string>
   <string name="feedback_button_state_unset">nie gekies nie</string>
-  
-  
-  
-  
   <string name="action_not_supported">Handeling word nie gesteun nie.</string>
   <string name="hint_select_action">Kies asseblief \'n gesteunde handeling.</string>
   <string name="no_action_available">Geen handelinge nie.</string>
@@ -1328,36 +1273,6 @@ Vertragings onder 0,3 sekondes sal Dubbeltik om te Aktiveer verander na Tweeving
   <string name="delete_icon_description_hint">Outomatiese ikoonbeskrywings is uitgevee</string>
   <string name="delete_image_description_hint">Outomatiese prentbeskrywings is uitgevee</string>
   <string name="delete_all_image_captioning_hint">Outomatiese prent- en ikoonbeskrywings is uitgevee</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Teks is vervang</string>
   <string name="switch_gesture_set">Wissel gebaarstel</string>
   <string name="switch_gesture_set_to">Skakel oor na gebaarstel %1$d</string>
