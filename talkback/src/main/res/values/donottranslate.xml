@@ -156,8 +156,6 @@
     <string name="pref_formatting_inline_key">pref_formatting_inline_key</string>
     <string name="pref_formatting_inline_detail_key">pref_formatting_inline_detail_key</string>
     <string name="pref_auto_image_captioning_key" translatable="false">pref_auto_image_captioning_key</string>
-    <string name="pref_auto_summarize_view_key" translatable="false">pref_auto_summarize_view_key</string>
-    <string name="pref_gemini_settings_key" translatable="false">pref_gemini_settings_key</string>
     <string name="pref_category_automatic_description_summary_key" translatable="false">pref_category_automatic_description_summary_key</string>
     <string name="pref_icon_detection_key" translatable="false">pref_icon_detection_key</string>
     <string name="pref_image_description_key" translatable="false">pref_image_description_key</string>
@@ -167,28 +165,8 @@
     <string name="pref_auto_text_recognition_key" translatable="false">pref_auto_text_recognition_key</string>
     <string name="pref_auto_icon_detection_unlabelled_only_key" translatable="false">pref_auto_icon_detection_unlabelled_only_key</string>
     <string name="pref_auto_image_description_unlabelled_only_key" translatable="false">pref_auto_image_description_unlabelled_only_key</string>
-    <string name="pref_auto_on_device_image_description_unlabelled_only_key" translatable="false">pref_auto_on_device_image_description_unlabelled_only_key</string>
     <string name="pref_auto_text_recognition_unlabelled_only_key" translatable="false">pref_auto_text_recognition_unlabelled_only_key</string>
-    <string name="pref_detailed_image_description_key" translatable="false">pref_detailed_image_description_key</string>
-    <string name="pref_opt_in_screen_overview_key" translatable="false">pref_opt_in_screen_overview_key</string>
-    <string name="pref_auto_on_devices_image_description_key" translatable="false">pref_auto_on_devices_image_description_key</string>
-    <string name="pref_gemini_enabled_key" translatable="false">pref_gemini_enabled_key</string>
-    <string name="pref_gemini_repeat_opt_in_count_key" translatable="false">pref_gemini_repeat_opt_in_count_key</string>
-    <string name="pref_gemini_repeat_opt_in_pop_key" translatable="false">pref_gemini_repeat_opt_in_pop_key</string>
-    <string name="pref_gemini_opt_in_show_dialog_key">pref_gemini_opt_in_show_dialog_key</string>
-    <string name="pref_gemini_opt_in_consent_key">pref_gemini_opt_in_consent_key</string>
-    <string name="pref_gemini_opt_in_dissent_key">pref_gemini_opt_in_dissent_key</string>
-    <string name="perf_aicore_feature_download_requested" translatable="false">perf_aicore_feature_download_requested</string>
-    <string name="pref_gemini_aicore_opt_in_show_dialog_key">pref_gemini_aicore_opt_in_show_dialog_key</string>
-    <string name="pref_gemini_aicore_opt_in_consent_key">pref_gemini_aicore_opt_in_consent_key</string>
-    <string name="pref_gemini_aicore_opt_in_dissent_key">pref_gemini_aicore_opt_in_dissent_key</string>
 
-    <string name="pref_ai_feature_download_request_key">pref_ai_feature_download_request_key</string>
-    <string name="pref_ai_feature_download_accept_key">pref_ai_feature_download_accept_key</string>
-    <string name="pref_ai_core_update_request_key">pref_ai_core_update_request_key</string>
-    <string name="pref_ai_core_update_accept_key">pref_ai_core_update_accept_key</string>
-    <string name="pref_astrea_update_request_key">pref_astrea_update_request_key</string>
-    <string name="pref_astrea_update_accept_key">pref_astrea_update_accept_key</string>
     <!-- Text formatting details preferences -->
     <string name="pref_text_formatting_announcement_mode_key">pref_text_formatting_announcement_mode_key</string>
     <string name="pref_text_formatting_announcement_mode_description_key">pref_text_formatting_announcement_mode_description_key</string>
@@ -1340,8 +1318,6 @@
   <string name="shortcut_value_practice_gestures" translatable="false">PRACTICE_GESTURES</string>
   <string name="shortcut_value_split_typing" translatable="false">SPLIT_TYPE</string>
   <string name="shortcut_value_toggle_braille_display" translatable="false">TOGGLE_BRAILLE_DISPLAY</string>
-  <string name="shortcut_value_screen_overview" translatable="false">SCREEN_OVERVIEW</string>
-  <string name="shortcut_value_describe_image" translatable="false">DESCRIBE_IMAGE</string>
   <string name="shortcut_value_increase_touch_explore_latency" translatable="false">INCREASE_TOUCH_EXPLORE_LATENCY</string>
   <string name="shortcut_value_decrease_touch_explore_latency" translatable="false">DECREASE_TOUCH_EXPLORE_LATENCY</string>
   <string name="shortcut_value_increase_touch_focus_latency" translatable="false">INCREASE_TOUCH_FOCUS_LATENCY</string>
@@ -1648,12 +1624,7 @@
     <bool name="pref_auto_text_recognition_default">true</bool>
     <bool name="pref_auto_icon_detection_unlabelled_only_default">true</bool>
     <bool name="pref_auto_image_description_unlabelled_only_default">false</bool>
-    <bool name="pref_auto_on_device_image_description_unlabelled_only_default">true</bool>
     <bool name="pref_auto_text_recognition_unlabelled_only_default">true</bool>
-    <bool name="pref_detailed_image_description_default">false</bool>
-    <bool name="pref_opt_in_screen_overview_default">false</bool>
-    <bool name="pref_auto_on_device_image_description_default">false</bool>
-    <bool name="pref_gemini_opt_in_default">false</bool>
     <bool name="pref_formatting_inline_default">true</bool>
     <bool name="pref_smart_browse_mode_default">true</bool>
 
