@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Fokus göstəricisini dəyişin</string>
   <string name="title_pref_category_manage_gestures">Jestlər</string>
   <string name="title_pref_manage_labels">Fərdi etiketlər</string>
-  
   <string name="title_pref_category_context_menu">Talkback menyusunu fərdiləşdirin</string>
   <string name="title_pref_category_selector_menu">Oxuma nizamlayıcılarını fərdiləşdirin</string>
   <string name="title_pref_category_navigation_menu">Naviqasiya seçimlərini redaktə edin</string>
@@ -365,27 +364,12 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="title_pref_talkback_gesture_detection">TalkBack\'də jestləri idarə edin</string>
   <string name="toast_pref_talkback_gesture_detection">Ayarı aktivləşdirmək üçün TalkBack\'i deaktiv edin, sonra yenidən aktiv edin.</string>
   <string name="title_pref_auto_image_captioning">Avtomatik təsvirlər</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack menyusundan \\"Şəkli təsvir edin\\" seçərək Sİ tərəfindən yaradılmış detallı şəkil təsvirləri əldə edin.\n\nHəmçinin şəkil və ya ikonanı fokusladıqda avtomatik təsvirlər əldə edə bilərsiniz. Avtomatik təsvirlər internet bağlantısı olmadan işləyir.</string>
   <string name="title_pref_icon_detection">Avtomatik ikona təsvirləri</string>
   <string name="title_pref_image_description">Avtomatik şəkil təsvirləri</string>
   <string name="title_pref_text_recognition">Şəkillərdə mətn üçün avtomatik təsvirlər</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack menyusunda \"%1$s\" seçərək daha uzun təsvirlər dinləyin</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Şəkillər cihazınızda emal edilir və Google-a göndərilmir.\n\nYaradan Sİ təcrübi olduğu üçün səhvlər ola bilər. Davam etməklə %1$s ilə razılaşırsınız.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">İkona, şəkil və şəkillərdəki mətn üçün</string>
   <string name="summary_pref_auto_image_captioning_text_only">Şəkillərdəki mətn üçün</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Şəkillər və şəkillərdəki mətn üçün</string>
@@ -398,18 +382,11 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Yalnız etiketsiz ikonalar üçün aktivdir</string>
   <string name="summary_pref_auto_icon_detection_disabled">Deaktiv</string>
   <string name="title_pref_enable_auto_image_caption">Bütün şəkillər</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Yalnız etiketsiz şəkillər</string>
   <string name="title_pref_disable_auto_image_caption">Şəkilləri təsvir etməyin</string>
   <string name="title_pref_enable_auto_icon_detection">Bütün ikonalar</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Yalnız etiketsiz ikonalar</string>
   <string name="title_pref_disable_auto_icon_detection">İkonaları təsvir etməyin</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ekran gizlədilib</string>
   <string name="screen_brightness_restored">Ekran göstərilir</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack əlçatımlılıq xidməti ekranı gizlədib</string>
@@ -620,7 +597,6 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="summary_support_change_a11y_volume">Xüsusi imkanlar səsini artırın və ya azaldın</string>
   <string name="summary_support_change_touch_explore_latency">Yazı fokusunun gecikməsini artırın və ya azaldın</string>
   <string name="summary_support_change_touch_focus_latency">Fokus gecikməsini artırın və ya azaldın</string>
-  
   <string name="summary_screen_overview_no_actions">Ekrandakı kontentin xülasəsini eşidin</string>
   <string name="summary_image_caption">Seçilmiş şəkil daxilində mətn və nişanları səsləndirin</string>
   <string name="summary_summarize_view">Görünüşün icmalını danışın</string>
@@ -961,8 +937,6 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="update_welcome_text_content_with_link">TalkBack ilə brayl displeyindən necə istifadə edəcəyinizi öyrənin.</string>
   <string name="update_welcome_talkback_16.1">Bu TalkBack güncəllənməsi daha çox dildə \"Ekranı təsvir et\" funksiyasına dəstək verən və TalkBack-dən istifadəni asanlaşdıran digər keyfiyyət təkmilləşdirmələrini təqdim edir.\n\nBu dəyişikliklər haqqında növbəti ekranlarda daha ətraflı məlumat alacaqsınız.\n\nSonra bu məlumatı TalkBack ayarları &gt; TalkBack-də yeni funksiyalar bölməsində yenidən nəzərdən keçirə bilərsiniz.</string>
   <string name="update_welcome_talkback_16.1_tts">Bu TalkBack güncəllənməsi daha çox dildə \"Ekranı təsvir et\" funksiyasına dəstək verən və TalkBack-dən istifadəni asanlaşdıran digər keyfiyyət təkmilləşdirmələrini təqdim edir.\n\nBu dəyişikliklər haqqında növbəti ekranlarda daha ətraflı məlumat alacaqsınız.\n\nSonra bu məlumatı TalkBack ayarları, TalkBack-də yeni funksiyalar bölməsində yenidən nəzərdən keçirə bilərsiniz.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Səslə yazma üçün qısayol</string>
   <string name="shortcut_for_dictation_content">Gboard-dan istifadə edərkən artıq iki barmaqla iki dəfə toxunmaqla səslə yazmağı başlada və ya dayandıra bilərsiniz.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="watch_remote_intent_success_confirmation_text">Telefonda açıldı</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Bağlantını yoxlayın</string>
   <string name="watch_remote_intent_error_confirmation_text">Telefonun qoşulub-qoşulmadığını yoxlayın.</string>
-  
-  
   <string name="title_pref_thick_border">Qalın sərhədlər</string>
   <string name="title_pref_category_border_color">Rəng</string>
   <string name="title_pref_default_color">Defolt</string>
@@ -1242,44 +1214,17 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="title_decrease_touch_focus_latency">Fokus gecikməsini azaldın</string>
   <string name="detected_result">Aşkarlandı: %1$s</string>
   <string name="title_image_caption">Şəkli təsvir edin</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ayarlara keçin</string>
-  
-  
   <string name="detected_recognized_text">Mətn, \"%1$s\".</string>
   <string name="detected_icon_label">İkona, \"%1$s\".</string>
   <string name="detected_image_description">Şəkil, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Təsvir dəqiqliyi: orta.</string>
   <string name="low_confidence_image_description">%1$s Təsvir dəqiqliyi: aşağı.</string>
   <string name="action_activate">Aktivləşdirin</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Şəkli təsvir etmək mümkün deyil</string>
   <string name="image_caption_with_hide_screen">Ekran gizli olduqda şəkil təsvirləri əlçatan olmur. Ekranı göstərin və yenidən cəhd edin.</string>
   <string name="feedback_button_state_set">seçilib</string>
   <string name="feedback_button_state_unset">seçilməyib</string>
-  
-  
-  
-  
   <string name="action_not_supported">Əməliyyat dəstəklənmir.</string>
   <string name="hint_select_action">Dəstəklənən əməliyyat seçin.</string>
   <string name="no_action_available">Əməliyyat yoxdur.</string>
@@ -1328,36 +1273,6 @@ Fokus dəyişdikdən sonra TalkBack-in danışma sürətini tənzimləyir. Qısa
   <string name="delete_icon_description_hint">Avtomatik ikona təsvirləri silindi</string>
   <string name="delete_image_description_hint">Avtomatik şəkil təsvirləri silindi</string>
   <string name="delete_all_image_captioning_hint">Avtomatik şəkil və ikona təsvirləri silindi</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Mətn əvəzləndi</string>
   <string name="switch_gesture_set">Jest dəstini dəyişin</string>
   <string name="switch_gesture_set_to">%1$d jest dəstinə dəyişin</string>
