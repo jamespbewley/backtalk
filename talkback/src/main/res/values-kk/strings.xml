@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Ерекшелеу индикаторын өзгерту</string>
   <string name="title_pref_category_manage_gestures">Қимылдар</string>
   <string name="title_pref_manage_labels">Арнаулы белгілер</string>
-  
   <string name="title_pref_category_context_menu">Talkback мәзірін реттеу</string>
   <string name="title_pref_category_selector_menu">Оқуды басқару элементтерін реттеу</string>
   <string name="title_pref_category_navigation_menu">Навигация опцияларын өзгерту</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack функциясында қимылды анықтау параметрін іске қосу</string>
   <string name="toast_pref_talkback_gesture_detection">Параметрді іске қосу үшін TalkBack функциясын өшіріп қосыңыз.</string>
   <string name="title_pref_auto_image_captioning">Автоматты сипаттамалар</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack мәзірінен \\"Суретті сипаттау\\" параметрін таңдаған кезде, AI суретінің толық сипаттамасын алыңыз.\n\nСуретке не белгішеге өткен кезде, автоматты сипаттамалар шығады. Автоматты сипаттамалар интернетсіз істей береді.</string>
   <string name="title_pref_icon_detection">Автоматты белгіше сипаттамалары</string>
   <string name="title_pref_image_description">Автоматты сурет сипаттамалары</string>
   <string name="title_pref_text_recognition">Суреттердегі мәтінге берілетін автоматты сипаттамалар</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack мәзірінде \"%1$s\" опциясын таңдасаңыз, ұзын сипаттама беріледі</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Суреттер құрылғыңызда өңделеді және ешқашан Google-ға жіберілмейді.\n\nЖасампаз AI – эксперименттік технология, сондықтан қателер жіберуі мүмкін. Жалғастыру арқылы %1$s құжатына келісесіз.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Белгішелерге, суреттерге және суреттердегі мәтінге арналған.</string>
   <string name="summary_pref_auto_image_captioning_text_only">Суреттегі мәтін үшін</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Суреттер мен суреттегі мәтін үшін</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Тек белгісі жоқ белгішелер үшін қосулы.</string>
   <string name="summary_pref_auto_icon_detection_disabled">Өшірулі</string>
   <string name="title_pref_enable_auto_image_caption">Барлық сурет</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Жазуы жоқ суреттер ғана</string>
   <string name="title_pref_disable_auto_image_caption">Суреттерді сипаттамау</string>
   <string name="title_pref_enable_auto_icon_detection">Барлық белгіше</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Жазуы жоқ белгішелер ғана</string>
   <string name="title_pref_disable_auto_icon_detection">Белгішелерді сипаттамау</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Экран күңгірттелді.</string>
   <string name="screen_brightness_restored">Экран жарықтығы арттырылды.</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack арнайы мүмкіндіктері экранды күңгірттеді.</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Арнайы мүмкіндіктер дыбысын көбейту немесе азайту</string>
   <string name="summary_support_change_touch_explore_latency">Теруді ерекшелеу кідірісін арттыру немесе азайту</string>
   <string name="summary_support_change_touch_focus_latency">Ерекшелеу кідірісін арттыру немесе азайту</string>
-  
   <string name="summary_screen_overview_no_actions">Экрандағы контенттің қысқаша сипаттамасын тыңдау</string>
   <string name="summary_image_caption">Таңдалған суреттегі мәтін мен белгішелерді дауыстап айту</string>
   <string name="summary_summarize_view">Сипаттаманы дауыстап оқу</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Брайль дисплейін TalkBack функциясымен пайдалану туралы толық ақпарат алыңыз.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-тың бұл жаңа нұсқасында экранды сипаттауға арналған көбірек тіл және TalkBack-ты пайдалануды жеңілдететін, сапаға қатысты басқа да жаңа мүмкіндіктер енгізілді.\n\nБұл өзгерістер туралы ақпарат келесі бірнеше экранда берілген.\n\nБұл ақпаратты кейінірек TalkBack-тағы \"TalkBack параметрлері &gt; Жаңа функциялар\" бөліміне өтіп, көруге болады.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-тың бұл жаңа нұсқасында экранды сипаттауға арналған көбірек тіл және TalkBack-ты пайдалануды жеңілдететін, сапаға қатысты басқа да жаңа мүмкіндіктер енгізілді.\n\nБұл өзгерістер туралы ақпарат келесі бірнеше экранда берілген.\n\nБұл ақпаратты кейінірек TalkBack-тағы \"TalkBack параметрлері &gt; Жаңа функциялар\" бөліміне өтіп, көруге болады.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Дауыспен теруге арналған жылдам пәрмен</string>
   <string name="shortcut_for_dictation_content">Gboard пайдаланған кезде, дауыспен теруді бастау немесе тоқтату үшін екі саусақпен екі рет түртуге болады.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Телефонда ашылды.</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Байланысты тексеру</string>
   <string name="watch_remote_intent_error_confirmation_text">Телефон қосулы екенін тексеріңіз.</string>
-  
-  
   <string name="title_pref_thick_border">Жуан жақтаулар</string>
   <string name="title_pref_category_border_color">Түсі</string>
   <string name="title_pref_default_color">Әдепкі</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Ерекшелеу кідірісін азайту</string>
   <string name="detected_result">Анықталды: %1$s</string>
   <string name="title_image_caption">Суретті сипаттау</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Параметрлерге өту</string>
-  
-  
   <string name="detected_recognized_text">Мәтін: \"%1$s\".</string>
   <string name="detected_icon_label">Мәтін: \"%1$s\".</string>
   <string name="detected_image_description">Сурет: \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Сипаттама дәлдігі: орташа.</string>
   <string name="low_confidence_image_description">%1$s Сипаттама дәлдігі: төмен.</string>
   <string name="action_activate">Іске қосу</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Суретті сипаттау мүмкін емес.</string>
   <string name="image_caption_with_hide_screen">Экран жасырылған кезде, сурет сипаттамалары көрсетілмейді. Экранды көрсетіп, әрекетті қайталаңыз.</string>
   <string name="feedback_button_state_set">таңдалды</string>
   <string name="feedback_button_state_unset">таңдалмады</string>
-  
-  
-  
-  
   <string name="action_not_supported">Әрекет қарастырылмаған.</string>
   <string name="hint_select_action">Қарастырылған әрекетті таңдаңыз.</string>
   <string name="no_action_available">Ешбір әрекет жоқ.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">Белгішенің автоматты сипаттамалары жойылды.</string>
   <string name="delete_image_description_hint">Суреттің автоматты сипаттамалары жойылды.</string>
   <string name="delete_all_image_captioning_hint">Сурет пен белгішенің автоматты сипаттамалары жойылды.</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Мәтін ауыстырылды.</string>
   <string name="switch_gesture_set">Қимылдар жинағын ауыстыру</string>
   <string name="switch_gesture_set_to">%1$d қимылдар жинағына ауысу</string>
