@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Сонголтын заалтыг өөрчлөх</string>
   <string name="title_pref_category_manage_gestures">Зангаа</string>
   <string name="title_pref_manage_labels">Захиалгат шошго</string>
-  
   <string name="title_pref_category_context_menu">Talkback-н цэсийг тохируулан өөрчлөх</string>
   <string name="title_pref_category_selector_menu">Унших хяналтыг өөрчлөх</string>
   <string name="title_pref_category_navigation_menu">Навигацын сонголтыг засах</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack-д зангаануудыг зохицуулах</string>
   <string name="toast_pref_talkback_gesture_detection">Уг тохиргоог идэвхжүүлэх бол TalkBack-г унтраагаад, дараа нь дахин асаана уу.</string>
   <string name="title_pref_auto_image_captioning">Автомат тайлбарууд</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Та TalkBack-н цэсээс \“Зураг тайлбарлах\”-ыг сонгохдоо ХОУ-аар үүсгэсэн зургийн нарийвчилсан тайлбарыг аваарай.\n\nТа мөн зураг эсвэл дүрс тэмдэг сонгохдоо автомат тайлбар авах боломжтой. Автомат тайлбар интернэт холболтгүйгээр ажилладаг.</string>
   <string name="title_pref_icon_detection">Дүрс тэмдгийн автомат тайлбар</string>
   <string name="title_pref_image_description">Зургийн автомат тайлбар</string>
   <string name="title_pref_text_recognition">Зураг дахь текстийн автомат тайлбар</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Та TalkBack-н цэсээс \"%1$s\"-г сонгох үедээ илүү урт тайлбар сонсоорой</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Зургийг таны төхөөрөмж дээр боловсруулдаг бөгөөд Google рүү хэзээ ч илгээдэггүй.\n\nҮүсгэгч ХОУ нь туршилтынх тул алдаа гаргана. Үргэлжлүүлснээр та %1$s-г зөвшөөрч байна.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Дүрс тэмдэг, зураг болон зургийн текстэд зориулсан</string>
   <string name="summary_pref_auto_image_captioning_text_only">Зургийн текстэд</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Зураг болон зургийн текстэд</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Зөвхөн шошголоогүй дүрс тэмдгүүдэд асаалттай</string>
   <string name="summary_pref_auto_icon_detection_disabled">Унтраалттай</string>
   <string name="title_pref_enable_auto_image_caption">Бүх зураг</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Зөвхөн шошголоогүй зургууд</string>
   <string name="title_pref_disable_auto_image_caption">Зургуудыг бүү тайлбарла</string>
   <string name="title_pref_enable_auto_icon_detection">Бүх дүрс тэмдэг</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Зөвхөн шошголоогүй дүрс тэмдгүүд</string>
   <string name="title_pref_disable_auto_icon_detection">Дүрс тэмдгүүдийг бүү тайлбарла</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Дэлгэцийг нуусан</string>
   <string name="screen_brightness_restored">Дэлгэцийг харуулж байна</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack хандалтын үйлчилгээ дэлгэцийг нуусан байна</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Хандалтын дууны түвшнийг өсгөх эсвэл бууруулах</string>
   <string name="summary_support_change_touch_explore_latency">Шивэх сонголтын саатлыг ихэсгэх/багасгах</string>
   <string name="summary_support_change_touch_focus_latency">Сонголтын саатлыг нэмэгдүүлэх, багасгах</string>
-  
   <string name="summary_screen_overview_no_actions">Дэлгэц дээрх контентын хураангуйг сонсоно</string>
   <string name="summary_image_caption">Сонгосон зураг дахь текст болон дүрс тэмдгийг чангаар унших</string>
   <string name="summary_summarize_view">Харагдах байдлын хураангуйг унших</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack-р брайл дэлгэцийг хэрхэн ашиглахыг мэдэж авна уу.</string>
   <string name="update_welcome_talkback_16.1">TalkBack-н энэ шинэчлэлт нь илүү олон хэлээр Дэлгэцийг тайлбарлах тусламж, TalkBack-г ашиглахад хялбар болгох чанарын бусад сайжруулалтыг танилцуулж байна.\n\nТа эдгээр өөрчлөлтийн талаар дараагийн хэдэн дэлгэцээс нэмэлт мэдээлэл авна.\n\nТа энэ мэдээллийг дараа нь TalkBack-н тохиргоо &gt; TalkBack-н шинэ онцлогуудаас хянах боломжтой.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-н энэ шинэчлэлт нь илүү олон хэлээр Дэлгэцийг тайлбарлах тусламж, TalkBack-г ашиглахад хялбар болгох чанарын бусад сайжруулалтыг танилцуулж байна.\n\nТа эдгээр өөрчлөлтийн талаар дараагийн хэдэн дэлгэцээс нэмэлт мэдээлэл авна.\n\nТа энэ мэдээллийг дараа нь TalkBack-н тохиргооноос, тэгээд TalkBack-н шинэ онцлогуудаас хянах боломжтой.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Дуу хоолойгоор бичих товчлол</string>
   <string name="shortcut_for_dictation_content">Та Gboard-г ашиглаж байхдаа дуу хоолойгоор бичихийг эхлүүлэх, зогсоохын тулд хоёр хуруугаараа хоёр товшихыг ашиглах боломжтой боллоо.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Таны утсанд нээсэн</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Холболтыг шалгах</string>
   <string name="watch_remote_intent_error_confirmation_text">Утас холбогдсон эсэхийг шалгана уу.</string>
-  
-  
   <string name="title_pref_thick_border">Өргөн хүрээ</string>
   <string name="title_pref_category_border_color">Өнгө</string>
   <string name="title_pref_default_color">Өгөгдмөл</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Сонголтын саатлыг багасгах</string>
   <string name="detected_result">Илэрсэн: %1$s</string>
   <string name="title_image_caption">Зургийг тодорхойлох</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Тохиргоо руу очих</string>
-  
-  
   <string name="detected_recognized_text">Текст, \"%1$s\".</string>
   <string name="detected_icon_label">Дүрс тэмдэг, \"%1$s\".</string>
   <string name="detected_image_description">Зураг, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Тайлбарын нарийвчлал: дундаж.</string>
   <string name="low_confidence_image_description">%1$s Тайлбарын нарийвчлал: бага.</string>
   <string name="action_activate">Идэвхжүүлэх</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Зургийг тайлбарлах боломжгүй</string>
   <string name="image_caption_with_hide_screen">Дэлгэцийг нуусан үед зургийн тайлбар авах боломжгүй. Дэлгэцээ харуулаад, дахин оролдоно уу.</string>
   <string name="feedback_button_state_set">сонгосон</string>
   <string name="feedback_button_state_unset">сонгоогүй</string>
-  
-  
-  
-  
   <string name="action_not_supported">Үйлдлийг дэмждэггүй.</string>
   <string name="hint_select_action">Дэмжигдсэн үйлдлийг сонгоно уу.</string>
   <string name="no_action_available">Үйлдлүүд алга.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">Дүрс тэмдгийн автомат тайлбарыг устгасан</string>
   <string name="delete_image_description_hint">Зургийн автомат тайлбарыг устгасан</string>
   <string name="delete_all_image_captioning_hint">Зураг болон дүрс тэмдгийн автомат тайлбарыг устгасан</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Текст солигдсон</string>
   <string name="switch_gesture_set">Зангааны багцыг сэлгэх</string>
   <string name="switch_gesture_set_to">Зангааны %1$d багц руу сэлгэх</string>
