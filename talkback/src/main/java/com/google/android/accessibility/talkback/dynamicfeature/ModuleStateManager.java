@@ -466,11 +466,6 @@ public class ModuleStateManager {
      * module.
      */
     public ModuleDownloadPrompter getImageDescriptionModuleDownloadPrompter() {
-      if (hasAiCore()) {
-        LogUtils.w(TAG, "The device has AiCore shouldn't use garcon.");
-        return imageDescriptionModuleDownloadPrompter;
-      }
-
       if (isImageSingle) {
         return imageDescriptionModuleDownloadPrompter;
       } else {
@@ -499,8 +494,8 @@ public class ModuleStateManager {
     }
 
     private boolean hasAiCore() {
-      return hasAiCore.orElseGet(
-          () -> actorState != null && actorState.getGeminiState().hasAiCore());
+      // HAROLD (2.2): the on-device AI path is removed; AiCore is never used.
+      return false;
     }
   }
 }
