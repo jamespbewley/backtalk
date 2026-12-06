@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">フォーカス インジケーターを変更</string>
   <string name="title_pref_category_manage_gestures">ジェスチャー</string>
   <string name="title_pref_manage_labels">カスタムラベル</string>
-  
   <string name="title_pref_category_context_menu">TalkBack メニューをカスタマイズ</string>
   <string name="title_pref_category_selector_menu">読み上げコントロールをカスタマイズ</string>
   <string name="title_pref_category_navigation_menu">ナビゲーション オプションを編集</string>
@@ -364,27 +363,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack でジェスチャーを処理する</string>
   <string name="toast_pref_talkback_gesture_detection">設定を有効にするには、TalkBack をオフにして再度オンにします。</string>
   <string name="title_pref_auto_image_captioning">説明の自動読み上げ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack メニューから [画像の説明] を選択すると、AI による画像の詳細な説明を確認できます。\n\n画像やアイコンにフォーカスを合わせると、説明の自動読み上げも利用できます。説明の自動読み上げは、インターネットに接続していなくても機能します。</string>
   <string name="title_pref_icon_detection">アイコンの説明の自動読み上げ</string>
   <string name="title_pref_image_description">画像の説明の自動読み上げ</string>
   <string name="title_pref_text_recognition">画像内のテキストの自動読み上げ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack メニューの [%1$s] を選択すると、より長い説明が読み上げられます</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">画像はデバイス上で処理され、Google に送信されることはありません。\n\n生成 AI は試験運用版のため、誤りが発生する場合もあります。続行すると、%1$sに同意したことになります。</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">アイコン、画像、画像内のテキスト</string>
   <string name="summary_pref_auto_image_captioning_text_only">画像内のテキスト</string>
   <string name="summary_pref_auto_image_captioning_no_icon">画像および画像内のテキスト</string>
@@ -397,18 +381,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ラベルのないアイコンのみ ON</string>
   <string name="summary_pref_auto_icon_detection_disabled">OFF</string>
   <string name="title_pref_enable_auto_image_caption">すべての画像</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ラベルのない画像のみ</string>
   <string name="title_pref_disable_auto_image_caption">画像の説明をしない</string>
   <string name="title_pref_enable_auto_icon_detection">すべてのアイコン</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ラベルのないアイコンのみ</string>
   <string name="title_pref_disable_auto_icon_detection">アイコンの説明をしない</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">画面を非表示にしました</string>
   <string name="screen_brightness_restored">画面を表示しています</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack ユーザー補助機能サービスで画面が非表示になりました</string>
@@ -619,7 +596,6 @@
   <string name="summary_support_change_a11y_volume">ユーザー補助機能の音量を調整する</string>
   <string name="summary_support_change_touch_explore_latency">入力フォーカス遅延を調整します</string>
   <string name="summary_support_change_touch_focus_latency">フォーカス遅延を長く / 短くします</string>
-  
   <string name="summary_screen_overview_no_actions">画面上のコンテンツを要約して読み上げます</string>
   <string name="summary_image_caption">選択した画像内のテキストとアイコンを読み上げます</string>
   <string name="summary_summarize_view">ビューの要約を読み上げます</string>
@@ -960,8 +936,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack で点字ディスプレイを使用する方法をご確認ください。</string>
   <string name="update_welcome_talkback_16.1">この TalkBack の更新では、「画面の説明」機能がより多くの言語に対応しました。また、TalkBack の利便性を高めるさまざまな品質改善も加えられています。\n\n以降の画面では、これらの変更点について説明します。\n\nこの情報は、後から [TalkBack の設定] &gt; [TalkBack の新機能] で確認できます。</string>
   <string name="update_welcome_talkback_16.1_tts">この TalkBack の更新では、「画面の説明」機能がより多くの言語に対応しました。また、TalkBack の利便性を高めるさまざまな品質改善も加えられています。\n\n以降の画面では、これらの変更点について説明します。\n\nこの情報は、後から [TalkBack の設定] &gt; [TalkBack の新機能] で確認できます。</string>
-  
-  
   <string name="shortcut_for_dictation_title">音声入力のショートカット</string>
   <string name="shortcut_for_dictation_content">Gboard を使用しているときに、2 本の指でダブルタップして音声入力の開始 / 停止を行えるようになりました。
 &lt;br&gt;
@@ -1223,8 +1197,6 @@
   <string name="watch_remote_intent_success_confirmation_text">スマートフォンで開きました</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">接続を確認してください</string>
   <string name="watch_remote_intent_error_confirmation_text">スマートフォンが接続されているかご確認ください。</string>
-  
-  
   <string name="title_pref_thick_border">太い枠線</string>
   <string name="title_pref_category_border_color">色</string>
   <string name="title_pref_default_color">デフォルト</string>
@@ -1241,44 +1213,17 @@
   <string name="title_decrease_touch_focus_latency">フォーカス遅延を短くする</string>
   <string name="detected_result">検出: %1$s</string>
   <string name="title_image_caption">画像の説明</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">設定に移動</string>
-  
-  
   <string name="detected_recognized_text">テキスト、「%1$s」。</string>
   <string name="detected_icon_label">アイコン、「%1$s」。</string>
   <string name="detected_image_description">画像、「%1$s」。</string>
   <string name="medium_confidence_image_description">%1$s 説明の精度は普通です。</string>
   <string name="low_confidence_image_description">%1$s 説明の精度は低いです。</string>
   <string name="action_activate">有効にする</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">画像を説明できません</string>
   <string name="image_caption_with_hide_screen">画面が非表示の場合、画像の説明は利用できません。画面を表示してから、もう一度お試しください。</string>
   <string name="feedback_button_state_set">選択済み</string>
   <string name="feedback_button_state_unset">未選択</string>
-  
-  
-  
-  
   <string name="action_not_supported">この操作はサポートされていません</string>
   <string name="hint_select_action">サポートされている操作を選択してください。</string>
   <string name="no_action_available">操作はありません。</string>
@@ -1327,36 +1272,6 @@
   <string name="delete_icon_description_hint">アイコンの説明の自動読み上げを削除しました</string>
   <string name="delete_image_description_hint">画像の説明の自動読み上げを削除しました</string>
   <string name="delete_all_image_captioning_hint">画像とアイコンの説明の自動読み上げを削除しました</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">テキストを置き換えました</string>
   <string name="switch_gesture_set">ジェスチャー セットの切り替え</string>
   <string name="switch_gesture_set_to">ジェスチャー セット %1$d に切り替えます</string>
