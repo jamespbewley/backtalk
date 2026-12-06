@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Փոխել ֆոկուսի ցուցիչը</string>
   <string name="title_pref_category_manage_gestures">Ժեստեր</string>
   <string name="title_pref_manage_labels">Հատուկ պիտակներ</string>
-  <string name="title_pref_manage_customize_menus">Փոփոխել ընտրացանկերը</string>
+  
   <string name="title_pref_category_context_menu">Հարմարեցնել TalkBack-ի ընտրացանկը</string>
   <string name="title_pref_category_selector_menu">Հարմարեցնել ընթերցման կառավարման տարրերը</string>
   <string name="title_pref_category_navigation_menu">Փոփոխել նավիգացիայի պարամետրերը</string>
@@ -365,27 +365,27 @@
   <string name="title_pref_talkback_gesture_detection">Միացնել ժեստերի հայտնաբերումը TalkBack-ում</string>
   <string name="toast_pref_talkback_gesture_detection">Կարգավորումն ակտիվացնելու համար անջատեք TalkBack-ը և նորից միացրեք։</string>
   <string name="title_pref_auto_image_captioning">Ավտոմատ նկարագրություններ</string>
-  <string name="title_pref_gemini_settings">Gemini-ի կարգավորումներ</string>
-  <string name="title_pref_gemini_enabled">Gemini-ի ձայնային հրահանգ</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Ստացեք պատկերների մանրամասն նկարագրություններ՝ ստեղծված գեներատիվ արհեստական բանականության կողմից, երբ TalkBack-ի ընտրացանկից ընտրեք \«Նկարագրել պատկերը»\։\n\nԴուք նաև կարող եք ավտոմատ նկարագրություններ ստանալ՝ նշորդը պատկերի կամ պատկերակի վրա պահելով։ Ավտոմատ նկարագրությունների գործառույթն աշխատում է առանց ինտերնետ կապի։</string>
   <string name="title_pref_icon_detection">Պատկերակների ավտոմատ նկարագրություններ</string>
   <string name="title_pref_image_description">Պատկերների ավտոմատ նկարագրություններ</string>
   <string name="title_pref_text_recognition">Ավտոմատ նկարագրություններ պատկերներում առկա տեքստերի համար</string>
-  <string name="dialog_title_turn_on_image_description">Միացրեք պատկերների նկարագրությունները Կարգավորումներում</string>
-  <string name="dialog_message_turn_on_image_description">Միացրեք պատկերների ավտոմատ կամ մանրամասն նկարագրությունները և նորից փորձեք</string>
-  <string name="title_pref_detailed_image_description">Պատկերների մանրամասն նկարագրություններ</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Ավելի երկար նկարագրություններ լսելու համար TalkBack-ի ընտրացանկում սեղմեք «%1$s»</string>
-  <string name="dialog_message_on_device_ai_description">Դուք կլսեք համառոտ նկարագրություն, երբ աջակցվող հավելվածներում նշորդը պահեք որևէ պատկերի վրա։\n\nՊատկերները մշակվում են ձեր սարքում և երբեք չեն ուղարկվում Google-ին։ \n\nԳեներատիվ արհեստական բանականությունը փորձնական է, ուստի այն կարող է սխալներ թույլ տալ։ Շարունակելով՝ դուք ընդունում եք <a href="https://policies.google.com/terms/generative-ai">Google-ի օգտագործման պայմանները</a>։</string>
-  <string name="enable_gemini">Միացնել</string>
-  <string name="powered_by_gemini">Աշխատում է գեներատիվ ԱԲ-ի հիման վրա</string>
-  <string name="detailed_image_description_ongoing_hint">Նկարագրության բեռնում</string>
-  <string name="detailed_image_description_result_prefix">Հայտնաբերվել է՝ պատկեր։ %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Պատկերների ավտոմատ նկարագրություններ ստանալու համար հարկավոր է ներբեռնել ԱԲ մոդելը</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Պատկերները մշակվում են ձեր սարքում և երբեք չեն ուղարկվում Google-ին։\n\nԳեներատիվ արհեստական բանականությունը փորձնական է, ուստի այն կարող է սխալներ թույլ տալ։ Շարունակելով՝ դուք ընդունում եք %1$s։</string>
-  <string name="dialog_message_gen_ai_tos_link">Google-ի օգտագործման պայմանները</string>
-  <string name="message_aifeature_downloading">ԱԲ մոդելը ներբեռնվում է։ Կարող է որոշ ժամանակ պահանջվել։ Դուք ծանուցում կստանաք, երբ այն պատրաստ լինի։</string>
-  <string name="message_aifeature_downloading_with_progress">Ներբեռնումն ընթացքի մեջ է։ %2$d ՄԲ-ից %1$d-ը ներբեռնվել է։</string>
-  <string name="message_aifeature_download_complete">ԱԲ մոդելը ներբեռնվել է։ TalkBack-ը այժմ կարող է պատկերների նկարագրություններ գեներացնել։</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Պատկերակների, պատկերների և դրանց տեքստերի համար</string>
   <string name="summary_pref_auto_image_captioning_text_only">Պատկերներում առկա տեքստերի համար</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Պատկերներում առկա պատկերների և տեքստի համար</string>
@@ -398,18 +398,18 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Միացված է միայն չպիտակված պատկերակների համար</string>
   <string name="summary_pref_auto_icon_detection_disabled">Անջատված է</string>
   <string name="title_pref_enable_auto_image_caption">Բոլոր պատկերները</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Բոլոր պատկերները\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Զգալիորեն մեծացնում է մարտկոցի օգտագործումը</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Միայն չպիտակված պատկերները</string>
   <string name="title_pref_disable_auto_image_caption">Չնկարագրել պատկերները</string>
   <string name="title_pref_enable_auto_icon_detection">Բոլոր պատկերակները</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Միայն չպիտակված պատկերակները</string>
   <string name="title_pref_disable_auto_icon_detection">Չնկարագրել պատկերակները</string>
-  <string name="dialog_message_on_device_ai_model_download">Դուք կլսեք համառոտ նկարագրություն, երբ աջակցվող հավելվածներում նշորդը պահեք որևէ պատկերի վրա։\n\nՊատկերները մշակվում են ձեր սարքում և երբեք չեն ուղարկվում Google-ին։\n\nԳեներատիվ արհեստական բանականությունը փորձնական է, ուստի այն կարող է սխալներ թույլ տալ։ Շարունակելով՝ դուք ընդունում եք %1$sը։</string>
-  <string name="title_pref_enable_gemini_support">Միացնել</string>
-  <string name="title_pref_disable_gemini_support">Անջատել</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini-ը միացված է</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini-ն անջատված է</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Էկրանը թաքցվեց</string>
   <string name="screen_brightness_restored">Էկրանը ցուցադրվում է</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack հատուկ գործառույթը թաքցրել է էկրանը</string>
@@ -620,7 +620,7 @@
   <string name="summary_support_change_a11y_volume">Բարձրացրեք կամ ցածրացրեք հատուկ գործառույթների ձայնը</string>
   <string name="summary_support_change_touch_explore_latency">Մեծացրեք կամ փոքրացրեք մուտքագրման ընթացքում տարրի ընտրության հապաղումը</string>
   <string name="summary_support_change_touch_focus_latency">Մեծացնել կամ փոքրացնել տարրի ընտրության հապաղումը</string>
-  <string name="summary_screen_overview">Ամփոփել էկրանի բովանդակությունը գործողության կոճակների միջոցով</string>
+  
   <string name="summary_screen_overview_no_actions">Լսել էկրանին ցուցադրված բովանդակության ամփոփումը</string>
   <string name="summary_image_caption">Հնչեցնում է ընտրված պատկերների տեքստը և պատկերակների նկարագրությունը</string>
   <string name="summary_summarize_view">Հնչեցնել ամփոփումը</string>
@@ -961,8 +961,8 @@
   <string name="update_welcome_text_content_with_link">Իմացեք, թե ինչպես օգտագործել բրայլյան էկրանը TalkBack-ով։</string>
   <string name="update_welcome_talkback_16.1">TalkBack-ի այս թարմացման մեջ էկրանի նկարագրության գործառույթն աջակցում է ավելի շատ լեզուներ։ Բացի այդ՝ կատարվել են որակի այլ բարելավումներ, որոնց շնորհիվ TalkBack-ից օգտվելն ավելի հեշտ է դարձել։\n\nՓոփոխությունների մասին ավելի մանրամասն կիմանաք հաջորդ մի քանի էկրաններից։\n\nԱյս տեղեկություններին կարող եք ավելի ուշ ծանոթանալ՝ անցնելով TalkBack-ի կարգավորումներ &gt; Նոր գործառույթներ TalkBack-ում։</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack-ի այս թարմացման մեջ էկրանի նկարագրության գործառույթն աջակցում է ավելի շատ լեզուներ։ Բացի այդ՝ կատարվել են որակի այլ բարելավումներ, որոնց շնորհիվ TalkBack-ից օգտվելն ավելի հեշտ է դարձել։\n\nՓոփոխությունների մասին ավելի մանրամասն կիմանաք հաջորդ մի քանի էկրաններից։\n\nԱյս տեղեկություններին կարող եք ավելի ուշ ծանոթանալ՝ անցնելով TalkBack-ի կարգավորումներ, ապա՝ Նոր գործառույթներ TalkBack-ում։</string>
-  <string name="describe_screen_and_qna_title">Նոր լեզուներ էկրանի նկարագրության և «Հարցնել Gemini-ին» գործառույթների համար</string>
-  <string name="describe_screen_and_qna_content">Էկրանի նկարագրության և «Հարցնել Gemini-ին» գործառույթներն այժմ հասանելի են ավելի շատ լեզուներով։ &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Իմանալ ավելին Օգնության կենտրոնում&lt;/a&gt;։</string>
+  
+  
   <string name="shortcut_for_dictation_title">Դյուրանցում ձայնային մուտքագրման համար</string>
   <string name="shortcut_for_dictation_content">Gboard-ն օգտագործելիս դուք կարող եք սկսել կամ դադարեցնել ձայնային մուտքագրումը՝ երկու մատով կրկնակի հպելով էկրանին։
 &lt;br&gt;
@@ -1224,8 +1224,8 @@
   <string name="watch_remote_intent_success_confirmation_text">Բացվել է ձեր հեռախոսում</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Ստուգեք կապը</string>
   <string name="watch_remote_intent_error_confirmation_text">Ստուգեք՝ արդյոք հեռախոսը միացված է։</string>
-  <string name="image_qna_voice_input_empty">Ոչ մի ձայն չի ճանաչվել։</string>
-  <string name="image_qna_answer_unavailable">Պատասխան հասանելի չէ։</string>
+  
+  
   <string name="title_pref_thick_border">Հաստ եզրագծեր</string>
   <string name="title_pref_category_border_color">Գույն</string>
   <string name="title_pref_default_color">Կանխադրված</string>
@@ -1242,76 +1242,44 @@
   <string name="title_decrease_touch_focus_latency">Փոքրացնել տարրի ընտրության հապաղումը</string>
   <string name="detected_result">Հայտնաբերվել է՝ %1$s</string>
   <string name="title_image_caption">Նկարագրել պատկերը</string>
-  <string name="image_caption_with_gemini_prefix">Նկարագրիր այս պատկերը՝ առանց նշագրում օգտագործելու։</string>
-  <string name="image_qna_with_history">Սա պատկերի մասին զրույց է օգտատիրոջ և ԱԲ օգնականի միջև։ Շարունակիր զրույցը ստորև ներկայացված պատմության հիման վրա՝ պատասխանելով ՕԳՏԱՏԻՐՈՋ վերջին հաղորդագրությանը։ Հետևիր այս ցուցումներին․
-**Ցուցումներ՝**
-* Սկսիր հարցին պատասխանել մեկ նախադասությամբ
-* Այնուհետև կարող ես ավելի մանրամասն նկարագրել, եթե դա կարող է օգտակար լինել
-* Հայտնիր քո կարծիքը միայն այն դեպքում, եթե օգտատերը մտադրված է կարծիք ստանալ։ Հակառակ դեպքում՝ առաջնորդվիր միայն փաստերով
-* Եթե օգտատերը հարցնում է էկրանին որևէ տարրի տեղադրության մասին, նկարագրիր տարրի դիրքն ամբողջ էկրանի նկատմամբ (օրինակ՝ «վերևի աջ կողմում գտնվող ներդիրների գոտում»), այլ ոչ թե էկրանի վրա այլ տեսանելի տարրերի նկատմամբ։ Ուշադիր եղիր, որպեսզի աջն ու ձախը չխառնես։
-* Եթե օգտատերը խնդրի քեզ փոխազդել էկրանի հետ (օրինակ՝ հպել, թերթել, որոնել), դու պետք է պատասխանես․ «Ցավոք, ես այս պահին կարող եմ միայն պատասխանել էկրանի վերաբերյալ հարցերի»։
-* Եթե օգտատերը հարցնի որևէ բանի մասին, ինչը չկա սքրինշոթում, բացատրիր, որ նման տեղեկություններ չկան էկրանին, և այնուհետև պատասխանիր հարցին՝ հիմնվելով քո ընդհանուր գիտելիքների վրա։
-* Պատասխանի մեջ մի օգտագործիր որևէ նշագրում։
-**Զրույցի պատմություն՝**</string>
-  <string name="screen_qna_with_history">Սա էկրանի մասին զրույց է օգտատիրոջ և ԱԲ օգնականի միջև։ Շարունակիր զրույցը ստորև ներկայացված պատմության հիման վրա՝ պատասխանելով ՕԳՏԱՏԻՐՈՋ վերջին հաղորդագրությանը։ Հետևիր այս ցուցումներին․
-**Ցուցումներ՝**
-* Սկսիր հարցին պատասխանել մեկ նախադասությամբ
-* Այնուհետև կարող ես ավելի մանրամասն նկարագրել, եթե դա կարող է օգտակար լինել
-* Հայտնիր քո կարծիքը միայն այն դեպքում, եթե օգտատերը մտադրված է կարծիք ստանալ։ Հակառակ դեպքում՝ առաջնորդվիր միայն փաստերով
-* Եթե օգտատերը հարցնում է էկրանին որևէ տարրի տեղադրության մասին, նկարագրիր տարրի դիրքն ամբողջ էկրանի նկատմամբ (օրինակ՝ «վերևի աջ կողմում գտնվող ներդիրների գոտում»), այլ ոչ թե էկրանի վրա այլ տեսանելի տարրերի նկատմամբ։ Ուշադիր եղիր, որպեսզի աջն ու ձախը չխառնես։
-* Եթե օգտատերը խնդրի քեզ փոխազդել էկրանի հետ (օրինակ՝ հպել, թերթել, որոնել), դու պետք է պատասխանես․ «Ցավոք, ես այս պահին կարող եմ միայն պատասխանել էկրանի վերաբերյալ հարցերի»։
-* Եթե օգտատերը հարցնի որևէ բանի մասին, ինչը չկա սքրինշոթում, բացատրիր, որ նման տեղեկություններ չկան էկրանին, և այնուհետև պատասխանիր հարցին՝ հիմնվելով քո ընդհանուր գիտելիքների վրա։
-* Պատասխանի մեջ մի օգտագործիր որևէ նշագրում։
-**Զրույցի պատմություն՝**</string>
-  <string name="image_qna_question_prefix">ՕԳՏԱՏԵՐ՝ %1$s</string>
-  <string name="image_qna_answer_prefix">ՄՈԴԵԼ՝ %1$s</string>
-  <string name="image_qna_with_history_postfix">... [Շարունակեք փոխել ՕԳՏԱՏԻՐՈՋ և ՄՈԴԵԼԻ հերթականությունը] ...</string>
-  <string name="screen_overview_with_screenshot">Դուք օգնում եք այն մարդկանց, որոնք չեն կարողանում տեսնել էկրանի բովանդակությունը։ Մի քանի նախադասությամբ նկարագրեք սքրինշոթը։
-
-Ցուցումներ
-Սկսեք պատասխանը «Էկրանում ցուցադրվում է» արտահայտությամբ
-Պատասխանի սկիզբը պետք է նկարագրի ամենակարևոր և էական բովանդակությունը, որը ցուցադրվում է էկրանին։ Այստեղ ներկայացված են մի քանի օրինակներ, թե ինչպիսին պետք է լինի կարևոր և էական բովանդակության նկարագրությունը
-* Զրույցի հավելվածում․ ամենավերջին հաղորդագրության ուղարկողն ու տեքստը
-* Սոցիալական ցանցերի հավելվածում․ առաջին գրառումը, այդ թվում՝ ուղարկողը, տեքստը և պատկերի նկարագրությունը
-* Նորությունների հավելվածում․ հոդվածի վերնագիրը և գլխավոր պատկերի նկարագրությունը
-* Գնումների հավելվածում․ ցուցադրվող ապրանքի նկարագրությունը և գինը
-* Օրացույցի հավելվածում․ հաջորդ միջոցառումը և հաջորդիվ սպասվող միջոցառումների թիվը
-* Հաղորդագրությունների ցանկում․ առաջին հաղորդագրության անվանումն ու նախաբանը, ապա հաջորդող մի քանի հաղորդագրության անվանումները և չկարդացված հաղորդագրությունների թիվը
-
-Այնուհետև պատասխանը կարող է նկարագրել նկատելի կոճակների և նավիգացիոն գոտու տարածական տեղադրությունը և նշանակությունը։
-Հարկավոր չէ նշել վերևում ցուցադրվող կարգավիճակի գոտու բովանդակությունը (օրինակ՝ ժամը, ցանցի կարգավիճակը և մարտկոցի լիցքը)։
-Պատասխանի մեջ մի օգտագործեք որևէ նշագրում։</string>
-  <string name="title_gemini_opt_in_dialog">Ստանա՞լ պատկերների մանրամասն նկարագրություններ</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Ստանա՞լ պատկերների նկարագրություններ</string>
-  <string name="title_gemini_result_dialog">Հայտնաբերվել է պատկեր</string>
-  <string name="title_gemini_result_bottom_sheet">Պատկերի նկարագրություն</string>
-  <string name="title_gemini_screen_overview_result_dialog">Էկրանի նկարագրությունը</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Ամփոփագիր</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Գործողություններ</string>
-  <string name="positive_button_gemini_opt_in_dialog">Միացնել</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">Ընդունում եմ</string>
-  <string name="negative_button_gemini_opt_in_dialog">Ոչ, շնորհակալություն</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Անցնել Կարգավորումներ</string>
-  <string name="positive_button_gemini_download_dialog">Ներբեռնել և միացնել</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Տեքստ, «%1$s»։</string>
   <string name="detected_icon_label">Պատկերակ, «%1$s»։</string>
   <string name="detected_image_description">Պատկեր, «%1$s»։</string>
   <string name="medium_confidence_image_description">%1$s Նկարագրության ճշգրտությունը՝ միջին։</string>
   <string name="low_confidence_image_description">%1$s Նկարագրության ճշգրտությունը՝ ցածր։</string>
   <string name="action_activate">Ակտիվացնել</string>
-  <string name="action_jump_focus">Արագ անցում տարրին</string>
-  <string name="screen_overview_top_images_header">Հիմնական պատկերներ.</string>
-  <string name="screen_overview_heres_the_elements">Ահա այն տարրերը, որոնք ես գտա հավելվածում.</string>
-  <string name="screen_overview_no_result">Հնարավոր չէ ամփոփել էկրանի բովանդակությունը</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Չհաջողվեց նկարագրել պատկերը</string>
   <string name="image_caption_with_hide_screen">Պատկերների նկարագրություններն անհասանելի են, երբ էկրանը թաքցված է։ Ցուցադրեք ձեր էկրանը և նորից փորձեք։</string>
   <string name="feedback_button_state_set">ընտրված է</string>
   <string name="feedback_button_state_unset">ընտրված չէ</string>
-  <string name="action_text_like_button">Նշել որպես լավ պատասխան</string>
-  <string name="action_text_dislike_button">Նշել որպես վատ պատասխան</string>
-  <string name="action_text_clear_like_button">Հեռացնել լավ պատասխանը</string>
-  <string name="action_text_clear_dislike_button">Հեռացնել վատ պատասխանը</string>
+  
+  
+  
+  
   <string name="action_not_supported">Գործողությունը չի աջակցվում։</string>
   <string name="hint_select_action">Ընտրեք աջակցվող գործողություն։</string>
   <string name="no_action_available">Գործողություններ չկան։</string>
@@ -1360,36 +1328,36 @@
   <string name="delete_icon_description_hint">Պատկերակների ավտոմատ նկարագրությունները ջնջվեցին</string>
   <string name="delete_image_description_hint">Պատկերների ավտոմատ նկարագրությունները ջնջվեցին</string>
   <string name="delete_all_image_captioning_hint">Պատկերների և պատկերակների ավտոմատ նկարագրությունները ջնջվեցին</string>
-  <string name="gemini_enable_dialog_title">Օգտագործել Gemini-ը TalkBack-ում</string>
-  <string name="gemini_disable_dialog_message">Էկրանի բովանդակության հասանելիություն Gemini-ին</string>
-  <string name="disable_gemini_dialog_subtext">Միացրեք, որպեսզի Gemini-ին հասանելի լինի էկրանի բովանդակությունը</string>
-  <string name="ai_services_update_dialog_title">Թարմացրեք %1$s հավելվածը՝ պատկերների նկարագրությունը ստանալու համար</string>
-  <string name="ai_services_update_dialog_message">Պատկերների նկարագրություններ ստանալու համար տեղադրեք %1$s հավելվածի նոր տարբերակը Google Play-ից։\n\nԴրանից հետո բացեք TalkBack-ի կարգավորումները և նորից միացրեք պատկերների նկարագրությունների ավտոմատ ստեղծումը։</string>
-  <string name="ai_services_update_dialog_button_text">Անցնել Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Սխալ առաջացավ։ Նորից փորձեք։</string>
-  <string name="gemini_block_message">Չհաջողվեց մշակել այս պատկերը</string>
-  <string name="gemini_network_error">Ինտերնետ կապ չկա։ Համոզվեք, որ միացած եք համացանցին, և նորից փորձեք։</string>
-  <string name="gemini_screenshot_unavailable">Էկրանի տեսագրումը հասանելի չէ</string>
-  <string name="gemini_error_parsing_result">Gemini-ի պատասխանի վերլուծման սխալ</string>
-  <string name="detailed_image_description_icon_result">Պատկերակ՝ %1$s</string>
-  <string name="detailed_image_description_ocr_result">Տեքստ պատկերում՝ %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s։ Հնարավոր չէ ստանալ պատկերի ավելի մանրամասն նկարագրություն։</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s։ Միացեք համացանցին՝ պատկերի ավելի մանրամասն նկարագրություն ստանալու համար։</string>
-  <string name="image_qna_button_text">Հարցնել Gemini-ին</string>
-  <string name="image_qna_voice_input_listening">Խոսեք</string>
-  <string name="image_qna_voice_input_description">Հարց տվեք պատկերի վերաբերյալ</string>
-  <string name="image_qna_typing_button_text">Հարց մուտքագրել Gemini-ի համար</string>
-  <string name="image_qna_send_button_text">Հարցնել</string>
-  <string name="image_qna_speak_question_description">Հնչեցնել հարցը</string>
-  <string name="overviews_summary_intro">Այս հավելվածի էկրանի ամփոփում՝ %1$s</string>
-  <string name="overviews_node_not_found">Ես այլևս չեմ կարողանում գտնել էկրանի այդ հատվածը։</string>
-  <string name="overviews_images_in_app">Գտնված հիմնական պատկերներ</string>
-  <string name="overviews_list_item">%1$d։ %2$s</string>
-  <string name="overviews_actions_in_app">Գործողություններ՝ հավելվածում</string>
-  <string name="overviews_actions_in_app_description">Ահա այն հիմնական գործողությունները, որոնք դուք կարող եք ձեռնարկել հավելվածի էկրանին.</string>
-  <string name="overviews_parent_type">Գործողություններ՝ հավելվածում</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Տեքստը փոխարինվել է</string>
   <string name="switch_gesture_set">Փոխել ժեստերի հավաքածուն</string>
   <string name="switch_gesture_set_to">Անցնել ժեստերի «%1$d» հավաքածուին</string>
