@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Skift fokusindikator</string>
   <string name="title_pref_category_manage_gestures">Bevægelser</string>
   <string name="title_pref_manage_labels">Tilpassede etiketter</string>
-  
   <string name="title_pref_category_context_menu">Tilpas TalkBack-menu</string>
   <string name="title_pref_category_selector_menu">Tilpas indstillinger for oplæsning</string>
   <string name="title_pref_category_navigation_menu">Rediger navigationsmuligheder</string>
@@ -365,27 +364,12 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="title_pref_talkback_gesture_detection">Håndter bevægelser i TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Deaktiver TalkBack, og slå det derefter til igen for at aktivere indstillingen.</string>
   <string name="title_pref_auto_image_captioning">Automatiske beskrivelser</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Få detaljerede AI-billedbeskrivelser ved at vælge \\"Beskriv billedet\\" i TalkBack-menuen.\n\nDu kan også få automatiske beskrivelser, når du fokuserer på et billede eller ikon. Automatiske beskrivelser fungerer uden internetforbindelse.</string>
   <string name="title_pref_icon_detection">Automatiske ikonbeskrivelser</string>
   <string name="title_pref_image_description">Automatiske billedbeskrivelser</string>
   <string name="title_pref_text_recognition">Automatiske beskrivelser af tekst på billeder</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Hør længere beskrivelser, når du vælger \"%1$s\" i TalkBack-menuen</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Billeder behandles på din enhed og sendes aldrig til Google.\n\nGenerativ AI er en eksperimentel funktion, og den begår derfor fejl. Ved at fortsætte accepterer du %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Af ikoner, billeder og tekst på billeder</string>
   <string name="summary_pref_auto_image_captioning_text_only">Til tekst i billeder</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Til billeder og tekst i billeder</string>
@@ -398,18 +382,11 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Kun slået til for ikoner uden etiket</string>
   <string name="summary_pref_auto_icon_detection_disabled">Fra</string>
   <string name="title_pref_enable_auto_image_caption">Alle billeder</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Kun billeder uden etiket</string>
   <string name="title_pref_disable_auto_image_caption">Beskriv ikke billeder</string>
   <string name="title_pref_enable_auto_icon_detection">Alle ikoner</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Kun ikoner uden etiket</string>
   <string name="title_pref_disable_auto_icon_detection">Beskriv ikke ikoner</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Skærmen skjules</string>
   <string name="screen_brightness_restored">Skærmen vises</string>
   <string name="screen_dimming_exit_instruction_line1">Hjælpefunktionen TalkBack har skjult skærmen</string>
@@ -620,7 +597,6 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="summary_support_change_a11y_volume">Skru op eller ned for lydstyrken for hjælpefunktioner</string>
   <string name="summary_support_change_touch_explore_latency">Øg eller sænk fokusforsinkelsen ved indtastning</string>
   <string name="summary_support_change_touch_focus_latency">Øg eller sænk fokusforsinkelsen</string>
-  
   <string name="summary_screen_overview_no_actions">Hør en oversigt over indholdet på skærmen</string>
   <string name="summary_image_caption">Læs tekst og ikoner på et valgt billede højt</string>
   <string name="summary_summarize_view">Læs en opsummering af visningen højt</string>
@@ -961,8 +937,6 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="update_welcome_text_content_with_link">Se, hvordan du bruger din brailleskærm med TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Denne TalkBack-opdatering introducerer understøttelse af Beskriv skærmen på flere sprog og andre kvalitetsforbedringer, der gør TalkBack nemmere at bruge.\n\nDu får flere oplysninger om disse ændringer på de følgende skærme.\n\nDu kan gennemgå disse oplysninger senere ved at gå til TalkBack-indstillinger &gt; Nye funktioner i TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Denne TalkBack-opdatering introducerer understøttelse af Beskriv skærmen på flere sprog og andre kvalitetsforbedringer, der gør TalkBack nemmere at bruge.\n\nDu får flere oplysninger om disse ændringer på de følgende skærme.\n\nDu kan gennemgå disse oplysninger senere ved at gå til TalkBack-indstillinger efterfulgt af Nye funktioner i TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Genvej til indtaling</string>
   <string name="shortcut_for_dictation_content">Når du bruger Gboard, kan du nu trykke to gange med to fingre for at starte eller stoppe indtaling.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="watch_remote_intent_success_confirmation_text">Åbnet på din telefon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Tjek forbindelse</string>
   <string name="watch_remote_intent_error_confirmation_text">Tjek, om telefonen har forbindelse.</string>
-  
-  
   <string name="title_pref_thick_border">Brede kanter</string>
   <string name="title_pref_category_border_color">Farve</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,44 +1214,17 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="title_decrease_touch_focus_latency">Sænk fokusforsinkelse</string>
   <string name="detected_result">Registreret: %1$s</string>
   <string name="title_image_caption">Beskriv billedet</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Gå til Indstillinger</string>
-  
-  
   <string name="detected_recognized_text">Tekst, \"%1$s\".</string>
   <string name="detected_icon_label">Ikon, \"%1$s\".</string>
   <string name="detected_image_description">Billede, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Beskrivelsens nøjagtighed: Mellem.</string>
   <string name="low_confidence_image_description">%1$s Beskrivelsens nøjagtighed: Lav.</string>
   <string name="action_activate">Aktivér</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Billedet kan ikke beskrives</string>
   <string name="image_caption_with_hide_screen">Billedbeskrivelser er ikke tilgængelige, når skærmen er skjult. Vis din skærm, og prøv igen.</string>
   <string name="feedback_button_state_set">valgt</string>
   <string name="feedback_button_state_unset">ikke valgt</string>
-  
-  
-  
-  
   <string name="action_not_supported">Denne handling understøttes ikke.</string>
   <string name="hint_select_action">Vælg en understøttet handling.</string>
   <string name="no_action_available">Ingen handlinger.</string>
@@ -1328,36 +1273,6 @@ Forsinkelser på under 0,3 sekunder ændrer tryk to gange for at aktivere til tr
   <string name="delete_icon_description_hint">Automatiske ikonbeskrivelser er slettet</string>
   <string name="delete_image_description_hint">Automatiske billedbeskrivelser er slettet</string>
   <string name="delete_all_image_captioning_hint">Automatiske billed- og ikonbeskrivelser er slettet</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Ordet blev udskiftet</string>
   <string name="switch_gesture_set">Skift bevægelsessæt</string>
   <string name="switch_gesture_set_to">Skift til bevægelsessættet %1$d</string>
