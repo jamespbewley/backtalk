@@ -30,6 +30,7 @@ import com.google.android.accessibility.talkback.keyboard.KeyComboModel;
 import com.google.android.accessibility.talkback.utils.LinkUtils;
 import com.google.android.accessibility.talkback.utils.LinkUtils.LinkSpan;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
+import com.google.android.accessibility.utils.HomePackageUtils;
 import com.google.android.accessibility.utils.Role;
 import com.google.android.libraries.accessibility.utils.log.LogUtils;
 import java.util.List;
@@ -146,8 +147,27 @@ public class ClickableHint {
       return "";
     }
 
+    // HAROLD (D-42): the standard hint is surface-scoped — an app item in the
+    // launcher says "to open"; everywhere else it says "to activate".
+    if (isLauncherItem(node)) {
+      return getClickHint(
+          node, R.string.template_hint_clickable_keyboard, R.string.template_hint_clickable);
+    }
     return getClickHint(
-        node, R.string.template_hint_clickable_keyboard, R.string.template_hint_clickable);
+        node,
+        R.string.template_hint_clickable_keyboard_activate,
+        R.string.template_hint_clickable_activate);
+  }
+
+  /**
+   * HAROLD (D-42): whether the node belongs to the device's launcher (HOME) app — the same
+   * package test the window-title funnel uses to say "Launcher" (D-20/D-36, via {@link
+   * HomePackageUtils}). Items inside home-screen widgets report their own app's package, not
+   * the launcher's, so they take the non-launcher wording. Fails open to the non-launcher
+   * wording: {@link HomePackageUtils#isHomePackage} returns false on any resolution failure.
+   */
+  private boolean isLauncherItem(AccessibilityNodeInfoCompat node) {
+    return HomePackageUtils.isHomePackage(context.getPackageManager(), node.getPackageName());
   }
 
   /** Returns clickable hint if the node contains the link. */
