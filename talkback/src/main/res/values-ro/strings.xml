@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Schimbă indicatorul de focalizare</string>
   <string name="title_pref_category_manage_gestures">Gesturi</string>
   <string name="title_pref_manage_labels">Etichete personalizate</string>
-  
   <string name="title_pref_category_context_menu">Personalizează meniul TalkBack</string>
   <string name="title_pref_category_selector_menu">Personalizează comenzile de citire</string>
   <string name="title_pref_category_navigation_menu">Editează opțiunile de navigare</string>
@@ -365,27 +364,12 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="title_pref_talkback_gesture_detection">Gestionează gesturile în TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Dezactivează, apoi reactivează TalkBack pentru a activa setarea.</string>
   <string name="title_pref_auto_image_captioning">Descrieri automate</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Obține descrieri detaliate ale imaginilor AI când selectezi Descrie imaginea din meniul TalkBack.\n\nPoți obține descrieri automate și când focalizezi pe o imagine sau o pictogramă. Descrierile automate funcționează fără conexiune la internet.</string>
   <string name="title_pref_icon_detection">Descrieri automate ale pictogramelor</string>
   <string name="title_pref_image_description">Descrieri automate ale imaginilor</string>
   <string name="title_pref_text_recognition">Descrieri automate pentru textul din imagini</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Auzi descrieri mai lungi când selectezi %1$s din meniul TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Imaginile sunt procesate pe dispozitiv și nu se trimit niciodată la Google.\n\nAI-ul generativ este experimental, așa că va face greșeli. Dacă alegi să continui, ești de acord cu %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Pentru pictogramele, imaginile și textul din imagini</string>
   <string name="summary_pref_auto_image_captioning_text_only">Pentru textul din imagini</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Pentru imaginile și textul din imagini</string>
@@ -398,18 +382,11 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activată doar pentru pictogramele fără etichete</string>
   <string name="summary_pref_auto_icon_detection_disabled">Dezactivată</string>
   <string name="title_pref_enable_auto_image_caption">Toate imaginile</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Doar imaginile fără etichete</string>
   <string name="title_pref_disable_auto_image_caption">Nu descrie imaginile</string>
   <string name="title_pref_enable_auto_icon_detection">Toate pictogramele</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Doar pictogramele fără etichete</string>
   <string name="title_pref_disable_auto_icon_detection">Nu descrie pictogramele</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ecranul a fost ascuns</string>
   <string name="screen_brightness_restored">Se afișează ecranul</string>
   <string name="screen_dimming_exit_instruction_line1">Serviciul de accesibilitate TalkBack a ascuns ecranul</string>
@@ -620,7 +597,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="summary_support_change_a11y_volume">Mărește sau micșorează volumul pentru accesibilitate</string>
   <string name="summary_support_change_touch_explore_latency">Mărește sau redu decalajul focalizării pentru introducerea textului</string>
   <string name="summary_support_change_touch_focus_latency">Mărește sau redu decalajul focalizării</string>
-  
   <string name="summary_screen_overview_no_actions">Ascultă un rezumat al conținutului de pe ecran</string>
   <string name="summary_image_caption">Oferă feedback rostit pentru text și pictograme dintr-o imagine selectată</string>
   <string name="summary_summarize_view">Rostește rezumatul afișării</string>
@@ -961,8 +937,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="update_welcome_text_content_with_link">Află cum să folosești afișajul Braille cu TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Această actualizare pentru TalkBack introduce compatibilitatea cu funcția Descrie ecranul în mai multe limbi și alte îmbunătățiri ale calității care facilitează folosirea funcției TalkBack.\n\nVei afla mai multe despre aceste modificări în următoarele ecrane.\n\nPoți să consulți mai târziu aceste informații în Setări TalkBack &gt; Funcții noi în TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Această actualizare pentru TalkBack introduce compatibilitatea cu funcția Descrie ecranul în mai multe limbi și alte îmbunătățiri ale calității care facilitează folosirea funcției TalkBack.\n\nVei afla mai multe despre aceste modificări în următoarele ecrane.\n\nPoți să consulți mai târziu aceste informații în Setări TalkBack, apoi Funcții noi în TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Comandă rapidă pentru tastarea vocală</string>
   <string name="shortcut_for_dictation_content">Când folosești Gboard, poți să atingi de două ori cu două degete ca să pornești sau să oprești tastarea vocală.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="watch_remote_intent_success_confirmation_text">S-a deschis pe telefon</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Verifică-ți conexiunea</string>
   <string name="watch_remote_intent_error_confirmation_text">Verifică dacă telefonul este conectat.</string>
-  
-  
   <string name="title_pref_thick_border">Chenare groase</string>
   <string name="title_pref_category_border_color">Culoare</string>
   <string name="title_pref_default_color">Standard</string>
@@ -1242,44 +1214,17 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="title_decrease_touch_focus_latency">Redu decalajul focalizării</string>
   <string name="detected_result">S-a detectat: %1$s</string>
   <string name="title_image_caption">Descrie imaginea</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Accesează Setările</string>
-  
-  
   <string name="detected_recognized_text">Text, „%1$s”.</string>
   <string name="detected_icon_label">Pictogramă, „%1$s”.</string>
   <string name="detected_image_description">Imagine, „%1$s”.</string>
   <string name="medium_confidence_image_description">%1$s Acuratețea descrierii: medie.</string>
   <string name="low_confidence_image_description">%1$s Acuratețea descrierii: redusă.</string>
   <string name="action_activate">Activează</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Nu se poate descrie imaginea</string>
   <string name="image_caption_with_hide_screen">Descrierile imaginilor nu sunt disponibile când ecranul este ascuns. Afișează ecranul și încearcă din nou.</string>
   <string name="feedback_button_state_set">selectat</string>
   <string name="feedback_button_state_unset">neselectat</string>
-  
-  
-  
-  
   <string name="action_not_supported">Acțiunea nu este acceptată.</string>
   <string name="hint_select_action">Selectează o acțiune acceptată.</string>
   <string name="no_action_available">Nicio acțiune.</string>
@@ -1328,36 +1273,6 @@ Decalajele sub 0,3 secunde vor schimba atingerea dublă pentru activare în atin
   <string name="delete_icon_description_hint">Descrierile automate ale pictogramelor au fost șterse</string>
   <string name="delete_image_description_hint">Descrierile automate ale imaginilor au fost șterse</string>
   <string name="delete_all_image_captioning_hint">Descrierile automate ale imaginilor și pictogramelor au fost șterse</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Text înlocuit</string>
   <string name="switch_gesture_set">Schimbă setul de gesturi</string>
   <string name="switch_gesture_set_to">Treci la setul de gesturi %1$d</string>
