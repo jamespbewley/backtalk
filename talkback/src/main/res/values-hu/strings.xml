@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Fókuszjelző módosítása</string>
   <string name="title_pref_category_manage_gestures">Kézmozdulatok</string>
   <string name="title_pref_manage_labels">Egyéni címkék</string>
-  
   <string name="title_pref_category_context_menu">A TalkBack-menü személyre szabása</string>
   <string name="title_pref_category_selector_menu">Olvasási vezérlők személyre szabása</string>
   <string name="title_pref_category_navigation_menu">Navigációs beállítások szerkesztése</string>
@@ -365,27 +364,12 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="title_pref_talkback_gesture_detection">Kézmozdulatok kezelése a TalkBackben</string>
   <string name="toast_pref_talkback_gesture_detection">A beállítás aktiválásához kapcsolja ki, majd újra be a TalkBack funkciót.</string>
   <string name="title_pref_auto_image_captioning">Automatikus leírások</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Részletes AI-képleírásokat kaphat, ha a TalkBack-menüben a „Képleírás” lehetőséget választja.\n\nAutomatikus leírásokat is kaphat, ha egy képre vagy ikonra fókuszál. Az automatikus leírások internetkapcsolat nélkül is működnek.</string>
   <string name="title_pref_icon_detection">Automatikus ikonleírások</string>
   <string name="title_pref_image_description">Automatikus képleírások</string>
   <string name="title_pref_text_recognition">Automatikus leírások a képeken található szövegekhez</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Hosszabb leírások meghallgatása a TalkBack-menü „%1$s” lehetőségének kiválasztásakor</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">A képeket az eszközön dolgozza fel a rendszer, nem küldi el őket a Google-nak.\n\nA generatív AI kísérleti fázisban van, ezért elkövet hibákat. A folytatással elfogadja a következőt: %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Képeken található ikonoknál, képeknél és szövegeknél</string>
   <string name="summary_pref_auto_image_captioning_text_only">Képeken lévő szöveghez</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Képekhez és képeken lévő szöveghez</string>
@@ -398,18 +382,11 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Bekapcsolva csak a címke nélküli ikonoknál</string>
   <string name="summary_pref_auto_icon_detection_disabled">Ki</string>
   <string name="title_pref_enable_auto_image_caption">Minden kép</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Csak címke nélküli képek</string>
   <string name="title_pref_disable_auto_image_caption">Ne legyen képleírás</string>
   <string name="title_pref_enable_auto_icon_detection">Minden ikon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Csak címke nélküli ikonok</string>
   <string name="title_pref_disable_auto_icon_detection">Ne legyen ikonleírás</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Képernyő elrejtve</string>
   <string name="screen_brightness_restored">Képernyő megjelenítve</string>
   <string name="screen_dimming_exit_instruction_line1">A TalkBack kisegítő szolgáltatás elrejtette a képernyőt</string>
@@ -620,7 +597,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="summary_support_change_a11y_volume">Kisegítő lehetőségek hangerejének növelése vagy csökkentése</string>
   <string name="summary_support_change_touch_explore_latency">Gépelési fókusz késleltetésének növelése vagy csökkentése</string>
   <string name="summary_support_change_touch_focus_latency">Fókusz késleltetésének növelése vagy csökkentése</string>
-  
   <string name="summary_screen_overview_no_actions">A képernyőn megjelenő tartalom összefoglalójának meghallgatása</string>
   <string name="summary_image_caption">A kijelölt képen belüli szöveg és ikonok felolvasása</string>
   <string name="summary_summarize_view">A látvány hangos összefoglalása</string>
@@ -961,8 +937,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="update_welcome_text_content_with_link">További információ a Braille-kijelzőnek a TalkBack szolgáltatással való használatáról.</string>
   <string name="update_welcome_talkback_16.1">Ez a TalkBack-frissítés több nyelven támogatja a Képernyő leírása funkciót, valamint egyéb olyan minőségbeli javításokat tartalmaz, amelyek megkönnyítik a TalkBack használatát.\n\nA következő néhány képernyőn további információkat talál ezekről az újdonságokról.\n\nAz információkat később A TalkBack beállításai &gt; A TalkBack új funkciói pontban tekintheti át.</string>
   <string name="update_welcome_talkback_16.1_tts">Ez a TalkBack-frissítés több nyelven is támogatja a Képernyő leírása funkciót, valamint egyéb olyan minőségbeli javításokat tartalmaz, amelyek megkönnyítik a TalkBack használatát.\n\nA következő néhány képernyőn további információkat talál ezekről az újdonságokról.\n\nAz információkat később A TalkBack beállításai &gt; A TalkBack új funkciói pontban tekintheti át.</string>
-  
-  
   <string name="shortcut_for_dictation_title">A hangvezérelt írás gyorsparancsa</string>
   <string name="shortcut_for_dictation_content">A Gboard használata közben két ujjal duplán koppintva indíthatja el vagy állíthatja le a hangvezérelt írást.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="watch_remote_intent_success_confirmation_text">Megnyitva a telefonján</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kapcsolat ellenőrzése</string>
   <string name="watch_remote_intent_error_confirmation_text">Ellenőrizze, hogy csatlakoztatva van-e a telefon.</string>
-  
-  
   <string name="title_pref_thick_border">Vastag szegélyek</string>
   <string name="title_pref_category_border_color">Szín</string>
   <string name="title_pref_default_color">Alapértelmezett</string>
@@ -1242,44 +1214,17 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="title_decrease_touch_focus_latency">Fókusz késleltetésének csökkentése</string>
   <string name="detected_result">Észlelve: %1$s</string>
   <string name="title_image_caption">Képleírás</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ugrás a Beállításokhoz</string>
-  
-  
   <string name="detected_recognized_text">Szöveg, „%1$s”</string>
   <string name="detected_icon_label">Ikon, „%1$s”</string>
   <string name="detected_image_description">Kép, „%1$s”</string>
   <string name="medium_confidence_image_description">%1$s Leírás pontossága: közepes.</string>
   <string name="low_confidence_image_description">%1$s Leírás pontossága: alacsony.</string>
   <string name="action_activate">Bekapcsolás</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Nem sikerült leírni a szöveget</string>
   <string name="image_caption_with_hide_screen">A képleírások nem állnak rendelkezésre, ha a képernyő el van rejtve. Mutassa meg a képernyőt, és próbálja újra.</string>
   <string name="feedback_button_state_set">kiválasztva</string>
   <string name="feedback_button_state_unset">nincs kiválasztva</string>
-  
-  
-  
-  
   <string name="action_not_supported">A művelet nem támogatott.</string>
   <string name="hint_select_action">Válasszon támogatott műveletet.</string>
   <string name="no_action_available">Nincs művelet.</string>
@@ -1328,36 +1273,6 @@ Beállíthatja, hogy a TalkBack meddig várjon a felolvasással a fókusz áthel
   <string name="delete_icon_description_hint">Automatikus ikonleírások törölve</string>
   <string name="delete_image_description_hint">Automatikus képleírások törölve</string>
   <string name="delete_all_image_captioning_hint">Automatikus kép- és ikonleírások törölve</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Szöveg lecserélve</string>
   <string name="switch_gesture_set">Kézmozdulatkészlet váltása</string>
   <string name="switch_gesture_set_to">Váltás a következő kézmozdulatkészletre: %1$d</string>
