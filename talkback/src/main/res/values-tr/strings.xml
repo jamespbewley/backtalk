@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Odak göstergesini değiştirin</string>
   <string name="title_pref_category_manage_gestures">Hareketler</string>
   <string name="title_pref_manage_labels">Özel etiketler</string>
-  
   <string name="title_pref_category_context_menu">TalkBack menüsünü özelleştirin</string>
   <string name="title_pref_category_selector_menu">Okuma kontrollerini özelleştirin</string>
   <string name="title_pref_category_navigation_menu">Gezinme seçeneklerini düzenle</string>
@@ -365,27 +364,12 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="title_pref_talkback_gesture_detection">TalkBack\'teki hareketleri işleme</string>
   <string name="toast_pref_talkback_gesture_detection">Ayarı etkinleştirmek için TalkBack\'i kapatıp tekrar açın.</string>
   <string name="title_pref_auto_image_captioning">Otomatik açıklamalar</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack menüsündeki \\"Resmi açıkla\\" seçeneğini kullanarak yapay zeka destekli ayrıntılı resim açıklamaları alabilirsiniz.\n\nBir resme veya simgeye odaklandığınızda da otomatik açıklamalar alabilirsiniz. Otomatik açıklamalar, internet bağlantısı olmadan çalışır.</string>
   <string name="title_pref_icon_detection">Otomatik simge açıklamaları</string>
   <string name="title_pref_image_description">Otomatik resim açıklamaları</string>
   <string name="title_pref_text_recognition">Resimlerdeki metinlerle ilgili otomatik açıklamalar</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Daha uzun açıklamalar için TalkBack menüsünde \"%1$s\" seçeneğini belirleyebilirsiniz</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Resimler cihazınızda işlenir ve hiçbir zaman Google\'a gönderilmez.\n\nÜretken yapay zeka deneysel bir teknoloji olduğundan hata yapabilir. Devam ederek %1$s hükümlerini kabul edersiniz.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Simgeler, resimler ve resimlerdeki metinler için</string>
   <string name="summary_pref_auto_image_captioning_text_only">Resimlerdeki metinler için</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Resimdeki görüntü ve metinler için</string>
@@ -398,18 +382,11 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Yalnızca etiketsiz simgeler için açık</string>
   <string name="summary_pref_auto_icon_detection_disabled">Kapalı</string>
   <string name="title_pref_enable_auto_image_caption">Tüm resimler</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Yalnızca etiketsiz resimler</string>
   <string name="title_pref_disable_auto_image_caption">Resimler açıklanmasın</string>
   <string name="title_pref_enable_auto_icon_detection">Tüm simgeler</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Yalnızca etiketsiz simgeler</string>
   <string name="title_pref_disable_auto_icon_detection">Simgeler açıklanmasın</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Ekran gizlendi</string>
   <string name="screen_brightness_restored">Ekran gösteriliyor</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack erişilebilirlik hizmeti ekranı gizledi</string>
@@ -620,7 +597,6 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="summary_support_change_a11y_volume">Erişilebilirlik ses düzeyini artırın veya azaltın</string>
   <string name="summary_support_change_touch_explore_latency">Yazma odağı gecikmesini artırın veya azaltın</string>
   <string name="summary_support_change_touch_focus_latency">Odaklanma gecikmesini artırın veya azaltın</string>
-  
   <string name="summary_screen_overview_no_actions">Ekrandaki içeriğin özetini dinleyin</string>
   <string name="summary_image_caption">Seçilen resimdeki metin ve simgeler sesli okunur</string>
   <string name="summary_summarize_view">Görünümün özetini sesli oku</string>
@@ -961,8 +937,6 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="update_welcome_text_content_with_link">Braille ekranınızı TalkBack ile nasıl kullanacağınızı öğrenin.</string>
   <string name="update_welcome_talkback_16.1">Bu TalkBack güncellemesiyle birlikte, \"Ekranı açıklama\" özelliği artık daha fazla dilde destekleniyor, ayrıca TalkBack\'in kullanımını kolaylaştıran diğer kalite iyileştirmeleri de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra TalkBack ayarları &gt; TalkBack\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
   <string name="update_welcome_talkback_16.1_tts">Bu TalkBack güncellemesiyle birlikte, \"Ekranı açıklama\" özelliği artık daha fazla dilde destekleniyor, ayrıca TalkBack\'in kullanımını kolaylaştıran diğer kalite iyileştirmeleri de sunuluyor.\n\nSonraki birkaç ekranda bu değişiklikler hakkında daha fazla bilgi bulabilirsiniz.\n\nBu bilgileri daha sonra TalkBack ayarlarından TalkBack\'teki yeni özellikler bölümüne giderek tekrar inceleyebilirsiniz.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Sesle yazma kısayolu</string>
   <string name="shortcut_for_dictation_content">Gboard\'u kullanırken artık iki parmağınızla iki kez dokunarak sesle yazmayı başlatabilir veya durdurabilirsiniz.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="watch_remote_intent_success_confirmation_text">Telefonunuzda açıldı</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Bağlantıyı kontrol et</string>
   <string name="watch_remote_intent_error_confirmation_text">Telefonun bağlı olup olmadığını kontrol edin.</string>
-  
-  
   <string name="title_pref_thick_border">Kalın kenarlıklar</string>
   <string name="title_pref_category_border_color">Renk</string>
   <string name="title_pref_default_color">Varsayılan</string>
@@ -1242,44 +1214,17 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="title_decrease_touch_focus_latency">Odaklanma gecikmesini azalt</string>
   <string name="detected_result">%1$s algılandı</string>
   <string name="title_image_caption">Resmi açıkla</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Ayarlar\'a git</string>
-  
-  
   <string name="detected_recognized_text">\"%1$s\" metni.</string>
   <string name="detected_icon_label">\"%1$s\" simgesi.</string>
   <string name="detected_image_description">\"%1$s\" görseli.</string>
   <string name="medium_confidence_image_description">%1$s Açıklamanın doğruluk düzeyi: Orta.</string>
   <string name="low_confidence_image_description">%1$s Açıklamanın doğruluk düzeyi: Düşük.</string>
   <string name="action_activate">Etkinleştir</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Resim açıklanamıyor</string>
   <string name="image_caption_with_hide_screen">Ekran gizlendiğinde resim açıklamaları kullanılamaz. Ekranınızı gösterip tekrar deneyin.</string>
   <string name="feedback_button_state_set">seçili</string>
   <string name="feedback_button_state_unset">seçili değil</string>
-  
-  
-  
-  
   <string name="action_not_supported">İşlem desteklenmiyor.</string>
   <string name="hint_select_action">Lütfen desteklenen bir işlem seçin.</string>
   <string name="no_action_available">İşlem yok.</string>
@@ -1328,36 +1273,6 @@ Odak noktası taşındıktan sonra TalkBack\'in konuşma hızını belirler. Dah
   <string name="delete_icon_description_hint">Otomatik simge açıklamaları silindi</string>
   <string name="delete_image_description_hint">Otomatik resim açıklamaları silindi</string>
   <string name="delete_all_image_captioning_hint">Otomatik resim ve simge açıklamaları silindi</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Metin değiştirildi</string>
   <string name="switch_gesture_set">Hareket Grubunu Değiştir</string>
   <string name="switch_gesture_set_to">%1$d hareket grubuna geç</string>
