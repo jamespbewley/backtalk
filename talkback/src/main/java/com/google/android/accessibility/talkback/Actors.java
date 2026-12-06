@@ -47,11 +47,8 @@ import com.google.android.accessibility.talkback.Feedback.DimScreen;
 import com.google.android.accessibility.talkback.Feedback.EditText;
 import com.google.android.accessibility.talkback.Feedback.Focus;
 import com.google.android.accessibility.talkback.Feedback.FocusDirection;
-import com.google.android.accessibility.talkback.Feedback.GeminiRequest;
-import com.google.android.accessibility.talkback.Feedback.GeminiResultDialog;
 import com.google.android.accessibility.talkback.Feedback.Gesture;
 import com.google.android.accessibility.talkback.Feedback.ImageCaption;
-import com.google.android.accessibility.talkback.Feedback.ImageCaptionResult;
 import com.google.android.accessibility.talkback.Feedback.InterruptGroup;
 import com.google.android.accessibility.talkback.Feedback.InterruptLevel;
 import com.google.android.accessibility.talkback.Feedback.Keyboard;
@@ -59,7 +56,6 @@ import com.google.android.accessibility.talkback.Feedback.Label;
 import com.google.android.accessibility.talkback.Feedback.Language;
 import com.google.android.accessibility.talkback.Feedback.NodeAction;
 import com.google.android.accessibility.talkback.Feedback.PassThroughMode;
-import com.google.android.accessibility.talkback.Feedback.ScreenOverviewResult;
 import com.google.android.accessibility.talkback.Feedback.Scroll;
 import com.google.android.accessibility.talkback.Feedback.ServiceFlag;
 import com.google.android.accessibility.talkback.Feedback.ShowToast;
@@ -99,8 +95,6 @@ import com.google.android.accessibility.talkback.actor.TextEditActor;
 import com.google.android.accessibility.talkback.actor.TouchLatencyAdjustor;
 import com.google.android.accessibility.talkback.actor.TypoNavigator;
 import com.google.android.accessibility.talkback.actor.VolumeAdjustor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.Action;
 import com.google.android.accessibility.talkback.actor.search.SearchScreenNodeStrategy;
 import com.google.android.accessibility.talkback.actor.search.UniversalSearchActor;
 import com.google.android.accessibility.talkback.actor.voicecommands.VoiceCommandActor;
@@ -169,7 +163,6 @@ class Actors {
   private final KeyboardActor keyboardActor;
   private final ImageCaptioner imageCaptioner;
   private final UniversalSearchActor universalSearchActor;
-  private final GeminiActor geminiActor;
   private final TouchLatencyAdjustor touchLatencyAdjustor;
   private final ServiceFlagRequester serviceFlagRequester;
   private final BrailleDisplayActor brailleDisplayActor;
@@ -207,7 +200,6 @@ class Actors {
       KeyboardActor keyboardActor,
       ImageCaptioner imageCaptioner,
       UniversalSearchActor universalSearchActor,
-      GeminiActor geminiActor,
       TouchLatencyAdjustor touchLatencyAdjustor,
       ServiceFlagRequester serviceFlagRequester,
       BrailleDisplayActor brailleDisplayActor,
@@ -240,7 +232,6 @@ class Actors {
     this.keyboardActor = keyboardActor;
     this.imageCaptioner = imageCaptioner;
     this.universalSearchActor = universalSearchActor;
-    this.geminiActor = geminiActor;
     this.serviceFlagRequester = serviceFlagRequester;
     this.touchLatencyAdjustor = touchLatencyAdjustor;
     this.brailleDisplayActor = brailleDisplayActor;
@@ -259,7 +250,6 @@ class Actors {
             speechRateAndPitchActor.rateState,
             passThroughModeActor.state,
             labeler.stateReader(),
-            geminiActor.state,
             universalSearchActor.state,
             editor.state);
     // Focuser stores some actor-state in ActorState, because focuser does not use that state
@@ -298,7 +288,6 @@ class Actors {
     voiceCommandActor.setPipeline(pipelineFeedbackReturner);
     imageCaptioner.setPipeline(pipelineFeedbackReturner);
     universalSearchActor.setPipeline(pipelineFeedbackReturner);
-    geminiActor.setPipeline(pipelineFeedbackReturner);
     touchLatencyAdjustor.setPipeline(pipelineFeedbackReturner);
   }
 
@@ -833,37 +822,11 @@ class Actors {
             case PERFORM_CAPTIONS ->
                 imageCaptioner.caption(
                     imageCaption.target(), /* isUserRequested= */ imageCaption.userRequested());
-            case PERFORM_CAPTION_WITH_GEMINI ->
-                imageCaptioner.captionWithGemini(imageCaption.target());
             case CONFIRM_DOWNLOAD_AND_PERFORM_CAPTIONS ->
                 imageCaptioner.confirmDownloadAndPerformCaption(imageCaption.target());
             case INITIALIZE_ICON_DETECTION -> imageCaptioner.initIconDetection();
             case INITIALIZE_IMAGE_DESCRIPTION -> imageCaptioner.initImageDescription();
-            case ONLINE_GEMINI_FEATURE_OPT_IN ->
-                imageCaptioner.geminiOptInForManualTrigger(
-                    imageCaption.target(), imageCaption.featureType());
-            case PERFORM_CAPTION_WITH_ON_DEVICE_GEMINI ->
-                imageCaptioner.captionWithOnDeviceGemini(imageCaption.target());
-            case ON_DEVICE_DETAILED_DESCRIPTION_OPT_IN ->
-                imageCaptioner.geminiOnDeviceOptInForManualTrigger(imageCaption.target());
-            case CONFIG_DETAILED_IMAGE_DESCRIPTIONS_SETTINGS ->
-                imageCaptioner.geminiConfigDetailedImageDescriptionTrigger(imageCaption.target());
-            case PERFORM_SCREEN_OVERVIEW ->
-                imageCaptioner.geminiScreenOverview(imageCaption.target());
           };
-    }
-
-    // Image Caption Result
-    @Nullable ImageCaptionResult imageCaptionResult = part.imageCaptionResult();
-    if (imageCaptionResult != null) {
-      success &=
-          imageCaptioner.handleResultFromGemini(
-              imageCaptionResult.requestId(),
-              imageCaptionResult.text(),
-              imageCaptionResult.isSuccess(),
-              imageCaptionResult.finishReason(),
-              imageCaptionResult.errorReason(),
-              imageCaptionResult.userRequested());
     }
 
     // Device info
@@ -925,51 +888,6 @@ class Actors {
       return true;
     }
 
-    // Gemini request
-    @Nullable GeminiRequest geminiRequest = part.geminiRequest();
-    if (geminiRequest != null) {
-      switch (geminiRequest.action()) {
-        case REQUEST ->
-            geminiActor.requestOnlineGeminiCommand(
-                geminiRequest.requestId(),
-                Action.IMAGE_DESCRIPTION,
-                geminiRequest.text(),
-                geminiRequest.image());
-        case REQUEST_ON_DEVICE_IMAGE_CAPTIONING ->
-            geminiActor.requestAiCoreImageCaptioning(
-                geminiRequest.requestId(), geminiRequest.image(), geminiRequest.manualTrigger());
-        case MUTE_GEMINI_SOUND -> geminiActor.stopProgressTones();
-        case REQUEST_SCREEN_OVERVIEW -> geminiActor.requestScreenOverview(geminiRequest);
-        case REQUEST_IMAGE_QNA ->
-            geminiActor.requestImageQna(
-                Action.IMAGE_QNA, geminiRequest.text(), geminiRequest.imageBytes());
-        case REQUEST_SCREEN_QNA ->
-            geminiActor.requestImageQna(
-                Action.SCREEN_QNA, geminiRequest.text(), geminiRequest.imageBytes());
-        case DISMISS_BOTTOM_SHEET -> geminiActor.requestDismissDialog();
-      }
-    }
-
-    // Screen Overview Result
-    @Nullable ScreenOverviewResult screenOverviewResult = part.screenOverviewResult();
-    if (screenOverviewResult != null) {
-      geminiActor.displayScreenOverviewResultDialog(screenOverviewResult);
-    }
-
-    // Dialog result UI for Gemini
-    @Nullable GeminiResultDialog geminiResultDialog = part.geminiResultDialog();
-    if (geminiResultDialog != null) {
-      switch (geminiResultDialog.action()) {
-        case IMAGE_CAPTION_RESULT ->
-            geminiActor.displayImageCaptioningResultDialog(
-                geminiResultDialog.requestId(),
-                geminiResultDialog.imageDescriptionResult(),
-                geminiResultDialog.iconLabelResult(),
-                geminiResultDialog.ocrTextResult(),
-                geminiResultDialog.isScreenDescription());
-      }
-    }
-
     // Change service flags
     @Nullable ServiceFlag serviceFlag = part.serviceFlag();
     if (serviceFlag != null) {
@@ -1017,7 +935,6 @@ class Actors {
   public void onUnbind() {
     speaker.setMute(true);
     soundAndVibration.shutdown();
-    geminiActor.onUnbind();
   }
 
   public void interruptAllFeedback(boolean stopTtsSpeechCompletely) {

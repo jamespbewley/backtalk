@@ -17,8 +17,6 @@
 package com.google.android.accessibility.talkback;
 
 import static androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_SHOW_ON_SCREEN;
-import static com.google.android.accessibility.talkback.actor.ImageCaptioner.GEMINI_DESCRIBE_IMAGE;
-import static com.google.android.accessibility.talkback.actor.ImageCaptioner.GEMINI_DESCRIBE_SCREEN;
 import static com.google.android.accessibility.talkback.focusmanagement.NavigationTarget.TARGET_DEFAULT;
 import static com.google.android.accessibility.utils.AccessibilityNodeInfoUtils.toStringShort;
 import static com.google.android.accessibility.utils.monitor.InputModeTracker.INPUT_MODE_UNKNOWN;
@@ -37,16 +35,11 @@ import android.text.TextUtils;
 import androidx.annotation.IntDef;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import com.google.android.accessibility.gemineye.api.AccessibilityTree;
-import com.google.android.accessibility.gemineye.screenoverview.json.ChatHistoryItem;
 import com.google.android.accessibility.talkback.Feedback.AdjustVolume.StreamType;
 import com.google.android.accessibility.talkback.Feedback.Scroll.Action;
 import com.google.android.accessibility.talkback.Feedback.TalkBackUI.Item;
 import com.google.android.accessibility.talkback.Feedback.TouchLatency.LatencyAction;
-import com.google.android.accessibility.talkback.actor.ImageCaptioner.GeminiFeatureType;
 import com.google.android.accessibility.talkback.actor.TalkBackUIActor;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.ErrorReason;
-import com.google.android.accessibility.talkback.actor.gemini.GeminiActor.FinishReason;
-import com.google.android.accessibility.talkback.actor.gemini.screenqa.OverviewResponse;
 import com.google.android.accessibility.talkback.focusmanagement.NavigationTarget.TargetType;
 import com.google.android.accessibility.talkback.focusmanagement.action.NavigationAction;
 import com.google.android.accessibility.talkback.focusmanagement.interpreter.ScreenState;
@@ -651,115 +644,6 @@ public abstract class Feedback {
                 .build());
   }
 
-  public static Part.Builder performDetailedImageCaption(AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.PERFORM_CAPTION_WITH_GEMINI)
-                .setTarget(node)
-                .build());
-  }
-
-  public static Part.Builder performDetailedOnDeviceImageCaption(AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.PERFORM_CAPTION_WITH_ON_DEVICE_GEMINI)
-                .setTarget(node)
-                .build());
-  }
-
-  public static Part.Builder performScreenOverview(AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.PERFORM_SCREEN_OVERVIEW)
-                .setTarget(node)
-                .build());
-  }
-
-  public static Part.Builder responseImageCaptionResult(
-      int requestId,
-      String text,
-      boolean isSuccess,
-      FinishReason finishReason,
-      ErrorReason errorReason,
-      boolean manualTrigger) {
-    return Part.builder()
-        .setImageCaptionResult(
-            ImageCaptionResult.builder()
-                .setRequestId(requestId)
-                .setText(text)
-                .setIsSuccess(isSuccess)
-                .setUserRequested(manualTrigger)
-                .setFinishReason(finishReason)
-                .setErrorReason(errorReason)
-                .build());
-  }
-
-  public static Part.Builder displayImageCaptionResultDialog(
-      int requestId,
-      Result imageDescriptionResult,
-      Result iconLabelResult,
-      Result ocrTextResult,
-      boolean isScreenDescription) {
-    return Part.builder()
-        .setGeminiResultDialog(
-            GeminiResultDialog.builder()
-                .setAction(GeminiResultDialog.Action.IMAGE_CAPTION_RESULT)
-                .setRequestId(requestId)
-                .setImageDescriptionResult(imageDescriptionResult)
-                .setIconLabelResult(iconLabelResult)
-                .setOcrTextResult(ocrTextResult)
-                .setIsScreenDescription(isScreenDescription)
-                .build());
-  }
-
-  public static Part.Builder responseScreenOverviewResult(
-      int requestId, OverviewResponse response) {
-    return Part.builder()
-        .setScreenOverviewResult(
-            ScreenOverviewResult.builder().setRequestId(requestId).setResponse(response).build());
-  }
-
-  public static Part.Builder performGeminiOptIn(AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.ONLINE_GEMINI_FEATURE_OPT_IN)
-                .setTarget(node)
-                .build());
-  }
-
-  public static Part.Builder performGeminiOptInForScreenOverview(AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.ONLINE_GEMINI_FEATURE_OPT_IN)
-                .setTarget(node)
-                .setFeatureType(GEMINI_DESCRIBE_SCREEN)
-                .build());
-  }
-
-  public static Part.Builder performOnDeviceGeminiOptIn(AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.ON_DEVICE_DETAILED_DESCRIPTION_OPT_IN)
-                .setTarget(node)
-                .build());
-  }
-
-  public static Part.Builder performPopDetailedImageDescriptionSettings(
-      AccessibilityNodeInfoCompat node) {
-    return Part.builder()
-        .setImageCaption(
-            ImageCaption.builder()
-                .setAction(ImageCaption.Action.CONFIG_DETAILED_IMAGE_DESCRIPTIONS_SETTINGS)
-                .setTarget(node)
-                .build());
-  }
-
   public static Part.Builder confirmDownloadAndPerformCaptions(AccessibilityNodeInfoCompat node) {
     return Part.builder()
         .setImageCaption(
@@ -811,65 +695,6 @@ public abstract class Feedback {
   /** Signals the TTS overlay should be renewed due to a configuration change. */
   public static Part.Builder updateSpeechOverlayLayout() {
     return Part.builder().setUpdateSpeechOverlayLayout(UpdateSpeechOverlayLayout.create());
-  }
-
-  public static Part.Builder geminiRequest(int requestId, String text, Bitmap image) {
-    return Part.builder()
-        .setGeminiRequest(
-            GeminiRequest.builder()
-                .setAction(GeminiRequest.Action.REQUEST)
-                .setRequestId(requestId)
-                .setText(text)
-                .setImage(image)
-                .build());
-  }
-
-  public static Part.Builder geminiOnDeviceImageCaptioning(
-      int requestId, Bitmap image, boolean manualTrigger) {
-    return Part.builder()
-        .setGeminiRequest(
-            GeminiRequest.builder()
-                .setManualTrigger(manualTrigger)
-                .setAction(GeminiRequest.Action.REQUEST_ON_DEVICE_IMAGE_CAPTIONING)
-                .setRequestId(requestId)
-                .setImage(image)
-                .build());
-  }
-
-  public static Part.Builder geminiAction(GeminiRequest.Action action) {
-    return Part.builder().setGeminiRequest(GeminiRequest.builder().setAction(action).build());
-  }
-
-  public static Part.Builder geminiScreenOverview(
-      int requestId, AccessibilityNodeInfoCompat focusedNode, byte[] screenshot) {
-    return Part.builder()
-        .setGeminiRequest(
-            GeminiRequest.builder()
-                .setAction(GeminiRequest.Action.REQUEST_SCREEN_OVERVIEW)
-                .setRequestId(requestId)
-                .setFocusedNode(focusedNode)
-                .setImageBytes(screenshot)
-                .build());
-  }
-
-  public static Part.Builder geminiRequestImageQna(String text, byte[] imageBytes) {
-    return Part.builder()
-        .setGeminiRequest(
-            GeminiRequest.builder()
-                .setAction(GeminiRequest.Action.REQUEST_IMAGE_QNA)
-                .setText(text)
-                .setImageBytes(imageBytes)
-                .build());
-  }
-
-  public static Part.Builder geminiRequestScreenQna(String text, byte[] imageBytes) {
-    return Part.builder()
-        .setGeminiRequest(
-            GeminiRequest.builder()
-                .setAction(GeminiRequest.Action.REQUEST_SCREEN_QNA)
-                .setText(text)
-                .setImageBytes(imageBytes)
-                .build());
   }
 
   public static Part.Builder requestServiceFlag(ServiceFlag.Action action, int flag) {
@@ -969,10 +794,6 @@ public abstract class Feedback {
 
     public abstract @Nullable ImageCaption imageCaption();
 
-    public abstract @Nullable ImageCaptionResult imageCaptionResult();
-
-    public abstract @Nullable ScreenOverviewResult screenOverviewResult();
-
     public abstract @Nullable DeviceInfo deviceInfo();
 
     public abstract @Nullable UiChange uiChange();
@@ -980,10 +801,6 @@ public abstract class Feedback {
     public abstract @Nullable UniversalSearch universalSearch();
 
     public abstract @Nullable UpdateSpeechOverlayLayout updateSpeechOverlayLayout();
-
-    public abstract @Nullable GeminiRequest geminiRequest();
-
-    public abstract @Nullable GeminiResultDialog geminiResultDialog();
 
     public abstract @Nullable ServiceFlag serviceFlag();
 
@@ -1104,10 +921,6 @@ public abstract class Feedback {
 
       public abstract Builder setImageCaption(ImageCaption imageCaption);
 
-      public abstract Builder setImageCaptionResult(ImageCaptionResult imageCaptionResult);
-
-      public abstract Builder setScreenOverviewResult(ScreenOverviewResult screenOverviewResult);
-
       public abstract Builder setDeviceInfo(DeviceInfo deviceInfo);
 
       public abstract Builder setUiChange(UiChange uiChange);
@@ -1116,10 +929,6 @@ public abstract class Feedback {
 
       public abstract Builder setUpdateSpeechOverlayLayout(
           UpdateSpeechOverlayLayout updateSpeechOverlayLayout);
-
-      public abstract Builder setGeminiRequest(GeminiRequest geminiRequest);
-
-      public abstract Builder setGeminiResultDialog(GeminiResultDialog geminiResultDialog);
 
       public abstract Builder setServiceFlag(ServiceFlag serviceFlag);
 
@@ -1163,8 +972,6 @@ public abstract class Feedback {
               StringBuilderUtils.optionalSubObj("gesture", gesture()),
               StringBuilderUtils.optionalSubObj("keyboard", keyboard()),
               StringBuilderUtils.optionalSubObj("imageCaption", imageCaption()),
-              StringBuilderUtils.optionalSubObj("imageCaptionResult", imageCaptionResult()),
-              StringBuilderUtils.optionalSubObj("screenOverviewResult", screenOverviewResult()),
               StringBuilderUtils.optionalSubObj("deviceInfo", deviceInfo()),
               StringBuilderUtils.optionalSubObj("uiChange", uiChange()),
               StringBuilderUtils.optionalSubObj("speechRate", speechRate()),
@@ -1172,8 +979,6 @@ public abstract class Feedback {
               StringBuilderUtils.optionalSubObj("navigateTypo", navigateTypo()),
               StringBuilderUtils.optionalSubObj("adjustVolume", adjustVolume()),
               StringBuilderUtils.optionalSubObj("universalSearch", universalSearch()),
-              StringBuilderUtils.optionalSubObj("geminiRequest", geminiRequest()),
-              StringBuilderUtils.optionalSubObj("geminiResultDialog", geminiResultDialog()),
               StringBuilderUtils.optionalSubObj("serviceFlag", serviceFlag()),
               StringBuilderUtils.optionalSubObj("brailleDisplay", brailleDisplay()),
               StringBuilderUtils.optionalSubObj(
@@ -2259,12 +2064,6 @@ public abstract class Feedback {
       CONFIRM_DOWNLOAD_AND_PERFORM_CAPTIONS,
       INITIALIZE_ICON_DETECTION,
       INITIALIZE_IMAGE_DESCRIPTION,
-      PERFORM_CAPTION_WITH_GEMINI,
-      ONLINE_GEMINI_FEATURE_OPT_IN,
-      PERFORM_CAPTION_WITH_ON_DEVICE_GEMINI,
-      ON_DEVICE_DETAILED_DESCRIPTION_OPT_IN,
-      CONFIG_DETAILED_IMAGE_DESCRIPTIONS_SETTINGS,
-      PERFORM_SCREEN_OVERVIEW,
     }
 
     public abstract ImageCaption.Action action();
@@ -2274,12 +2073,8 @@ public abstract class Feedback {
     /** Return true, if the image-caption triggers by users. */
     public abstract boolean userRequested();
 
-    public abstract @GeminiFeatureType int featureType();
-
     public static Builder builder() {
-      return new AutoValue_Feedback_ImageCaption.Builder()
-          .setUserRequested(false)
-          .setFeatureType(GEMINI_DESCRIBE_IMAGE);
+      return new AutoValue_Feedback_ImageCaption.Builder().setUserRequested(false);
     }
 
     /** Builder for ImageCaption feedback data. */
@@ -2292,78 +2087,7 @@ public abstract class Feedback {
 
       public abstract Builder setUserRequested(boolean isUserRequested);
 
-      public abstract Builder setFeatureType(@GeminiFeatureType int featureType);
-
       public abstract ImageCaption build();
-    }
-  }
-
-  /** Inner data-structure for image caption result. */
-  @AutoValue
-  public abstract static class ImageCaptionResult {
-    public abstract int requestId();
-
-    /** Returns the text result, maybe an error message if {@link #isSuccess()} returns false */
-    public abstract String text();
-
-    /** Returns {@code true}, if the image captioning is successful. */
-    public abstract boolean isSuccess();
-
-    /** Return {@code true}, if the image-caption triggers by users. */
-    public abstract boolean userRequested();
-
-    /** Returns the {@link FinishReason} for the Gemini request. */
-    @Nullable
-    public abstract FinishReason finishReason();
-
-    /** Returns the {@link ErrorReason} for the Gemini request. */
-    @Nullable
-    public abstract ErrorReason errorReason();
-
-    public static ImageCaptionResult.Builder builder() {
-      return new AutoValue_Feedback_ImageCaptionResult.Builder();
-    }
-
-    /** Builder for ImageCaptionResult feedback data. */
-    @AutoValue.Builder
-    public abstract static class Builder {
-
-      public abstract Builder setRequestId(int id);
-
-      public abstract Builder setText(String text);
-
-      public abstract Builder setIsSuccess(boolean isSuccess);
-
-      public abstract Builder setUserRequested(boolean isUserRequested);
-
-      public abstract Builder setFinishReason(FinishReason finishReason);
-
-      public abstract Builder setErrorReason(ErrorReason errorReason);
-
-      public abstract ImageCaptionResult build();
-    }
-  }
-
-  /** Inner data-structure for screen overview result. */
-  @AutoValue
-  public abstract static class ScreenOverviewResult {
-    public abstract int requestId();
-
-    public abstract OverviewResponse response();
-
-    public static ScreenOverviewResult.Builder builder() {
-      return new AutoValue_Feedback_ScreenOverviewResult.Builder();
-    }
-
-    /** Builder for ScreenOverviewResult feedback data. */
-    @AutoValue.Builder
-    public abstract static class Builder {
-
-      public abstract Builder setRequestId(int id);
-
-      public abstract Builder setResponse(OverviewResponse response);
-
-      public abstract ScreenOverviewResult build();
     }
   }
 
@@ -2447,123 +2171,6 @@ public abstract class Feedback {
   public abstract static class UpdateSpeechOverlayLayout {
     public static UpdateSpeechOverlayLayout create() {
       return new AutoValue_Feedback_UpdateSpeechOverlayLayout();
-    }
-  }
-
-  /** Inner data-structure for Gemini requests. */
-  @AutoValue
-  public abstract static class GeminiRequest {
-
-    /** Types of exclusive GeminiRequest actions. */
-    public enum Action {
-      REQUEST,
-      REQUEST_ON_DEVICE_IMAGE_CAPTIONING,
-      MUTE_GEMINI_SOUND,
-      REQUEST_SCREEN_OVERVIEW,
-      REQUEST_IMAGE_QNA,
-      REQUEST_SCREEN_QNA,
-      DISMISS_BOTTOM_SHEET,
-    }
-
-    public abstract Action action();
-
-    public abstract int requestId();
-
-    public abstract @Nullable AccessibilityNodeInfoCompat focusedNode();
-
-    public abstract @Nullable AccessibilityTree a11yTree();
-
-    public abstract @Nullable String text();
-
-    public abstract @Nullable Bitmap image();
-
-    public abstract byte[] imageBytes();
-
-    public abstract boolean manualTrigger();
-
-    @Nullable
-    public abstract List<ChatHistoryItem> chatHistory();
-
-    public static GeminiRequest.Builder builder() {
-      return new AutoValue_Feedback_GeminiRequest.Builder()
-          .setRequestId(-1)
-          .setImageBytes(new byte[0])
-          .setManualTrigger(true);
-    }
-
-    /** Builder for GeminiRequest feedback data. */
-    @AutoValue.Builder
-    public abstract static class Builder {
-
-      public abstract Builder setAction(Action action);
-
-      public abstract Builder setRequestId(int requestId);
-
-      public abstract Builder setFocusedNode(AccessibilityNodeInfoCompat focusedNode);
-
-      public abstract Builder setA11yTree(AccessibilityTree a11yTree);
-
-      public abstract Builder setText(String text);
-
-      public abstract Builder setImage(Bitmap image);
-
-      public abstract Builder setImageBytes(byte[] imageBytes);
-
-      public abstract Builder setManualTrigger(boolean manualTrigger);
-
-      public abstract Builder setChatHistory(List<ChatHistoryItem> chatHistory);
-
-      public abstract GeminiRequest build();
-    }
-  }
-
-  /** Inner data-structure for requesting dialog for Gemini result. */
-  @AutoValue
-  public abstract static class GeminiResultDialog {
-
-    /** Types of data for the dialog. */
-    public enum Action {
-      IMAGE_CAPTION_RESULT,
-    }
-
-    public abstract Action action();
-
-    public abstract int requestId();
-
-    @Nullable
-    public abstract Result imageDescriptionResult();
-
-    @Nullable
-    public abstract Result iconLabelResult();
-
-    @Nullable
-    public abstract Result ocrTextResult();
-
-    public abstract boolean isScreenDescription();
-
-    public static GeminiResultDialog.Builder builder() {
-      return new AutoValue_Feedback_GeminiResultDialog.Builder();
-    }
-
-    /** Builder for BottomSheetResult feedback data. */
-    @AutoValue.Builder
-    public abstract static class Builder {
-
-      public abstract GeminiResultDialog.Builder setAction(GeminiResultDialog.Action action);
-
-      public abstract GeminiResultDialog.Builder setRequestId(int requestId);
-
-      public abstract GeminiResultDialog.Builder setImageDescriptionResult(
-          Result imageDescriptionResult);
-
-      public abstract GeminiResultDialog.Builder setIconLabelResult(Result iconLabelResult);
-
-      public abstract GeminiResultDialog.Builder setOcrTextResult(Result ocrTextResult);
-
-      public abstract GeminiResultDialog.Builder setIsScreenDescription(
-          boolean isScreenDescription);
-
-      public abstract GeminiResultDialog build();
     }
   }
 
