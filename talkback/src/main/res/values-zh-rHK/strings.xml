@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">變更焦點指標</string>
   <string name="title_pref_category_manage_gestures">手勢</string>
   <string name="title_pref_manage_labels">自訂標籤</string>
-  
   <string name="title_pref_category_context_menu">自訂 Talkback 選單</string>
   <string name="title_pref_category_selector_menu">自訂朗讀控制項</string>
   <string name="title_pref_category_navigation_menu">編輯導覽選項</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">在 TalkBack 中處理手勢</string>
   <string name="toast_pref_talkback_gesture_detection">關閉 TalkBack，然後重新開啟即可啟動設定。</string>
   <string name="title_pref_auto_image_captioning">自動描述</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">在 TalkBack 選單中選取 [描述圖片]，即可取得詳細的 AI 圖片描述。\n\n將焦點移至圖片或圖示時，系統亦會自動提供描述。自動描述功能無需互聯網連線亦能使用。</string>
   <string name="title_pref_icon_detection">自動圖示描述功能</string>
   <string name="title_pref_image_description">自動圖片描述功能</string>
   <string name="title_pref_text_recognition">自動描述圖片中的文字</string>
-  
-  
-  
   <string name="summary_pref_ai_description">當你選取 TalkBack 選單中的「%1$s」時，提供更詳細的描述</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">圖片會在裝置上處理，絕不會傳送至 Google。\n\n生成式 AI 仍處於實驗階段，因此描述的內容不一定正確。繼續即表示你同意《%1$s》。</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">適用於圖示、圖片和圖片中的文字</string>
   <string name="summary_pref_auto_image_captioning_text_only">圖片中的文字</string>
   <string name="summary_pref_auto_image_captioning_no_icon">圖片中的圖片及文字</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">已開啟，僅限無標籤圖示</string>
   <string name="summary_pref_auto_icon_detection_disabled">關閉</string>
   <string name="title_pref_enable_auto_image_caption">所有圖片</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">僅限無標籤圖片</string>
   <string name="title_pref_disable_auto_image_caption">不要描述圖片</string>
   <string name="title_pref_enable_auto_icon_detection">所有圖示</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">僅限無標籤圖示</string>
   <string name="title_pref_disable_auto_icon_detection">不要描述圖示</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">隱藏咗螢幕</string>
   <string name="screen_brightness_restored">顯示緊螢幕</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack 無障礙服務已隱藏螢幕。</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">調高或調低無障礙功能音量</string>
   <string name="summary_support_change_touch_explore_latency">延長或縮短輸入焦點延遲時間</string>
   <string name="summary_support_change_touch_focus_latency">延長或縮短焦點延遲時間</string>
-  
   <string name="summary_screen_overview_no_actions">聆聽畫面內容摘要</string>
   <string name="summary_image_caption">讀出所選圖像內的文字和圖示</string>
   <string name="summary_summarize_view">朗讀檢視模式摘要</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">瞭解如何配搭 TalkBack 使用點字顯示器。</string>
   <string name="update_welcome_talkback_16.1">這次 TalkBack 更新帶來支援更多語言的描述畫面功能，以及其他令 TalkBack 更容易使用的品質改善項目。\n\n在接下來的幾個畫面中，我們將說明有關變更。\n\n你可稍後前往 TalkBack 設定 &gt; [TalkBack 新功能] 查看這些資料。</string>
   <string name="update_welcome_talkback_16.1_tts">今次 TalkBack 更新帶嚟支援更多語言嘅描述畫面功能，同埋其他令 TalkBack 更易用嘅品質改善項目。\n\n喺跟住落嚟幾個畫面入面，我哋將會說明變動內容。\n\n你可以之後去 TalkBack 設定㩒 TalkBack 新功能重溫呢啲資料。</string>
-  
-  
   <string name="shortcut_for_dictation_title">語音輸入快速鍵</string>
   <string name="shortcut_for_dictation_content">現在使用 Gboard 時，用兩指輕按兩下即可開始或停止語音輸入。
 &lt;br&gt;
@@ -1223,8 +1197,6 @@
   <string name="watch_remote_intent_success_confirmation_text">已經喺手機度開咗</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">檢查連線</string>
   <string name="watch_remote_intent_error_confirmation_text">請檢查手機是否已連線。</string>
-  
-  
   <string name="title_pref_thick_border">粗邊框</string>
   <string name="title_pref_category_border_color">顏色</string>
   <string name="title_pref_default_color">預設</string>
@@ -1241,44 +1213,17 @@
   <string name="title_decrease_touch_focus_latency">縮短焦點延遲時間</string>
   <string name="detected_result">偵測到嘅項目：%1$s</string>
   <string name="title_image_caption">描述圖片</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">前往「設定」</string>
-  
-  
   <string name="detected_recognized_text">文字，「%1$s」。</string>
   <string name="detected_icon_label">圖示，「%1$s」。</string>
   <string name="detected_image_description">圖片，「%1$s」。</string>
   <string name="medium_confidence_image_description">「%1$s」嘅描述準確度：中。</string>
   <string name="low_confidence_image_description">「%1$s」嘅描述準確度：低。</string>
   <string name="action_activate">啟用</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">無法說明圖像</string>
   <string name="image_caption_with_hide_screen">因為你隱藏咗畫面，所以用唔到圖片描述功能。請你顯示畫面，然後重試。</string>
   <string name="feedback_button_state_set">揀咗</string>
   <string name="feedback_button_state_unset">未揀</string>
-  
-  
-  
-  
   <string name="action_not_supported">系統不支援此動作。</string>
   <string name="hint_select_action">請揀選支援嘅動作。</string>
   <string name="no_action_available">沒有任何操作。</string>
@@ -1327,36 +1272,6 @@
   <string name="delete_icon_description_hint">已刪除自動圖示描述</string>
   <string name="delete_image_description_hint">已刪除自動圖片描述</string>
   <string name="delete_all_image_captioning_hint">已刪除自動圖片和圖示描述</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">已經替換咗文字</string>
   <string name="switch_gesture_set">切換手勢組合</string>
   <string name="switch_gesture_set_to">轉去手勢組合 %1$d</string>
