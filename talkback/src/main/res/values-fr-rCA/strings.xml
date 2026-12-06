@@ -95,7 +95,7 @@
   <string name="title_pref_category_manage_focus_indicator">Modifier l\'indicateur de mise en évidence</string>
   <string name="title_pref_category_manage_gestures">Gestes</string>
   <string name="title_pref_manage_labels">Étiquettes personnalisées</string>
-  <string name="title_pref_manage_customize_menus">Modifier les menus</string>
+  
   <string name="title_pref_category_context_menu">Personnaliser le menu TalkBack</string>
   <string name="title_pref_category_selector_menu">Personnaliser les commandes de lecture</string>
   <string name="title_pref_category_navigation_menu">Modifier les options de navigation</string>
@@ -365,27 +365,27 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="title_pref_talkback_gesture_detection">Prendre en charge les gestes dans TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Désactivez et réactivez TalkBack pour activer le paramètre.</string>
   <string name="title_pref_auto_image_captioning">Descriptions automatiques</string>
-  <string name="title_pref_gemini_settings">Paramètres Gemini</string>
-  <string name="title_pref_gemini_enabled">Commande vocale Gemini</string>
+  
+  
   <string name="title_pref_category_automatic_description_summary">Obtenez des descriptions d\'images détaillées générées par l\'IA lorsque vous sélectionnez « Décrire l\'image » dans le menu TalkBack.\n\nVous pouvez également obtenir des descriptions automatiques en mettant en évidence une image ou une icône. Les descriptions automatiques fonctionnent sans connexion Internet.</string>
   <string name="title_pref_icon_detection">Descriptions automatiques d\'icônes</string>
   <string name="title_pref_image_description">Descriptions automatiques d\'images</string>
   <string name="title_pref_text_recognition">Descriptions automatiques de texte dans les images</string>
-  <string name="dialog_title_turn_on_image_description">Activer les descriptions d\'images dans Paramètres</string>
-  <string name="dialog_message_turn_on_image_description">Vous pouvez réessayer après avoir activé les description d\'images automatiques ou détaillées</string>
-  <string name="title_pref_detailed_image_description">Descriptions d\'images détaillées</string>
+  
+  
+  
   <string name="summary_pref_ai_description">Écoutez des descriptions plus longues lorsque vous sélectionnez « %1$s » dans le menu TalkBack</string>
-  <string name="dialog_message_on_device_ai_description">Vous entendrez une brève description lorsque vous mettez en évidence une image dans les applis prises en charge.\n\nLes images sont traitées sur votre appareil et ne sont jamais envoyées à Google. \n\nL\'IA générative est expérimentale, elle est donc susceptible de se tromper. En continuant, vous acceptez les <a href="https://policies.google.com/terms/generative-ai">conditions d\'utilisation de Google</a>.</string>
-  <string name="enable_gemini">Activer</string>
-  <string name="powered_by_gemini">Fonctionnalité propulsée par l\'IA générative</string>
-  <string name="detailed_image_description_ongoing_hint">Récupération de la description en cours…</string>
-  <string name="detailed_image_description_result_prefix">Détectée : Image. %1$s</string>
-  <string name="dialog_title_on_device_ai_download_needed">Téléchargement requis pour les descriptions automatiques d\'images</string>
+  
+  
+  
+  
+  
+  
   <string name="dialog_message_on_device_detailed_ai_promotion">Les images sont traitées sur votre appareil et ne sont jamais envoyées à Google.\n\nL\'IA générative est expérimentale, elle est donc susceptible de se tromper. En continuant, vous acceptez les %1$s.</string>
-  <string name="dialog_message_gen_ai_tos_link">conditions d\'utilisation de Google</string>
-  <string name="message_aifeature_downloading">Le téléchargement du modèle d\'image est en cours. Cette opération peut prendre un certain temps. Vous recevrez une notification une fois le téléchargement terminé.</string>
-  <string name="message_aifeature_downloading_with_progress">Le téléchargement est toujours en cours. %1$d Mo sur %2$d téléchargés.</string>
-  <string name="message_aifeature_download_complete">Le modèle d\'IA a été téléchargé. TalkBack peut maintenant générer des descriptions d\'images.</string>
+  
+  
+  
+  
   <string name="summary_pref_auto_image_captioning">Pour les icônes, les images et le texte dans les images</string>
   <string name="summary_pref_auto_image_captioning_text_only">Pour le texte dans les images</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Pour les images et le texte dans les images</string>
@@ -398,18 +398,18 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Activée uniquement pour les icônes non étiquetées</string>
   <string name="summary_pref_auto_icon_detection_disabled">Désactivées</string>
   <string name="title_pref_enable_auto_image_caption">Toutes les images</string>
-  <string name="title_pref_enable_auto_image_caption_arg">Toutes les images\n%1$s</string>
-  <string name="subtitle_pref_enable_auto_image_caption_with_aicore">Augmente considérablement l\'utilisation de la pile</string>
+  
+  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Images non étiquetées uniquement</string>
   <string name="title_pref_disable_auto_image_caption">Ne pas décrire les images</string>
   <string name="title_pref_enable_auto_icon_detection">Toutes les icônes</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Icônes non étiquetées uniquement</string>
   <string name="title_pref_disable_auto_icon_detection">Ne pas décrire les icônes</string>
-  <string name="dialog_message_on_device_ai_model_download">Vous entendrez une brève description lorsque vous mettrez en évidence une image dans les applis prises en charge.\n\nLes images sont traitées sur votre appareil et ne sont jamais envoyées à Google.\n\nL\'IA générative est expérimentale, elle est donc susceptible de se tromper. En continuant, vous acceptez les %1$s.</string>
-  <string name="title_pref_enable_gemini_support">Activée</string>
-  <string name="title_pref_disable_gemini_support">Désactivée</string>
-  <string name="summary_pref_gemini_support_enabled">Gemini est activé</string>
-  <string name="summary_pref_gemini_support_disabled">Gemini est désactivé</string>
+  
+  
+  
+  
+  
   <string name="screen_dimmed">Écran masqué</string>
   <string name="screen_brightness_restored">Écran affiché</string>
   <string name="screen_dimming_exit_instruction_line1">Le service d\'accessibilité TalkBack a masqué l\'écran</string>
@@ -620,7 +620,7 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="summary_support_change_a11y_volume">Augmentez ou diminuez le volume d\'accessibilité</string>
   <string name="summary_support_change_touch_explore_latency">Augmentez ou diminuez le délai de mise en évidence de la saisie</string>
   <string name="summary_support_change_touch_focus_latency">Augmenter ou diminuer le délai de mise en évidence</string>
-  <string name="summary_screen_overview">Résumer l\'écran à l\'aide des boutons d\'action</string>
+  
   <string name="summary_screen_overview_no_actions">Écouter un résumé du contenu à l\'écran</string>
   <string name="summary_image_caption">Dicter le texte et décrire les icônes apparaissant dans une image sélectionnée</string>
   <string name="summary_summarize_view">Énoncer le résumé de l\'affichage</string>
@@ -961,8 +961,8 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="update_welcome_text_content_with_link">Découvrez comment utiliser votre afficheur braille avec TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Cette mise à jour de TalkBack présente la prise en charge de la fonctionnalité Décrire l\'écran dans plus de langues et d\'autres améliorations de la qualité qui facilitent son utilisation.\n\nVous en apprendrez plus sur ces modifications en consultant les prochains écrans.\n\nVous pourrez examiner ces informations plus tard dans les paramètres de TalkBack &gt; Nouvelles fonctionnalités de TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Cette mise à jour de TalkBack présente la prise en charge de la fonctionnalité Décrire l\'écran dans plus de langues et d\'autres améliorations de la qualité qui facilitent son utilisation.\n\nVous en apprendrez plus sur ces modifications en consultant les prochains écrans.\n\nVous pourrez examiner ces informations plus tard dans les paramètres de TalkBack, sous Nouvelles fonctionnalités de TalkBack.</string>
-  <string name="describe_screen_and_qna_title">Nouvelles langues pour les fonctionnalités Décrire l\'écran et Demander à Gemini</string>
-  <string name="describe_screen_and_qna_content">Les fonctionnalités Décrire l\'écran et Demander à Gemini sont désormais offertes dans plus de langues. &lt;a href=\"https://support.google.com/accessibility/android?p=talkback_16_1\"&gt;Apprenez-en plus dans le centre d\'aide.&lt;/a&gt;</string>
+  
+  
   <string name="shortcut_for_dictation_title">Raccourci pour l\'entrée vocale</string>
   <string name="shortcut_for_dictation_content">Lorsque vous utilisez Gboard, vous pouvez désormais toucher l\'écran deux fois avec deux doigts pour démarrer ou arrêter l\'entrée vocale.
 &lt;br&gt;
@@ -1224,8 +1224,8 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="watch_remote_intent_success_confirmation_text">Ouverte sur votre téléphone</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Vérifiez la connexion</string>
   <string name="watch_remote_intent_error_confirmation_text">Veuillez vérifier si le téléphone est connecté.</string>
-  <string name="image_qna_voice_input_empty">Aucune voix reconnue.</string>
-  <string name="image_qna_answer_unavailable">Aucune réponse disponible.</string>
+  
+  
   <string name="title_pref_thick_border">Bordures épaisses</string>
   <string name="title_pref_category_border_color">Couleur</string>
   <string name="title_pref_default_color">Par défaut</string>
@@ -1242,76 +1242,44 @@ Les délais inférieurs à 0,3 seconde changeront l\'activation en touchant deu
   <string name="title_decrease_touch_focus_latency">Diminuer le délai de mise en évidence</string>
   <string name="detected_result">Détecté : %1$s</string>
   <string name="title_image_caption">Décrire l\'image</string>
-  <string name="image_caption_with_gemini_prefix">Décrivez cette image. N\'utilisez aucun balisage.</string>
-  <string name="image_qna_with_history">Il s\'agit d\'une conversation entre un utilisateur et un assistant IA à propos de l\'image. Poursuis la conversation en fonction de l\'historique fourni ci-dessous, en répondant au message final de l\'UTILISATEUR. Suis ces instructions :
-**Instructions :**
-* Commence ta réponse par une réponse d\'une phrase à la question.
-* Ensuite, tu peux donner plus de détails si cela semble utile.
-* Ne donne ton avis que si l\'intention de l\'utilisateur est d\'obtenir un avis. Sinon, tiens-t\'en aux faits
-* Si l\'utilisateur demande la position d\'un élément à l\'écran, décris sa position par rapport à l\'ensemble de l\'écran (p. ex. « dans la barre d\'onglets en haut à droite ») et non par rapport à d\'autres éléments visibles à l\'écran. Réfléchis bien pour éviter de confondre la gauche et la droite
-* Si l\'utilisateur te demande d\'interagir avec l\'écran (p. ex. toucher, faire défiler, rechercher), tu dois répondre : « Malheureusement, je ne peux répondre qu\'à des questions concernant l\'écran pour le moment. »
-* Si l\'utilisateur pose une question sur des informations qui ne sont pas visibles dans la capture d\'écran, précise que les informations ne sont pas affichées à l\'écran, puis réponds à la question en fonction de tes connaissances générales.
-* N\'utilise aucun élément Markdown dans ta réponse.
-**Historique des conversations.**</string>
-  <string name="screen_qna_with_history">Il s\'agit d\'une conversation entre un utilisateur et un assistant IA à propos de l\'écran. Poursuis la conversation en fonction de l\'historique fourni ci-dessous, en répondant au message final de l\'UTILISATEUR. Suis ces instructions :
-**Instructions :**
-* Commence ta réponse par une réponse d\'une phrase à la question.
-* Ensuite, tu peux donner plus de détails si cela semble utile.
-* Ne donne ton avis que si l\'intention de l\'utilisateur est d\'obtenir un avis. Sinon, tiens-t\'en aux faits
-* Si l\'utilisateur demande la position d\'un élément à l\'écran, décris sa position par rapport à l\'ensemble de l\'écran (p. ex. « dans la barre d\'onglets en haut à droite ») et non par rapport à d\'autres éléments visibles à l\'écran. Réfléchis bien pour éviter de confondre la gauche et la droite
-* Si l\'utilisateur te demande d\'interagir avec l\'écran (p. ex. toucher, faire défiler, rechercher), tu dois répondre : « Malheureusement, je ne peux répondre qu\'à des questions concernant l\'écran pour le moment. »
-* Si l\'utilisateur pose une question sur des informations qui ne sont pas visibles dans la capture d\'écran, précise que les informations ne sont pas affichées à l\'écran, puis réponds à la question en fonction de tes connaissances générales.
-* N\'utilise aucun élément Markdown dans ta réponse.
-**Historique des conversations.**</string>
-  <string name="image_qna_question_prefix">UTILISATEUR : %1$s</string>
-  <string name="image_qna_answer_prefix">MODÈLE : %1$s</string>
-  <string name="image_qna_with_history_postfix">… [Continuer d\'alterner entre l\'UTILISATEUR et le MODÈLE] …</string>
-  <string name="screen_overview_with_screenshot">Votre travail consiste à aider une personne qui ne peut pas voir son téléphone à comprendre ce qui y apparaît à l\'écran. Décrivez cette capture d\'écran en quelques phrases.
-
-Instructions
-Commencez votre réponse par « L\'écran affiche ».
-Le début de la réponse doit décrire le contenu le plus important et le plus saillant à l\'écran. Voici quelques exemples de ce que pourrait être le contenu le plus important et le plus saillant à décrire :
-* Dans une appli de clavardage : l\'expéditeur et le texte du message le plus récent
-* Dans une appli de médias sociaux : la première publication, y compris qui l\'a publiée, le texte et une description de l\'image
-* Dans une appli d\'actualités : le titre de l\'article et une description de l\'image principale
-* Dans une appli de magasinage : une description du produit affiché et le prix
-* Dans une appli d\'agenda : le prochain événement et le nombre d\'autres événements affichés ensuite
-* Dans une liste de messages : le nom et l\'aperçu du premier message, puis uniquement les noms des messages suivants de la liste et le nombre de messages non lus
-
-Ensuite, la réponse peut décrire l\'emplacement spatial et l\'objectif des barres de navigation et des boutons importants.
-Ne mentionnez pas le contenu de la barre d\'état en haut de l\'écran (p. ex., l\'heure, l\'état du réseau, la pile).
-N\'utilisez pas de mise en forme Markdown dans votre réponse.</string>
-  <string name="title_gemini_opt_in_dialog">Obtenir des descriptions détaillées d\'images?</string>
-  <string name="title_on_device_gemini_opt_in_dialog">Obtenir des descriptions d\'images?</string>
-  <string name="title_gemini_result_dialog">Détectée : Image</string>
-  <string name="title_gemini_result_bottom_sheet">Description de l\'image</string>
-  <string name="title_gemini_screen_overview_result_dialog">Description de l\'écran</string>
-  <string name="title_gemini_screen_overview_summary_page_button_label">Résumé</string>
-  <string name="title_gemini_screen_overview_action_page_button_label">Actions</string>
-  <string name="positive_button_gemini_opt_in_dialog">Activer</string>
-  <string name="positive_button_gemini_nano_opt_in_dialog">J\'accepte</string>
-  <string name="negative_button_gemini_opt_in_dialog">Non merci</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="positive_button_turn_on_image_descriptions_dialog">Accéder aux paramètres</string>
-  <string name="positive_button_gemini_download_dialog">Télécharger et activer</string>
-  <string name="positive_button_gemini_result_dialog">@string/close_string</string>
+  
+  
   <string name="detected_recognized_text">Texte, « %1$s ».</string>
   <string name="detected_icon_label">Icône, « %1$s ».</string>
   <string name="detected_image_description">Image, « %1$s ».</string>
   <string name="medium_confidence_image_description">%1$s Exactitude de la description : moyenne.</string>
   <string name="low_confidence_image_description">%1$s Exactitude de la description : faible.</string>
   <string name="action_activate">Activer</string>
-  <string name="action_jump_focus">Déplacer la cible sur l\'élément</string>
-  <string name="screen_overview_top_images_header">Images principales :</string>
-  <string name="screen_overview_heres_the_elements">Voici les éléments que j\'ai trouvés dans l\'appli :</string>
-  <string name="screen_overview_no_result">Impossible de résumer le contenu de l\'écran</string>
+  
+  
+  
+  
   <string name="image_caption_no_result">Impossible de décrire l\'image</string>
   <string name="image_caption_with_hide_screen">Les descriptions d\'images ne sont pas accessibles lorsque l\'écran est masqué. Affichez votre écran et réessayez.</string>
   <string name="feedback_button_state_set">Sélectionné</string>
   <string name="feedback_button_state_unset">Non sélectionné</string>
-  <string name="action_text_like_button">Marquer comme une bonne réponse</string>
-  <string name="action_text_dislike_button">Marquer comme une mauvaise réponse</string>
-  <string name="action_text_clear_like_button">Effacer la bonne réponse</string>
-  <string name="action_text_clear_dislike_button">Effacer la mauvaise réponse</string>
+  
+  
+  
+  
   <string name="action_not_supported">Action incompatible.</string>
   <string name="hint_select_action">Veuillez sélectionner une action compatible.</string>
   <string name="no_action_available">Aucune action.</string>
@@ -1360,36 +1328,36 @@ N\'utilisez pas de mise en forme Markdown dans votre réponse.</string>
   <string name="delete_icon_description_hint">Descriptions automatiques d\'icônes supprimées</string>
   <string name="delete_image_description_hint">Descriptions automatiques d\'images supprimées</string>
   <string name="delete_all_image_captioning_hint">Descriptions automatiques d\'images et d\'icônes supprimées</string>
-  <string name="gemini_enable_dialog_title">Utiliser Gemini dans TalkBack</string>
-  <string name="gemini_disable_dialog_message">Compréhension du texte à l\'écran avec Gemini</string>
-  <string name="disable_gemini_dialog_subtext">Basculer pour activer la compréhension du texte à l\'écran avec Gemini</string>
-  <string name="ai_services_update_dialog_title">Mettre à jour l\'appli %1$s pour décrire les images</string>
-  <string name="ai_services_update_dialog_message">Pour entendre des descriptions d\'images, téléchargez la dernière version de %1$s sur Google Play.\n\nUne fois le téléchargement terminé, revenez aux paramètres de TalkBack et réactivez les descriptions automatiques d\'images.</string>
-  <string name="ai_services_update_dialog_button_text">Accéder à Google Play</string>
-  <string name="aicore_app_name">AICore</string>
-  <string name="astrea_app_name">Private Compute Services</string>
-  <string name="gemini_error_message">Un problème est survenu. Réessayez.</string>
-  <string name="gemini_block_message">Impossible de traiter cette image</string>
-  <string name="gemini_network_error">Aucune connexion Internet. Vérifiez votre réseau Wi-Fi ou cellulaire et réessayez.</string>
-  <string name="gemini_screenshot_unavailable">Capture d\'écran indisponible</string>
-  <string name="gemini_error_parsing_result">Erreur d\'analyse de la réponse de Gemini</string>
-  <string name="detailed_image_description_icon_result">Icône : %1$s</string>
-  <string name="detailed_image_description_ocr_result">Texte dans l\'image : %1$s</string>
-  <string name="detailed_image_description_fallback_result">%1$s. Impossible d\'obtenir une description d\'image plus détaillée.</string>
-  <string name="detailed_image_description_fallback_result_network_error">%1$s. Connectez-vous à Internet pour une description d\'image plus détaillée.</string>
-  <string name="image_qna_button_text">Demander à Gemini</string>
-  <string name="image_qna_voice_input_listening">Écoute en cours…</string>
-  <string name="image_qna_voice_input_description">Informez-vous sur l\'image</string>
-  <string name="image_qna_typing_button_text">Question de type pour Gemini</string>
-  <string name="image_qna_send_button_text">Demander</string>
-  <string name="image_qna_speak_question_description">Énoncer la question</string>
-  <string name="overviews_summary_intro">Résumé de cet écran d\'appli : %1$s</string>
-  <string name="overviews_node_not_found">Toutes mes excuses, je ne trouve plus cette partie de l\'écran.</string>
-  <string name="overviews_images_in_app">Principales images trouvées</string>
-  <string name="overviews_list_item">%1$d. %2$s</string>
-  <string name="overviews_actions_in_app">Actions dans l\'appli</string>
-  <string name="overviews_actions_in_app_description">Voici les principales actions que vous pouvez effectuer à partir de cet écran d\'appli :</string>
-  <string name="overviews_parent_type">Actions dans l\'appli</string>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <string name="text_replaced_feedback">Texte remplacé</string>
   <string name="switch_gesture_set">Changer d\'ensemble de gestes</string>
   <string name="switch_gesture_set_to">Passer à l\'ensemble de gestes %1$d</string>
