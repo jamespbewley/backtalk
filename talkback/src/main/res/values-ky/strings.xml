@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Өтүү индикаторун өзгөртүү</string>
   <string name="title_pref_category_manage_gestures">Жаңсоолор</string>
   <string name="title_pref_manage_labels">Жеке энбелгилер</string>
-  
   <string name="title_pref_category_context_menu">TalkBack менюсун ыңгайлаштыруу</string>
   <string name="title_pref_category_selector_menu">Окууну башкаруу элементтерин ыңгайлаштыруу</string>
   <string name="title_pref_category_navigation_menu">Чабыттоо параметрлерин түзөтүү</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack\'теги жаңсоолорду тууралоо</string>
   <string name="toast_pref_talkback_gesture_detection">Параметрди иштетүү үчүн TalkBack\'ти өчүрүп, кайра күйгүзүңүз.</string>
   <string name="title_pref_auto_image_captioning">Автоматтык учкай маалыматтар</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack менюсунан \\"Сүрөт тууралуу учкай маалымат\\" баскычын басып, жасалма интеллекттин жардамы менен сүрөттөр тууралуу толук маалыматты уга аласыз.\n\nОшондой эле сүрөткө же сүрөтчөгө өткөндө учкай маалыматты автоматтык түрдө ала аласыз. Автоматтык сүрөттөмөлөр Интернет байланышы жок иштейт.</string>
   <string name="title_pref_icon_detection">Сүрөтчөлөр тууралуу автоматтык учкай маалыматтар</string>
   <string name="title_pref_image_description">Сүрөттөр тууралуу автоматтык учкай маалыматтар</string>
   <string name="title_pref_text_recognition">Сүрөттөрдөгү текст тууралуу автоматтык учкай маалыматтар</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack менюсунан \"%1$s\" параметрин тандасаңыз, узунураак сүрөттөмөлөрдү угасыз</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Сүрөттөр түзмөгүңүздө иштелип, эч качан Google\'га жөнөтүлбөйт.\n\nЖаратуучу жасалма интеллект сынамык болгондуктан, каталарды кетирет. Улантуу менен, %1$s шарттарына макулдугуңузду билдиресиз.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Сүрөтчөлөр, сүрөттөр жана сүрөттөрдөгү тексттер үчүн</string>
   <string name="summary_pref_auto_image_captioning_text_only">Сүрөттөрдөгү текст үчүн</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Сүрөттөрдөгү текст жана сүрөттөр үчүн</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Белгиленбеген сүрөтчөлөр үчүн күйүк</string>
   <string name="summary_pref_auto_icon_detection_disabled">Өчүк</string>
   <string name="title_pref_enable_auto_image_caption">Бардык сүрөттөр</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Белгиленбеген сүрөттөр гана</string>
   <string name="title_pref_disable_auto_image_caption">Сүрөттөр тууралуу учкай маалымат берилбесин</string>
   <string name="title_pref_enable_auto_icon_detection">Бардык сүрөтчөлөр</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Белгиленбеген сүрөтчөлөр гана</string>
   <string name="title_pref_disable_auto_icon_detection">Сүрөтчөлөр тууралуу учкай маалымат берилбесин</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Экран жашырылды</string>
   <string name="screen_brightness_restored">Экран көрсөтүлүүдө</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack атайын мүмкүнчүлүктөр кызматы экранды жашырды</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">Атайын мүмкүнчүлүктөрдүн үнүнүн катуулугун жогорулатуу же төмөндөтүү</string>
   <string name="summary_support_change_touch_explore_latency">Терүүдө фокустун кечигүүсүн көбөйтүү же азайтуу</string>
   <string name="summary_support_change_touch_focus_latency">Фокус кечигүүсүн көбөйтүү же азайтуу</string>
-  
   <string name="summary_screen_overview_no_actions">Экрандагы контенттин корутундусун угуу</string>
   <string name="summary_image_caption">Тандалган сүрөттөгү текстти жана сүрөтчөлөрдү айтуу</string>
   <string name="summary_summarize_view">Кыскача маалыматты айтыңыз</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">Брайль дисплейиңизди TalkBack менен кантип колдонууну билип алыңыз.</string>
   <string name="update_welcome_talkback_16.1">TalkBack\'тин бул жаңыртуусунда \"Экранды сүрөттөп берүү\" функциясы көбүрөөк тилде иштейт жана кызматты ыңгайлуу колдонуу үчүн анын сапаты жакшырды.\n\nБул өзгөртүүлөр тууралуу кийинки бир нече экранда көбүрөөк маалымат аласыз.\n\nБул маалыматты кийинчерээк TalkBack параметрлери &gt; TalkBack\'теги жаңы функциялардан көрсөңүз болот.</string>
   <string name="update_welcome_talkback_16.1_tts">TalkBack\'тин бул жаңыртуусунда \"Экранды сүрөттөп берүү\" функциясы көбүрөөк тилде иштейт жана кызматты ыңгайлуу колдонуу үчүн анын сапаты жакшырды.\n\nБул өзгөртүүлөр тууралуу кийинки бир нече экранда көбүрөөк маалымат аласыз.\n\nБул маалыматты кийинчерээк TalkBack параметрлерине, андан соң TalkBack\'теги жаңы функцияларга өтүп, көрсөңүз болот.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Айтып терүү үчүн ыкчам баскыч</string>
   <string name="shortcut_for_dictation_content">Gboard\'ду колдонуп жатканда айтып терүүнү баштоо же токтотуу үчүн эки манжа менен эки жолу таптап койсоңуз болот.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">Саатыңызда ачылды</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Туташууну текшерүү</string>
   <string name="watch_remote_intent_error_confirmation_text">Телефон туташып турганын текшериңиз.</string>
-  
-  
   <string name="title_pref_thick_border">Калың чектер</string>
   <string name="title_pref_category_border_color">Түс</string>
   <string name="title_pref_default_color">Демейки</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">Фокус кечигүүсүн төмөндөтүү</string>
   <string name="detected_result">Аныкталды: %1$s</string>
   <string name="title_image_caption">Сүрөт тууралуу учкай маалымат</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Параметрлерге өтүү</string>
-  
-  
   <string name="detected_recognized_text">Текст, \"%1$s\".</string>
   <string name="detected_icon_label">Сүрөтчө, \"%1$s\".</string>
   <string name="detected_image_description">Сүрөт, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Учкай маалыматтын тактыгы: орто.</string>
   <string name="low_confidence_image_description">%1$s Учкай маалыматтын тактыгы: төмөн.</string>
   <string name="action_activate">Иштетүү</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Сүрөт тууралуу учкай маалымат бере албайт</string>
   <string name="image_caption_with_hide_screen">Экран жашырылганда сүрөттүн учкай маалыматы көрүнбөйт. Экраныңызды көрсөтүп, кайталап көрүңүз.</string>
   <string name="feedback_button_state_set">тандалган</string>
   <string name="feedback_button_state_unset">тандалган жок</string>
-  
-  
-  
-  
   <string name="action_not_supported">Бул аракет колдоого алынбайт.</string>
   <string name="hint_select_action">Колдоого алынган аракетти тандаңыз.</string>
   <string name="no_action_available">Эч нерсе жок.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">Сүрөтчөлөрдүн автоматтык түшүндүрмөлөрү өчүрүлдү</string>
   <string name="delete_image_description_hint">Сүрөттөрдүн автоматтык түшүндүрмөлөрү өчүрүлдү</string>
   <string name="delete_all_image_captioning_hint">Сүрөттөр менен сүрөтчөлөрдүн автоматтык түшүндүрмөлөрү өчүрүлдү</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Текст алмаштырылды</string>
   <string name="switch_gesture_set">Жаңсоолордун топтомун которуштуруу</string>
   <string name="switch_gesture_set_to">\"%1$d\" жаңсоолор топтомуна которулуу</string>
