@@ -30,6 +30,7 @@ import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.compositor.AccessibilityNodeFeedbackUtils;
 import com.google.android.accessibility.talkback.compositor.CompositorUtils;
 import com.google.android.accessibility.talkback.compositor.GlobalVariables;
+import com.google.android.accessibility.talkback.compositor.NotificationRowGate;
 import com.google.android.accessibility.talkback.imagecaption.ImageContents;
 import com.google.android.accessibility.talkback.scripting.Scripts;
 import com.google.android.accessibility.utils.AccessibilityEventUtils;
@@ -393,12 +394,20 @@ public class TreeNodesDescription {
               continue;
             }
             // Join the tree description of child node.
-            CharSequence description =
-                getAppendedTreeDescription(
-                    childNode, event, shouldIterateChildren, shouldAppendChildNode);
-            logString.append(
-                String.format("\n        > appendChildNodeDescription= {%s}", description));
-            joinList.add(description);
+            if (NotificationRowGate.isUnlabelledImageWithinNotificationRow(
+                childNode, imageContents)) {
+              // HAROLD (D-35): an unlabelled decorative icon inside a notification
+              // row contributes nothing to the row's reading, not even the
+              // generated "image" type word. Labelled images are untouched.
+              logString.append(", haroldSkipsUnlabelledNotificationIcon");
+            } else {
+              CharSequence description =
+                  getAppendedTreeDescription(
+                      childNode, event, shouldIterateChildren, shouldAppendChildNode);
+              logString.append(
+                  String.format("\n        > appendChildNodeDescription= {%s}", description));
+              joinList.add(description);
+            }
           }
         }
       }

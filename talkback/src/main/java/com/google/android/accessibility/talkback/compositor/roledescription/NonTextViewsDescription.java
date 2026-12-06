@@ -22,6 +22,7 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.compositor.AccessibilityNodeFeedbackUtils;
 import com.google.android.accessibility.talkback.compositor.GlobalVariables;
+import com.google.android.accessibility.talkback.compositor.NotificationRowGate;
 import com.google.android.accessibility.talkback.imagecaption.ImageContents;
 import com.google.android.accessibility.utils.AccessibilityNodeInfoUtils;
 import com.google.android.accessibility.utils.Role;
@@ -47,6 +48,12 @@ public final class NonTextViewsDescription implements RoleDescription {
   @Override
   public CharSequence nodeRole(
       AccessibilityNodeInfoCompat node, Context context, GlobalVariables globalVariables) {
+    // HAROLD (D-35): an unlabelled decorative icon inside a notification row contributes
+    // no role word — the generated "image" type word is exactly what James struck from
+    // notification readings. Labelled images keep their labels (composed by nodeName).
+    if (NotificationRowGate.isUnlabelledImageWithinNotificationRow(node, imageContents)) {
+      return "";
+    }
     if (!globalVariables.getSpeakRoles() || node == null) {
       return "";
     }

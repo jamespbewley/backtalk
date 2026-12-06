@@ -77,7 +77,14 @@ public final class SwitchDescription implements RoleDescription {
       return AccessibilityNodeFeedbackUtils.getNodeText(node, context, globalVariables);
     }
     // Fallbacks to node label.
-    return AccessibilityNodeFeedbackUtils.getNodeLabelText(node, imageContents);
+    CharSequence nodeLabelText =
+        AccessibilityNodeFeedbackUtils.getNodeLabelText(node, imageContents);
+    if (!TextUtils.isEmpty(nodeLabelText)) {
+      return nodeLabelText;
+    }
+    // HAROLD (D-43): fallbacks to action labels — the same rescue as the main name chain,
+    // for toggle-shaped controls whose only name lives in an action label.
+    return AccessibilityNodeFeedbackUtils.getActionLabelNameFallback(node);
   }
 
   /** Returns switch node state description text. */
