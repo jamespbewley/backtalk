@@ -58,10 +58,6 @@
       android:title="@string/summary_harold_detect_languages_caption"
       android:selectable="false" />
 
-  <!-- Pronunciations: the layer-3 dictionary's home (decision 14). The row
-       reuses the dictionary's layer-3 key; its title is the photographed one. -->
-  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
-      android:key="@string/pref_harold_pronunciation_dictionary_key"
-      android:title="@string/title_harold_pronunciations"
-      android:fragment="com.google.android.accessibility.talkback.preference.base.PronunciationDictionaryFragment" />
+  <!-- HAROLD (2.2): the Pronunciations row was removed with the layer-3
+       pronunciation dictionary — see B11. -->
 </PreferenceScreen>
