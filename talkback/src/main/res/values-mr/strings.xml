@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">फोकस इंडिकेटर बदला</string>
   <string name="title_pref_category_manage_gestures">जेश्चर</string>
   <string name="title_pref_manage_labels">कस्टम लेबल</string>
-  
   <string name="title_pref_category_context_menu">TalkBack मेनू कस्टमाइझ करा</string>
   <string name="title_pref_category_selector_menu">वाचन नियंत्रणे कस्टमाइझ करा</string>
   <string name="title_pref_category_navigation_menu">नेव्हिगेशन पर्याय संपादित करा</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack मधील हँडल जेश्चर</string>
   <string name="toast_pref_talkback_gesture_detection">सेटिंग अ‍ॅक्टिव्हेट करण्यासाठी TalkBack बंद करा आणि नंतर पुन्हा सुरू करा.</string>
   <string name="title_pref_auto_image_captioning">ऑटोमॅटिक वर्णने</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">तुम्ही TalkBack मेनूमधून \“इमेजचे वर्णन करा\” निवडता, तेव्हा AI इमेजची तपशीलवार वर्णने मिळवा.\n\nतुम्ही इमेज किंवा आयकन वर फोकस करता, तेव्हा तुम्ही आपोआप वर्णनेदेखील मिळवू शकता. ऑटोमॅटिक वर्णने इंटरनेट कनेक्शनशिवाय काम करतात.</string>
   <string name="title_pref_icon_detection">ऑटोमॅटिक आयकन वर्णने</string>
   <string name="title_pref_image_description">ऑटोमॅटिक इमेज वर्णने</string>
   <string name="title_pref_text_recognition">इमेजमधील मजकुरासाठी ऑटोमॅटिक वर्णने</string>
-  
-  
-  
   <string name="summary_pref_ai_description">जेव्हा तुम्ही TalkBack मेनूमधून \"%1$s\" निवडता, तेव्हा मोठी वर्णने ऐका</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">इमेजवरील प्रक्रिया ही तुमच्या डिव्हाइसवर केली जात असून, त्या कधीही Google कडे पाठवल्या जात नाहीत.\n\nजनरेटिव्ह AI प्रायोगिक आहे, त्यामुळे ते चुका करेल. पुढे सुरू ठेवून, तुम्ही %1$s यांना सहमती दर्शवता.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">इमेजमधील आयकन, इमेज आणि मजकूर यांसाठी</string>
   <string name="summary_pref_auto_image_captioning_text_only">इमेजमधील मजकुरासाठी</string>
   <string name="summary_pref_auto_image_captioning_no_icon">इमेजमधील इमेज आणि मजकुरासाठी</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">फक्त लेबल न केलेल्या आयकनसाठी सुरू आहे</string>
   <string name="summary_pref_auto_icon_detection_disabled">बंद आहे</string>
   <string name="title_pref_enable_auto_image_caption">सर्व इमेज</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">फक्त लेबल न केलेल्या इमेज</string>
   <string name="title_pref_disable_auto_image_caption">इमेजचे वर्णन करू नका</string>
   <string name="title_pref_enable_auto_icon_detection">सर्व आयकन</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">फक्त लेबल न केलेले आयकन</string>
   <string name="title_pref_disable_auto_icon_detection">आयकनचे वर्णन करू नका</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">स्क्रीन लपवली आहे</string>
   <string name="screen_brightness_restored">स्क्रीन दाखवत आहे</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack अ‍ॅक्सेसिबिलिटी सेवेने स्क्रीन लपवली आहे</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">अ‍ॅक्सेसिबिलिटी व्‍हॉल्‍यूम वाढवा किंवा कमी करा</string>
   <string name="summary_support_change_touch_explore_latency">टाइप करताना फोकसमध्ये होणारा विलंब कमी करा किंवा वाढवा</string>
   <string name="summary_support_change_touch_focus_latency">फोकसमध्ये होणारा विलंब वाढवा किंवा कमी करा</string>
-  
   <string name="summary_screen_overview_no_actions">स्क्रीनवरील आशयाचा सारांश ऐका</string>
   <string name="summary_image_caption">निवडलेल्या इमेजमधील मजकूर आणि आयकन बोला</string>
   <string name="summary_summarize_view">दृश्याचा सारांश बोला</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack सह तुमचा ब्रेल डिस्प्ले कसे वापरावे हे जाणून घ्या.</string>
   <string name="update_welcome_talkback_16.1">या TalkBack अपडेटमध्ये, वर्णन करा या स्क्रीनवर आणखी भाषांना सपोर्ट आहे आणि TalkBack वापरण्यासाठी सोपे करण्यासाठीच्या इतर गुणवत्तेसंबंधित सुधारणांचा समावेश आहे.\n\nतुम्ही पुढील काही स्क्रीनवर या बदलांबद्दल अधिक जाणून घ्याल.\n\nनंतर तुम्ही TalkBack सेटिंग्ज &gt; TalkBack मधील नवीन वैशिष्‍ट्ये यामध्ये या माहितीचे पुनरावलोकन करू शकता.</string>
   <string name="update_welcome_talkback_16.1_tts">या TalkBack अपडेटमध्ये, वर्णन करा या स्क्रीनवर आणखी भाषांना सपोर्ट आहे आणि TalkBack वापरण्यासाठी सोपे करण्यासाठीच्या इतर गुणवत्तेसंबंधित सुधारणांचा समावेश आहे.\n\nपुढील काही स्क्रीनवर तुम्ही या बदलांबद्दल अधिक जाणून घ्याल.\n\nनंतर तुम्ही TalkBack सेटिंग्ज, त्यानंतर TalkBack मधील नवीन वैशिष्‍ट्ये यामध्ये या माहितीचे पुनरावलोकन करू शकता.</string>
-  
-  
   <string name="shortcut_for_dictation_title">व्हॉइस टायपिंगसाठी शॉर्टकट</string>
   <string name="shortcut_for_dictation_content">Gboard वापरत असताना, व्हॉइस टायपिंग सुरू करण्यासाठी किंवा थांबवण्यासाठी तुम्ही आता दोन बोटांनी दोनदा टॅप करू शकता.
 &lt;br&gt;
@@ -1227,8 +1201,6 @@ TalkBack सेटिंग्जमध्ये TalkBack मेनू आणि
   <string name="watch_remote_intent_success_confirmation_text">तुमच्या फोनवर उघडले</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">कनेक्शन तपास</string>
   <string name="watch_remote_intent_error_confirmation_text">फोन कनेक्ट केलेला आहे का ते तपासा.</string>
-  
-  
   <string name="title_pref_thick_border">जाड बॉर्डर</string>
   <string name="title_pref_category_border_color">रंग</string>
   <string name="title_pref_default_color">डीफॉल्ट</string>
@@ -1245,44 +1217,17 @@ TalkBack सेटिंग्जमध्ये TalkBack मेनू आणि
   <string name="title_decrease_touch_focus_latency">फोकसमध्ये होणारा विलंब कमी करा</string>
   <string name="detected_result">डिटेक्ट केले: %1$s</string>
   <string name="title_image_caption">इमेजचे वर्णन करा</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">सेटिंग्ज वर जा</string>
-  
-  
   <string name="detected_recognized_text">मजकूर, \"%1$s\".</string>
   <string name="detected_icon_label">आयकन, \"%1$s\".</string>
   <string name="detected_image_description">इमेज, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s वर्णनाची अचूकता: मध्यम.</string>
   <string name="low_confidence_image_description">%1$s वर्णनाची अचूकता: कमी.</string>
   <string name="action_activate">ॲक्टिव्हेट करा</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">इमेजचे वर्णन करू शकत नाही</string>
   <string name="image_caption_with_hide_screen">स्क्रीन लपवलेली असते, तेव्हा इमेजचे वर्णन उपलब्ध नसते. तुमची स्क्रीन दाखवा आणि पुन्हा प्रयत्न करा.</string>
   <string name="feedback_button_state_set">निवडली</string>
   <string name="feedback_button_state_unset">निवडली नाही</string>
-  
-  
-  
-  
   <string name="action_not_supported">कृतीला सपोर्ट नाही.</string>
   <string name="hint_select_action">कृपया सपोर्ट असलेली कृती निवडा.</string>
   <string name="no_action_available">कोणत्याही कृती नाहीत.</string>
@@ -1331,36 +1276,6 @@ TalkBack सेटिंग्जमध्ये TalkBack मेनू आणि
   <string name="delete_icon_description_hint">ऑटोमॅटिक आयकनची वर्णने हटवली आहेत</string>
   <string name="delete_image_description_hint">ऑटोमॅटिक इमेजची वर्णने हटवली आहेत</string>
   <string name="delete_all_image_captioning_hint">ऑटोमॅटिक इमेज आणि आयकनची वर्णने हटवली आहेत</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">मजकूर बदलला</string>
   <string name="switch_gesture_set">जेश्चरचा संच स्विच करा</string>
   <string name="switch_gesture_set_to">जेश्चरच्या %1$d या संचावर स्विच करा</string>
