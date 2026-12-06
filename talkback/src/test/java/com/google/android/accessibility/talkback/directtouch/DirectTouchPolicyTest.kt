@@ -99,25 +99,15 @@ class DirectTouchPolicyTest {
     assertTrue(DirectTouchPolicy.shouldBeActive(base().copy(regionMode = true, dialogShowing = true)))
   }
 
-  @Test
-  fun nativeItemsOnScreenTurnWholeScreenOff() {
-    assertFalse(DirectTouchPolicy.shouldBeActive(base().copy(nativeItemsShowing = { true })))
-  }
-
-  @Test
-  fun nativeItemsDoNotTurnRegionModeOff() {
-    assertTrue(
-      DirectTouchPolicy.shouldBeActive(base().copy(regionMode = true, nativeItemsShowing = { true }))
-    )
-  }
-
-  @Test
-  fun nativeItemsAreOnlyLookedForWhenNothingElseDecides() {
-    var looks = 0
-    val input = base().copy(textFieldFocused = true, nativeItemsShowing = { looks++; false })
-    assertFalse(DirectTouchPolicy.shouldBeActive(input))
-    assertEquals(0, looks)
-  }
+  // HAROLD Stage G (D-45): the three native-items tests that stood here
+  // (nativeItemsOnScreenTurnWholeScreenOff, nativeItemsDoNotTurnRegionModeOff,
+  // nativeItemsAreOnlyLookedForWhenNothingElseDecides) are removed. They fed
+  // the DirectTouchInput.nativeItemsShowing input, which Stage G deletes
+  // together with the policy condition it drove: labelled native items over
+  // an assigned app's surface no longer turn Direct Touch off — that auto-off
+  // was Katie's D-45 defect. The isNativeItem / isDrawingSurface helpers stay
+  // (the node-poor probe's rule is their mirror image), so their tests below
+  // remain.
 
   @Test
   fun aGamesFocusableDrawingSurfaceIsNotANativeItem() {

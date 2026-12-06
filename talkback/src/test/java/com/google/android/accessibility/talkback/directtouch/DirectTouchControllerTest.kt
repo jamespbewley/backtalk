@@ -190,8 +190,11 @@ class DirectTouchControllerTest {
 
     assertTranscript()
     // Direct touch looks at the screen several times for each window change. The game's root is
-    // fetched once, and its manifest is read once, the first time the game is seen.
-    assertEquals(1, RootsShadow.rootRequests)
+    // fetched twice: once by the window interpreter, for its package, and once by Stage G's
+    // node-poor probe when the D-45 prompt is considered for the unassigned game (the prompt is
+    // a dialog, not feedback, so the transcript stays empty). Its manifest is read once, the
+    // first time the game is seen.
+    assertEquals(2, RootsShadow.rootRequests)
     assertEquals(1, ManifestsShadow.manifestRequests)
   }
 
@@ -210,16 +213,17 @@ class DirectTouchControllerTest {
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
       "region none",
-      "say \"Direct Touch off\"",
       "region [0,80][1080,2220] complex=false",
       "say \"Direct Touch on\"",
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
     )
-    // The game's root is fetched twice, for its package and for its native items, and the shade's
-    // once. The bars are too small to be the shade, so they are never asked whether they belong to
-    // System UI.
-    assertEquals(3, RootsShadow.rootRequests)
+    // Stage G: the shade suspends direct touch silently — there is no "Direct Touch off" line
+    // above, where the baseline announced the suspension — and the game's root is fetched once,
+    // for its package, and the shade's once. (Stage G removed the native-items look that used
+    // to fetch the game's root a second time.) The bars are too small to be the shade, so they
+    // are never asked whether they belong to System UI.
+    assertEquals(2, RootsShadow.rootRequests)
     assertEquals(1, ManifestsShadow.manifestRequests)
   }
 
@@ -239,8 +243,9 @@ class DirectTouchControllerTest {
       "region [0,80][1080,2220] complex=false",
       "region [0,80][1080,2220] complex=false",
     )
-    // The game's root is fetched for its package, and again once for its native items.
-    assertEquals(2, RootsShadow.rootRequests)
+    // The game's root is fetched once, for its package. (The baseline fetched it a second time
+    // for its native items; Stage G removed that look.)
+    assertEquals(1, RootsShadow.rootRequests)
     assertEquals(1, ManifestsShadow.manifestRequests)
   }
 
@@ -275,10 +280,11 @@ class DirectTouchControllerTest {
 
     assertTranscript(
       // Direct touch is on for the player as soon as it is in front, with nothing marked yet.
+      // Stage G: another app opening on top ends the player's turn silently — leaving an app
+      // never announces "Direct Touch off" — so the transcript ends at the region clearing.
       "say \"Direct Touch on\"",
       "region [0,1400][1080,2200] complex=false",
       "region none",
-      "say \"Direct Touch off\"",
     )
   }
 
@@ -370,10 +376,11 @@ class DirectTouchControllerTest {
     controller.onScreenChanged(true, null)
     settle()
 
-    // Nothing is marked, so there is no region to clear, but direct touch still ends and starts.
+    // Nothing is marked, so there is no region to clear. Stage G: the screen going off suspends
+    // direct touch silently — a suspension is not an off, so nothing is said — and when the
+    // screen returns, direct touch re-engages and is announced again.
     assertTranscript(
       "say \"Direct Touch on\"",
-      "say \"Direct Touch off\"",
       "say \"Direct Touch on\"",
     )
   }
