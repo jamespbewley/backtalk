@@ -255,7 +255,6 @@ public interface TalkBackAnalytics extends OnSharedPreferenceChangeListener {
   int VOICE_COMMAND_TYPE_QUIT = 36;
   int VOICE_COMMAND_TYPE_ASSISTANT = 37;
   int VOICE_COMMAND_TYPE_HELP = 38;
-  int VOICE_COMMAND_TYPE_GEMINI = 39;
 
   /** Defines types of voice command. */
   @IntDef({
@@ -297,7 +296,6 @@ public interface TalkBackAnalytics extends OnSharedPreferenceChangeListener {
     VOICE_COMMAND_TYPE_QUIT,
     VOICE_COMMAND_TYPE_ASSISTANT,
     VOICE_COMMAND_TYPE_HELP,
-    VOICE_COMMAND_TYPE_GEMINI
   })
   @Retention(RetentionPolicy.SOURCE)
   public @interface VoiceCommandTypeId {}
@@ -529,10 +527,6 @@ public interface TalkBackAnalytics extends OnSharedPreferenceChangeListener {
 
   default void onImageCaptionEventFromSettings(@ImageCaptionEventId int event) {}
 
-  default void onGeminiOptInFromSettings(@GeminiOptInId int event, boolean serverSide) {}
-
-  default void onGeminiAiCoreDialogAction(@AiCoreDialogActionId int event) {}
-
   default void onShortcutActionEvent(TalkbackAction shortcut) {}
 
   int TRAINING_SECTION_ONBOARDING = 1;
@@ -571,113 +565,6 @@ public interface TalkBackAnalytics extends OnSharedPreferenceChangeListener {
   })
   @Retention(RetentionPolicy.SOURCE)
   @interface TrainingSectionId {}
-
-  int GEMINI_REQUEST = 1;
-  int GEMINI_SUCCESS = 2;
-
-  /** Defines events of Gemini request & successful response. */
-  @IntDef({
-    GEMINI_REQUEST,
-    GEMINI_SUCCESS,
-  })
-  @Retention(RetentionPolicy.SOURCE)
-  public @interface GeminiEventId {}
-
-  default void onGeminiEvent(
-      @GeminiEventId int eventId, boolean serverSide, boolean manualRequest) {}
-
-  int GEMINI_FAIL_APIKEY_NOT_AVAILABLE = 1;
-  int GEMINI_FAIL_USER_NOT_OPT_IN = 2;
-  int GEMINI_FAIL_NETWORK_UNAVAILABLE = 3;
-  int GEMINI_FAIL_NO_SCREENSHOT_PROVIDED = 4;
-  int GEMINI_FAIL_COMMAND_NOT_PROVIDED = 5;
-  int GEMINI_FAIL_FAIL_TO_ENCODE_PICTURE = 6;
-  int GEMINI_FAIL_FAIL_TO_PARSE_RESPONSE = 7;
-  int GEMINI_FAIL_CONTENT_BLOCKED = 8;
-  int GEMINI_FAIL_PROTOCOL_ERROR = 9;
-  // User may perform a Gemini request (manually/automatically) before the previous one has done.
-  // Then TalkBack will abort the previous one and issue a new Gemini.
-  int GEMINI_FAIL_USER_ABORT = 10;
-  // When AiCore does not equip with necessary AI-Feature yet. (Wait download complete)
-  int GEMINI_FAIL_SERVICE_UNAVAILABLE = 11;
-
-  /** Defines events of fail cases of Gemini request. */
-  @IntDef({
-    GEMINI_FAIL_APIKEY_NOT_AVAILABLE,
-    GEMINI_FAIL_USER_NOT_OPT_IN,
-    GEMINI_FAIL_NETWORK_UNAVAILABLE,
-    GEMINI_FAIL_NO_SCREENSHOT_PROVIDED,
-    GEMINI_FAIL_COMMAND_NOT_PROVIDED,
-    GEMINI_FAIL_FAIL_TO_ENCODE_PICTURE,
-    GEMINI_FAIL_FAIL_TO_PARSE_RESPONSE,
-    GEMINI_FAIL_CONTENT_BLOCKED,
-    GEMINI_FAIL_PROTOCOL_ERROR,
-    GEMINI_FAIL_USER_ABORT,
-    GEMINI_FAIL_SERVICE_UNAVAILABLE,
-  })
-  @Retention(RetentionPolicy.SOURCE)
-  @interface GeminiFailId {}
-
-  default void onGeminiFailEvent(@GeminiFailId int failId, boolean serverSide) {}
-
-  // Count the times dialog popped up.
-  int GEMINI_OPT_IN_SHOW_DIALOG = 1;
-  // Count the times dialog dismissed by positive ack.
-  int GEMINI_OPT_IN_CONSENT = 2;
-  // Count the times dialog dismissed by negative ack.
-  int GEMINI_OPT_IN_DISSENT = 3;
-
-  /** Defines user selection of Opt-in Dialog. */
-  @IntDef({
-    GEMINI_OPT_IN_SHOW_DIALOG,
-    GEMINI_OPT_IN_CONSENT,
-    GEMINI_OPT_IN_DISSENT,
-  })
-  @Retention(RetentionPolicy.SOURCE)
-  public @interface GeminiOptInId {}
-
-  default void onGeminiOptInEvent(@GeminiOptInId int optInId, boolean serverSide) {}
-
-  default void onScreenOverviewOptInEvent(@GeminiOptInId int optInId) {}
-
-  /** Defines user feedback types. */
-  public enum GeminiFeedbackType {
-    GEMINI_FEEDBACK_NONE,
-    GEMINI_FEEDBACK_THUMBS_UP,
-    GEMINI_FEEDBACK_THUMBS_DOWN,
-  };
-
-  /** The Gemini conversation records with feature type, input method and feedback. */
-  public class GeminiDescription {
-    boolean isScreenOverview;
-    GeminiFeedbackType feedbackType;
-
-    public GeminiDescription(boolean isScreenOverview, GeminiFeedbackType feedbackType) {
-      this.isScreenOverview = isScreenOverview;
-      this.feedbackType = feedbackType;
-    }
-  }
-
-  /** The Gemini conversation records with feature type, input method and feedback. */
-  public class GeminiChatEntry {
-    boolean isScreenOverview;
-    GeminiFeedbackType feedbackType;
-    boolean isVoiceTyping;
-    int questionLength;
-
-    public GeminiChatEntry(
-        boolean isScreenOverview,
-        GeminiFeedbackType feedbackType,
-        boolean isVoiceTyping,
-        int questionLength) {
-      this.isScreenOverview = isScreenOverview;
-      this.feedbackType = feedbackType;
-      this.isVoiceTyping = isVoiceTyping;
-      this.questionLength = questionLength;
-    }
-  }
-
-  default void onGeminiChatEntry(GeminiDescription description, List<GeminiChatEntry> chatList) {}
 
   int AI_CORE_AI_FEATURE_DOWNLOAD_REQUEST = 1;
   int AI_CORE_AI_FEATURE_DOWNLOAD_ACCEPT = 2;
