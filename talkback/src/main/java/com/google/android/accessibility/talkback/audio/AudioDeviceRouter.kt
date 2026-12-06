@@ -98,8 +98,8 @@ class AudioDeviceRouter @JvmOverloads constructor(
   private var lastEnsureRoutingTimeMs: Long = 0L
   @Volatile private var isRoutingActive: Boolean = false
   @Volatile private var isPhoneCallActive: Boolean = false
-  // Another app is listening the way a call or a voice assistant does, such as Gemini. It needs the
-  // communication device, so holding it on the speaker left Gemini unable to hear the user.
+  // Another app is listening the way a call or a voice assistant does. It needs the
+  // communication device, so holding it on the speaker left the assistant unable to hear the user.
   @Volatile private var isVoiceInputActive: Boolean = false
   private val stepsAside: Boolean
     get() = isPhoneCallActive || isVoiceInputActive
