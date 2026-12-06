@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">ഫോക്കസ് ഇൻഡിക്കേറ്റർ മാറ്റുക</string>
   <string name="title_pref_category_manage_gestures">ജെസ്‌റ്ററുകൾ</string>
   <string name="title_pref_manage_labels">ഇഷ്ടാനുസൃത ലേബലുകൾ</string>
-  
   <string name="title_pref_category_context_menu">TalkBack മെനു ഇഷ്‌ടാനുസൃതമാക്കുക</string>
   <string name="title_pref_category_selector_menu">വായനാ നിയന്ത്രണങ്ങൾ ഇഷ്‌ടാനുസൃതമാക്കുക</string>
   <string name="title_pref_category_navigation_menu">നാവിഗേഷൻ ഓപ്ഷനുകൾ എഡിറ്റ് ചെയ്യുക</string>
@@ -365,27 +364,12 @@
   <string name="title_pref_talkback_gesture_detection">TalkBack-ൽ ജെസ്‌ച്ചറുകൾ കെെകാര്യം ചെയ്യുക</string>
   <string name="toast_pref_talkback_gesture_detection">ക്രമീകരണം സജീവമാക്കാൻ TalkBack ഓഫാക്കി വീണ്ടും ഓണാക്കുക.</string>
   <string name="title_pref_auto_image_captioning">സ്വയമേവയുള്ള വിവരണങ്ങൾ</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">TalkBack മെനുവിൽ നിന്ന് നിങ്ങൾ \“ചിത്രം വിവരിക്കുക\” തിരഞ്ഞെടുക്കുമ്പോൾ, AI ചിത്രത്തിന്റെ വിശദമായ വിവരണങ്ങൾ നേടുക.\n\nനിങ്ങൾ ഒരു ചിത്രം അല്ലെങ്കിൽ ഐക്കൺ ഫോക്കസ് ചെയ്യുമ്പോൾ സ്വയമേവയുള്ള വിവരണങ്ങളും നിങ്ങൾക്ക് നേടാം. ഇന്റർനെറ്റ് കണക്ഷനില്ലാതെ തന്നെ സ്വയമേവയുള്ള വിവരണങ്ങൾ പ്രവർത്തിക്കും.</string>
   <string name="title_pref_icon_detection">സ്വയമേവയുള്ള ഐക്കൺ വിവരണങ്ങൾ</string>
   <string name="title_pref_image_description">സ്വയമേവയുള്ള ചിത്ര വിവരണങ്ങൾ</string>
   <string name="title_pref_text_recognition">ചിത്രങ്ങളിലെ ടെക്സ്റ്റിനുള്ള സ്വയമേവയുള്ള വിവരണങ്ങൾ</string>
-  
-  
-  
   <string name="summary_pref_ai_description">TalkBack മെനുവിൽ നിന്ന് \"%1$s\" നിങ്ങൾ തിരഞ്ഞെടുക്കുമ്പോൾ ദൈർഘ്യമേറിയ വിവരണങ്ങൾ കേൾക്കുക</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">ചിത്രങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിലാണ് പ്രോസസ് ചെയ്യുന്നത്, അവ ഒരിക്കലും Google-ലേക്ക് അയയ്‌ക്കില്ല.\n\nജനറേറ്റീവ് AI പരീക്ഷണാത്മകമാണ്, അത് തെറ്റുകൾ വരുത്തും. തുടരുന്നതിലൂടെ, നിങ്ങൾ %1$s അംഗീകരിക്കുന്നു.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">ഐക്കണുകൾ, ചിത്രങ്ങൾ, ചിത്രങ്ങളിലെ ടെക്സ്റ്റ് എന്നിവയ്ക്ക്</string>
   <string name="summary_pref_auto_image_captioning_text_only">ചിത്രങ്ങളിലെ ടെക്സ്റ്റിനായി</string>
   <string name="summary_pref_auto_image_captioning_no_icon">ചിത്രങ്ങൾക്കും ചിത്രങ്ങളിലെ ടെക്സ്റ്റിനും</string>
@@ -398,18 +382,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">ലേബൽ ചെയ്യാത്ത ഐക്കണുകൾക്ക് മാത്രം ഓണാണ്</string>
   <string name="summary_pref_auto_icon_detection_disabled">ഓഫാണ്</string>
   <string name="title_pref_enable_auto_image_caption">എല്ലാ ചിത്രങ്ങൾക്കും</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">ലേബൽ ചെയ്യാത്ത ചിത്രങ്ങൾക്ക് മാത്രം</string>
   <string name="title_pref_disable_auto_image_caption">ചിത്രങ്ങൾ വിവരിക്കരുത്</string>
   <string name="title_pref_enable_auto_icon_detection">എല്ലാ ഐക്കണുകളും</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">ലേബൽ ചെയ്യാത്ത ഐക്കണുകൾക്ക് മാത്രം</string>
   <string name="title_pref_disable_auto_icon_detection">ഐക്കണുകൾ വിവരിക്കരുത്</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">സ്ക്രീൻ മറച്ചിരിക്കുന്നു</string>
   <string name="screen_brightness_restored">സ്ക്രീൻ കാണിക്കുന്നു</string>
   <string name="screen_dimming_exit_instruction_line1">TalkBack ഉപയോഗസഹായി സേവനം സ്‌ക്രീൻ മറച്ചിരിക്കുന്നു</string>
@@ -620,7 +597,6 @@
   <string name="summary_support_change_a11y_volume">ഉപയോഗസഹായി വോളിയം കൂട്ടുക അല്ലെങ്കിൽ കുറയ്ക്കുക</string>
   <string name="summary_support_change_touch_explore_latency">ടൈപ്പിംഗ് ഫോക്കസ് ഡിലേ കൂട്ടുകയോ കുറയ്ക്കുകയോ ചെയ്യുക</string>
   <string name="summary_support_change_touch_focus_latency">ഫോക്കസ് ഡിലേ കൂട്ടുകയോ കുറയ്ക്കുകയോ ചെയ്യുക</string>
-  
   <string name="summary_screen_overview_no_actions">സ്ക്രീനിലെ ഉള്ളടക്കത്തിന്റെ സംഗ്രഹം കേൾക്കുക</string>
   <string name="summary_image_caption">തിരഞ്ഞെടുത്ത ഒരു ചിത്രത്തിനകത്തെ ടെക്സ്റ്റും ഐക്കണുകളും പറയുക</string>
   <string name="summary_summarize_view">കാഴ്ചയുടെ സംഗ്രഹം പറയുക</string>
@@ -961,8 +937,6 @@
   <string name="update_welcome_text_content_with_link">TalkBack-ന്റെ സഹായത്തോടെ, നിങ്ങളുടെ ബ്രെയ്‌ലി ഡിസ്പ്ലേ ഉപയോഗിക്കുന്നത് എങ്ങനെയെന്ന് അറിയുക.</string>
   <string name="update_welcome_talkback_16.1">ഈ TalkBack അപ്‌ഡേറ്റ്, കൂടുതൽ ഭാഷകളിൽ \'സ്‌ക്രീൻ വിവരിക്കുക\' എന്നതിനുള്ള പിന്തുണയും TalkBack ഉപയോഗിക്കാൻ എളുപ്പമാക്കുന്ന മറ്റ് നിലവാര മെച്ചപ്പെടുത്തലുകളും അവതരിപ്പിക്കുന്നു.\n\nഅടുത്ത ഏതാനും സ്‌ക്രീനുകളിൽ നിങ്ങൾക്ക് ഈ മാറ്റങ്ങളെ കുറിച്ച് കൂടുതൽ അറിയാനാകും.\n\nTalkBack ക്രമീകരണം &gt; TalkBack-ലെ പുതിയ ഫീച്ചറുകൾ എന്നതിൽ നിങ്ങൾക്ക് ഈ വിവരങ്ങൾ പിന്നീട് അവലോകനം ചെയ്യാം.</string>
   <string name="update_welcome_talkback_16.1_tts">ഈ TalkBack അപ്‌ഡേറ്റ്, കൂടുതൽ ഭാഷകളിൽ \'സ്‌ക്രീൻ വിവരിക്കുക\' എന്നതിനുള്ള പിന്തുണയും TalkBack ഉപയോഗിക്കാൻ എളുപ്പമാക്കുന്ന മറ്റ് നിലവാര മെച്ചപ്പെടുത്തലുകളും അവതരിപ്പിക്കുന്നു.\n\nഅടുത്ത ഏതാനും സ്‌ക്രീനുകളിൽ നിങ്ങൾക്ക് ഈ മാറ്റങ്ങളെ കുറിച്ച് കൂടുതൽ അറിയാനാകും.\n\nTalkBack ക്രമീകരണം, തുടർന്ന് TalkBack-ലെ പുതിയ ഫീച്ചറുകൾ എന്നതിൽ നിങ്ങൾക്ക് ഈ വിവരങ്ങൾ പിന്നീട് അവലോകനം ചെയ്യാം.</string>
-  
-  
   <string name="shortcut_for_dictation_title">വോയ്‌സ് ടൈപ്പിംഗിനുള്ള കുറുക്കുവഴി</string>
   <string name="shortcut_for_dictation_content">Gboard ഉപയോഗിക്കുമ്പോൾ, വോയ്‌സ് ടൈപ്പിംഗ് ആരംഭിക്കാനോ നിർത്താനോ നിങ്ങൾക്ക് ഇപ്പോൾ രണ്ട് വിരലുകൾ കൊണ്ടുള്ള ഡബിൾ ടാപ്പ് ഉപയോഗിക്കാം.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@
   <string name="watch_remote_intent_success_confirmation_text">നിങ്ങളുടെ ഫോണിൽ തുറന്നു</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">കണക്ഷൻ പരിശോധിക്കുക</string>
   <string name="watch_remote_intent_error_confirmation_text">ഫോൺ കണക്‌റ്റ് ചെയ്‌തിട്ടുണ്ടെന്ന് പരിശോധിക്കുക.</string>
-  
-  
   <string name="title_pref_thick_border">കനമുള്ള ബോർഡറുകൾ</string>
   <string name="title_pref_category_border_color">നിറം</string>
   <string name="title_pref_default_color">ഡിഫോൾട്ട്</string>
@@ -1242,44 +1214,17 @@
   <string name="title_decrease_touch_focus_latency">ഫോക്കസ് ഡിലേ കുറയ്ക്കുക</string>
   <string name="detected_result">കണ്ടെത്തി: %1$s</string>
   <string name="title_image_caption">ചിത്രം വിവരിക്കുക</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">ക്രമീകരണത്തിലേക്ക് പോകുക</string>
-  
-  
   <string name="detected_recognized_text">ടെക്സ്റ്റ്, \"%1$s\".</string>
   <string name="detected_icon_label">ഐക്കൺ, \"%1$s\".</string>
   <string name="detected_image_description">ചിത്രം, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s വിവരണത്തിന്റെ കൃത്യത: ഇടത്തരം.</string>
   <string name="low_confidence_image_description">%1$s വിവരണത്തിന്റെ കൃത്യത: കുറവ്.</string>
   <string name="action_activate">സജീവമാക്കുക</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">ചിത്രത്തിന് വിവരണം നൽകാനാകില്ല</string>
   <string name="image_caption_with_hide_screen">സ്‌ക്രീൻ മറച്ചിരിക്കുമ്പോൾ ചിത്ര വിവരണങ്ങൾ ലഭ്യമല്ല. സ്‌ക്രീൻ മറച്ചത് മാറ്റിയ ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
   <string name="feedback_button_state_set">തിരഞ്ഞെടുത്തു</string>
   <string name="feedback_button_state_unset">തിരഞ്ഞെടുത്തിട്ടില്ല</string>
-  
-  
-  
-  
   <string name="action_not_supported">പ്രവർത്തനം പിന്തുണയ്‌ക്കുന്നില്ല.</string>
   <string name="hint_select_action">പിന്തുണയ്ക്കുന്ന പ്രവർത്തനം തിരഞ്ഞെടുക്കുക.</string>
   <string name="no_action_available">പ്രവർത്തനങ്ങളൊന്നുമില്ല.</string>
@@ -1328,36 +1273,6 @@
   <string name="delete_icon_description_hint">സ്വയമേവയുള്ള ഐക്കൺ വിവരണങ്ങൾ ഇല്ലാതാക്കി</string>
   <string name="delete_image_description_hint">സ്വയമേവയുള്ള ചിത്ര വിവരണങ്ങൾ ഇല്ലാതാക്കി</string>
   <string name="delete_all_image_captioning_hint">സ്വയമേവയുള്ള ചിത്ര, ഐക്കൺ വിവരണങ്ങൾ ഇല്ലാതാക്കി</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">ടെക്സ്റ്റ് മാറ്റി പകരം മറ്റൊന്ന് നൽകി</string>
   <string name="switch_gesture_set">ജെസ്‌ച്ചർ സെറ്റ് മാറുക</string>
   <string name="switch_gesture_set_to">%1$d എന്ന ജെസ്‌ച്ചർ സെറ്റിലേക്ക് മാറുക</string>
