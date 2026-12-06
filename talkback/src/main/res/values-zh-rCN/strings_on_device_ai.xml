@@ -1,148 +1,83 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Title of the settings screen for running AI on the phone. [CHAR LIMIT=40] -->
-    
     <!-- Summary of the on-device AI entry in the main settings. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Switch that turns on-device AI on. [CHAR LIMIT=40] -->
-    
     <!-- Summary of the switch when it can be turned on. [CHAR LIMIT=NONE] -->
-    
     <!-- Summary of the switch when no model is installed yet. [CHAR LIMIT=NONE] -->
-    
     <!-- Summary of the switch when the phone has a 32-bit processor. [CHAR LIMIT=NONE] -->
-    
     <!-- Summary of the switch when the phone has too little memory. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Entry that opens the model picker. [CHAR LIMIT=40] -->
-    
     <!-- Summary of the model entry. %1$s is the model name, %2$s its download size. [CHAR LIMIT=60] -->
-    
     <!-- One model in the picker. %1$s is the name, %2$s the size, %3$s tags like " (experimental)", %4$s a short note, %5$s the memory it needs. [CHAR LIMIT=NONE] -->
-    
     <!-- Tag for a model that is already on the phone. [CHAR LIMIT=20] -->
-    
     <!-- Tag for a model that has not been tried much. [CHAR LIMIT=20] -->
-    
     <!-- How much memory a model needs. %1$d is gigabytes. [CHAR LIMIT=60] -->
-    
     <!-- Shown for a model this phone cannot run. [CHAR LIMIT=60] -->
-    
     <!-- Title of the model picker dialog. [CHAR LIMIT=40] -->
-    
     <!-- Shown when the user picks a model that the phone cannot run. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Entry that downloads the model. %1$s is the size, like "2.6 GB". [CHAR LIMIT=60] -->
-    
     <!-- Summary of the download entry before a download. [CHAR LIMIT=NONE] -->
-    
     <!-- Entry shown while downloading. %1$d is the percent. [CHAR LIMIT=60] -->
-    
     <!-- Summary while downloading. %1$s is how much is done, like "880 MB of 2.6 GB". [CHAR LIMIT=NONE] -->
-    
     <!-- How much of the download is done. %1$s is the downloaded size, %2$s the full size. [CHAR LIMIT=60] -->
-    
     <!-- Progress with the time left. %1$s is the sizes text, %2$s the time left like "4:32". [CHAR LIMIT=80] -->
-    
     <!-- Spoken at each quarter of the download. %1$d is the percent. [CHAR LIMIT=60] -->
-    
     <!-- Spoken when the download finishes. [CHAR LIMIT=60] -->
-    
 
     <!-- Notification channel name for the model download. [CHAR LIMIT=40] -->
-    
     <!-- Notification title while downloading. %1$d is the percent. [CHAR LIMIT=60] -->
-    
     <!-- Notification text when the download finished. [CHAR LIMIT=60] -->
-    
     <!-- Notification text when the download failed. [CHAR LIMIT=NONE] -->
-    
     <!-- Notification text when Android paused the download after several hours in the background. The downloaded part is kept. [CHAR LIMIT=NONE] -->
-    
     <!-- Entry shown while a picked file is being copied in. [CHAR LIMIT=60] -->
-    
     <!-- Summary when a model is installed. [CHAR LIMIT=NONE] -->
     <!-- Entry that opens the screen for deleting downloaded models. [CHAR LIMIT=40] -->
-    
     <!-- Summary of Manage models when nothing is downloaded. [CHAR LIMIT=NONE] -->
-    
     <!-- Number of models downloaded. [CHAR LIMIT=30] -->
-    
     <!-- Title of the Manage models screen. [CHAR LIMIT=40] -->
-    
     <!-- Line on the Manage models screen with the total storage used. %1$s is like "3.4 GB". [CHAR LIMIT=NONE] -->
-    
     <!-- Shown on the Manage models screen when nothing is downloaded. [CHAR LIMIT=NONE] -->
-    
     <!-- Title of a download that was started but not finished. %1$s is the model name. [CHAR LIMIT=60] -->
-    
     <!-- Title of the confirmation to delete a model. %1$s is the model name. [CHAR LIMIT=60] -->
-    
     <!-- Message of that confirmation. %1$s is the storage that is freed. [CHAR LIMIT=NONE] -->
-    
     <!-- Button that deletes the model. [CHAR LIMIT=20] -->
-    
     <!-- Shown after a model is deleted. %1$s is the model name. [CHAR LIMIT=60] -->
-    
 
     <!-- Entry that imports a model file from storage. [CHAR LIMIT=60] -->
-    
     <!-- Summary of the import entry. [CHAR LIMIT=NONE] -->
-    
     <!-- Confirmation that a model file was installed. [CHAR LIMIT=60] -->
-    
     <!-- Message when the picked file is not a known model. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Entry that sets how long to wait for an answer. [CHAR LIMIT=40] -->
-    
     <!-- Summary of the time limit entry. %1$s is the current limit, like "3 minutes". [CHAR LIMIT=NONE] -->
-    
     <!-- Title of the time limit dialog. [CHAR LIMIT=40] -->
-    
     <!-- A time limit in minutes. [CHAR LIMIT=20] -->
-    
 
     <!-- Switch that makes describe screen ask for less detail so it answers sooner. [CHAR LIMIT=60] -->
-    
     <!-- Summary of that switch. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Switch that runs the model on the GPU. [CHAR LIMIT=60] -->
-    
     <!-- Summary of the GPU switch. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Download failed: no network. [CHAR LIMIT=NONE] -->
-    
     <!-- Download failed: the server refused. [CHAR LIMIT=NONE] -->
-    
     <!-- Download failed: the file was wrong. [CHAR LIMIT=NONE] -->
-    
     <!-- Download failed: could not write the file. [CHAR LIMIT=NONE] -->
-    
     <!-- Download failed: not enough free storage. [CHAR LIMIT=NONE] -->
-    
     <!-- Download paused: Android stopped it after several hours in the background. The downloaded part is kept. [CHAR LIMIT=NONE] -->
-    
 
     <!-- Title of the dialog that asks before downloading on mobile data. [CHAR LIMIT=60] -->
-    
     <!-- Message of that dialog. [CHAR LIMIT=NONE] -->
-    
     <!-- Button to download anyway. [CHAR LIMIT=20] -->
-    
     <!-- Button to cancel. [CHAR LIMIT=20] -->
-    
     <!-- Developer setting that lifts the memory limits of on-device AI. [CHAR LIMIT=60] -->
     <string name="title_pref_on_device_ai_ignore_memory_limits">忽略端侧 AI 内存限制</string>
     <!-- Summary of that setting. [CHAR LIMIT=NONE] -->
     <string name="summary_pref_on_device_ai_ignore_memory_limits">允许选择内存需求超过此手机容量的模型，并且加载时不检查可用内存，用于测试 Android 终止它时会发生什么。</string>
     <!-- Spoken when there is not enough free memory to load the model. %1$s is the model name. [CHAR LIMIT=NONE] -->
-    
     <!-- Spoken when Android stopped the model while it was working, most likely for lack of memory. %1$s is the model name. [CHAR LIMIT=NONE] -->
-    
 </resources>

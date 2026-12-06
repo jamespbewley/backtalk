@@ -103,7 +103,6 @@
   <string name="title_pref_category_manage_focus_indicator">更改焦点指示器</string>
   <string name="title_pref_category_manage_gestures">手势</string>
   <string name="title_pref_manage_labels">自定义标签</string>
-  
   <string name="title_pref_category_context_menu">自定义 Backtalk 菜单</string>
   <string name="title_pref_category_selector_menu">自定义朗读控件</string>
   <string name="title_pref_category_navigation_menu">修改导航选项</string>
@@ -421,27 +420,12 @@
   <string name="title_pref_talkback_gesture_detection">在 Backtalk 中处理手势</string>
   <string name="toast_pref_talkback_gesture_detection">请关闭 Backtalk，然后再次开启，即可激活此设置。</string>
   <string name="title_pref_auto_image_captioning">自动描述</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">从 Backtalk 菜单中选择“描述图片”，即可获取由 AI 生成的详细图片描述。\n\n您还可以在焦点移到图片或图标上时自动获取描述。自动描述功能在未联网时也可正常运行。</string>
   <string name="title_pref_icon_detection">自动图标描述</string>
   <string name="title_pref_image_description">自动图片描述</string>
   <string name="title_pref_text_recognition">自动描述图片中的文字</string>
-  
-  
-  
   <string name="summary_pref_ai_description">选择 Backtalk 菜单中的“%1$s”后，可听到更详细的描述</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">图片会在您的设备上进行处理，绝不会发送给 Google。\n\n由于生成式 AI 尚处于实验阶段，因此难免会犯错。继续操作即表示您同意《%1$s》。</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">适用于图标、图片和图片中的文字</string>
   <string name="summary_pref_auto_image_captioning_text_only">图片中的文字</string>
   <string name="summary_pref_auto_image_captioning_no_icon">图片和图片中的文字</string>
@@ -454,18 +438,11 @@
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">已开启，仅限无标签的图标</string>
   <string name="summary_pref_auto_icon_detection_disabled">已关闭</string>
   <string name="title_pref_enable_auto_image_caption">所有图片</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">仅限无标签的图片</string>
   <string name="title_pref_disable_auto_image_caption">不描述图片</string>
   <string name="title_pref_enable_auto_icon_detection">所有图标</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">仅限无标签的图标</string>
   <string name="title_pref_disable_auto_icon_detection">不描述图标</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">已隐藏屏幕画面</string>
   <string name="screen_brightness_restored">已显示屏幕画面</string>
   <string name="screen_dimming_exit_instruction_line1">Backtalk 无障碍服务已将屏幕画面隐藏</string>
@@ -700,7 +677,6 @@
   <string name="summary_support_change_media_volume">增减媒体音量</string>
   <string name="summary_support_change_touch_explore_latency">延长或缩短输入焦点延迟时间</string>
   <string name="summary_support_change_touch_focus_latency">延长或缩短焦点延迟时间</string>
-  
   <string name="summary_screen_overview_no_actions">听取屏幕上内容的摘要</string>
   <string name="summary_image_caption">读出所选图片中的文字和图标</string>
   <string name="summary_summarize_view">读出对视图内容的总结</string>
@@ -1091,8 +1067,6 @@
   <string name="update_welcome_text_content_with_link">了解如何将盲文显示屏与 Backtalk 搭配使用。</string>
   <string name="update_welcome_talkback_16.1">此 Backtalk 更新引入了以下改进：将“描述屏幕内容”功能扩展到更多语言；进行了其他质量优化，让 Backtalk 用起来更简单。\n\n接下来的几个界面将为您详细介绍这些更改。\n\n之后，您可以在 Backtalk 中依次前往“Backtalk 设置”&gt;“新功能”，查看这些信息。</string>
   <string name="update_welcome_talkback_16.1_tts">此 Backtalk 更新引入了以下改进：将“描述屏幕内容”功能扩展到更多语言；进行了其他质量优化，让 Backtalk 用起来更简单。\n\n接下来的几个界面将为您详细介绍这些更改。\n\n之后，您可以在 Backtalk 中依次前往“Backtalk 设置”和“新功能”，查看这些信息。</string>
-  
-  
   <string name="shortcut_for_dictation_title">“语音输入”快捷方式</string>
   <string name="shortcut_for_dictation_content">使用 Gboard 时，您现在只需用双指点按两次，即可开始或停止语音输入。
 &lt;br&gt;
@@ -1354,8 +1328,6 @@
   <string name="watch_remote_intent_success_confirmation_text">已在手机上打开</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">检查连接状态</string>
   <string name="watch_remote_intent_error_confirmation_text">请检查手机是否已连接。</string>
-  
-  
   <string name="title_pref_thick_border">粗边框</string>
   <string name="title_pref_category_border_color">颜色</string>
   <string name="title_pref_default_color">默认</string>
@@ -1372,44 +1344,17 @@
   <string name="title_decrease_touch_focus_latency">缩短焦点延迟时间</string>
   <string name="detected_result">检测到的项目：%1$s</string>
   <string name="title_image_caption">描述图片</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">前往“设置”</string>
-  
-  
   <string name="detected_recognized_text">文字，“%1$s”。</string>
   <string name="detected_icon_label">图标，“%1$s”。</string>
   <string name="detected_image_description">图片，“%1$s”。</string>
   <string name="medium_confidence_image_description">“%1$s”的说明准确度：中。</string>
   <string name="low_confidence_image_description">“%1$s”的说明准确度：低。</string>
   <string name="action_activate">激活</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">无法描述图片</string>
   <string name="image_caption_with_hide_screen">如果屏幕处于隐藏状态，则系统不会提供图片说明。请显示屏幕并重试。</string>
   <string name="feedback_button_state_set">已选择</string>
   <string name="feedback_button_state_unset">未选择</string>
-  
-  
-  
-  
   <string name="action_not_supported">不支持该操作。</string>
   <string name="hint_select_action">请选择支持的操作。</string>
   <string name="no_action_available">没有任何操作。</string>
@@ -1458,36 +1403,6 @@
   <string name="delete_icon_description_hint">已删除自动图标描述</string>
   <string name="delete_image_description_hint">已删除自动图片描述</string>
   <string name="delete_all_image_captioning_hint">已删除自动图片和图标描述</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">已替换文字</string>
   <string name="switch_gesture_set">切换手势集合</string>
   <string name="switch_gesture_set_to">切换到手势集合 %1$d</string>
@@ -1551,6 +1466,7 @@
   <string name="title_pref_restore_focus_on_back">返回时恢复焦点</string>
   <!-- Summary of the phone Advanced Settings switch. Back means returning to the previous app screen or browser page. [CHAR LIMIT=NONE] -->
   <string name="summary_pref_restore_focus_on_back">返回上一界面时，回到最后聚焦的项。</string>
+
 
 
     <!--
@@ -1999,6 +1915,24 @@
     <string name="talkback_exit_watermark_text_no_menu_gesture">Backtalk 已开启。用两根手指按住屏幕 5 秒可关闭。要停止显示此消息，请关闭 Backtalk 设置 > 高级设置 > 显示关闭 Backtalk 的说明。</string>
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <!--
       Source: Preference for choosing the audio output device for Backtalk.
       Description: Title of the audio output device setting. [CHAR LIMIT=35]
@@ -2071,13 +2005,11 @@
     <string name="pref_reduce_window_delay_summary">关闭动画后 Backtalk 读取新屏幕更快。这会关闭整台手机的动画。</string>
 
     <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-    
 
     <!-- Message for dialog shown when a user wants to enable detailed image description. [CHAR LIMIT=NONE]  -->
-    
 
     <!-- Message for dialog shown when a user wants to enable screen description. [CHAR LIMIT=NONE]  -->
-    
+
 
 
     <!-- Label for the gesture action that drops the text selected for copying. [CHAR_LIMIT=40] -->
@@ -2274,26 +2206,22 @@
     <string name="title_pref_first_item_interrupts_window_name">不等窗口名称就朗读第一项</string>
 
 
+
+
+
     <!-- Gemini rejected the API key the user entered in Automatic descriptions settings. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- The usage limit of the user's Gemini API key was reached. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- Gemini's servers are overloaded or had an internal error. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- Gemini did not answer in time. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- Gemini answered a request with an HTTP error that has no explanation. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- Gemini answered a request with an HTTP error and Google's explanation, which is in English. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- The result of the detailed image description when Gemini failed, with the reason it failed. [CHAR_LIMIT=NONE]-->
-    
 
     <!-- Label for the shortcut that scrolls the current list to its start and focuses its first item. [CHAR_LIMIT=40] -->
     <string name="shortcut_scroll_to_top">滚动到顶部</string>
