@@ -153,10 +153,10 @@ public class TalkBackFeedbackProvider implements EventFeedbackProvider {
         processorPhoneticLetters,
         treeNodesDescription);
     EventTypeViewClickedFeedbackRule.addFeedbackRule(feedbackRules, context, globalVariables);
-    EventTypeViewFocusedFeedbackRule.addFeedbackRule(feedbackRules, globalVariables);
-    EventTypeViewLongClickedFeedbackRule.addFeedbackRule(feedbackRules);
+    EventTypeViewFocusedFeedbackRule.addFeedbackRule(feedbackRules, globalVariables, context);
+    EventTypeViewLongClickedFeedbackRule.addFeedbackRule(feedbackRules, context);
     EventTypeViewSelectedFeedbackRule.addFeedbackRule(
-        feedbackRules, globalVariables, roleDescriptionExtractor);
+        feedbackRules, globalVariables, roleDescriptionExtractor, context);
     EventTypeWindowContentChangedFeedbackRule.addFeedbackRule(
         feedbackRules, context, globalVariables, roleDescriptionExtractor, treeNodesDescription);
     EventTypeWindowStateChangedFeedbackRule.addFeedbackRule(

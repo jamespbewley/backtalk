@@ -168,7 +168,11 @@ public class AccessibilityNodeFeedbackUtils {
     if (!TextUtils.isEmpty(nodeCaptionText)) {
       return nodeCaptionText;
     }
-    return "";
+    // HAROLD (D-43): fallbacks to action labels. A control whose only name lives in an
+    // action label — e.g. a Play control exposed as a labelled custom action on an
+    // otherwise nameless node — is named by that label. This fires only when every name
+    // source above is empty, so no node that already has a name can change.
+    return getActionLabelNameFallback(node);
   }
 
   /** Returns the node text description or label or view element ID description. */
@@ -182,10 +186,50 @@ public class AccessibilityNodeFeedbackUtils {
     if (!TextUtils.isEmpty(nodeTextOrLabel)) {
       return nodeTextOrLabel;
     }
+    // HAROLD (D-43): the action-label fallbacks run at the tail of
+    // getNodeTextOrLabelDescription above, so a real label is always preferred over the
+    // view element ID resorted to below.
     // Fallbacks to element IDs.
     return globalVariables.getSpeakElementIds()
         ? AccessibilityNodeInfoUtils.getViewIdText(node)
         : "";
+  }
+
+  /**
+   * HAROLD (D-43): Returns a name rescued from the node's action labels, for a node whose
+   * ordinary name sources (text, content description, label, caption) are all empty.
+   *
+   * <p>Fallback order: (i) the click action's label — the node's primary action is its
+   * name-equivalent; (ii) the first labelled custom action's label, in the enumeration
+   * order the actions menu itself presents. Callers invoke this only after every ordinary
+   * source has come back empty. Fail-open: any failure returns an empty string and the
+   * caller's previous behavior stands.
+   */
+  public static CharSequence getActionLabelNameFallback(AccessibilityNodeInfoCompat node) {
+    if (node == null) {
+      return "";
+    }
+    try {
+      // (i) The click action's label.
+      CharSequence clickLabel =
+          AccessibilityNodeInfoUtils.getActionLabelById(
+              node, AccessibilityNodeInfoCompat.ACTION_CLICK);
+      if (!TextUtils.isEmpty(clickLabel)) {
+        return clickLabel;
+      }
+      // (ii) The first labelled custom action's label.
+      for (AccessibilityNodeInfoCompat.AccessibilityActionCompat action :
+          node.getActionList()) {
+        if (AccessibilityNodeInfoUtils.isCustomAction(action)
+            && !TextUtils.isEmpty(action.getLabel())) {
+          return action.getLabel();
+        }
+      }
+    } catch (RuntimeException e) {
+      // Fail-open: no rescue; the node stays nameless exactly as before.
+      LogUtils.v(TAG, "getActionLabelNameFallback: rescue failed, returning empty");
+    }
+    return "";
   }
 
   /** Returns the node content description. */
@@ -280,6 +324,12 @@ public class AccessibilityNodeFeedbackUtils {
    */
   public static CharSequence defaultRoleDescription(
       AccessibilityNodeInfoCompat node, Context context, GlobalVariables globalVariables) {
+    // HAROLD (D-35): on a notification row in the SystemUI shade the role slot contributes
+    // nothing — James's rule is that a notification reading is the app name and the
+    // content, and the row's role marker is neither.
+    if (NotificationRowGate.isNotificationRow(node)) {
+      return "";
+    }
     if (!globalVariables.getSpeakRoles() && Role.getRole(node) != Role.ROLE_EDIT_TEXT) {
       return "";
     }
@@ -300,6 +350,12 @@ public class AccessibilityNodeFeedbackUtils {
    */
   public static CharSequence getNodeRoleDescription(
       AccessibilityNodeInfoCompat node, Context context, GlobalVariables globalVariables) {
+    // HAROLD (D-35): a notification row's node-supplied role description is never spoken.
+    // The skip is structural — the slot is emptied for the gated node, never matched
+    // against the word — so any locale's marker dies with it (see defaultRoleDescription).
+    if (NotificationRowGate.isNotificationRow(node)) {
+      return "";
+    }
     return SpannableUtils.wrapWithNonCopyableTextSpan(
         prepareSpans(
             node.getRoleDescription(),
@@ -614,22 +670,13 @@ public class AccessibilityNodeFeedbackUtils {
   /**
    * Returns hint text for node actions that is in high verbosity.
    *
-   * <p>Note: There are four cases of hint for the "Actions" item if it is available in the TalkBack
-   * menu,
-   *
-   * <ul>
-   *   <li>1. Custom-Action gesture is assigned. e.g. "Tap with 2 fingers" is configured to show
-   *       custom action -> "Actions available, use tap with 2 fingers to view"
-   *   <li>2. "Actions" item for EditText. The current setting may be reset to Character or
-   *       Proofread later, so always use the menu shortcut as the hint of "Actions" item. e.g. "Tap
-   *       with 3 fingers" is configured to open TalkBack menu -> "Actions available, use tap with 3
-   *       fingers to view"
-   *   <li>3. "Actions" item is available in the reading control and the current settings is
-   *       "Actions". e.g. "Swipe up" and "Swipe down" are configured to select reading control ->
-   *       "Actions available, swipe up or swipe down and double-tap to activate"
-   *   <li>4. Otherwise, e.g. "Tap with 3 fingers" is configured to open TalkBack menu -> "Actions
-   *       available, use tap with 3 fingers to view"
-   * </ul>
+   * <p>Note: There were four cases of hint for the "Actions" item if it is available in the
+   * TalkBack menu (a configured custom-action gesture shortcut, the EditText menu-shortcut
+   * case, the reading-control "Actions" case, and the general TalkBack-menu case). HAROLD
+   * (D-44, James's ruling 2026-12-04) removes the "Actions" item from this hint entirely:
+   * "Actions available." and its guidance were announced on practically every focused item
+   * and obstructed reading. Only the remaining menu types (e.g. "Labels", "Page
+   * navigation") are announced here, with the TalkBack-menu gesture, exactly as before.
    */
   public static CharSequence getHintForNodeActions(
       AccessibilityNodeInfoCompat node, Context context, GlobalVariables globalVariables) {
@@ -639,38 +686,15 @@ public class AccessibilityNodeFeedbackUtils {
       List<String> menuTypeList = nodeMenuProvider.getSelfNodeMenuActionTypes(node);
       String actionMenuItemName = nodeMenuProvider.getActionMenuName();
       StringBuilder hint = new StringBuilder();
-      if (!TextUtils.isEmpty(actionMenuItemName) && menuTypeList.contains(actionMenuItemName)) {
-        CharSequence hintArgument = globalVariables.getGestureStringForActionShortcut();
-        if (!TextUtils.isEmpty(hintArgument)) {
-          // Custom-Action is a configured gesture shortcut.
-          hint.append(
-                  context.getString(
-                      R.string.template_hint_menu_type_high_verbosity,
-                      actionMenuItemName,
-                      hintArgument))
-              .append(CompositorUtils.getSeparator());
-          // Actions item hint exists, so it's unnecessary to generate another hint for it.
-          menuTypeList.remove(actionMenuItemName);
-        } else if (globalVariables.isReadingMenuActionCurrentSettings(context)
-            && globalVariables.hasReadingMenuActionSettings()
-            // The current settings is not fixed and maybe be reset to default action (Character or
-            // Proofread) later, so always providing menu shortcut for the hint of "Actions" item.
-            && role != Role.ROLE_EDIT_TEXT) {
-          hintArgument = globalVariables.getGestureStringForNodeActionsInReadingControl();
-          if (!TextUtils.isEmpty(hintArgument)) {
-            String actionDescription = globalVariables.getReadingMenuActionSettingsDescription();
-            if (!TextUtils.isEmpty(actionDescription)) {
-              hint.append(
-                      context.getString(
-                          R.string.template_hint_for_reading_control_actions_in_high_verbosity,
-                          actionDescription,
-                          hintArgument))
-                  .append(CompositorUtils.getSeparator());
-              // Actions item hint exists, so it's unnecessary to generate another hint for it.
-              menuTypeList.remove(actionMenuItemName);
-            }
-          }
-        }
+      if (!TextUtils.isEmpty(actionMenuItemName)) {
+        // HAROLD (D-44): the "Actions" menu type is never announced in the focus hint.
+        // James's ruling (2026-12-04, his report and Katie's): "Actions available."
+        // and its guidance rode on practically every focused item and obstructed
+        // reading, so the entry is dropped from this local list before any hint text
+        // is composed for it. The actions themselves are untouched: the menu still
+        // lists them, the rotor still selects them, and swipe up/down still walks
+        // them. The remaining menu types below keep today's announcement exactly.
+        menuTypeList.remove(actionMenuItemName);
       }
 
       // Gets a hint for node actions in the TalkBack menu, if a gesture or key opens it.
