@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Thay đổi chỉ báo lấy tiêu điểm</string>
   <string name="title_pref_category_manage_gestures">Cử chỉ</string>
   <string name="title_pref_manage_labels">Nhãn tùy chỉnh</string>
-  
   <string name="title_pref_category_context_menu">Tuỳ chỉnh trình đơn TalkBack</string>
   <string name="title_pref_category_selector_menu">Tuỳ chỉnh chế độ điều khiển chức năng đọc</string>
   <string name="title_pref_category_navigation_menu">Chỉnh sửa cách di chuyển</string>
@@ -365,27 +364,12 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="title_pref_talkback_gesture_detection">Điều khiển cử chỉ trong TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Tắt TalkBack rồi bật lại để kích hoạt cài đặt.</string>
   <string name="title_pref_auto_image_captioning">Tự động mô tả</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Nhận nội dung mô tả do AI tạo về hình ảnh khi bạn chọn \“Mô tả hình ảnh\” trong trình đơn TalkBack.\n\nBạn cũng có thể nhận được nội dung mô tả tự động khi đặt tiêu điểm vào một hình ảnh hoặc biểu tượng. Tính năng tự động mô tả hoạt động được mà không cần kết nối Internet.</string>
   <string name="title_pref_icon_detection">Tự động mô tả biểu tượng</string>
   <string name="title_pref_image_description">Tự động mô tả hình ảnh</string>
   <string name="title_pref_text_recognition">Tự động mô tả văn bản có trong hình ảnh</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Nghe nội dung mô tả dài hơn khi bạn chọn \"%1$s\" trên trình đơn TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Hình ảnh được xử lý trên thiết bị của bạn và không bao giờ được gửi cho Google.\n\nAI tạo sinh đang trong quá trình thử nghiệm nên sẽ vẫn mắc lỗi. Bằng việc tiếp tục, bạn đồng ý với %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Biểu tượng, hình ảnh và văn bản trong hình ảnh</string>
   <string name="summary_pref_auto_image_captioning_text_only">Dành cho văn bản trong hình ảnh</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Dành cho hình ảnh và văn bản trong hình ảnh</string>
@@ -398,18 +382,11 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Chỉ bật đối với biểu tượng chưa gắn nhãn</string>
   <string name="summary_pref_auto_icon_detection_disabled">Tắt</string>
   <string name="title_pref_enable_auto_image_caption">Tất cả hình ảnh</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Chỉ những hình ảnh chưa gắn nhãn</string>
   <string name="title_pref_disable_auto_image_caption">Không mô tả hình ảnh</string>
   <string name="title_pref_enable_auto_icon_detection">Tất cả biểu tượng</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Chỉ những biểu tượng chưa gắn nhãn</string>
   <string name="title_pref_disable_auto_icon_detection">Không mô tả biểu tượng</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Đã làm mờ màn hình</string>
   <string name="screen_brightness_restored">Đang hiện rõ màn hình</string>
   <string name="screen_dimming_exit_instruction_line1">Dịch vụ hỗ trợ tiếp cận TalkBack đã làm mờ màn hình</string>
@@ -620,7 +597,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="summary_support_change_a11y_volume">Tăng hoặc giảm âm lượng của dịch vụ hỗ trợ tiếp cận</string>
   <string name="summary_support_change_touch_explore_latency">Tăng hoặc giảm độ trễ tiêu điểm khi nhập</string>
   <string name="summary_support_change_touch_focus_latency">Tăng hoặc giảm độ trễ tiêu điểm</string>
-  
   <string name="summary_screen_overview_no_actions">Nghe bản tóm tắt nội dung trên màn hình</string>
   <string name="summary_image_caption">Nói văn bản và biểu tượng trong một hình ảnh đã chọn</string>
   <string name="summary_summarize_view">Đọc to bản tóm tắt chế độ xem</string>
@@ -961,8 +937,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="update_welcome_text_content_with_link">Tìm hiểu cách dùng màn hình chữ nổi với TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Bản cập nhật TalkBack này hỗ trợ tính năng Mô tả nội dung trên màn hình bằng nhiều ngôn ngữ hơn và các cải tiến khác về chất lượng giúp bạn dễ sử dụng TalkBack hơn.\n\nBạn sẽ tìm hiểu thêm về những thay đổi này ở các màn hình tiếp theo.\n\nBạn có thể vào phần Cài đặt TalkBack &gt; Tính năng mới trong TalkBack để xem thông tin này sau.</string>
   <string name="update_welcome_talkback_16.1_tts">Bản cập nhật TalkBack này hỗ trợ tính năng Mô tả nội dung trên màn hình bằng nhiều ngôn ngữ hơn và các cải tiến khác về chất lượng giúp bạn dễ sử dụng TalkBack hơn.\n\nBạn sẽ tìm hiểu thêm về những thay đổi này ở các màn hình tiếp theo.\n\nBạn có thể vào phần Cài đặt TalkBack rồi chọn Tính năng mới trong TalkBack để xem lại thông tin này sau.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Phím tắt cho tính năng nhập liệu bằng giọng nói</string>
   <string name="shortcut_for_dictation_content">Giờ đây, khi dùng Gboard, bạn có thể nhấn đúp bằng 2 ngón tay để bắt đầu hoặc dừng tính năng nhập liệu bằng giọng nói.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="watch_remote_intent_success_confirmation_text">Đã mở trên điện thoại của bạn</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Kiểm tra kết nối</string>
   <string name="watch_remote_intent_error_confirmation_text">Vui lòng kiểm tra xem điện thoại đã kết nối chưa.</string>
-  
-  
   <string name="title_pref_thick_border">Đường viền dày</string>
   <string name="title_pref_category_border_color">Màu</string>
   <string name="title_pref_default_color">Mặc định</string>
@@ -1242,44 +1214,17 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="title_decrease_touch_focus_latency">Giảm độ trễ tiêu điểm</string>
   <string name="detected_result">Đã phát hiện: %1$s</string>
   <string name="title_image_caption">Mô tả hình ảnh</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Chuyển đến phần Cài đặt</string>
-  
-  
   <string name="detected_recognized_text">Văn bản, \"%1$s\".</string>
   <string name="detected_icon_label">Biểu tượng, \"%1$s\"</string>
   <string name="detected_image_description">Hình ảnh, \"%1$s\".</string>
   <string name="medium_confidence_image_description">Độ chính xác của nội dung mô tả %1$s: trung bình.</string>
   <string name="low_confidence_image_description">Độ chính xác của nội dung mô tả %1$s: thấp.</string>
   <string name="action_activate">Kích hoạt</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Không thể mô tả hình ảnh</string>
   <string name="image_caption_with_hide_screen">TalkBack không thể mô tả hình ảnh khi màn hình bị ẩn. Hãy làm hiện màn hình rồi thử lại.</string>
   <string name="feedback_button_state_set">đã chọn</string>
   <string name="feedback_button_state_unset">chưa được chọn</string>
-  
-  
-  
-  
   <string name="action_not_supported">Thao tác không được hỗ trợ.</string>
   <string name="hint_select_action">Vui lòng chọn một thao tác được hỗ trợ.</string>
   <string name="no_action_available">Không có thao tác nào.</string>
@@ -1328,36 +1273,6 @@ Nếu độ trễ ở mức dưới 0,3 giây, thao tác nhấn đúp để kíc
   <string name="delete_icon_description_hint">Đã xoá tính năng tự động mô tả biểu tượng</string>
   <string name="delete_image_description_hint">Đã xoá tính năng tự động mô tả hình ảnh</string>
   <string name="delete_all_image_captioning_hint">Đã xoá tính năng tự động mô tả hình ảnh và biểu tượng</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Đã thay thế văn bản</string>
   <string name="switch_gesture_set">Chuyển đổi tổ hợp cử chỉ</string>
   <string name="switch_gesture_set_to">Chuyển đổi sang tổ hợp cử chỉ %1$d</string>
