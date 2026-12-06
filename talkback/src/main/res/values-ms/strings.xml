@@ -95,7 +95,6 @@
   <string name="title_pref_category_manage_focus_indicator">Ubah penunjuk fokus</string>
   <string name="title_pref_category_manage_gestures">Gerak isyarat</string>
   <string name="title_pref_manage_labels">Label tersuai</string>
-  
   <string name="title_pref_category_context_menu">Sesuaikan menu Talkback</string>
   <string name="title_pref_category_selector_menu">Sesuaikan kawalan bacaan</string>
   <string name="title_pref_category_navigation_menu">Edit pilihan navigasi</string>
@@ -365,27 +364,12 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="title_pref_talkback_gesture_detection">Kendalikan gerak isyarat dalam TalkBack</string>
   <string name="toast_pref_talkback_gesture_detection">Matikan TalkBack kemudian hidupkan sekali lagi untuk mengaktifkan tetapan.</string>
   <string name="title_pref_auto_image_captioning">Perihalan automatik</string>
-  
-  
   <string name="title_pref_category_automatic_description_summary">Dapatkan perihalan imej AI yang terperinci apabila anda memilih \“Perihalkan imej\” daripada menu TalkBack.\n\nAnda juga boleh mendapatkan perihalan automatik apabila anda memfokuskan imej atau ikon. Perihalan automatik berfungsi tanpa sambungan Internet.</string>
   <string name="title_pref_icon_detection">Perihalan ikon automatik</string>
   <string name="title_pref_image_description">Perihalan imej automatik</string>
   <string name="title_pref_text_recognition">Perihalan automatik untuk teks dalam imej</string>
-  
-  
-  
   <string name="summary_pref_ai_description">Dengar perihalan lebih panjang apabila anda memilih \"%1$s\" daripada menu TalkBack</string>
-  
-  
-  
-  
-  
-  
   <string name="dialog_message_on_device_detailed_ai_promotion">Imej akan diproses pada peranti anda dan tidak akan sekali-kali dihantar kepada Google.\n\nAI Generatif bersifat percubaan, maka ciri ini akan membuat kesilapan. Dengan meneruskan proses, anda bersetuju untuk menerima %1$s.</string>
-  
-  
-  
-  
   <string name="summary_pref_auto_image_captioning">Untuk ikon, imej dan teks dalam imej</string>
   <string name="summary_pref_auto_image_captioning_text_only">Untuk teks pada imej</string>
   <string name="summary_pref_auto_image_captioning_no_icon">Untuk imej dan teks pada imej</string>
@@ -398,18 +382,11 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="summary_pref_auto_icon_detection_enabled_unlabelled_only">Dihidupkan untuk ikon tidak berlabel sahaja</string>
   <string name="summary_pref_auto_icon_detection_disabled">Mati</string>
   <string name="title_pref_enable_auto_image_caption">Semua imej</string>
-  
-  
   <string name="title_pref_enable_auto_image_caption_unlabelled_only">Imej tidak berlabel sahaja</string>
   <string name="title_pref_disable_auto_image_caption">Jangan perihalkan imej</string>
   <string name="title_pref_enable_auto_icon_detection">Semua ikon</string>
   <string name="title_pref_enable_auto_icon_detection_unlabelled_only">Ikon tidak berlabel sahaja</string>
   <string name="title_pref_disable_auto_icon_detection">Jangan perihalkan ikon</string>
-  
-  
-  
-  
-  
   <string name="screen_dimmed">Skrin disembunyikan</string>
   <string name="screen_brightness_restored">Menunjukkan skrin</string>
   <string name="screen_dimming_exit_instruction_line1">Perkhidmatan kebolehaksesan TalkBack telah menyembunyikan skrin</string>
@@ -620,7 +597,6 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="summary_support_change_a11y_volume">Tambahkan atau kurangkan kelantangan kebolehaksesan</string>
   <string name="summary_support_change_touch_explore_latency">Tambahkan atau kurangkan penangguhan fokus menaip</string>
   <string name="summary_support_change_touch_focus_latency">Tambah atau kurangkan penangguhan fokus</string>
-  
   <string name="summary_screen_overview_no_actions">Dengar ringkasan kandungan pada skrin</string>
   <string name="summary_image_caption">Sebut teks dan ikon dalam imej yang dipilih</string>
   <string name="summary_summarize_view">Sebut ringkasan paparan</string>
@@ -961,8 +937,6 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="update_welcome_text_content_with_link">Ketahui cara menggunakan paparan braille anda dengan TalkBack.</string>
   <string name="update_welcome_talkback_16.1">Kemaskinian TalkBack ini memperkenalkan sokongan untuk Perihalkan skrin dalam lebih banyak bahasa dan peningkatan kualiti lain yang lebih memudahkan penggunaan TalkBack.\n\nAnda akan mengetahui perubahan ini dengan lebih lanjut dalam beberapa skrin yang seterusnya.\n\nAnda boleh menyemak maklumat ini kemudian dalam tetapan TalkBack &gt; Ciri baharu dalam TalkBack.</string>
   <string name="update_welcome_talkback_16.1_tts">Kemaskinian TalkBack ini memperkenalkan sokongan untuk Perihalkan skrin dalam lebih banyak bahasa dan peningkatan kualiti lain yang lebih memudahkan penggunaan TalkBack.\n\nAnda akan mengetahui perubahan ini dengan lebih lanjut dalam beberapa skrin seterusnya.\n\nAnda boleh menyemak maklumat ini kemudian dalam tetapan TalkBack, kemudian Ciri baharu dalam TalkBack.</string>
-  
-  
   <string name="shortcut_for_dictation_title">Pintasan untuk penaipan suara</string>
   <string name="shortcut_for_dictation_content">Semasa menggunakan Gboard, kini anda boleh menggunakan ketik dua kali dengan dua jari untuk memulakan atau menghentikan penaipan suara.
 &lt;br&gt;
@@ -1224,8 +1198,6 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="watch_remote_intent_success_confirmation_text">Dibuka pada telefon anda</string>
   <string name="watch_remote_intent_error_confirmation_curved_text">Semak sambungan</string>
   <string name="watch_remote_intent_error_confirmation_text">Sila semak sama ada telefon bersambung atau tidak.</string>
-  
-  
   <string name="title_pref_thick_border">Sempadan tebal</string>
   <string name="title_pref_category_border_color">Warna</string>
   <string name="title_pref_default_color">Lalai</string>
@@ -1242,44 +1214,17 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="title_decrease_touch_focus_latency">Kurangkan penangguhan fokus</string>
   <string name="detected_result">Dikesan: %1$s</string>
   <string name="title_image_caption">Perihalkan imej</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="positive_button_turn_on_image_descriptions_dialog">Akses Tetapan</string>
-  
-  
   <string name="detected_recognized_text">Teks, \"%1$s\".</string>
   <string name="detected_icon_label">Ikon, \"%1$s\".</string>
   <string name="detected_image_description">Imej, \"%1$s\".</string>
   <string name="medium_confidence_image_description">%1$s Ketepatan perihalan: sederhana.</string>
   <string name="low_confidence_image_description">%1$s Ketepatan perihalan: rendah.</string>
   <string name="action_activate">Aktifkan</string>
-  
-  
-  
-  
   <string name="image_caption_no_result">Tidak dapat menerangkan imej</string>
   <string name="image_caption_with_hide_screen">Perihalan imej tidak tersedia apabila skrin disembunyikan. Paparkan skrin anda dan cuba lagi.</string>
   <string name="feedback_button_state_set">dipilih</string>
   <string name="feedback_button_state_unset">tidak dipilih</string>
-  
-  
-  
-  
   <string name="action_not_supported">Tindakan tidak disokong.</string>
   <string name="hint_select_action">Sila pilih tindakan yang disokong.</string>
   <string name="no_action_available">Tiada tindakan.</string>
@@ -1328,36 +1273,6 @@ Penangguhan di bawah 0.3 saat akan menukar ketik dua kali untuk mengaktifkan kep
   <string name="delete_icon_description_hint">Perihalan ikon automatik dipadamkan</string>
   <string name="delete_image_description_hint">Perihalan imej automatik dipadamkan</string>
   <string name="delete_all_image_captioning_hint">Perihalan imej &amp; ikon automatik dipadamkan</string>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <string name="text_replaced_feedback">Teks digantikan</string>
   <string name="switch_gesture_set">Tukar Set Gerak Isyarat</string>
   <string name="switch_gesture_set_to">Beralih kepada set gerak isyarat %1$d</string>
