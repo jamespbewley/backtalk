@@ -26,16 +26,33 @@ import com.google.android.accessibility.talkback.training.content.TutorialConten
 import com.google.android.accessibility.talkback.trainingcommon.TrainingActivityInterfaceInjector;
 import com.google.android.accessibility.talkback.trainingcommon.content.TutorialContentInterfaceInjector;
 import com.google.android.accessibility.utils.FormFactorUtils;
+import com.google.android.libraries.accessibility.utils.log.LogUtils;
 
 /** A top level Application for TalkBack. */
 public class TalkBackApplication extends Application {
+
+  private static final String TAG = "TalkBackApplication";
 
   @Override
   public void onCreate() {
     super.onCreate();
 
     // Before anything loads the preferences, so settings from the old app ID are not overwritten.
-    SettingsImporter.importIfNeeded(this);
+    // Fail-open (B15, Harold 2.2 startup crash): the import runs BEFORE
+    // FormFactorUtils.initialize() below, and anything it throws used to kill
+    // Application.onCreate() — and with it the whole process — before the form-factor
+    // singleton existed, so the service then died in onServiceConnected() with
+    // "We need to initialize FormFactorUtils before checking the type of form factor."
+    // The import's own try/catch covers only Exception inside importFromOldApp; the
+    // prefs load, the user-unlocked check and the final commit sit outside it, and
+    // Error subclasses escape it entirely. A failed import must never take the app
+    // down: the service still starts, on the current settings, and the import is
+    // retried on the next start (a failed attempt does not stamp KEY_DONE).
+    try {
+      SettingsImporter.importIfNeeded(this);
+    } catch (Throwable t) {
+      LogUtils.e(TAG, t, "Settings import failed; continuing with current settings.");
+    }
 
     FormFactorUtils.initialize(this);
     PackageNameProvider.initialize(this);

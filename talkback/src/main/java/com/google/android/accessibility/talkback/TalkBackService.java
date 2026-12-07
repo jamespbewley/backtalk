@@ -875,6 +875,22 @@ public class TalkBackService extends AccessibilityServiceCompat
     ContextCompat.registerReceiver(this, bootReceiver, BootReceiver.getFilter(), RECEIVER_EXPORTED);
     super.onCreate();
 
+    // B15 (Harold 2.2 startup crash): FormFactorUtils is a static singleton initialized
+    // only in TalkBackApplication.onCreate(). If the Application never ran — or died
+    // before its initialize() line — every FormFactorUtils check in onServiceConnected()
+    // throws IllegalStateException ("We need to initialize FormFactorUtils before
+    // checking the type of form factor.") and the service dies on start. Initialize
+    // defensively here, at the earliest point in the service lifecycle, so the service
+    // can never die from an uninitialized form-factor singleton. initialize() is a
+    // plain assignment (idempotent) and its constructor only reads package-manager
+    // features, so re-initializing is safe. Fail-open: even this must never crash
+    // startup, so the net is Throwable, not Exception.
+    try {
+      FormFactorUtils.initialize(this);
+    } catch (Throwable t) {
+      LogUtils.e(TAG, t, "FormFactorUtils failed to initialize; form-factor checks may fail.");
+    }
+
     this.setTheme(R.style.TalkbackBaseTheme);
 
     instance = this;
