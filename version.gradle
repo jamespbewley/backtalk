@@ -1,4 +1,4 @@
-ext { talkbackVersionName = "2.2" }
+ext { talkbackVersionName = "2.3" }
 
 // Git details for the in-app updater. Builds outside a git checkout fall back to build 1 and no hash.
 def gitOutput = { List<String> args ->
