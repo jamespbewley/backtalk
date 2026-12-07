@@ -2,6 +2,7 @@ package com.google.android.accessibility.talkback
 
 import android.app.Application
 import android.content.Context
+import android.content.ContextWrapper
 import com.google.android.accessibility.talkback.migration.MigrationFiles
 import com.google.android.accessibility.utils.FormFactorUtils
 import com.google.android.accessibility.utils.SharedPreferencesUtils
@@ -34,6 +35,9 @@ import org.robolectric.annotation.Config
  * (CI run #296 failed at compilePhoneDebugUnitTestKotlin on both). The Application is instead
  * instantiated directly and attached to the Robolectric application's base context via
  * reflection, which is all onCreate() needs — every context call routes through the base.
+ * NOTE (B15-fix2, CI run #298): the attach lookup must use ContextWrapper, where
+ * attachBaseContext is declared — getDeclaredMethod on Application.class throws
+ * NoSuchMethodException because the method lives in the superclass.
  * The process-name pinning was dropped too; the migrationStateStart attempts assertion
  * catches a vacuous pass if the main-process gate ever returns early.
  */
@@ -44,8 +48,11 @@ class HaroldStartupSmokeTest {
   /** Runs the real Application.onCreate() the way the system does on a real device. */
   private fun startApplication(): TalkBackApplication {
     val app = TalkBackApplication()
+    // attachBaseContext is declared in ContextWrapper (Application's superclass), not in
+    // Application itself — getDeclaredMethod on Application.class throws
+    // NoSuchMethodException (CI run #298). Look it up on ContextWrapper.
     val attach =
-      Application::class.java.getDeclaredMethod("attachBaseContext", Context::class.java)
+      ContextWrapper::class.java.getDeclaredMethod("attachBaseContext", Context::class.java)
     attach.isAccessible = true
     attach.invoke(app, RuntimeEnvironment.getApplication())
     app.onCreate()
